@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0d2e5492-ce80-44da-858a-89852969bc70",
+  "path": "plugins/agentic-awesome-skills/skills/backlink-idea-generator",
+  "path_key": "plugins/agentic-awesome-skills/skills/backlink-idea-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

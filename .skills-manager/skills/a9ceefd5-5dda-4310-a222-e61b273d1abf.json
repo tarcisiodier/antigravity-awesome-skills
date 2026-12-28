@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a9ceefd5-5dda-4310-a222-e61b273d1abf",
+  "path": "plugins/agentic-awesome-skills-claude/skills/design-it/bento-ui",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/design-it/bento-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

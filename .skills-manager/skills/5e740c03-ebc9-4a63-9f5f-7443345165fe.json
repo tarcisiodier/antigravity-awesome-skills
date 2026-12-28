@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5e740c03-ebc9-4a63-9f5f-7443345165fe",
+  "path": "skills/event-sourcing-architect",
+  "path_key": "skills/event-sourcing-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

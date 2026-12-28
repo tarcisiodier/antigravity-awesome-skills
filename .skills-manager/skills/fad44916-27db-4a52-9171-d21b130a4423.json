@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fad44916-27db-4a52-9171-d21b130a4423",
+  "path": "plugins/agentic-awesome-skills-claude/skills/limecrawl-tiktok-creator-vetting",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/limecrawl-tiktok-creator-vetting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "96e3e10f-09a7-4393-b7ed-eb60a4651ef5",
+  "path": "plugins/agentic-awesome-skills/skills/apify-ultimate-scraper",
+  "path_key": "plugins/agentic-awesome-skills/skills/apify-ultimate-scraper",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

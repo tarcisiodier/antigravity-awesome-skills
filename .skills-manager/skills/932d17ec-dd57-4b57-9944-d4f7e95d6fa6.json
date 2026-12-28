@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "932d17ec-dd57-4b57-9944-d4f7e95d6fa6",
+  "path": "skills/agent-harness-fault-injection",
+  "path_key": "skills/agent-harness-fault-injection",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

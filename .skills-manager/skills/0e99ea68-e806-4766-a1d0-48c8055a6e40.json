@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e99ea68-e806-4766-a1d0-48c8055a6e40",
+  "path": "plugins/agentic-bundle-aas-security-engineer/skills/security-auditor",
+  "path_key": "plugins/agentic-bundle-aas-security-engineer/skills/security-auditor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2ba99652-1767-411a-96ad-600c9a2f20ed",
+  "path": "plugins/agentic-awesome-skills-claude/skills/threejs-postprocessing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/threejs-postprocessing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

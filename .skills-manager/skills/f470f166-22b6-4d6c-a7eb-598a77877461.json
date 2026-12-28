@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f470f166-22b6-4d6c-a7eb-598a77877461",
+  "path": "plugins/agentic-awesome-skills/skills/ai-audiobook-narration",
+  "path_key": "plugins/agentic-awesome-skills/skills/ai-audiobook-narration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

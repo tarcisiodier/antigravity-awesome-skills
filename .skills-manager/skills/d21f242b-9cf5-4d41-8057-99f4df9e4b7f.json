@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d21f242b-9cf5-4d41-8057-99f4df9e4b7f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/scarf-single-cell",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/scarf-single-cell",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

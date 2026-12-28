@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2e250882-b03f-4660-a84b-0a97f9f87a76",
+  "path": "skills/ldraw-pivots-and-connections",
+  "path_key": "skills/ldraw-pivots-and-connections",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

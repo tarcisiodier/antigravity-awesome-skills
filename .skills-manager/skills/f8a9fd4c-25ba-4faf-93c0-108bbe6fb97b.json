@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f8a9fd4c-25ba-4faf-93c0-108bbe6fb97b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/bulletmind",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/bulletmind",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

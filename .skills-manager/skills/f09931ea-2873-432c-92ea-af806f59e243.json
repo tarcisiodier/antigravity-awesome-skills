@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f09931ea-2873-432c-92ea-af806f59e243",
+  "path": "plugins/agentic-awesome-skills-claude/skills/salesforce-development",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/salesforce-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

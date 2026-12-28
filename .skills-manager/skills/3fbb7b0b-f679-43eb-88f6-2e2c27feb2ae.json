@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3fbb7b0b-f679-43eb-88f6-2e2c27feb2ae",
+  "path": "plugins/agentic-bundle-aas-python-api-builder/skills/django-pro",
+  "path_key": "plugins/agentic-bundle-aas-python-api-builder/skills/django-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

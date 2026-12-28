@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1f913dba-60d8-4caa-ab19-4141446129a2",
+  "path": "plugins/agentic-awesome-skills/skills/taisly-social-media-posting",
+  "path_key": "plugins/agentic-awesome-skills/skills/taisly-social-media-posting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

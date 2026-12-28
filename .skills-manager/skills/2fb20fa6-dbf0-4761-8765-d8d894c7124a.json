@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2fb20fa6-dbf0-4761-8765-d8d894c7124a",
+  "path": "skills/odoo-automated-tests",
+  "path_key": "skills/odoo-automated-tests",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

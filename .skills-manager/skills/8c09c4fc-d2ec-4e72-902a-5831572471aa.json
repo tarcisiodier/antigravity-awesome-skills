@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8c09c4fc-d2ec-4e72-902a-5831572471aa",
+  "path": "skills/image-studio",
+  "path_key": "skills/image-studio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

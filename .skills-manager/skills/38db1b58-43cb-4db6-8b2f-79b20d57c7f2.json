@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "38db1b58-43cb-4db6-8b2f-79b20d57c7f2",
+  "path": "skills/blender-sculpting",
+  "path_key": "skills/blender-sculpting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

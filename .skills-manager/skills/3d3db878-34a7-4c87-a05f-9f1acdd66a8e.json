@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3d3db878-34a7-4c87-a05f-9f1acdd66a8e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/wgm",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/wgm",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

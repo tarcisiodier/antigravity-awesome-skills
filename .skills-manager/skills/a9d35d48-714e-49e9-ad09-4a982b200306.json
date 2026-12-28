@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a9d35d48-714e-49e9-ad09-4a982b200306",
+  "path": "plugins/agentic-bundle-indie-game-dev/skills/game-audio",
+  "path_key": "plugins/agentic-bundle-indie-game-dev/skills/game-audio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

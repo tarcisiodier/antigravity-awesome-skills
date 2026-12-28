@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "73abafda-108b-4808-900b-132c3a0e7ccd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/design-it/skeuomorphism",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/design-it/skeuomorphism",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

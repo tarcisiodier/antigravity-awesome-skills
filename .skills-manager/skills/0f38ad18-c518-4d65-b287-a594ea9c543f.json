@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0f38ad18-c518-4d65-b287-a594ea9c543f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/odoo-rpc-api",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/odoo-rpc-api",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

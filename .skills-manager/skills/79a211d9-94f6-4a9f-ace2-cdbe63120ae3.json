@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "79a211d9-94f6-4a9f-ace2-cdbe63120ae3",
+  "path": "skills/ab-testing",
+  "path_key": "skills/ab-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

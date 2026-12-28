@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ed57b55a-c052-402a-89d7-efeb64213850",
+  "path": "plugins/agentic-awesome-skills-claude/skills/aws-ecs-fargate",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/aws-ecs-fargate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

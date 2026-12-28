@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6340b378-eb72-4aa4-a4b2-f969359583c6",
+  "path": "plugins/agentic-awesome-skills/skills/canva-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/canva-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

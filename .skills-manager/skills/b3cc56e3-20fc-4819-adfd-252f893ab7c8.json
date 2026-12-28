@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b3cc56e3-20fc-4819-adfd-252f893ab7c8",
+  "path": "plugins/agentic-awesome-skills/skills/artifact-renderer",
+  "path_key": "plugins/agentic-awesome-skills/skills/artifact-renderer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

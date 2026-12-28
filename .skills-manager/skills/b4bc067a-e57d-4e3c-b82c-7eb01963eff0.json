@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b4bc067a-e57d-4e3c-b82c-7eb01963eff0",
+  "path": "plugins/agentic-awesome-skills/skills/aws-lambda",
+  "path_key": "plugins/agentic-awesome-skills/skills/aws-lambda",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

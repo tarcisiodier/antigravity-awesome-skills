@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5473eacb-c634-4e6d-aa35-9303d946fbdd",
+  "path": "plugins/agentic-awesome-skills/skills/define-my-content-pillars",
+  "path_key": "plugins/agentic-awesome-skills/skills/define-my-content-pillars",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a13d77df-6eed-421f-b872-a78c32005fd8",
+  "path": "skills/nitrosend-email-platform-migration",
+  "path_key": "skills/nitrosend-email-platform-migration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

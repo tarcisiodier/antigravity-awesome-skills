@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "be0eae8d-d73e-4c11-88cd-bb24a9434cff",
+  "path": "plugins/agentic-awesome-skills/skills/blender-vfx-fx",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-vfx-fx",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

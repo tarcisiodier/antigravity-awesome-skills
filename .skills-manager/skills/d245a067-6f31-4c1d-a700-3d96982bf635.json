@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d245a067-6f31-4c1d-a700-3d96982bf635",
+  "path": "plugins/agentic-awesome-skills/skills/steve-jobs",
+  "path_key": "plugins/agentic-awesome-skills/skills/steve-jobs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

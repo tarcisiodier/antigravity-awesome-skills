@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e08ee0b5-9b79-405c-bf4a-7e51fdf4ca83",
+  "path": "plugins/agentic-awesome-skills-claude/skills/quit-sponsor",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/quit-sponsor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

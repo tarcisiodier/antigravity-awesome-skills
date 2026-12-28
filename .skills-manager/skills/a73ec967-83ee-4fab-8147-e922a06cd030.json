@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a73ec967-83ee-4fab-8147-e922a06cd030",
+  "path": "plugins/agentic-awesome-skills/skills/re-create",
+  "path_key": "plugins/agentic-awesome-skills/skills/re-create",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

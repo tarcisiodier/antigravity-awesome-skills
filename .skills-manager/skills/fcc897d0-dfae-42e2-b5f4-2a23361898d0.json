@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fcc897d0-dfae-42e2-b5f4-2a23361898d0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/effective-agent-skills",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/effective-agent-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

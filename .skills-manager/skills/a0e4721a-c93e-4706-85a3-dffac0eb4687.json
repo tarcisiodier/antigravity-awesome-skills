@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a0e4721a-c93e-4706-85a3-dffac0eb4687",
+  "path": "plugins/agentic-awesome-skills/skills/windows-shell-reliability",
+  "path_key": "plugins/agentic-awesome-skills/skills/windows-shell-reliability",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

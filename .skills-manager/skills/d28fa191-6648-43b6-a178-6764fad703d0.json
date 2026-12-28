@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d28fa191-6648-43b6-a178-6764fad703d0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/moodle-external-api-development",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/moodle-external-api-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

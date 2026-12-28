@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "83e2ac09-d2ce-4c04-aca3-80abc9002832",
+  "path": "plugins/agentic-awesome-skills/skills/regional-marketplace-product-research",
+  "path_key": "plugins/agentic-awesome-skills/skills/regional-marketplace-product-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

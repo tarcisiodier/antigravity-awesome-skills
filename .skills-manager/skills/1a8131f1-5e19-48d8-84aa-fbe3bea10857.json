@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1a8131f1-5e19-48d8-84aa-fbe3bea10857",
+  "path": "plugins/agentic-awesome-skills/skills/production-scheduling",
+  "path_key": "plugins/agentic-awesome-skills/skills/production-scheduling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

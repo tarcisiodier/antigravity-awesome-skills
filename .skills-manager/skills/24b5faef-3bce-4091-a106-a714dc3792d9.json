@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "24b5faef-3bce-4091-a106-a714dc3792d9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/arm-templates",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/arm-templates",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

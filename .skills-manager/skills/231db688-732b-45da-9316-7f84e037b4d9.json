@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "231db688-732b-45da-9316-7f84e037b4d9",
+  "path": "plugins/agentic-awesome-skills/skills/blender-lighting",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-lighting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e1c8c93e-2336-43c7-969f-4c96634ca451",
+  "path": "plugins/agentic-awesome-skills-claude/skills/brand-templates",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/brand-templates",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

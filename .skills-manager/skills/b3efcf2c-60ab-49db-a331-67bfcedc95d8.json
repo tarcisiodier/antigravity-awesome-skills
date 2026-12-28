@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b3efcf2c-60ab-49db-a331-67bfcedc95d8",
+  "path": "skills/llm-gateway",
+  "path_key": "skills/llm-gateway",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

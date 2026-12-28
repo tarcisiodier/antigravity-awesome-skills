@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "18717fd7-edea-4cff-8584-efdbdc95656c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-speech-to-text-rest-py",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-speech-to-text-rest-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

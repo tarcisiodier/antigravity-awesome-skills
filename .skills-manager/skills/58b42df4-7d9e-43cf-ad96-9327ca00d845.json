@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "58b42df4-7d9e-43cf-ad96-9327ca00d845",
+  "path": "plugins/agentic-bundle-aas-data-analytics/skills/dbt-transformation-patterns",
+  "path_key": "plugins/agentic-bundle-aas-data-analytics/skills/dbt-transformation-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

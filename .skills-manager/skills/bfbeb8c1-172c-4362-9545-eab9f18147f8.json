@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bfbeb8c1-172c-4362-9545-eab9f18147f8",
+  "path": "plugins/agentic-awesome-skills/skills/orchestrate-batch-refactor",
+  "path_key": "plugins/agentic-awesome-skills/skills/orchestrate-batch-refactor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

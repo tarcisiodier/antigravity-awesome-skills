@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e180c33f-ead4-420e-a8d1-bcb8ab597242",
+  "path": "plugins/agentic-awesome-skills/skills/infinite-gratitude",
+  "path_key": "plugins/agentic-awesome-skills/skills/infinite-gratitude",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

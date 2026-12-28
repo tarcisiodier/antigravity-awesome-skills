@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3d0359e1-df95-4711-b8aa-958d2da8c4ce",
+  "path": "skills/robius-app-architecture",
+  "path_key": "skills/robius-app-architecture",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

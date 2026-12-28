@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "533104b0-5490-4d9e-aa66-07d43d2eb2b0",
+  "path": "skills/skyvern-browser-automation",
+  "path_key": "skills/skyvern-browser-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

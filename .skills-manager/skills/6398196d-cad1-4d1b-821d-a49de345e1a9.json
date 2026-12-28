@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6398196d-cad1-4d1b-821d-a49de345e1a9",
+  "path": "plugins/agentic-awesome-skills/skills/yield-intelligence",
+  "path_key": "plugins/agentic-awesome-skills/skills/yield-intelligence",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

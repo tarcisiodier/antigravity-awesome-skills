@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6770a193-7147-4c4c-886e-f06feaaea7ea",
+  "path": "skills/repo-foundation",
+  "path_key": "skills/repo-foundation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "23847ccf-813c-412a-8537-ba2517347952",
+  "path": "plugins/agentic-awesome-skills-claude/skills/messageformat2-variable-contract-testing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/messageformat2-variable-contract-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

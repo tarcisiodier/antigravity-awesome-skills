@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5c05a0f8-9a41-4d5c-8b31-017feef4555d",
+  "path": "plugins/agentic-awesome-skills/skills/trtc-ai-oral-coach",
+  "path_key": "plugins/agentic-awesome-skills/skills/trtc-ai-oral-coach",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "803ea2c3-9810-49db-b50f-3736325a0bd0",
+  "path": "skills/runbook-creation",
+  "path_key": "skills/runbook-creation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

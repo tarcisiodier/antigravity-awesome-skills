@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f275b3b8-284c-4312-b1e3-b0123ce4811e",
+  "path": "skills/object-storage",
+  "path_key": "skills/object-storage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

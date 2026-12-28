@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "66397199-ee49-4777-9122-0dcb3143c4c7",
+  "path": "plugins/agentic-awesome-skills/skills/nullclear-firewall",
+  "path_key": "plugins/agentic-awesome-skills/skills/nullclear-firewall",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "78e6bb79-5ee6-4b4a-a008-cedcce594fe8",
+  "path": "skills/super-code/php",
+  "path_key": "skills/super-code/php",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

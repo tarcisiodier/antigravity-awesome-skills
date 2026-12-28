@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d064aa29-286e-4c2f-ad95-56787b8797d8",
+  "path": "skills/solidity-security",
+  "path_key": "skills/solidity-security",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

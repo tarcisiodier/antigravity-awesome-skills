@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e79e07f-17b7-4809-b18c-b2d6e8f789dc",
+  "path": "skills/cn-shorts-studio",
+  "path_key": "skills/cn-shorts-studio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

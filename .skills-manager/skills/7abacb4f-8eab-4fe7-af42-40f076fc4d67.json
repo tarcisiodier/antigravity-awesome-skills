@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7abacb4f-8eab-4fe7-af42-40f076fc4d67",
+  "path": "skills/audit-preparation",
+  "path_key": "skills/audit-preparation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

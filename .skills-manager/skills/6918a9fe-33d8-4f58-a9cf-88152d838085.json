@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6918a9fe-33d8-4f58-a9cf-88152d838085",
+  "path": "skills/riffkit",
+  "path_key": "skills/riffkit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

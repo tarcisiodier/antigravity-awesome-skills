@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "84719a5d-fd82-4c09-a7ff-5c7a04a4d556",
+  "path": "plugins/aasb-aas-mobile-app-builder/skills/expo-cicd-workflows",
+  "path_key": "plugins/aasb-aas-mobile-app-builder/skills/expo-cicd-workflows",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

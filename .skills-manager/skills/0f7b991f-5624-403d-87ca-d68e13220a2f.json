@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0f7b991f-5624-403d-87ca-d68e13220a2f",
+  "path": "skills/azd-deployment",
+  "path_key": "skills/azd-deployment",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5c91271f-2e7c-4588-85ae-9ba94fd0a346",
+  "path": "skills/health-trend-analyzer",
+  "path_key": "skills/health-trend-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

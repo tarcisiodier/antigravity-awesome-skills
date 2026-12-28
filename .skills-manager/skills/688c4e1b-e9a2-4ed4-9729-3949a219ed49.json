@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "688c4e1b-e9a2-4ed4-9729-3949a219ed49",
+  "path": "plugins/agentic-awesome-skills-claude/skills/customer-research",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/customer-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

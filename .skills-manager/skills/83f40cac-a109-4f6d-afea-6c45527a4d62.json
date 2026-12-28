@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "83f40cac-a109-4f6d-afea-6c45527a4d62",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ldraw-xray",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ldraw-xray",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

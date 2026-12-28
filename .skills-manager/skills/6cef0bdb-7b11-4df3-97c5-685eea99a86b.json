@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6cef0bdb-7b11-4df3-97c5-685eea99a86b",
+  "path": "skills/bugs-are-annoying",
+  "path_key": "skills/bugs-are-annoying",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

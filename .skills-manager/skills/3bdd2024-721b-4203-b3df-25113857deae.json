@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3bdd2024-721b-4203-b3df-25113857deae",
+  "path": "plugins/agentic-awesome-skills/skills/redteam-mindset",
+  "path_key": "plugins/agentic-awesome-skills/skills/redteam-mindset",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

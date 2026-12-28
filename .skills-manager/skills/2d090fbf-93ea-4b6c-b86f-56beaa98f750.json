@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2d090fbf-93ea-4b6c-b86f-56beaa98f750",
+  "path": "skills/n8n-subworkflows",
+  "path_key": "skills/n8n-subworkflows",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

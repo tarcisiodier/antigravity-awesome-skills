@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f4579862-e2b7-463b-8c3c-4205c1d88866",
+  "path": "skills/people-directory",
+  "path_key": "skills/people-directory",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

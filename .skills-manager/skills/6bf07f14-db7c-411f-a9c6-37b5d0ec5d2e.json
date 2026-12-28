@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6bf07f14-db7c-411f-a9c6-37b5d0ec5d2e",
+  "path": "plugins/agentic-awesome-skills/skills/pydantic-models-py",
+  "path_key": "plugins/agentic-awesome-skills/skills/pydantic-models-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

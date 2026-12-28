@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "291f8005-bce1-47c2-9bf9-459ea76dff0e",
+  "path": "plugins/agentic-awesome-skills/skills/geopackage-geometry-envelope-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/geopackage-geometry-envelope-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

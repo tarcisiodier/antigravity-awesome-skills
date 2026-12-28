@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bcab404f-7c79-434c-b4f7-7c6c4917789a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/marketplace-rbac-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/marketplace-rbac-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

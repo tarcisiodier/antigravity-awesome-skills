@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5f759f2a-9d7d-4976-8d95-ecd46bff3de3",
+  "path": "plugins/agentic-awesome-skills/skills/istio-traffic-management",
+  "path_key": "plugins/agentic-awesome-skills/skills/istio-traffic-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

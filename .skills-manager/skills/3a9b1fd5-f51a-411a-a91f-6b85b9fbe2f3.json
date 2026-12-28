@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3a9b1fd5-f51a-411a-a91f-6b85b9fbe2f3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/legacy-modernizer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/legacy-modernizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "09713fe1-abdb-4b0f-bcc1-da54941ff731",
+  "path": "plugins/aasb-sybil-solutions/skills/vercel-vgpu",
+  "path_key": "plugins/aasb-sybil-solutions/skills/vercel-vgpu",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

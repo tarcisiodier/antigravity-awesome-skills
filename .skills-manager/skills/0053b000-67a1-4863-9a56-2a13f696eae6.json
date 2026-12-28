@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0053b000-67a1-4863-9a56-2a13f696eae6",
+  "path": "skills/phaser-core",
+  "path_key": "skills/phaser-core",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

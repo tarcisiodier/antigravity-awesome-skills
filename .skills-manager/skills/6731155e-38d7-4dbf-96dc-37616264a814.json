@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6731155e-38d7-4dbf-96dc-37616264a814",
+  "path": "skills/indexing-issue-auditor",
+  "path_key": "skills/indexing-issue-auditor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

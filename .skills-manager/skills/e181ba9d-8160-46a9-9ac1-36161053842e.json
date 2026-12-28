@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e181ba9d-8160-46a9-9ac1-36161053842e",
+  "path": "plugins/agentic-awesome-skills/skills/no-obvious-questions",
+  "path_key": "plugins/agentic-awesome-skills/skills/no-obvious-questions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

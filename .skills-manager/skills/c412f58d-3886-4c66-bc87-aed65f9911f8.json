@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c412f58d-3886-4c66-bc87-aed65f9911f8",
+  "path": "plugins/agentic-awesome-skills/skills/clickup-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/clickup-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

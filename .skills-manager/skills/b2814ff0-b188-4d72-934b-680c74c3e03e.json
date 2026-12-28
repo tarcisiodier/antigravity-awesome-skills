@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b2814ff0-b188-4d72-934b-680c74c3e03e",
+  "path": "skills/tivrin-job-search",
+  "path_key": "skills/tivrin-job-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

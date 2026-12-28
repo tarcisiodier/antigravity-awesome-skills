@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1b49d8fe-9a3b-4e18-ae24-a071c6b61deb",
+  "path": "skills/suprsonic-watch-video",
+  "path_key": "skills/suprsonic-watch-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a106fa04-be61-40fd-a7e6-6afb5eeec291",
+  "path": "plugins/agentic-awesome-skills-claude/skills/acceptance-orchestrator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/acceptance-orchestrator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

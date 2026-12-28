@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "03fb51cd-f392-420b-84d8-cac55c5e0859",
+  "path": "plugins/agentic-awesome-skills-claude/skills/longbridge-quant",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/longbridge-quant",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

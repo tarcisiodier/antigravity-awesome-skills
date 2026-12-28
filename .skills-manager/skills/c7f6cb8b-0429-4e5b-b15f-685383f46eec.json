@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c7f6cb8b-0429-4e5b-b15f-685383f46eec",
+  "path": "skills/multi-layer-seo-governance",
+  "path_key": "skills/multi-layer-seo-governance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

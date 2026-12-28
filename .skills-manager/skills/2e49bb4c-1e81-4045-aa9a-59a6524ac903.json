@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2e49bb4c-1e81-4045-aa9a-59a6524ac903",
+  "path": "plugins/agentic-awesome-skills/skills/antigravity-agent-manager",
+  "path_key": "plugins/agentic-awesome-skills/skills/antigravity-agent-manager",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

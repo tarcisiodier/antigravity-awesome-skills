@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dfe38952-411a-4b8a-860a-ae4dbf569035",
+  "path": "plugins/agentic-awesome-skills/skills/codebase-to-wordpress-converter",
+  "path_key": "plugins/agentic-awesome-skills/skills/codebase-to-wordpress-converter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b35d2b65-5607-4781-a4f1-ba4e76543237",
+  "path": "skills/code-review-checklist",
+  "path_key": "skills/code-review-checklist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

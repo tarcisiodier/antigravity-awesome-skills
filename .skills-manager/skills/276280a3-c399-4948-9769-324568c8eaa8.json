@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "276280a3-c399-4948-9769-324568c8eaa8",
+  "path": "plugins/agentic-awesome-skills/skills/setsuzei-japan-tax-savings",
+  "path_key": "plugins/agentic-awesome-skills/skills/setsuzei-japan-tax-savings",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

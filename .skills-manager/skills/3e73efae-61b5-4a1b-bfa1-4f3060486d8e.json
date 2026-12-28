@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3e73efae-61b5-4a1b-bfa1-4f3060486d8e",
+  "path": "skills/email-testing",
+  "path_key": "skills/email-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

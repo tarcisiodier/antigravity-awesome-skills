@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "075c294f-82d9-4de0-981b-0540eef150fb",
+  "path": "plugins/agentic-awesome-skills-claude/skills/architecture-review",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/architecture-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

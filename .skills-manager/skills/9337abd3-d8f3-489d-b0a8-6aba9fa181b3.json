@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9337abd3-d8f3-489d-b0a8-6aba9fa181b3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/smart-voice",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/smart-voice",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

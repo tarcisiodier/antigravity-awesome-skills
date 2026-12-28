@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e898e74-6567-4d22-b638-c52312832d9d",
+  "path": "skills/taskade-automation",
+  "path_key": "skills/taskade-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

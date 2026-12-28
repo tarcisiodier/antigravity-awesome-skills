@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aa9bf20a-87a6-4349-aca7-b79e8303c8fd",
+  "path": "skills/gsc-pap",
+  "path_key": "skills/gsc-pap",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

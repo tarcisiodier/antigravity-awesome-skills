@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "484d84f4-a643-4ea5-ae7b-d0441737ec08",
+  "path": "plugins/agentic-awesome-skills-claude/skills/grok-build",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/grok-build",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ce1b64c6-5f1e-48a5-9f40-acf8373dbc21",
+  "path": "plugins/agentic-awesome-skills-claude/skills/intern-program",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/intern-program",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

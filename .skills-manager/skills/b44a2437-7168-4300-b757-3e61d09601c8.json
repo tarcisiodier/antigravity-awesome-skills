@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b44a2437-7168-4300-b757-3e61d09601c8",
+  "path": "plugins/agentic-awesome-skills/skills/cutline-drops",
+  "path_key": "plugins/agentic-awesome-skills/skills/cutline-drops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

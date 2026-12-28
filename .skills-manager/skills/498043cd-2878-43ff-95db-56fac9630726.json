@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "498043cd-2878-43ff-95db-56fac9630726",
+  "path": "plugins/agentic-awesome-skills/skills/hardware-security",
+  "path_key": "plugins/agentic-awesome-skills/skills/hardware-security",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

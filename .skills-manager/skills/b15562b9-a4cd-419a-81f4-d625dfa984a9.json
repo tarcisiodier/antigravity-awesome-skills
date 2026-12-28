@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b15562b9-a4cd-419a-81f4-d625dfa984a9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/gmail-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/gmail-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

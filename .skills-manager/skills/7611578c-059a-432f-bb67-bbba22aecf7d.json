@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7611578c-059a-432f-bb67-bbba22aecf7d",
+  "path": "plugins/agentic-awesome-skills/skills/todoist-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/todoist-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

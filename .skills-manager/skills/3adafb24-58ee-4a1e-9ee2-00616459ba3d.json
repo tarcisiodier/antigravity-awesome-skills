@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3adafb24-58ee-4a1e-9ee2-00616459ba3d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/godot-audio",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/godot-audio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "33c5b838-92b9-4ca1-a37f-a1518fd10b53",
+  "path": "plugins/agentic-awesome-skills/skills/ddd-context-mapping",
+  "path_key": "plugins/agentic-awesome-skills/skills/ddd-context-mapping",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

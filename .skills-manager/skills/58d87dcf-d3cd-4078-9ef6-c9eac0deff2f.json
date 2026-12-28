@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "58d87dcf-d3cd-4078-9ef6-c9eac0deff2f",
+  "path": "skills/ldraw-buildings",
+  "path_key": "skills/ldraw-buildings",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

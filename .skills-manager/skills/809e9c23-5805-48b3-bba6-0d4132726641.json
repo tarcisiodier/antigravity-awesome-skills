@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "809e9c23-5805-48b3-bba6-0d4132726641",
+  "path": "skills/azure-resource-manager-postgresql-dotnet",
+  "path_key": "skills/azure-resource-manager-postgresql-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

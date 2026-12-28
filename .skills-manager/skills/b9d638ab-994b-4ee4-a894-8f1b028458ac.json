@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b9d638ab-994b-4ee4-a894-8f1b028458ac",
+  "path": "skills/executing-plans",
+  "path_key": "skills/executing-plans",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7b29ebef-a3c1-409a-88b1-f10716923abe",
+  "path": "skills/pre-boarding",
+  "path_key": "skills/pre-boarding",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

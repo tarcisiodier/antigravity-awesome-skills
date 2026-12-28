@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f9ffda32-92c3-47e8-abba-132e864ecf9d",
+  "path": "plugins/agentic-awesome-skills/skills/apify-competitor-intelligence",
+  "path_key": "plugins/agentic-awesome-skills/skills/apify-competitor-intelligence",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

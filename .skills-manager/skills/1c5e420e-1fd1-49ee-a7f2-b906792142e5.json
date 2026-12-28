@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1c5e420e-1fd1-49ee-a7f2-b906792142e5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ai-code-generation-guardrails",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ai-code-generation-guardrails",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4738ff12-df25-41e9-ad9e-1a42b6c7adab",
+  "path": "skills/photopea-embedded-editor",
+  "path_key": "skills/photopea-embedded-editor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

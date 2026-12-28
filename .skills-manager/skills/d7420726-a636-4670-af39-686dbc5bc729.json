@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d7420726-a636-4670-af39-686dbc5bc729",
+  "path": "plugins/agentic-awesome-skills/skills/mcp-tool-developer",
+  "path_key": "plugins/agentic-awesome-skills/skills/mcp-tool-developer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

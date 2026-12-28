@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "66ecd016-53b4-4533-b044-da6bd1459e3c",
+  "path": "plugins/agentic-bundle-aas-localization-international-growth/skills/seo-hreflang",
+  "path_key": "plugins/agentic-bundle-aas-localization-international-growth/skills/seo-hreflang",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

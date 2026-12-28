@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8506024b-0316-4011-a832-b5c3a6ee7dfb",
+  "path": "skills/fp-option-ref",
+  "path_key": "skills/fp-option-ref",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

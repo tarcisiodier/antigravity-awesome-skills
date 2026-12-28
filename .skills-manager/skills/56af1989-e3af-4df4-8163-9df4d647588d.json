@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "56af1989-e3af-4df4-8163-9df4d647588d",
+  "path": "plugins/agentic-awesome-skills/skills/puzzle",
+  "path_key": "plugins/agentic-awesome-skills/skills/puzzle",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

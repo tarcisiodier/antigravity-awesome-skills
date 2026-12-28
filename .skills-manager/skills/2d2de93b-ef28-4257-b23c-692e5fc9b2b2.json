@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2d2de93b-ef28-4257-b23c-692e5fc9b2b2",
+  "path": "plugins/agentic-awesome-skills/skills/subagent-driven-development",
+  "path_key": "plugins/agentic-awesome-skills/skills/subagent-driven-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

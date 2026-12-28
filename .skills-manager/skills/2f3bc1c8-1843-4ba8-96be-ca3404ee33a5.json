@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2f3bc1c8-1843-4ba8-96be-ca3404ee33a5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-mgmt-weightsandbiases-dotnet",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-mgmt-weightsandbiases-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

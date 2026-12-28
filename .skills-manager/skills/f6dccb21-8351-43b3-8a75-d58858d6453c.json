@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f6dccb21-8351-43b3-8a75-d58858d6453c",
+  "path": "skills/cred-omega",
+  "path_key": "skills/cred-omega",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

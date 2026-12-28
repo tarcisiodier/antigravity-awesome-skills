@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d59ff6a7-1108-40e2-8d4b-ba2b59a8ae9f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/anti-reversing-techniques",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/anti-reversing-techniques",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

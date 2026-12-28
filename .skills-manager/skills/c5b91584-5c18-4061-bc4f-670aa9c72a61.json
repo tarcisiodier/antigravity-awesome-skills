@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c5b91584-5c18-4061-bc4f-670aa9c72a61",
+  "path": "plugins/agentic-awesome-skills-claude/skills/postman-collection-generator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/postman-collection-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b6a17431-dcf3-4b77-b06b-16e10851688e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/internal-comms-anthropic",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/internal-comms-anthropic",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

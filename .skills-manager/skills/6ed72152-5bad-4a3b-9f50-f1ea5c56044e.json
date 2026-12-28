@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6ed72152-5bad-4a3b-9f50-f1ea5c56044e",
+  "path": "plugins/agentic-awesome-skills/skills/progressive-estimation",
+  "path_key": "plugins/agentic-awesome-skills/skills/progressive-estimation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

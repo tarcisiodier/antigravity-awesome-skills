@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2de73447-cd18-45d5-adc6-03a1df0ea340",
+  "path": "skills/mixpanel-automation",
+  "path_key": "skills/mixpanel-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

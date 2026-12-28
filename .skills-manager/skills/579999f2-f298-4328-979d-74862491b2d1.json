@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "579999f2-f298-4328-979d-74862491b2d1",
+  "path": "plugins/aasb-aas-documents-presentations/skills/pdf-conversion-router",
+  "path_key": "plugins/aasb-aas-documents-presentations/skills/pdf-conversion-router",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

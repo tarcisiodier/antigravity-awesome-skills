@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a35de14e-7fce-4372-a1fc-8af6cb078350",
+  "path": "plugins/agentic-awesome-skills/skills/mac-maintenance",
+  "path_key": "plugins/agentic-awesome-skills/skills/mac-maintenance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

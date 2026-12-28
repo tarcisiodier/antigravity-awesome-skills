@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4deba1e5-c568-4ff5-8f62-6356b522a505",
+  "path": "plugins/aasb-aas-saas-launch-revenue/skills/email-sequence",
+  "path_key": "plugins/aasb-aas-saas-launch-revenue/skills/email-sequence",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

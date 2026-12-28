@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6129729b-9c62-41bd-8802-eb83dccddd75",
+  "path": "skills/usage-based-pricing",
+  "path_key": "skills/usage-based-pricing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "58734024-8270-4cae-bbed-f992c80bd9e8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/error-debugging-error-trace",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/error-debugging-error-trace",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

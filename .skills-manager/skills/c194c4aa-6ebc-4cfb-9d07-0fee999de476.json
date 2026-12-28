@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c194c4aa-6ebc-4cfb-9d07-0fee999de476",
+  "path": "skills/docs-architect",
+  "path_key": "skills/docs-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

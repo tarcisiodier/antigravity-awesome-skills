@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "25218f1b-7164-4cd9-83c2-a60c5a7101bb",
+  "path": "plugins/agentic-bundle-aas-secure-app-builder/skills/pci-compliance",
+  "path_key": "plugins/agentic-bundle-aas-secure-app-builder/skills/pci-compliance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

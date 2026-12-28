@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bc805c57-77bd-46e5-a20a-d134ec54f10c",
+  "path": "skills/outreachagent",
+  "path_key": "skills/outreachagent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

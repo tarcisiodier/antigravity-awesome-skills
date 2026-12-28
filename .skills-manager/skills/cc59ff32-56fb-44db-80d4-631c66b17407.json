@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cc59ff32-56fb-44db-80d4-631c66b17407",
+  "path": "plugins/agentic-awesome-skills-claude/skills/lusor-phone",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/lusor-phone",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

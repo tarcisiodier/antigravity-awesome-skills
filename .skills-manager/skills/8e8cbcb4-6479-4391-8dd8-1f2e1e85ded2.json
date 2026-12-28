@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8e8cbcb4-6479-4391-8dd8-1f2e1e85ded2",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ldraw-recipes-and-python",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ldraw-recipes-and-python",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a1a337a8-3024-488b-a5ac-3cb1bcf6fedf",
+  "path": "plugins/agentic-awesome-skills-claude/skills/high-end-visual-design",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/high-end-visual-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

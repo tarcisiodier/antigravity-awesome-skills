@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bbc88b5b-b0f0-4795-9a08-e06f63f6739a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/python-sqlite-transaction-control",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/python-sqlite-transaction-control",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

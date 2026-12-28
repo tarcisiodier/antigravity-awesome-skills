@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d5f53579-991e-400c-8569-517fa0efb446",
+  "path": "plugins/agentic-awesome-skills/skills/security/aws-secrets-rotation",
+  "path_key": "plugins/agentic-awesome-skills/skills/security/aws-secrets-rotation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

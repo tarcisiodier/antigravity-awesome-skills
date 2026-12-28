@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "77741d32-d4ab-46bd-a9f6-6a56d25939f5",
+  "path": "plugins/agentic-awesome-skills/skills/performance-testing-review-multi-agent-review",
+  "path_key": "plugins/agentic-awesome-skills/skills/performance-testing-review-multi-agent-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

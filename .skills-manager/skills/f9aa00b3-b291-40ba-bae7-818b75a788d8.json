@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f9aa00b3-b291-40ba-bae7-818b75a788d8",
+  "path": "plugins/agentic-awesome-skills/skills/meta-tag-generator",
+  "path_key": "plugins/agentic-awesome-skills/skills/meta-tag-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

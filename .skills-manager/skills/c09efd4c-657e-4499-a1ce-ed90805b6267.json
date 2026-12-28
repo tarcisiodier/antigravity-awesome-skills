@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c09efd4c-657e-4499-a1ce-ed90805b6267",
+  "path": "plugins/agentic-awesome-skills/skills/logo-to-stickers",
+  "path_key": "plugins/agentic-awesome-skills/skills/logo-to-stickers",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

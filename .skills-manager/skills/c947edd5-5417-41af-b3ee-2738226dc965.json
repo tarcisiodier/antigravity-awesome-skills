@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c947edd5-5417-41af-b3ee-2738226dc965",
+  "path": "plugins/agentic-bundle-aas-api-platform-builder/skills/senior-fullstack",
+  "path_key": "plugins/agentic-bundle-aas-api-platform-builder/skills/senior-fullstack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

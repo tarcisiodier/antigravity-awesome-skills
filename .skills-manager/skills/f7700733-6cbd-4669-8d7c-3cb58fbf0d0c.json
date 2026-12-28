@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f7700733-6cbd-4669-8d7c-3cb58fbf0d0c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/slack-bot-builder",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/slack-bot-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

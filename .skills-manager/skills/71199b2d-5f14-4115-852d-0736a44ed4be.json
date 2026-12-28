@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "71199b2d-5f14-4115-852d-0736a44ed4be",
+  "path": "skills/claude-ready",
+  "path_key": "skills/claude-ready",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

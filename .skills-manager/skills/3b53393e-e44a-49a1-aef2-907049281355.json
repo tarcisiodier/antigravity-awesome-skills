@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3b53393e-e44a-49a1-aef2-907049281355",
+  "path": "plugins/agentic-bundle-aas-marketing-seo-growth/skills/content-strategy",
+  "path_key": "plugins/agentic-bundle-aas-marketing-seo-growth/skills/content-strategy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

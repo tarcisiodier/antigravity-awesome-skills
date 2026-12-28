@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8d9c9f30-9195-4aad-ae92-6b27c68c1ec0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/explain-like-socrates",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/explain-like-socrates",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

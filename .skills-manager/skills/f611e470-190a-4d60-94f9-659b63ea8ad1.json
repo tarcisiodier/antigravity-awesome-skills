@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f611e470-190a-4d60-94f9-659b63ea8ad1",
+  "path": "skills/browser-dst-fold-check",
+  "path_key": "skills/browser-dst-fold-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

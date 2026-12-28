@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "93d13dcb-befc-4e6a-84df-eb8a29ac48d5",
+  "path": "skills/odoo-purchase-workflow",
+  "path_key": "skills/odoo-purchase-workflow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

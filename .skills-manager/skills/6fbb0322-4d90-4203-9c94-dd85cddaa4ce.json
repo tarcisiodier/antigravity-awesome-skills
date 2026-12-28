@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6fbb0322-4d90-4203-9c94-dd85cddaa4ce",
+  "path": "plugins/agentic-awesome-skills/skills/n8n-binary-and-data",
+  "path_key": "plugins/agentic-awesome-skills/skills/n8n-binary-and-data",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eaf8015d-1f0e-4c75-850a-191e65a6c2d7",
+  "path": "skills/accesslint-diff",
+  "path_key": "skills/accesslint-diff",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

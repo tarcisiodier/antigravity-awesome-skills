@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bd840eb0-32ee-42eb-8922-e37c469ee24f",
+  "path": "skills/animate",
+  "path_key": "skills/animate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

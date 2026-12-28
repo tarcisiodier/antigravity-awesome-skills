@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7facba87-8b36-49fe-a5eb-2816f8ec30ff",
+  "path": "skills/invoices-billing",
+  "path_key": "skills/invoices-billing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

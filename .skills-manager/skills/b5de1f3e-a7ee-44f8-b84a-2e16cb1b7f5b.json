@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b5de1f3e-a7ee-44f8-b84a-2e16cb1b7f5b",
+  "path": "skills/remotion-video",
+  "path_key": "skills/remotion-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

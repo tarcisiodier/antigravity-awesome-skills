@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8cff8608-5b4c-4750-a6d6-5350f0ec9d82",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ad-creative-video",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ad-creative-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "586ea727-571c-4c2c-a0b1-2aee2b671b16",
+  "path": "skills/delegate-setup",
+  "path_key": "skills/delegate-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

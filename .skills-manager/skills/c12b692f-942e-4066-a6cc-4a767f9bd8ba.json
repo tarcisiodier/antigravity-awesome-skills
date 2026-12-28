@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c12b692f-942e-4066-a6cc-4a767f9bd8ba",
+  "path": "plugins/agentic-awesome-skills/skills/sam-altman",
+  "path_key": "plugins/agentic-awesome-skills/skills/sam-altman",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

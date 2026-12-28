@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e3edc85-eae7-4090-a86f-105aecca4ba2",
+  "path": "skills/it-manager-hospital",
+  "path_key": "skills/it-manager-hospital",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

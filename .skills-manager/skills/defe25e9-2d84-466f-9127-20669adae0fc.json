@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "defe25e9-2d84-466f-9127-20669adae0fc",
+  "path": "plugins/agentic-awesome-skills/skills/awareness-stage-mapper",
+  "path_key": "plugins/agentic-awesome-skills/skills/awareness-stage-mapper",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

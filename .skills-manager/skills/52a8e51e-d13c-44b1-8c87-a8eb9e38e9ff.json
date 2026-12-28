@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "52a8e51e-d13c-44b1-8c87-a8eb9e38e9ff",
+  "path": "plugins/agentic-awesome-skills/skills/monorepo-architect",
+  "path_key": "plugins/agentic-awesome-skills/skills/monorepo-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "150ca221-e320-4ddc-a939-bd98b6d89a20",
+  "path": "plugins/agentic-awesome-skills-claude/skills/sdk-dx",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/sdk-dx",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

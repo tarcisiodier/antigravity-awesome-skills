@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e64cecb7-a66d-461c-a626-1f63933292b2",
+  "path": "plugins/agentic-awesome-skills-claude/skills/a7s-analytics",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/a7s-analytics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

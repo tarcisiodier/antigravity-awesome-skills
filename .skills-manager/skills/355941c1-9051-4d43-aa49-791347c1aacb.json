@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "355941c1-9051-4d43-aa49-791347c1aacb",
+  "path": "skills/google-no-code",
+  "path_key": "skills/google-no-code",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

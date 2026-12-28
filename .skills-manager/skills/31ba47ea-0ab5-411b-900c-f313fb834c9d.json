@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "31ba47ea-0ab5-411b-900c-f313fb834c9d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/logic-review",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/logic-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

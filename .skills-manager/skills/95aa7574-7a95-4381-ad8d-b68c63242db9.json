@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "95aa7574-7a95-4381-ad8d-b68c63242db9",
+  "path": "skills/flight-deck",
+  "path_key": "skills/flight-deck",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

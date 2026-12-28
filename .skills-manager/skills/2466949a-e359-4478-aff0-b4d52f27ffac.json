@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2466949a-e359-4478-aff0-b4d52f27ffac",
+  "path": "plugins/agentic-awesome-skills-claude/skills/game-ui-ux",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/game-ui-ux",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

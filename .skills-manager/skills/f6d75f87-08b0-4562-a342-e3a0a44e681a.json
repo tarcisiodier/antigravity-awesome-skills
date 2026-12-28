@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f6d75f87-08b0-4562-a342-e3a0a44e681a",
+  "path": "plugins/agentic-awesome-skills/skills/brand-growth-system-builder",
+  "path_key": "plugins/agentic-awesome-skills/skills/brand-growth-system-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

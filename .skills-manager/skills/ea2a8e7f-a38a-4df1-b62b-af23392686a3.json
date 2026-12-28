@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ea2a8e7f-a38a-4df1-b62b-af23392686a3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/playwright-skill",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/playwright-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

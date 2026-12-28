@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "80505623-e238-4722-b019-da3eb43f5534",
+  "path": "skills/humanless-wait-contract",
+  "path_key": "skills/humanless-wait-contract",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bfa80bfb-afd0-4ba1-a87a-d14e41797467",
+  "path": "plugins/agentic-awesome-skills-claude/skills/seo-meta-optimizer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/seo-meta-optimizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8c962094-2e13-4be7-8a7d-8b57493e59e8",
+  "path": "plugins/aasb-aas-agent-mcp-builder/skills/mcp-tool-developer",
+  "path_key": "plugins/aasb-aas-agent-mcp-builder/skills/mcp-tool-developer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

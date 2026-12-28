@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4cf9b566-aa9e-439c-97cf-5c3ff489603e",
+  "path": "skills/on-page-seo-audit-checker",
+  "path_key": "skills/on-page-seo-audit-checker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

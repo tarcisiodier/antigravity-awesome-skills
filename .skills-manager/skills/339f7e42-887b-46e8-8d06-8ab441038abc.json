@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "339f7e42-887b-46e8-8d06-8ab441038abc",
+  "path": "plugins/agentic-awesome-skills-claude/skills/geo-citability",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/geo-citability",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

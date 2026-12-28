@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "51838bd3-92a8-48f1-b90e-9f43340788d3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/email-testing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/email-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ac4821b1-9721-4fe6-8200-84fb9af0e350",
+  "path": "plugins/agentic-awesome-skills/skills/favicon",
+  "path_key": "plugins/agentic-awesome-skills/skills/favicon",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

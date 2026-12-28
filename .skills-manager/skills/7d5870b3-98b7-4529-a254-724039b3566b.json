@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7d5870b3-98b7-4529-a254-724039b3566b",
+  "path": "skills/design-it/color-blocking",
+  "path_key": "skills/design-it/color-blocking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

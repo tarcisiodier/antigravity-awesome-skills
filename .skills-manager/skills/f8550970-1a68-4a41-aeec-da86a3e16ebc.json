@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f8550970-1a68-4a41-aeec-da86a3e16ebc",
+  "path": "skills/aiseotracker",
+  "path_key": "skills/aiseotracker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

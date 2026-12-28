@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5259c1f6-b8c3-46f8-bbed-abeb1c82395d",
+  "path": "plugins/agentic-bundle-skill-author/skills/verification-before-completion",
+  "path_key": "plugins/agentic-bundle-skill-author/skills/verification-before-completion",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

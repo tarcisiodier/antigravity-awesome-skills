@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "220c01ff-84a3-4ba4-a377-4e43930af708",
+  "path": "plugins/agentic-awesome-skills-claude/skills/address-github-comments",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/address-github-comments",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

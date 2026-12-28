@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cce8c67a-615b-4ca2-a9c6-b6ed6a0d0955",
+  "path": "skills/m365-agents-dotnet",
+  "path_key": "skills/m365-agents-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

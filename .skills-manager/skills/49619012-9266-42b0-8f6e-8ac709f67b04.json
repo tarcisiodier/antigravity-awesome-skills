@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "49619012-9266-42b0-8f6e-8ac709f67b04",
+  "path": "plugins/agentic-awesome-skills/skills/rust-sqlx-migration-checksums",
+  "path_key": "plugins/agentic-awesome-skills/skills/rust-sqlx-migration-checksums",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

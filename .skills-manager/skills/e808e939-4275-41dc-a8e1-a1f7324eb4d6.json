@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e808e939-4275-41dc-a8e1-a1f7324eb4d6",
+  "path": "plugins/agentic-awesome-skills/skills/layer-guard",
+  "path_key": "plugins/agentic-awesome-skills/skills/layer-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

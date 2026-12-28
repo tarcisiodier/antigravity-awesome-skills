@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "20d742cb-4f9e-48e0-acd6-74553135cfb7",
+  "path": "plugins/agentic-awesome-skills-claude/skills/interface-review",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/interface-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

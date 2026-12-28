@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b632ed97-11e9-4fa6-b04c-a047f68fb222",
+  "path": "plugins/agentic-awesome-skills-claude/skills/runware-media",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/runware-media",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

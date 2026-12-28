@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fca43834-ba23-44b2-b230-a3c594731886",
+  "path": "skills/windows-ad",
+  "path_key": "skills/windows-ad",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "08abac88-2232-4fce-b903-45d21463eddc",
+  "path": "plugins/agentic-awesome-skills/skills/one-drive-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/one-drive-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

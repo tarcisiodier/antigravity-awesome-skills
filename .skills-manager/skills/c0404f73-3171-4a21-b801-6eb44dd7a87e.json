@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c0404f73-3171-4a21-b801-6eb44dd7a87e",
+  "path": "skills/error-debugging-error-analysis",
+  "path_key": "skills/error-debugging-error-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bca931d2-c9bd-451f-abe4-c6c7c4efdbc9",
+  "path": "skills/multi-tenant-llm-hosting",
+  "path_key": "skills/multi-tenant-llm-hosting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

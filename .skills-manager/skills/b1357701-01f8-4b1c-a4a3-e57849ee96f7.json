@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b1357701-01f8-4b1c-a4a3-e57849ee96f7",
+  "path": "plugins/agentic-awesome-skills/skills/odoo-backup-strategy",
+  "path_key": "plugins/agentic-awesome-skills/skills/odoo-backup-strategy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8e281ebf-0b56-41a7-b94d-926a7cbad1a9",
+  "path": "plugins/agentic-awesome-skills/skills/blender-frutiger-aero-style",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-frutiger-aero-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

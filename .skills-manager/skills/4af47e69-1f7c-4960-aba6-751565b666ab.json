@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4af47e69-1f7c-4960-aba6-751565b666ab",
+  "path": "plugins/agentic-awesome-skills/skills/3d-science-shorts",
+  "path_key": "plugins/agentic-awesome-skills/skills/3d-science-shorts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

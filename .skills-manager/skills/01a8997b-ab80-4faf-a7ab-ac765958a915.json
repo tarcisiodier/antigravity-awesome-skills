@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "01a8997b-ab80-4faf-a7ab-ac765958a915",
+  "path": "skills/seo-plan",
+  "path_key": "skills/seo-plan",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

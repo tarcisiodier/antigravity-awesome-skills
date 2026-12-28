@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0cc30b7f-1925-47f3-8067-348f3392b1d5",
+  "path": "skills/cooper-email",
+  "path_key": "skills/cooper-email",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

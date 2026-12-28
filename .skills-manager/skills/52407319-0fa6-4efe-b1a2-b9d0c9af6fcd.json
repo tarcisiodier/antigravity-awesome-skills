@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "52407319-0fa6-4efe-b1a2-b9d0c9af6fcd",
+  "path": "plugins/agentic-awesome-skills/skills/elf-runpath-dependency-resolution-testing",
+  "path_key": "plugins/agentic-awesome-skills/skills/elf-runpath-dependency-resolution-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

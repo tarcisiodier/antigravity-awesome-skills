@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "147803af-0a3c-4982-8814-ace8c25d8cc9",
+  "path": "plugins/agentic-awesome-skills/skills/astra-edl-to-resolve-premiere",
+  "path_key": "plugins/agentic-awesome-skills/skills/astra-edl-to-resolve-premiere",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

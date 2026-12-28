@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5d264022-7614-43cb-aa11-90cc7fd380dc",
+  "path": "skills/setsuzei-japan-tax-savings",
+  "path_key": "skills/setsuzei-japan-tax-savings",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

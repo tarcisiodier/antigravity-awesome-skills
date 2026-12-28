@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a9417483-4204-4207-a4e5-47fd50483f24",
+  "path": "plugins/agentic-awesome-skills/skills/greatpages-landing-page",
+  "path_key": "plugins/agentic-awesome-skills/skills/greatpages-landing-page",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b3151756-9aa8-4c69-9972-62a14421f444",
+  "path": "skills/qrx",
+  "path_key": "skills/qrx",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

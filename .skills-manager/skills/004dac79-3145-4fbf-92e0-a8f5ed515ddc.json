@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "004dac79-3145-4fbf-92e0-a8f5ed515ddc",
+  "path": "skills/media-use",
+  "path_key": "skills/media-use",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

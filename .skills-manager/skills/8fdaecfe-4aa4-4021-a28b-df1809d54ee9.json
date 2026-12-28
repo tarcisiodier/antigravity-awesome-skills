@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8fdaecfe-4aa4-4021-a28b-df1809d54ee9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ffuf-claude-skill",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ffuf-claude-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

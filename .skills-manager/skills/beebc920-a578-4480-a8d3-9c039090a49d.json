@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "beebc920-a578-4480-a8d3-9c039090a49d",
+  "path": "plugins/agentic-awesome-skills/skills/weather-data-reproducibility",
+  "path_key": "plugins/agentic-awesome-skills/skills/weather-data-reproducibility",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

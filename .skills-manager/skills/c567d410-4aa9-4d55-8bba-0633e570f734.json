@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c567d410-4aa9-4d55-8bba-0633e570f734",
+  "path": "skills/design-how-ui-review",
+  "path_key": "skills/design-how-ui-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "02209f69-3aa1-4bfc-a5c6-0f43696f27a4",
+  "path": "skills/performance-profiling",
+  "path_key": "skills/performance-profiling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

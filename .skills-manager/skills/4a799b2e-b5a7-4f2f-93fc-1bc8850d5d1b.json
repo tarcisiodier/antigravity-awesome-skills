@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4a799b2e-b5a7-4f2f-93fc-1bc8850d5d1b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/framework-migration-deps-upgrade",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/framework-migration-deps-upgrade",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

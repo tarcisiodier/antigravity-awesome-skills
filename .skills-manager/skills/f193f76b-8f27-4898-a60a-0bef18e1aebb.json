@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f193f76b-8f27-4898-a60a-0bef18e1aebb",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ios-debugger-agent",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ios-debugger-agent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

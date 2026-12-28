@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c0b6dcfa-b715-4df0-85c9-9f3d20f62a06",
+  "path": "skills/email-marketing-bible",
+  "path_key": "skills/email-marketing-bible",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

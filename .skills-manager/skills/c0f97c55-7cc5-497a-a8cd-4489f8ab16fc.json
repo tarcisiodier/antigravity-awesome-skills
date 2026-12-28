@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c0f97c55-7cc5-497a-a8cd-4489f8ab16fc",
+  "path": "skills/angular-best-practices",
+  "path_key": "skills/angular-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

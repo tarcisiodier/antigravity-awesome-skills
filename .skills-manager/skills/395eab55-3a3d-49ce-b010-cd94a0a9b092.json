@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "395eab55-3a3d-49ce-b010-cd94a0a9b092",
+  "path": "skills/plan-session",
+  "path_key": "skills/plan-session",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

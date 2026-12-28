@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7f4e21e4-4141-4cdb-ac02-454e0d8e39d7",
+  "path": "skills/feraterra-arena-trading",
+  "path_key": "skills/feraterra-arena-trading",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ca01cb01-f1c6-4174-a1a5-be6a4cc4f671",
+  "path": "plugins/agentic-awesome-skills/skills/humanless-wait-contract",
+  "path_key": "plugins/agentic-awesome-skills/skills/humanless-wait-contract",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

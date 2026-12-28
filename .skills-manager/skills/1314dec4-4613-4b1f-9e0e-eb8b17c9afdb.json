@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1314dec4-4613-4b1f-9e0e-eb8b17c9afdb",
+  "path": "plugins/agentic-awesome-skills-claude/skills/html-form-submit-intent",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/html-form-submit-intent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

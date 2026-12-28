@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e2a36c1c-8328-4811-873f-fe381355a712",
+  "path": "plugins/agentic-awesome-skills/skills/carrier-relationship-management",
+  "path_key": "plugins/agentic-awesome-skills/skills/carrier-relationship-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

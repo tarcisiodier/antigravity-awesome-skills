@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "96116e6b-a4eb-4c23-81be-45fa04cb92a4",
+  "path": "skills/update-swiftui-apis",
+  "path_key": "skills/update-swiftui-apis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

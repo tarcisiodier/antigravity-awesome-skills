@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0fc1284f-33c5-44dc-b73c-acbc10acd832",
+  "path": "skills/nft-standards",
+  "path_key": "skills/nft-standards",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "30f73124-5d08-4b34-a916-474dd43193c9",
+  "path": "skills/edgrapi",
+  "path_key": "skills/edgrapi",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

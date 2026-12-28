@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0adf2476-2fc0-453c-9115-fec548dd2810",
+  "path": "plugins/agentic-awesome-skills/skills/bevy-ecs",
+  "path_key": "plugins/agentic-awesome-skills/skills/bevy-ecs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

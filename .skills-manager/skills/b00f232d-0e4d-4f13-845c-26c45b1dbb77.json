@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b00f232d-0e4d-4f13-845c-26c45b1dbb77",
+  "path": "plugins/agentic-awesome-skills/skills/cc-skill-project-guidelines-example",
+  "path_key": "plugins/agentic-awesome-skills/skills/cc-skill-project-guidelines-example",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5c74c0ac-44c5-46e4-ab3c-90c059c655c0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/docs-architect",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/docs-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

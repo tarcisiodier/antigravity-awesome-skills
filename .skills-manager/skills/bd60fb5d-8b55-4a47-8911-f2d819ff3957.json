@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bd60fb5d-8b55-4a47-8911-f2d819ff3957",
+  "path": "plugins/agentic-awesome-skills-claude/skills/performance-management",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/performance-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

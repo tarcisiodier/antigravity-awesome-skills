@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "693b7cf6-3219-404d-a12c-fd6e8da920f3",
+  "path": "skills/doc2math",
+  "path_key": "skills/doc2math",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

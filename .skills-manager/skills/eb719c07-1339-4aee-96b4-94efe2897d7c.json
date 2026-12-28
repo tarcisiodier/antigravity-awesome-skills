@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eb719c07-1339-4aee-96b4-94efe2897d7c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/grilling",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/grilling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

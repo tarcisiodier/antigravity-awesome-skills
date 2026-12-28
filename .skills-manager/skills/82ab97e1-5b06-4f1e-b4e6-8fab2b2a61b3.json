@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "82ab97e1-5b06-4f1e-b4e6-8fab2b2a61b3",
+  "path": "plugins/agentic-awesome-skills/skills/create-pr",
+  "path_key": "plugins/agentic-awesome-skills/skills/create-pr",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70f1ab63-b6b5-4242-9803-aa012e7f3829",
+  "path": "skills/placecall",
+  "path_key": "skills/placecall",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

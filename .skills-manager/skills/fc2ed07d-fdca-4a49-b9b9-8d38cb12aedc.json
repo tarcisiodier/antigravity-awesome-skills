@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fc2ed07d-fdca-4a49-b9b9-8d38cb12aedc",
+  "path": "plugins/agentic-awesome-skills-claude/skills/pakistan-payments-stack",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/pakistan-payments-stack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

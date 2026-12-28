@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2bc016e5-75c5-4925-9ed0-b326584eddf0",
+  "path": "plugins/agentic-awesome-skills/skills/omp-delegate",
+  "path_key": "plugins/agentic-awesome-skills/skills/omp-delegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

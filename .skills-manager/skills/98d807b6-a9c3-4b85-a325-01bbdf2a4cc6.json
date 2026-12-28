@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "98d807b6-a9c3-4b85-a325-01bbdf2a4cc6",
+  "path": "skills/soloknuckle",
+  "path_key": "skills/soloknuckle",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

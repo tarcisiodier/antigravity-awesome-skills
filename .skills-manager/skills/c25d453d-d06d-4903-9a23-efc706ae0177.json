@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c25d453d-d06d-4903-9a23-efc706ae0177",
+  "path": "skills/monopoly/tech-matrix",
+  "path_key": "skills/monopoly/tech-matrix",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

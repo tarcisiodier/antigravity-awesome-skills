@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8b5d1006-d164-435d-a280-588c9596d030",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-mgmt-botservice-dotnet",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-mgmt-botservice-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

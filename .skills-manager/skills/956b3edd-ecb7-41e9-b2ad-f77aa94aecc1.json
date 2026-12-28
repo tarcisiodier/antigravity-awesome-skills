@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "956b3edd-ecb7-41e9-b2ad-f77aa94aecc1",
+  "path": "skills/infinite-gratitude",
+  "path_key": "skills/infinite-gratitude",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "adb4d9b4-6996-4f89-a62c-af1c24e83adc",
+  "path": "skills/hyperframes-cli",
+  "path_key": "skills/hyperframes-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

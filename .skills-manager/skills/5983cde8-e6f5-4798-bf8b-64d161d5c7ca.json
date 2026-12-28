@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5983cde8-e6f5-4798-bf8b-64d161d5c7ca",
+  "path": "plugins/agentic-bundle-architecture-design/skills/event-store-design",
+  "path_key": "plugins/agentic-bundle-architecture-design/skills/event-store-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

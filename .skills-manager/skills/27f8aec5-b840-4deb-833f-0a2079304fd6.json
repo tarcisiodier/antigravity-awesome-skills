@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "27f8aec5-b840-4deb-833f-0a2079304fd6",
+  "path": "plugins/agentic-bundle-design-how/skills/design-how-make-font",
+  "path_key": "plugins/agentic-bundle-design-how/skills/design-how-make-font",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4f5b8b1f-af65-4ca5-a4d0-a3c08645deca",
+  "path": "plugins/agentic-awesome-skills/skills/design-it/monochromatic-ui",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-it/monochromatic-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "903bb938-3d91-4b64-acd0-cbe6525e8433",
+  "path": "skills/libreoffice/writer",
+  "path_key": "skills/libreoffice/writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

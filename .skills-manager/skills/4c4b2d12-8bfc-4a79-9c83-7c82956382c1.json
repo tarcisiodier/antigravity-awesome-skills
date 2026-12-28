@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4c4b2d12-8bfc-4a79-9c83-7c82956382c1",
+  "path": "skills/aas-compose-stack",
+  "path_key": "skills/aas-compose-stack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

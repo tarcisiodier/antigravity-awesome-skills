@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a9fc248a-3017-42d0-ab8c-678ff5052054",
+  "path": "plugins/agentic-awesome-skills-claude/skills/media-use",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/media-use",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

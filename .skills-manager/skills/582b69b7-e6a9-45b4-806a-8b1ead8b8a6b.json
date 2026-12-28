@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "582b69b7-e6a9-45b4-806a-8b1ead8b8a6b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/design-it/isometric-design",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/design-it/isometric-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

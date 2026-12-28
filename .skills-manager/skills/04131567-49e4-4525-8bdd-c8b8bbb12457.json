@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "04131567-49e4-4525-8bdd-c8b8bbb12457",
+  "path": "skills/logic-locate",
+  "path_key": "skills/logic-locate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

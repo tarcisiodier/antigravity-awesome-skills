@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "41cc6a21-5613-483f-955e-f97e97e10135",
+  "path": "skills/frontend-ui-dark-ts",
+  "path_key": "skills/frontend-ui-dark-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

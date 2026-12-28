@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7e2cc967-adaf-4e47-a668-a7a2d21863eb",
+  "path": "plugins/agentic-awesome-skills-claude/skills/nfs-storage",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/nfs-storage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

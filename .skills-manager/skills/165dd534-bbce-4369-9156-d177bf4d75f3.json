@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "165dd534-bbce-4369-9156-d177bf4d75f3",
+  "path": "plugins/agentic-awesome-skills/skills/privacy-by-design",
+  "path_key": "plugins/agentic-awesome-skills/skills/privacy-by-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

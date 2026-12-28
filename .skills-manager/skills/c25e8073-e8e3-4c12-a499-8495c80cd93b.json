@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c25e8073-e8e3-4c12-a499-8495c80cd93b",
+  "path": "skills/url-slug-generator",
+  "path_key": "skills/url-slug-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b261f921-a09c-469d-ab2e-c2a37f35db20",
+  "path": "plugins/agentic-awesome-skills/skills/gamification-engine",
+  "path_key": "plugins/agentic-awesome-skills/skills/gamification-engine",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

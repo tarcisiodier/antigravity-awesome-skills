@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "43832fbe-4655-49a0-bf0e-a88fe20412ec",
+  "path": "skills/zendesk-automation",
+  "path_key": "skills/zendesk-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

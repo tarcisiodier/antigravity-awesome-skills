@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ab14e9ab-b69b-4d11-90eb-db9fab36fe2a",
+  "path": "skills/asana-automation",
+  "path_key": "skills/asana-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f2b6dae9-df40-404f-a9cd-33a5c88b8007",
+  "path": "plugins/agentic-bundle-aas-api-platform-builder/skills/api-design-principles",
+  "path_key": "plugins/agentic-bundle-aas-api-platform-builder/skills/api-design-principles",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

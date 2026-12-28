@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "73c3257a-a1eb-4ac9-b4a1-cfbf78d9f9e5",
+  "path": "plugins/agentic-bundle-aas-localization-international-growth/skills/schema-markup",
+  "path_key": "plugins/agentic-bundle-aas-localization-international-growth/skills/schema-markup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

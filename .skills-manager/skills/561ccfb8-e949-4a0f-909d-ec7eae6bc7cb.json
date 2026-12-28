@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "561ccfb8-e949-4a0f-909d-ec7eae6bc7cb",
+  "path": "skills/azure-keyvault-py",
+  "path_key": "skills/azure-keyvault-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

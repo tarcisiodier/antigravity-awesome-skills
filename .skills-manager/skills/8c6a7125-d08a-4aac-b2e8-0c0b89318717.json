@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8c6a7125-d08a-4aac-b2e8-0c0b89318717",
+  "path": "skills/ldraw-commands",
+  "path_key": "skills/ldraw-commands",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

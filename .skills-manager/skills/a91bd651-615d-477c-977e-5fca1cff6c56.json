@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a91bd651-615d-477c-977e-5fca1cff6c56",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hunt-aspnet",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hunt-aspnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

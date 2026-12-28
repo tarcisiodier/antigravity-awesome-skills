@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "300d64ea-d4fb-4084-9a9b-f217ef899650",
+  "path": "skills/fda-483-readiness",
+  "path_key": "skills/fda-483-readiness",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

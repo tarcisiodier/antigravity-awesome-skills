@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7006525f-3b46-47d9-9463-051bf567d9e8",
+  "path": "plugins/agentic-awesome-skills/skills/react-flow-node-ts",
+  "path_key": "plugins/agentic-awesome-skills/skills/react-flow-node-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

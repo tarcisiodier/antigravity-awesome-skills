@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ec60e6fc-01e7-4019-8042-aee86f0d29c1",
+  "path": "plugins/agentic-bundle-aas-observability-ir/skills/on-call-handoff-patterns",
+  "path_key": "plugins/agentic-bundle-aas-observability-ir/skills/on-call-handoff-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

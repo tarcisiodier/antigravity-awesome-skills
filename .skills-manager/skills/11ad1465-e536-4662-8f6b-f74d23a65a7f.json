@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "11ad1465-e536-4662-8f6b-f74d23a65a7f",
+  "path": "skills/trtc-sdk-log-analysis",
+  "path_key": "skills/trtc-sdk-log-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

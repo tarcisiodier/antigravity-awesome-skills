@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e54a454f-cfb6-4e77-992d-c08a3e90ad10",
+  "path": "skills/ai-storyboard-generator",
+  "path_key": "skills/ai-storyboard-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

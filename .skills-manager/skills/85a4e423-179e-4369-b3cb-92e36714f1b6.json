@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "85a4e423-179e-4369-b3cb-92e36714f1b6",
+  "path": "skills/flatkey-media",
+  "path_key": "skills/flatkey-media",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

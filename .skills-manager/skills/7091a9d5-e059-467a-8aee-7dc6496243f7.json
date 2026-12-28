@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7091a9d5-e059-467a-8aee-7dc6496243f7",
+  "path": "skills/micro-saas-launcher",
+  "path_key": "skills/micro-saas-launcher",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cd51e635-26bc-4d8f-bf29-caa98c9e9540",
+  "path": "plugins/agentic-awesome-skills/skills/resumable-implementation-contracts",
+  "path_key": "plugins/agentic-awesome-skills/skills/resumable-implementation-contracts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

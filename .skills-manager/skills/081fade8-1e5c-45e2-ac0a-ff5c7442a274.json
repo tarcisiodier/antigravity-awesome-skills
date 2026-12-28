@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "081fade8-1e5c-45e2-ac0a-ff5c7442a274",
+  "path": "skills/nodejs-backend-patterns",
+  "path_key": "skills/nodejs-backend-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

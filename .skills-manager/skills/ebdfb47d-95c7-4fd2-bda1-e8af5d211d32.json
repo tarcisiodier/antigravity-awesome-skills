@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ebdfb47d-95c7-4fd2-bda1-e8af5d211d32",
+  "path": "skills/faq-generator",
+  "path_key": "skills/faq-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

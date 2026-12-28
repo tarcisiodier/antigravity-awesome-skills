@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "54dbe1f7-5d45-44cd-ae41-3b459d256e1c",
+  "path": "plugins/agentic-awesome-skills/skills/linux-troubleshooting",
+  "path_key": "plugins/agentic-awesome-skills/skills/linux-troubleshooting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

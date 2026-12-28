@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d71ef537-c4af-4a5d-b036-81c16a1266f1",
+  "path": "skills/sbom-supply-chain",
+  "path_key": "skills/sbom-supply-chain",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

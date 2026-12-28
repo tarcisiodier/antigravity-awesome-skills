@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c93ecba3-59cf-4d44-afe6-acec59196d3a",
+  "path": "skills/python-packaging",
+  "path_key": "skills/python-packaging",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

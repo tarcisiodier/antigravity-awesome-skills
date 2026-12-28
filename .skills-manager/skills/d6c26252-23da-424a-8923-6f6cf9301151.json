@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d6c26252-23da-424a-8923-6f6cf9301151",
+  "path": "skills/block-storage",
+  "path_key": "skills/block-storage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

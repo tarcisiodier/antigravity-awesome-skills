@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bb49fe59-6ce4-43b0-9ce7-552e6f06edbb",
+  "path": "skills/idea-autopsy",
+  "path_key": "skills/idea-autopsy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

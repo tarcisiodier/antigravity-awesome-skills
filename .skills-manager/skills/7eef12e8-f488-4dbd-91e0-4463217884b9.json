@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7eef12e8-f488-4dbd-91e0-4463217884b9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/openhook",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/openhook",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

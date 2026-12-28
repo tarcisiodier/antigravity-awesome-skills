@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5a186b94-d629-43f5-b15d-283a27d367b8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/joinguard",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/joinguard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d98d79ff-3782-4a2e-97ed-7070b91132a2",
+  "path": "skills/game-development/3d-games",
+  "path_key": "skills/game-development/3d-games",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

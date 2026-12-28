@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "51bbfc1d-ae88-47f1-b219-9f91275a94ed",
+  "path": "skills/ocfl-inventory-sidecar-fixity-verification",
+  "path_key": "skills/ocfl-inventory-sidecar-fixity-verification",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

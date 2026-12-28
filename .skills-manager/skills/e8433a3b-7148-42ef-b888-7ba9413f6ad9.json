@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e8433a3b-7148-42ef-b888-7ba9413f6ad9",
+  "path": "plugins/agentic-awesome-skills/skills/sales-accounting",
+  "path_key": "plugins/agentic-awesome-skills/skills/sales-accounting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

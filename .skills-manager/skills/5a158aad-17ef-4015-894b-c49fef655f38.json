@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5a158aad-17ef-4015-894b-c49fef655f38",
+  "path": "skills/design-it/swiss-design",
+  "path_key": "skills/design-it/swiss-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

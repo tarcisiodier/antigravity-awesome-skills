@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6b2cf4c9-5120-433b-b1fd-12376d78532f",
+  "path": "skills/rust-rayon-par-bridge-order",
+  "path_key": "skills/rust-rayon-par-bridge-order",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

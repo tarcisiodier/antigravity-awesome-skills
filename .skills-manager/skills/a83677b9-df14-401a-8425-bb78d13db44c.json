@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a83677b9-df14-401a-8425-bb78d13db44c",
+  "path": "skills/cursor-rig",
+  "path_key": "skills/cursor-rig",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

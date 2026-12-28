@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b646db58-4156-4bf7-a10c-7b7861fa78a8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ontoly-software-graph",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ontoly-software-graph",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

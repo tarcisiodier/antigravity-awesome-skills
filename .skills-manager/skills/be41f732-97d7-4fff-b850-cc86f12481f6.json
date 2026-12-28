@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "be41f732-97d7-4fff-b850-cc86f12481f6",
+  "path": "plugins/agentic-awesome-skills/skills/visual-novel",
+  "path_key": "plugins/agentic-awesome-skills/skills/visual-novel",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

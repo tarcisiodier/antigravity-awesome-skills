@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "38d5e883-65b5-4ef0-a19e-14c61eda08c1",
+  "path": "plugins/agentic-awesome-skills/skills/go-rust-reverse",
+  "path_key": "plugins/agentic-awesome-skills/skills/go-rust-reverse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

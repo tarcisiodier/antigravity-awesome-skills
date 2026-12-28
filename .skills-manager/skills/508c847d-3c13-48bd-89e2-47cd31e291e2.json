@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "508c847d-3c13-48bd-89e2-47cd31e291e2",
+  "path": "plugins/agentic-awesome-skills-claude/skills/nutrition-analyzer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/nutrition-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

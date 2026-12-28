@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "004ec641-197a-43c0-ac6c-de28e08cfec3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/scala-pro",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/scala-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

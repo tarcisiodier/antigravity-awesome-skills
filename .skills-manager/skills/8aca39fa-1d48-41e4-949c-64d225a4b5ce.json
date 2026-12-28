@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8aca39fa-1d48-41e4-949c-64d225a4b5ce",
+  "path": "skills/3d-science-shorts",
+  "path_key": "skills/3d-science-shorts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

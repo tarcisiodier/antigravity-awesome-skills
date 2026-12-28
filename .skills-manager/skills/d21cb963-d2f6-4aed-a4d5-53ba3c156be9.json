@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d21cb963-d2f6-4aed-a4d5-53ba3c156be9",
+  "path": "skills/write-in-my-voice",
+  "path_key": "skills/write-in-my-voice",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

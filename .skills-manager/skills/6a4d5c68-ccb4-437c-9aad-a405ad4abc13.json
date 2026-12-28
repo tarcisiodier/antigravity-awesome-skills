@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6a4d5c68-ccb4-437c-9aad-a405ad4abc13",
+  "path": "skills/csv-manual-export",
+  "path_key": "skills/csv-manual-export",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

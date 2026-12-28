@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e13320e9-c35b-4c7d-a328-b14a01a5c7ea",
+  "path": "skills/crossframe",
+  "path_key": "skills/crossframe",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

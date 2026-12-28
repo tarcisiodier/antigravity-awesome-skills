@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1db5dcbe-b9c2-42a8-8936-4260b8d99d94",
+  "path": "plugins/agentic-awesome-skills-claude/skills/mailchimp-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/mailchimp-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

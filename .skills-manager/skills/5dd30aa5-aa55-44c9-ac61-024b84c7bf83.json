@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5dd30aa5-aa55-44c9-ac61-024b84c7bf83",
+  "path": "skills/anchor-text-analyzer",
+  "path_key": "skills/anchor-text-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fbee7b15-a792-4fd8-b5e2-d58e8bc2ba8e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/shipping-artifacts",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/shipping-artifacts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

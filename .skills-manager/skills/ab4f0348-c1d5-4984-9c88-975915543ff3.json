@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ab4f0348-c1d5-4984-9c88-975915543ff3",
+  "path": "plugins/agentic-awesome-skills/skills/blender-scene-assembly",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-scene-assembly",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

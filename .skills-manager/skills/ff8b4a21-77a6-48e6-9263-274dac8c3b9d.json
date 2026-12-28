@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ff8b4a21-77a6-48e6-9263-274dac8c3b9d",
+  "path": "skills/docker-compose",
+  "path_key": "skills/docker-compose",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

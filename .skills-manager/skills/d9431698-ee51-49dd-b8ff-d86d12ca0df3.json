@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d9431698-ee51-49dd-b8ff-d86d12ca0df3",
+  "path": "plugins/agentic-awesome-skills/skills/context-driven-development",
+  "path_key": "plugins/agentic-awesome-skills/skills/context-driven-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "467cb975-9321-46f5-a0b0-4a22b0abf0de",
+  "path": "skills/agy-delegate",
+  "path_key": "skills/agy-delegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

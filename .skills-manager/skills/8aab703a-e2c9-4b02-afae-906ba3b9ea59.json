@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8aab703a-e2c9-4b02-afae-906ba3b9ea59",
+  "path": "skills/brand-kit-print-collateral",
+  "path_key": "skills/brand-kit-print-collateral",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

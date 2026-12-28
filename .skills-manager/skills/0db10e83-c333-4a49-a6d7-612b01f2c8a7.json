@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0db10e83-c333-4a49-a6d7-612b01f2c8a7",
+  "path": "skills/browser-automation",
+  "path_key": "skills/browser-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

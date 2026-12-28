@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a3d411e1-65b4-41d3-8fe9-9760abbcd087",
+  "path": "plugins/agentic-awesome-skills/skills/wrike-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/wrike-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

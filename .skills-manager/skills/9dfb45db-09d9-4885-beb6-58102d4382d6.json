@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9dfb45db-09d9-4885-beb6-58102d4382d6",
+  "path": "plugins/agentic-awesome-skills/skills/droidxray-debug",
+  "path_key": "plugins/agentic-awesome-skills/skills/droidxray-debug",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

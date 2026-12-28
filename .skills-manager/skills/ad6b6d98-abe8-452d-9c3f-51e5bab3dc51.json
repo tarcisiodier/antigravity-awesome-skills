@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ad6b6d98-abe8-452d-9c3f-51e5bab3dc51",
+  "path": "skills/hunt-ntlm-info",
+  "path_key": "skills/hunt-ntlm-info",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

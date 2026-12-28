@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "920d1573-aae4-4465-88a7-54084d97af19",
+  "path": "plugins/agentic-awesome-skills-claude/skills/llm-council",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/llm-council",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

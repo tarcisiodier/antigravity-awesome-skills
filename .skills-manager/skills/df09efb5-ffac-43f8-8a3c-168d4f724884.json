@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "df09efb5-ffac-43f8-8a3c-168d4f724884",
+  "path": "plugins/agentic-awesome-skills-claude/skills/logbrew-debug-production",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/logbrew-debug-production",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

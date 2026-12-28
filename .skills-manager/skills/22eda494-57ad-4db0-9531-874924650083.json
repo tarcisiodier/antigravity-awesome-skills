@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "22eda494-57ad-4db0-9531-874924650083",
+  "path": "plugins/agentic-awesome-skills-claude/skills/deployment-pipeline-design",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/deployment-pipeline-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

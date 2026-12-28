@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "123aff3b-c3ab-4f87-afc3-58eae2cf9456",
+  "path": "skills/roblox-simulator-economy",
+  "path_key": "skills/roblox-simulator-economy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

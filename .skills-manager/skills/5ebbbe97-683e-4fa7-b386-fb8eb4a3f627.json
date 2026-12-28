@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5ebbbe97-683e-4fa7-b386-fb8eb4a3f627",
+  "path": "plugins/agentic-awesome-skills-claude/skills/review-response-generator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/review-response-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

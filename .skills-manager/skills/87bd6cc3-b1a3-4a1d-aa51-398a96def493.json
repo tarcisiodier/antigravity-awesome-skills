@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "87bd6cc3-b1a3-4a1d-aa51-398a96def493",
+  "path": "plugins/agentic-awesome-skills/skills/email-systems",
+  "path_key": "plugins/agentic-awesome-skills/skills/email-systems",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

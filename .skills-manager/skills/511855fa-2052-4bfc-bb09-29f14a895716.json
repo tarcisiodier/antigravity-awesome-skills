@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "511855fa-2052-4bfc-bb09-29f14a895716",
+  "path": "skills/boring-marketing-first-screen-check",
+  "path_key": "skills/boring-marketing-first-screen-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

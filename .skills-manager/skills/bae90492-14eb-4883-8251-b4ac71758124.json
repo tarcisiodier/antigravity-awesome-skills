@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bae90492-14eb-4883-8251-b4ac71758124",
+  "path": "plugins/agentic-awesome-skills/skills/linktree-link-hub",
+  "path_key": "plugins/agentic-awesome-skills/skills/linktree-link-hub",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

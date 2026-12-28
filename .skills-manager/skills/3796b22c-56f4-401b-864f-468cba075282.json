@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3796b22c-56f4-401b-864f-468cba075282",
+  "path": "plugins/agentic-awesome-skills-claude/skills/kubernetes-hardening",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/kubernetes-hardening",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

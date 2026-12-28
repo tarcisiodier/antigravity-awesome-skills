@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d48e2d98-4c40-4cc2-8fd6-5adf8001d9a9",
+  "path": "skills/blender-genre-rpg",
+  "path_key": "skills/blender-genre-rpg",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

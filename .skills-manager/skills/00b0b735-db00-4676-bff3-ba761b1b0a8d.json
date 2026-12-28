@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "00b0b735-db00-4676-bff3-ba761b1b0a8d",
+  "path": "skills/mocktrap",
+  "path_key": "skills/mocktrap",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

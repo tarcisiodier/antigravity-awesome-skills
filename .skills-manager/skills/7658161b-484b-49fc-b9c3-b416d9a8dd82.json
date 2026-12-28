@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7658161b-484b-49fc-b9c3-b416d9a8dd82",
+  "path": "skills/code-review-sensei",
+  "path_key": "skills/code-review-sensei",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

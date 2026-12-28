@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "efdf7164-7cc5-4a9c-a2e9-12aa869ce5bd",
+  "path": "plugins/agentic-awesome-skills/skills/invoices-billing",
+  "path_key": "plugins/agentic-awesome-skills/skills/invoices-billing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

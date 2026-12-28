@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "25432f18-86f0-4a89-8e9b-7a9840e17613",
+  "path": "plugins/agentic-awesome-skills/skills/gltf-primitive-topology-index-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/gltf-primitive-topology-index-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

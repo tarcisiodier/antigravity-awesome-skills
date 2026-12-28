@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3e09a2f8-55ac-497f-8a16-01e4b194c866",
+  "path": "plugins/agentic-awesome-skills/skills/20-andruia-niche-intelligence",
+  "path_key": "plugins/agentic-awesome-skills/skills/20-andruia-niche-intelligence",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8d657335-5c1e-46f9-a30b-da3166f4cf64",
+  "path": "plugins/agentic-awesome-skills-claude/skills/super-code/elixir",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/super-code/elixir",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d17f7f8c-9246-4184-9a60-70c846221c0d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/deep-research-framework",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/deep-research-framework",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

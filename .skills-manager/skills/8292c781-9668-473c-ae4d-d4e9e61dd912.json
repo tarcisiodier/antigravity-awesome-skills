@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8292c781-9668-473c-ae4d-d4e9e61dd912",
+  "path": "plugins/agentic-awesome-skills-claude/skills/super-code/kotlin",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/super-code/kotlin",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

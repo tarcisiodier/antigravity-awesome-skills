@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a9378347-5d98-4512-8350-36e5eb586896",
+  "path": "plugins/agentic-awesome-skills/skills/ldraw-ports-and-contracts",
+  "path_key": "plugins/agentic-awesome-skills/skills/ldraw-ports-and-contracts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

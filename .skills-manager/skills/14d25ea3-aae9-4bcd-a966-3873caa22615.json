@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "14d25ea3-aae9-4bcd-a966-3873caa22615",
+  "path": "skills/telegram-bot-builder",
+  "path_key": "skills/telegram-bot-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a91b3052-b124-4e7c-aaee-1332e7991693",
+  "path": "plugins/agentic-awesome-skills-claude/skills/smart-contract-upgrade-governance",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/smart-contract-upgrade-governance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

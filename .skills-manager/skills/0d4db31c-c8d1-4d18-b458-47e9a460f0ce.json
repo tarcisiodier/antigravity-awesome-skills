@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0d4db31c-c8d1-4d18-b458-47e9a460f0ce",
+  "path": "skills/pubmed-database",
+  "path_key": "skills/pubmed-database",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

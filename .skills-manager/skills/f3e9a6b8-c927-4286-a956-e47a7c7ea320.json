@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f3e9a6b8-c927-4286-a956-e47a7c7ea320",
+  "path": "plugins/agentic-awesome-skills-claude/skills/solidping",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/solidping",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

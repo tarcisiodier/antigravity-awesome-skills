@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f20d58c4-453e-4e1a-bcf2-30f264f0b73c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hierarchical-agent-memory",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hierarchical-agent-memory",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

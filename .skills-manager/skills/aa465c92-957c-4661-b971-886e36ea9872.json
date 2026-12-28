@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aa465c92-957c-4661-b971-886e36ea9872",
+  "path": "plugins/agentic-awesome-skills/skills/bash-pro",
+  "path_key": "plugins/agentic-awesome-skills/skills/bash-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

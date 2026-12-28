@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2cf9ba26-bc0d-4451-bf2f-d4a567afa1fc",
+  "path": "skills/azure-monitor-query-java",
+  "path_key": "skills/azure-monitor-query-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

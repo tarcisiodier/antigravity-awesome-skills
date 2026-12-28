@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "37553325-719e-4149-b738-b01fd3b1740f",
+  "path": "skills/lemmaly",
+  "path_key": "skills/lemmaly",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

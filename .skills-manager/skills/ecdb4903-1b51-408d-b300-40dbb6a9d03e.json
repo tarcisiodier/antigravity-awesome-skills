@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ecdb4903-1b51-408d-b300-40dbb6a9d03e",
+  "path": "plugins/agentic-awesome-skills/skills/skill-gap-analysis",
+  "path_key": "plugins/agentic-awesome-skills/skills/skill-gap-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "86532111-5921-4d65-931d-0280d52716a7",
+  "path": "plugins/agentic-awesome-skills/skills/meta-description-writer",
+  "path_key": "plugins/agentic-awesome-skills/skills/meta-description-writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dc4af907-013e-4813-ae70-44831c19bf1a",
+  "path": "skills/parallel-workstream-delegation",
+  "path_key": "skills/parallel-workstream-delegation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

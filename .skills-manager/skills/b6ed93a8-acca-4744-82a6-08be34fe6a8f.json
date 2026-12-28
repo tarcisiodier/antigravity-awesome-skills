@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b6ed93a8-acca-4744-82a6-08be34fe6a8f",
+  "path": "skills/budget-cash-flow",
+  "path_key": "skills/budget-cash-flow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

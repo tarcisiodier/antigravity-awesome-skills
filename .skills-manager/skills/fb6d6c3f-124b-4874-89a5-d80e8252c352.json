@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fb6d6c3f-124b-4874-89a5-d80e8252c352",
+  "path": "skills/frontend-data-contracts",
+  "path_key": "skills/frontend-data-contracts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d5ca0edd-7719-464e-90b2-3eb565a8e1f1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/mt5-backtest-ecn-auditor",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/mt5-backtest-ecn-auditor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

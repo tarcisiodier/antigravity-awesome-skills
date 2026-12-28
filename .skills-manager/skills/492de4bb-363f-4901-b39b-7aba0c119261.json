@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "492de4bb-363f-4901-b39b-7aba0c119261",
+  "path": "skills/spec-driven-loop",
+  "path_key": "skills/spec-driven-loop",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

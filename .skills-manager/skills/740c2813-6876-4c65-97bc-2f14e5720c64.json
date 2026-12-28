@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "740c2813-6876-4c65-97bc-2f14e5720c64",
+  "path": "skills/skill-sentinel",
+  "path_key": "skills/skill-sentinel",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

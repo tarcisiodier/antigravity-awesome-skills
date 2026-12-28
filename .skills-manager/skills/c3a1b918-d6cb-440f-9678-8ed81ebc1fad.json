@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c3a1b918-d6cb-440f-9678-8ed81ebc1fad",
+  "path": "plugins/agentic-awesome-skills/skills/sql-optimization-patterns",
+  "path_key": "plugins/agentic-awesome-skills/skills/sql-optimization-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

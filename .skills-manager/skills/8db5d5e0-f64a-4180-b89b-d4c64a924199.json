@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8db5d5e0-f64a-4180-b89b-d4c64a924199",
+  "path": "skills/build",
+  "path_key": "skills/build",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

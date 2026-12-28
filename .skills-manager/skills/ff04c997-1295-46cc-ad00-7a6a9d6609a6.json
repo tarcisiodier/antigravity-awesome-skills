@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ff04c997-1295-46cc-ad00-7a6a9d6609a6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/crossframe-casebook",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/crossframe-casebook",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

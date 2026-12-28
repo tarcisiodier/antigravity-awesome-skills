@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7b9e3d3b-4465-4319-9dad-a560d2a88d2b",
+  "path": "skills/remotion-license",
+  "path_key": "skills/remotion-license",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

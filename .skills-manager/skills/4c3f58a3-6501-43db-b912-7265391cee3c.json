@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4c3f58a3-6501-43db-b912-7265391cee3c",
+  "path": "plugins/agentic-awesome-skills/skills/same-idea-both-platforms",
+  "path_key": "plugins/agentic-awesome-skills/skills/same-idea-both-platforms",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

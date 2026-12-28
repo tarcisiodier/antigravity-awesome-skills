@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "094e7dd7-a92a-45fc-9d6a-bed1095e2541",
+  "path": "skills/remotion-interactivity",
+  "path_key": "skills/remotion-interactivity",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5101dccb-67f0-4001-b1c0-4aa32b031ae8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/citation-management",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/citation-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "47b523b2-9d95-4186-88b2-0c9a0ca88165",
+  "path": "plugins/agentic-awesome-skills-claude/skills/mcp-config-guard",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/mcp-config-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

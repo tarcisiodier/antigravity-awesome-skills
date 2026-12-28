@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bb36ca73-a1b9-4c0a-9eba-eaee04307154",
+  "path": "skills/seo-content-checker",
+  "path_key": "skills/seo-content-checker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

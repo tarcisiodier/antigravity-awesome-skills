@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7783e1ac-e8fb-4251-9c78-89a8f66dd28a",
+  "path": "skills/portable-writing-profile",
+  "path_key": "skills/portable-writing-profile",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

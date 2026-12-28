@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "94f58ba7-abd3-4f2a-b2a6-871d3a753b7a",
+  "path": "skills/mdpr-skill",
+  "path_key": "skills/mdpr-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

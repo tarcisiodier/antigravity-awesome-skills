@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3c388746-de28-49b3-bedb-3cf229e9b16e",
+  "path": "skills/database-optimizer",
+  "path_key": "skills/database-optimizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

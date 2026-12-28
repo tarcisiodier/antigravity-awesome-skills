@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "217687c3-4ab4-456c-962d-a8956a2d37b8",
+  "path": "plugins/agentic-awesome-skills/skills/rust-binary-record-byte-order",
+  "path_key": "plugins/agentic-awesome-skills/skills/rust-binary-record-byte-order",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "96d7e80c-f07a-4d52-875e-a80f243e096b",
+  "path": "plugins/aasb-aas-security-engineer/skills/threat-modeling-expert",
+  "path_key": "plugins/aasb-aas-security-engineer/skills/threat-modeling-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

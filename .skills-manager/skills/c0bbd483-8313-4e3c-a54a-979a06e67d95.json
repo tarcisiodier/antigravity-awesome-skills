@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c0bbd483-8313-4e3c-a54a-979a06e67d95",
+  "path": "plugins/agentic-awesome-skills-claude/skills/electron-development",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/electron-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

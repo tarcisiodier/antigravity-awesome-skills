@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a5728cdb-cd1a-44fd-832a-b5c9bc5868a6",
+  "path": "skills/meta-description-optimizer",
+  "path_key": "skills/meta-description-optimizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

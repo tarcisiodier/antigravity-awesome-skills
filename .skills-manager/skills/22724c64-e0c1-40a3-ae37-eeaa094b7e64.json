@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "22724c64-e0c1-40a3-ae37-eeaa094b7e64",
+  "path": "skills/apify-reddit-scraper",
+  "path_key": "skills/apify-reddit-scraper",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

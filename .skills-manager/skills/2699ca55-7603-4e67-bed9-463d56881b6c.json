@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2699ca55-7603-4e67-bed9-463d56881b6c",
+  "path": "skills/design-it/neo-brutalism",
+  "path_key": "skills/design-it/neo-brutalism",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

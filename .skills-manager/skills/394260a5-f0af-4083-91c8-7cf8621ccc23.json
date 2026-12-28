@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "394260a5-f0af-4083-91c8-7cf8621ccc23",
+  "path": "plugins/agentic-awesome-skills-claude/skills/debate-review",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/debate-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

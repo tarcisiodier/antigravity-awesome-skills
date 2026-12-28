@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "60194adb-afa7-41ca-b79f-af9a29551fff",
+  "path": "plugins/agentic-awesome-skills/skills/studiorouter",
+  "path_key": "plugins/agentic-awesome-skills/skills/studiorouter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

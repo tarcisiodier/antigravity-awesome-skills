@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "019df73b-0799-41af-adb0-5942880ef81a",
+  "path": "skills/employee-suggestion-hub",
+  "path_key": "skills/employee-suggestion-hub",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

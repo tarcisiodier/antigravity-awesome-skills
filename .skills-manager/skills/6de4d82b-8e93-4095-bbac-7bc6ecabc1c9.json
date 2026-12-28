@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6de4d82b-8e93-4095-bbac-7bc6ecabc1c9",
+  "path": "plugins/agentic-bundle-aas-api-platform-builder/skills/backend-architect",
+  "path_key": "plugins/agentic-bundle-aas-api-platform-builder/skills/backend-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

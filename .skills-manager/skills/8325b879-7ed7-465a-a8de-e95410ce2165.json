@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8325b879-7ed7-465a-a8de-e95410ce2165",
+  "path": "plugins/agentic-awesome-skills-claude/skills/connection-auth-rules",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/connection-auth-rules",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

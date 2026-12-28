@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70a130bf-e4c5-4037-9e78-eaa6eff8ef1e",
+  "path": "skills/incident-runbook-templates",
+  "path_key": "skills/incident-runbook-templates",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

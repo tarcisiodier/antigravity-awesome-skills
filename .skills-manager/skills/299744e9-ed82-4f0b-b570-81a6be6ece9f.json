@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "299744e9-ed82-4f0b-b570-81a6be6ece9f",
+  "path": "skills/bagit-payload-oxum-audit",
+  "path_key": "skills/bagit-payload-oxum-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

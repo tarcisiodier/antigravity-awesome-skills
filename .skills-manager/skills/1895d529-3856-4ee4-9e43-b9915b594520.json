@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1895d529-3856-4ee4-9e43-b9915b594520",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-keyvault-secrets-rust",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-keyvault-secrets-rust",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

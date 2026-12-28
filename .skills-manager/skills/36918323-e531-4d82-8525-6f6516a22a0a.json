@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "36918323-e531-4d82-8525-6f6516a22a0a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/asana-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/asana-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

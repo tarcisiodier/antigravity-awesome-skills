@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7085f5be-ae43-48e7-b469-a686a312c7c5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/bug-bounty",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/bug-bounty",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

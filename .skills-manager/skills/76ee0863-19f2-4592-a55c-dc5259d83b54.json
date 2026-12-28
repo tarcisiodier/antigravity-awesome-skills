@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "76ee0863-19f2-4592-a55c-dc5259d83b54",
+  "path": "skills/product-manager-toolkit",
+  "path_key": "skills/product-manager-toolkit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

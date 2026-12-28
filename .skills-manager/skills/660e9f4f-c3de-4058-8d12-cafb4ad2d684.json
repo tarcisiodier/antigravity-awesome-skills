@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "660e9f4f-c3de-4058-8d12-cafb4ad2d684",
+  "path": "skills/startup-financial-modeling",
+  "path_key": "skills/startup-financial-modeling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

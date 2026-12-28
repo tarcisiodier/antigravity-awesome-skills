@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "601cc695-4d0c-4180-8144-7d0e8d4e11ff",
+  "path": "skills/vibecode-production-qa-validator",
+  "path_key": "skills/vibecode-production-qa-validator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

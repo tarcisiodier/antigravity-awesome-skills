@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "753e5348-0434-46b8-8183-9eedfac55a97",
+  "path": "skills/xdg-desktop-entry-localized-key-resolution-testing",
+  "path_key": "skills/xdg-desktop-entry-localized-key-resolution-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "82a8c8b7-96d5-44e1-bf93-7425d94ead60",
+  "path": "skills/tune-monitor",
+  "path_key": "skills/tune-monitor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

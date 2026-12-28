@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ddfc1b49-9b9a-43ec-9e9e-83e41d365313",
+  "path": "plugins/agentic-awesome-skills-claude/skills/geo-crawlers",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/geo-crawlers",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

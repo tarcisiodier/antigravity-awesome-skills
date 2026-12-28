@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b1e70b9a-5462-4af7-8ebb-7dca34530450",
+  "path": "plugins/aasb-aas-devops-cloud/skills/environment-setup-guide",
+  "path_key": "plugins/aasb-aas-devops-cloud/skills/environment-setup-guide",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

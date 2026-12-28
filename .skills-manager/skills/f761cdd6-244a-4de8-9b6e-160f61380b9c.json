@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f761cdd6-244a-4de8-9b6e-160f61380b9c",
+  "path": "plugins/agentic-bundle-aas-observability-ir/skills/ai-sre-incident-response",
+  "path_key": "plugins/agentic-bundle-aas-observability-ir/skills/ai-sre-incident-response",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

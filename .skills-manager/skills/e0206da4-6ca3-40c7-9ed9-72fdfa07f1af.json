@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e0206da4-6ca3-40c7-9ed9-72fdfa07f1af",
+  "path": "skills/gpt-taste",
+  "path_key": "skills/gpt-taste",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

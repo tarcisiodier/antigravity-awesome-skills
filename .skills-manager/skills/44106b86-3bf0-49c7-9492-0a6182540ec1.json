@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "44106b86-3bf0-49c7-9492-0a6182540ec1",
+  "path": "skills/postgresql-cli",
+  "path_key": "skills/postgresql-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

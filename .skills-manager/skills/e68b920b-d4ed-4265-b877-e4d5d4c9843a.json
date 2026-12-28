@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e68b920b-d4ed-4265-b877-e4d5d4c9843a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/startup-analyst",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/startup-analyst",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

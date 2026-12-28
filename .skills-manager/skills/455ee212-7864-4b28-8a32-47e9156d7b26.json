@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "455ee212-7864-4b28-8a32-47e9156d7b26",
+  "path": "skills/production-scheduling",
+  "path_key": "skills/production-scheduling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

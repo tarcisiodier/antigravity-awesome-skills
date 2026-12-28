@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "28799302-38df-4f68-aa66-563bcd63b10d",
+  "path": "skills/ldraw-technic",
+  "path_key": "skills/ldraw-technic",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

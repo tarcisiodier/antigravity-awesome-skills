@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "217df95e-346a-4c65-b8d4-6d43d1ffcac9",
+  "path": "plugins/agentic-awesome-skills/skills/rich-elicitation",
+  "path_key": "plugins/agentic-awesome-skills/skills/rich-elicitation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

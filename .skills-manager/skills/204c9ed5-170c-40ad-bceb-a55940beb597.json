@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "204c9ed5-170c-40ad-bceb-a55940beb597",
+  "path": "skills/azure-cosmos-ts",
+  "path_key": "skills/azure-cosmos-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

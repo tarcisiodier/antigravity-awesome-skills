@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6dcf8e5b-2ed6-452b-beee-ccb61fa48c14",
+  "path": "plugins/agentic-awesome-skills-claude/skills/esl-price-sync",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/esl-price-sync",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

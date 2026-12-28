@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "84084967-0575-41fd-9476-b153a2ab9825",
+  "path": "plugins/agentic-awesome-skills-claude/skills/interview-me",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/interview-me",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

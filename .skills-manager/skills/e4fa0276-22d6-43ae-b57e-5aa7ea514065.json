@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e4fa0276-22d6-43ae-b57e-5aa7ea514065",
+  "path": "skills/postcapy",
+  "path_key": "skills/postcapy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

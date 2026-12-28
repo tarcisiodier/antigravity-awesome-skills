@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "603f21ee-e3a1-4140-8bda-2b47bdc83f15",
+  "path": "skills/agentflow",
+  "path_key": "skills/agentflow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

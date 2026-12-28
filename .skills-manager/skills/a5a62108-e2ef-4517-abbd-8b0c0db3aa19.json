@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a5a62108-e2ef-4517-abbd-8b0c0db3aa19",
+  "path": "plugins/agentic-awesome-skills-claude/skills/skill-creator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/skill-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

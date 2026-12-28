@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a06375f5-7b1d-48d7-86dd-b5db1c31bbab",
+  "path": "plugins/agentic-awesome-skills-claude/skills/meeting-distiller-pro",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/meeting-distiller-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

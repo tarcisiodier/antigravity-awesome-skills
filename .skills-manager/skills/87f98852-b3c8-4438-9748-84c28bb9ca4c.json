@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "87f98852-b3c8-4438-9748-84c28bb9ca4c",
+  "path": "plugins/agentic-awesome-skills/skills/hunt-jwt-crypto",
+  "path_key": "plugins/agentic-awesome-skills/skills/hunt-jwt-crypto",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

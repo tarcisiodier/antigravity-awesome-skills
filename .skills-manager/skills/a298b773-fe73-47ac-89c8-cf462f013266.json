@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a298b773-fe73-47ac-89c8-cf462f013266",
+  "path": "skills/scroll-experience",
+  "path_key": "skills/scroll-experience",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

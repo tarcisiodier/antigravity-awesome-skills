@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "972588e0-e0a1-4b17-bbb2-af331f24eb0c",
+  "path": "skills/super-code/go",
+  "path_key": "skills/super-code/go",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

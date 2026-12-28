@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "142dfb20-9e20-421c-a7b0-9bcf8beee00d",
+  "path": "skills/apify-content-analytics",
+  "path_key": "skills/apify-content-analytics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

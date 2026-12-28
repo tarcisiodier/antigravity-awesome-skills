@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e3b28b49-0986-41bc-942e-564454b8169e",
+  "path": "plugins/agentic-bundle-design-studio/skills/copy-editing",
+  "path_key": "plugins/agentic-bundle-design-studio/skills/copy-editing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

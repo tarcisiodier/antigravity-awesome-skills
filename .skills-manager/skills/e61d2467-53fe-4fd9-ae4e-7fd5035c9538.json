@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e61d2467-53fe-4fd9-ae4e-7fd5035c9538",
+  "path": "skills/pitch-psychologist",
+  "path_key": "skills/pitch-psychologist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

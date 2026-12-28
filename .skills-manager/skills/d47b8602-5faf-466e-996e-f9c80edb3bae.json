@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d47b8602-5faf-466e-996e-f9c80edb3bae",
+  "path": "skills/odoo-qweb-templates",
+  "path_key": "skills/odoo-qweb-templates",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5faaf72c-c52f-4200-ba9f-a184a24576c4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/invariant-guard",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/invariant-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

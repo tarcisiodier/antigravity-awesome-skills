@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b50ba2dc-290a-4a17-b5b2-02b5e42907b4",
+  "path": "skills/blender-historical-worlds",
+  "path_key": "skills/blender-historical-worlds",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

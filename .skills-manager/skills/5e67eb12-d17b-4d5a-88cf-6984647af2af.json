@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5e67eb12-d17b-4d5a-88cf-6984647af2af",
+  "path": "plugins/agentic-awesome-skills-claude/skills/odoo-ecommerce-configurator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/odoo-ecommerce-configurator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

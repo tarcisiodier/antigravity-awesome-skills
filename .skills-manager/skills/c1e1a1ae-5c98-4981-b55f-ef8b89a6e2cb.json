@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c1e1a1ae-5c98-4981-b55f-ef8b89a6e2cb",
+  "path": "plugins/agentic-awesome-skills/skills/idea-evaluator",
+  "path_key": "plugins/agentic-awesome-skills/skills/idea-evaluator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d40de3db-7051-47f3-b931-d7c102dc21c8",
+  "path": "skills/ralph-loop-yylo",
+  "path_key": "skills/ralph-loop-yylo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

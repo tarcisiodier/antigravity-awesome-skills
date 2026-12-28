@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c3000e8e-8ce7-4a93-b06d-224f7802c2bf",
+  "path": "plugins/agentic-awesome-skills/skills/design-theme-guide",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-theme-guide",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

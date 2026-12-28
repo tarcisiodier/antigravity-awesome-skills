@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0149ab25-718d-414d-aeee-d0024ecb9ded",
+  "path": "plugins/agentic-awesome-skills-claude/skills/whiteboard-animation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/whiteboard-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

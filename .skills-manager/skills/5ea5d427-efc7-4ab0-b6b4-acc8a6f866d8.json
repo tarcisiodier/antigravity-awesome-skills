@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5ea5d427-efc7-4ab0-b6b4-acc8a6f866d8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/copy-editing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/copy-editing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

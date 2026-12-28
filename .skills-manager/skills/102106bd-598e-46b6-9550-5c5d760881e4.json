@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "102106bd-598e-46b6-9550-5c5d760881e4",
+  "path": "plugins/agentic-awesome-skills/skills/content-coverage",
+  "path_key": "plugins/agentic-awesome-skills/skills/content-coverage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

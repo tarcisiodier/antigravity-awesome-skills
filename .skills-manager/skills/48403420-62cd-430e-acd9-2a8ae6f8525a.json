@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "48403420-62cd-430e-acd9-2a8ae6f8525a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/effect-smol-performance-analysis",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/effect-smol-performance-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

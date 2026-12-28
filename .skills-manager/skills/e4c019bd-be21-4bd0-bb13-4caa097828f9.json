@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e4c019bd-be21-4bd0-bb13-4caa097828f9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/boring-marketing-performance-review",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/boring-marketing-performance-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

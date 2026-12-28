@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70976f4d-80be-4eea-90f3-8a5ffada7a7a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/brooks-review",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/brooks-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

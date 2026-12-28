@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "77caf9b4-8722-4bc0-99fe-a78c2e972bf6",
+  "path": "plugins/agentic-awesome-skills/skills/zoom-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/zoom-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

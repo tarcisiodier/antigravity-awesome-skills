@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "284fa746-a48d-4226-9528-6b50be8e14c5",
+  "path": "skills/azure-data-tables-py",
+  "path_key": "skills/azure-data-tables-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

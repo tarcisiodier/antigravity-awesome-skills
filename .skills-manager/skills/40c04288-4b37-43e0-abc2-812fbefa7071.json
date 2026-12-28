@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "40c04288-4b37-43e0-abc2-812fbefa7071",
+  "path": "plugins/agentic-awesome-skills-claude/skills/backend-security-coder",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/backend-security-coder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

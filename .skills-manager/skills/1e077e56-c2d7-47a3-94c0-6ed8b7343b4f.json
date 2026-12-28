@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1e077e56-c2d7-47a3-94c0-6ed8b7343b4f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/error-detective",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/error-detective",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

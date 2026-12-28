@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "15445006-88e1-431a-9a1f-30969939307a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ecl-harness-engineer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ecl-harness-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

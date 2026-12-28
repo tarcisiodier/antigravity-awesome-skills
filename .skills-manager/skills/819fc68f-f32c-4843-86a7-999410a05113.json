@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "819fc68f-f32c-4843-86a7-999410a05113",
+  "path": "plugins/agentic-awesome-skills/skills/moatmri",
+  "path_key": "plugins/agentic-awesome-skills/skills/moatmri",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

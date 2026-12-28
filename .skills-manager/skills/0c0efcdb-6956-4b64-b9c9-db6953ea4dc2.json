@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0c0efcdb-6956-4b64-b9c9-db6953ea4dc2",
+  "path": "skills/sales-enablement",
+  "path_key": "skills/sales-enablement",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

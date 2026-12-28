@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0939df1d-583b-43d0-af01-61457b6e7ac2",
+  "path": "skills/opentype-stat-axis-label-coverage",
+  "path_key": "skills/opentype-stat-axis-label-coverage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

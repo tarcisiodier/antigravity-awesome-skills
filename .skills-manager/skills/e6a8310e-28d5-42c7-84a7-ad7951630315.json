@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e6a8310e-28d5-42c7-84a7-ad7951630315",
+  "path": "plugins/agentic-awesome-skills/skills/square-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/square-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

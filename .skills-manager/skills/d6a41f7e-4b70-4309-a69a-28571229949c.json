@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d6a41f7e-4b70-4309-a69a-28571229949c",
+  "path": "plugins/aasb-design-studio/skills/copy-editing",
+  "path_key": "plugins/aasb-design-studio/skills/copy-editing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

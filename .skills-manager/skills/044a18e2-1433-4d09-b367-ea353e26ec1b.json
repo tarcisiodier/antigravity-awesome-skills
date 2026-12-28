@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "044a18e2-1433-4d09-b367-ea353e26ec1b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/internal-link-suggestion-tool",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/internal-link-suggestion-tool",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

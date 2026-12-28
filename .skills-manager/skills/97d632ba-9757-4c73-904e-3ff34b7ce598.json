@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "97d632ba-9757-4c73-904e-3ff34b7ce598",
+  "path": "skills/sql-injection-testing",
+  "path_key": "skills/sql-injection-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

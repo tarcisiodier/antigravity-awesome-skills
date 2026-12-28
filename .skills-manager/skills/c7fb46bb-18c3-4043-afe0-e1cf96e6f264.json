@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c7fb46bb-18c3-4043-afe0-e1cf96e6f264",
+  "path": "skills/powershell-json-timestamp-roundtrip",
+  "path_key": "skills/powershell-json-timestamp-roundtrip",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

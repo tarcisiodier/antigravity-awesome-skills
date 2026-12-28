@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2163ae48-bfde-4cd6-ac5b-7c9d5dc1c405",
+  "path": "skills/design-how-design-system-boss",
+  "path_key": "skills/design-how-design-system-boss",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5e500957-4479-459f-89bd-a33508881d4b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/django-access-review",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/django-access-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

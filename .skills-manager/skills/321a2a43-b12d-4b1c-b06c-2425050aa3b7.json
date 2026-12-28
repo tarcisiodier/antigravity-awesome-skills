@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "321a2a43-b12d-4b1c-b06c-2425050aa3b7",
+  "path": "skills/os-scripting",
+  "path_key": "skills/os-scripting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

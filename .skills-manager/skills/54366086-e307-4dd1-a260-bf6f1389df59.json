@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "54366086-e307-4dd1-a260-bf6f1389df59",
+  "path": "skills/360-feedback-system",
+  "path_key": "skills/360-feedback-system",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

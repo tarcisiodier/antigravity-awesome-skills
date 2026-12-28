@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "067df825-cfee-4316-bbd3-664172b89857",
+  "path": "plugins/agentic-awesome-skills/skills/remotion-docs",
+  "path_key": "plugins/agentic-awesome-skills/skills/remotion-docs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

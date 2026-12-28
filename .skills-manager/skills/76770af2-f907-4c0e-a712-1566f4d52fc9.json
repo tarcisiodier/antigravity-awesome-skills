@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "76770af2-f907-4c0e-a712-1566f4d52fc9",
+  "path": "skills/sendblue/sendblue-api",
+  "path_key": "skills/sendblue/sendblue-api",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

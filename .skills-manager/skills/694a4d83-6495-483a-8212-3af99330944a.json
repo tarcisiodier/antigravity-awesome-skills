@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "694a4d83-6495-483a-8212-3af99330944a",
+  "path": "plugins/agentic-awesome-skills/skills/design-it/duotone-design",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-it/duotone-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

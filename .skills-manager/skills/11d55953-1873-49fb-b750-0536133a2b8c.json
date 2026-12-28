@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "11d55953-1873-49fb-b750-0536133a2b8c",
+  "path": "skills/competitor-tracking",
+  "path_key": "skills/competitor-tracking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

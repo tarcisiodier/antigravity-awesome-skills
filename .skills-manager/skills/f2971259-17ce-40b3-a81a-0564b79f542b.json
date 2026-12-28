@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f2971259-17ce-40b3-a81a-0564b79f542b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/llm-fine-tuning",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/llm-fine-tuning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

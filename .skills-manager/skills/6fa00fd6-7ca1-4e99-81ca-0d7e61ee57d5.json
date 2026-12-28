@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6fa00fd6-7ca1-4e99-81ca-0d7e61ee57d5",
+  "path": "plugins/agentic-awesome-skills/skills/time-tracking",
+  "path_key": "plugins/agentic-awesome-skills/skills/time-tracking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

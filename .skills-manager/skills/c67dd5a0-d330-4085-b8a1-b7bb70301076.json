@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c67dd5a0-d330-4085-b8a1-b7bb70301076",
+  "path": "plugins/agentic-awesome-skills/skills/mixpanel-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/mixpanel-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

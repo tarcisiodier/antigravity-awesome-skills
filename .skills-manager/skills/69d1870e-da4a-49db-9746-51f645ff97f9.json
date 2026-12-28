@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "69d1870e-da4a-49db-9746-51f645ff97f9",
+  "path": "skills/tokenleak",
+  "path_key": "skills/tokenleak",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

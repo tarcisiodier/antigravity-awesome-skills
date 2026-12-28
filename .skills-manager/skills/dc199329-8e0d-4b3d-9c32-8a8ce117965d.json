@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dc199329-8e0d-4b3d-9c32-8a8ce117965d",
+  "path": "skills/gdpr-compliance",
+  "path_key": "skills/gdpr-compliance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

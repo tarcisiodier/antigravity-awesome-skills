@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6482d495-b609-405c-ba7d-c76ec0e63732",
+  "path": "plugins/agentic-bundle-aas-api-platform-builder/skills/observability-engineer",
+  "path_key": "plugins/agentic-bundle-aas-api-platform-builder/skills/observability-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

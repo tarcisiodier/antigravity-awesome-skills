@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "373ddba5-b4bc-401c-93bc-c7251ebe91e6",
+  "path": "skills/bowmark",
+  "path_key": "skills/bowmark",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

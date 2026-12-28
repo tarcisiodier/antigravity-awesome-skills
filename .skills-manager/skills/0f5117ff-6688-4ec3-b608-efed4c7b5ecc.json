@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0f5117ff-6688-4ec3-b608-efed4c7b5ecc",
+  "path": "plugins/agentic-awesome-skills/skills/vulnerability-scanning",
+  "path_key": "plugins/agentic-awesome-skills/skills/vulnerability-scanning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

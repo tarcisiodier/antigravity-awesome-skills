@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "753f3bac-1c49-4d22-b3ac-b9ac6faada15",
+  "path": "plugins/agentic-awesome-skills-claude/skills/microsoft-azure-webjobs-extensions-authentication-events-dotnet",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/microsoft-azure-webjobs-extensions-authentication-events-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

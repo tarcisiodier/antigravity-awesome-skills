@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1a532cc7-2805-4a1c-ae67-6893529b6d71",
+  "path": "plugins/agentic-awesome-skills/skills/container-registries",
+  "path_key": "plugins/agentic-awesome-skills/skills/container-registries",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

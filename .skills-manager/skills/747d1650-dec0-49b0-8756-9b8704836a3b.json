@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "747d1650-dec0-49b0-8756-9b8704836a3b",
+  "path": "skills/geopackage-extension-registration-audit",
+  "path_key": "skills/geopackage-extension-registration-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

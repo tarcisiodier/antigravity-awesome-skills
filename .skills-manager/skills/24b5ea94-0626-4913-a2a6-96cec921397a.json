@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "24b5ea94-0626-4913-a2a6-96cec921397a",
+  "path": "skills/gpu-server-management",
+  "path_key": "skills/gpu-server-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

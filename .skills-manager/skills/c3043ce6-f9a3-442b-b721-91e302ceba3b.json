@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c3043ce6-f9a3-442b-b721-91e302ceba3b",
+  "path": "skills/haskell-pro",
+  "path_key": "skills/haskell-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

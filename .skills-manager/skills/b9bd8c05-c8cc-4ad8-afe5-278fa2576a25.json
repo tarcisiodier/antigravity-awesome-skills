@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b9bd8c05-c8cc-4ad8-afe5-278fa2576a25",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hunt-websocket",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hunt-websocket",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

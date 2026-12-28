@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fcbf0b92-eb1e-4e89-8ec4-f0e1280e5e72",
+  "path": "plugins/agentic-awesome-skills/skills/admin-access-register",
+  "path_key": "plugins/agentic-awesome-skills/skills/admin-access-register",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "db5d2b55-8ade-4ddb-831a-6f183a78586a",
+  "path": "skills/claude-delegate",
+  "path_key": "skills/claude-delegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

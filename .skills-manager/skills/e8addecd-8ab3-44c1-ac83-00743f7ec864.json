@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e8addecd-8ab3-44c1-ac83-00743f7ec864",
+  "path": "plugins/agentic-awesome-skills/skills/aws-vpc",
+  "path_key": "plugins/agentic-awesome-skills/skills/aws-vpc",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

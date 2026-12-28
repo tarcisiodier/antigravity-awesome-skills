@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d8aea97e-536b-4c81-8b10-49851739bdbc",
+  "path": "skills/developer-listening",
+  "path_key": "skills/developer-listening",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

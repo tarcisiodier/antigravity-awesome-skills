@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "55381c45-0efb-4554-bdf1-2e6b654926f1",
+  "path": "skills/android-split-install-coverage-audit",
+  "path_key": "skills/android-split-install-coverage-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

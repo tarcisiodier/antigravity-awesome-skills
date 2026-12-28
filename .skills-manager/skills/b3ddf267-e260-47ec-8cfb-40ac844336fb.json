@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b3ddf267-e260-47ec-8cfb-40ac844336fb",
+  "path": "plugins/agentic-awesome-skills-claude/skills/apple-design",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/apple-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

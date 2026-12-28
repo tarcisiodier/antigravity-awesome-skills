@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "02b3f50b-58f8-4c71-9966-e001e254b5d2",
+  "path": "plugins/agentic-awesome-skills/skills/customer-psychographic-profiler",
+  "path_key": "plugins/agentic-awesome-skills/skills/customer-psychographic-profiler",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

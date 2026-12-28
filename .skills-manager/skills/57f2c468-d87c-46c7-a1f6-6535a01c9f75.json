@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "57f2c468-d87c-46c7-a1f6-6535a01c9f75",
+  "path": "plugins/agentic-awesome-skills/skills/linkdr",
+  "path_key": "plugins/agentic-awesome-skills/skills/linkdr",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

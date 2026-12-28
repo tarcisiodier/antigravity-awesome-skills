@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "40846083-c3a8-41d3-9518-148823fcc22e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hermes-rubric-assessment-gate",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hermes-rubric-assessment-gate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

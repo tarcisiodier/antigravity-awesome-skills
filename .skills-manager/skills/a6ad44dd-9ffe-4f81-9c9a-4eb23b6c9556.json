@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a6ad44dd-9ffe-4f81-9c9a-4eb23b6c9556",
+  "path": "plugins/agentic-awesome-skills/skills/ai-film-production",
+  "path_key": "plugins/agentic-awesome-skills/skills/ai-film-production",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

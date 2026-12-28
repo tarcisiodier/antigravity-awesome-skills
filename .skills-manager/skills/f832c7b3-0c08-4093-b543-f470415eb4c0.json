@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f832c7b3-0c08-4093-b543-f470415eb4c0",
+  "path": "skills/mise-configurator",
+  "path_key": "skills/mise-configurator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

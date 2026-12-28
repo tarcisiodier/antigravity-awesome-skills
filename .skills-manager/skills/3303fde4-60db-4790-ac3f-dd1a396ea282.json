@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3303fde4-60db-4790-ac3f-dd1a396ea282",
+  "path": "skills/social-content",
+  "path_key": "skills/social-content",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

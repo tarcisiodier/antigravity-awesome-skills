@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8d06f7e2-ee58-4f6e-97bd-2a5ac6273d4b",
+  "path": "plugins/agentic-awesome-skills/skills/xdg-desktop-entry-exec-contract-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/xdg-desktop-entry-exec-contract-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

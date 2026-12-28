@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aec9478a-4ab9-40b3-a6ba-33fb8ae48b08",
+  "path": "plugins/agentic-awesome-skills/skills/chart-animation",
+  "path_key": "plugins/agentic-awesome-skills/skills/chart-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

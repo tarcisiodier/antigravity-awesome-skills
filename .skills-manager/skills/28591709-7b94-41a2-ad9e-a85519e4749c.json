@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "28591709-7b94-41a2-ad9e-a85519e4749c",
+  "path": "plugins/agentic-awesome-skills/skills/ai-competitor-title-rewriter",
+  "path_key": "plugins/agentic-awesome-skills/skills/ai-competitor-title-rewriter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

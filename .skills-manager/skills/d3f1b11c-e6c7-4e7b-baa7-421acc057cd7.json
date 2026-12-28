@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d3f1b11c-e6c7-4e7b-baa7-421acc057cd7",
+  "path": "plugins/agentic-awesome-skills-claude/skills/obsidian-bases",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/obsidian-bases",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

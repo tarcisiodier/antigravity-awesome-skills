@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a2292e6d-983c-4903-b707-b26d8573c5dc",
+  "path": "skills/bridge-asset-identity",
+  "path_key": "skills/bridge-asset-identity",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

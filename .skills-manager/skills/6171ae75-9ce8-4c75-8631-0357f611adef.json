@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6171ae75-9ce8-4c75-8631-0357f611adef",
+  "path": "skills/binary-analysis-patterns",
+  "path_key": "skills/binary-analysis-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

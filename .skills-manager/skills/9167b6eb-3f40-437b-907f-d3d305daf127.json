@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9167b6eb-3f40-437b-907f-d3d305daf127",
+  "path": "plugins/aasb-aas-saas-launch-revenue/skills/monetization",
+  "path_key": "plugins/aasb-aas-saas-launch-revenue/skills/monetization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

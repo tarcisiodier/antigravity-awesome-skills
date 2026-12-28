@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bc1f1f2e-8bfe-486d-970d-390e6dff58c9",
+  "path": "skills/camera-systems",
+  "path_key": "skills/camera-systems",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

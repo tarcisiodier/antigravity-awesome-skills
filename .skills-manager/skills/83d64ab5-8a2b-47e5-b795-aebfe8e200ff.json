@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "83d64ab5-8a2b-47e5-b795-aebfe8e200ff",
+  "path": "plugins/aasb-aas-qa-test-automation/skills/webapp-testing",
+  "path_key": "plugins/aasb-aas-qa-test-automation/skills/webapp-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

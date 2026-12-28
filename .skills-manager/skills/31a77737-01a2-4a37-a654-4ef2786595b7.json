@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "31a77737-01a2-4a37-a654-4ef2786595b7",
+  "path": "skills/geopackage-feature-geometry-registration-audit",
+  "path_key": "skills/geopackage-feature-geometry-registration-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

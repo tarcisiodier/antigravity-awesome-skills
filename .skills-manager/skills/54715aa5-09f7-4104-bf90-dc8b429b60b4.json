@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "54715aa5-09f7-4104-bf90-dc8b429b60b4",
+  "path": "skills/minicut-film-studio",
+  "path_key": "skills/minicut-film-studio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

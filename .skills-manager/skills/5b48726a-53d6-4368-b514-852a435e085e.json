@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5b48726a-53d6-4368-b514-852a435e085e",
+  "path": "plugins/agentic-awesome-skills/skills/android-jetpack-compose-expert",
+  "path_key": "plugins/agentic-awesome-skills/skills/android-jetpack-compose-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

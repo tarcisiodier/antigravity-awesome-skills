@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0fd0f018-a8c9-4da6-932c-39208913766e",
+  "path": "skills/fp-react",
+  "path_key": "skills/fp-react",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

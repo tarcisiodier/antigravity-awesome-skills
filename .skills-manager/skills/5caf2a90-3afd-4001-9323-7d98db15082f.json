@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5caf2a90-3afd-4001-9323-7d98db15082f",
+  "path": "skills/electron-development",
+  "path_key": "skills/electron-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

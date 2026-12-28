@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f38d63d0-30e2-422f-8206-c6a4020321dd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/legal-compliance-vault",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/legal-compliance-vault",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

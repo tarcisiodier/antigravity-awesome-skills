@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bc93b111-e224-4acb-a652-1c364c6f6285",
+  "path": "plugins/aasb-oss-maintainer/skills/finishing-a-development-branch",
+  "path_key": "plugins/aasb-oss-maintainer/skills/finishing-a-development-branch",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

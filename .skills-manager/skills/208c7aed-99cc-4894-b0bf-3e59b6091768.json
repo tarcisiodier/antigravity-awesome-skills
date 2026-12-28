@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "208c7aed-99cc-4894-b0bf-3e59b6091768",
+  "path": "skills/data-storytelling",
+  "path_key": "skills/data-storytelling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

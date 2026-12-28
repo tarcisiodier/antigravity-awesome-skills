@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f7df6a54-f38b-4062-bf62-c18856affa08",
+  "path": "skills/performance-audit-static",
+  "path_key": "skills/performance-audit-static",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

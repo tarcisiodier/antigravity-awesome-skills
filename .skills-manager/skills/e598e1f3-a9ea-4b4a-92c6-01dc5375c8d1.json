@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e598e1f3-a9ea-4b4a-92c6-01dc5375c8d1",
+  "path": "plugins/agentic-awesome-skills/skills/approved-job-receipt",
+  "path_key": "plugins/agentic-awesome-skills/skills/approved-job-receipt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

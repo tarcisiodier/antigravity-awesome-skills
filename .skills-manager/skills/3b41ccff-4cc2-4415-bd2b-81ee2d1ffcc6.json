@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3b41ccff-4cc2-4415-bd2b-81ee2d1ffcc6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/sync-lipsync",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/sync-lipsync",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

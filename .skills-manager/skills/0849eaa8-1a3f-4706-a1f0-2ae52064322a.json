@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0849eaa8-1a3f-4706-a1f0-2ae52064322a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/nosql-expert",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/nosql-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9b39c2d1-8f67-463f-a165-62ec006918fa",
+  "path": "plugins/agentic-awesome-skills/skills/ldraw-render-views",
+  "path_key": "plugins/agentic-awesome-skills/skills/ldraw-render-views",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

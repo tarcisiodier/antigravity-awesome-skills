@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b3bcaf9b-930a-4e55-977c-ff77dfa8962d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/bullmq-specialist",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/bullmq-specialist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

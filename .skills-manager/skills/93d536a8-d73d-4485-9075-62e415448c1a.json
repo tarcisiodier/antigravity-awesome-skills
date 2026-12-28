@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "93d536a8-d73d-4485-9075-62e415448c1a",
+  "path": "skills/daily",
+  "path_key": "skills/daily",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

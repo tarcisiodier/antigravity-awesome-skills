@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4df6acb1-41c0-4ada-a002-701e3b082c39",
+  "path": "skills/keyword-clustering-tool",
+  "path_key": "skills/keyword-clustering-tool",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

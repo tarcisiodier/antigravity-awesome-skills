@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2f958741-3cb4-4958-b209-3bbdb47a69d3",
+  "path": "skills/smart-contract-formal-verification",
+  "path_key": "skills/smart-contract-formal-verification",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

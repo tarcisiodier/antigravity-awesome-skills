@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7b82a94a-3719-4d56-90ad-785c11b30612",
+  "path": "plugins/agentic-awesome-skills-claude/skills/incremental-implementation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/incremental-implementation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

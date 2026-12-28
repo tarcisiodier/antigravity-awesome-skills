@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "33ca0e03-df63-473b-8806-a2cf7cc9f2d3",
+  "path": "skills/workflow-patterns",
+  "path_key": "skills/workflow-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

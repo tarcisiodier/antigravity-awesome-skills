@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e97677bd-1cbc-45cd-b158-d5439cc0d229",
+  "path": "skills/temporal-python-pro",
+  "path_key": "skills/temporal-python-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

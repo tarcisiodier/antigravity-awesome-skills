@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "07a40f04-455b-4452-9890-62108f7ac486",
+  "path": "skills/chord-onchain-trading",
+  "path_key": "skills/chord-onchain-trading",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

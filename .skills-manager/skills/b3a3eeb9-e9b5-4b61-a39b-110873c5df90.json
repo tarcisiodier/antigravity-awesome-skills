@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b3a3eeb9-e9b5-4b61-a39b-110873c5df90",
+  "path": "plugins/agentic-awesome-skills/skills/http-range-response-testing",
+  "path_key": "plugins/agentic-awesome-skills/skills/http-range-response-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

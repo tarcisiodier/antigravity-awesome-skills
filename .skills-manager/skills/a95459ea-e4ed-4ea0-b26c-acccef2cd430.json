@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a95459ea-e4ed-4ea0-b26c-acccef2cd430",
+  "path": "plugins/agentic-bundle-aas-devops-cloud/skills/github-actions-templates",
+  "path_key": "plugins/agentic-bundle-aas-devops-cloud/skills/github-actions-templates",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

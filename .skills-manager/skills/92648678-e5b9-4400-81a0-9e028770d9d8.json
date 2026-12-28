@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "92648678-e5b9-4400-81a0-9e028770d9d8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/alumni-re-hire-tracker",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/alumni-re-hire-tracker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

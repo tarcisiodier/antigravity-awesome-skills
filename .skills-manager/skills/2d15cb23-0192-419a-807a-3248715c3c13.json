@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2d15cb23-0192-419a-807a-3248715c3c13",
+  "path": "skills/explain-like-socrates",
+  "path_key": "skills/explain-like-socrates",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

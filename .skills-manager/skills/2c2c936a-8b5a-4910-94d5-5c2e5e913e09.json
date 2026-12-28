@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2c2c936a-8b5a-4910-94d5-5c2e5e913e09",
+  "path": "plugins/agentic-awesome-skills-claude/skills/multi-source-search",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/multi-source-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

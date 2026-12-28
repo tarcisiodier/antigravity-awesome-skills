@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f83b35a9-8dc0-4f6f-9d9a-4a527ecd97d4",
+  "path": "plugins/agentic-awesome-skills/skills/blender-creature-artist",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-creature-artist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

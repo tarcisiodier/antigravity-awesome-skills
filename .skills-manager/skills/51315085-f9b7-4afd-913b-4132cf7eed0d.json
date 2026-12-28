@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "51315085-f9b7-4afd-913b-4132cf7eed0d",
+  "path": "skills/unified-ai-gateway",
+  "path_key": "skills/unified-ai-gateway",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

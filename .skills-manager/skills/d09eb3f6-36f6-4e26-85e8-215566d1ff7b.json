@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d09eb3f6-36f6-4e26-85e8-215566d1ff7b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/rag-infrastructure",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/rag-infrastructure",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

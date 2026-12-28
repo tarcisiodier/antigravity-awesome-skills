@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d20b32c7-68d1-4cb7-a21e-a0b01051099d",
+  "path": "skills/design-it/soft-pastel",
+  "path_key": "skills/design-it/soft-pastel",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

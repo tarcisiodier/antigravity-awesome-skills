@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "891107ad-1140-4dfb-89e2-3c6359354ff7",
+  "path": "skills/blender-genre-soulslike",
+  "path_key": "skills/blender-genre-soulslike",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

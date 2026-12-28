@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e0a73193-26f1-429c-ae2b-acf8908de19b",
+  "path": "skills/usage-engineer",
+  "path_key": "skills/usage-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

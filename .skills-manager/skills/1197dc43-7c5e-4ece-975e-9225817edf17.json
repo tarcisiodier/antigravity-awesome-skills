@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1197dc43-7c5e-4ece-975e-9225817edf17",
+  "path": "plugins/agentic-awesome-skills-claude/skills/audit-logging",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/audit-logging",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

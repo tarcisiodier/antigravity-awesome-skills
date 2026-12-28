@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "caed387c-f714-44de-a5dc-de23a14cb373",
+  "path": "plugins/agentic-bundle-commerce-payments/skills/stripe-integration",
+  "path_key": "plugins/agentic-bundle-commerce-payments/skills/stripe-integration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

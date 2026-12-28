@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9ca7d9d9-8735-47d3-aa22-c2586827fbfe",
+  "path": "skills/company-email-accounts",
+  "path_key": "skills/company-email-accounts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

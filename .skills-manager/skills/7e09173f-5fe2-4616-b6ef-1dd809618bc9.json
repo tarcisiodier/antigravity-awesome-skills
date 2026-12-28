@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7e09173f-5fe2-4616-b6ef-1dd809618bc9",
+  "path": "skills/react-ui-patterns",
+  "path_key": "skills/react-ui-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

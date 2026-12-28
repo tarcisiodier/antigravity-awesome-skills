@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fa44a4e3-621d-4851-a7de-4eff8079935d",
+  "path": "skills/odoo-woocommerce-bridge",
+  "path_key": "skills/odoo-woocommerce-bridge",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d26e8312-232b-494a-aa5d-f2200c7d0057",
+  "path": "plugins/agentic-awesome-skills/skills/posthog-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/posthog-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

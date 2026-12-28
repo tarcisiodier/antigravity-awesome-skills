@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8258f34a-0e47-47c3-bb42-3800b6ac6171",
+  "path": "plugins/agentic-bundle-aas-agent-mcp-builder/skills/langgraph",
+  "path_key": "plugins/agentic-bundle-aas-agent-mcp-builder/skills/langgraph",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

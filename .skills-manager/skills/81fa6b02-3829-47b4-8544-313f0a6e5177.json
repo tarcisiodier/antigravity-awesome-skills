@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "81fa6b02-3829-47b4-8544-313f0a6e5177",
+  "path": "plugins/agentic-awesome-skills/skills/database-architect",
+  "path_key": "plugins/agentic-awesome-skills/skills/database-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

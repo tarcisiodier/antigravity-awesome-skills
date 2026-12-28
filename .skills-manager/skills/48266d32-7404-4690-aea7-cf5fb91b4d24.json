@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "48266d32-7404-4690-aea7-cf5fb91b4d24",
+  "path": "plugins/agentic-awesome-skills/skills/doi-bibtex-retraction-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/doi-bibtex-retraction-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

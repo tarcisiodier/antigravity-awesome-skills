@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5bd7e0f1-35b0-4f1a-b0bf-be6f7f17f17d",
+  "path": "plugins/agentic-bundle-aas-observability-ir/skills/distributed-tracing",
+  "path_key": "plugins/agentic-bundle-aas-observability-ir/skills/distributed-tracing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

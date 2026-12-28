@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2035d3b5-cd0b-4418-877c-0d564eeee8f5",
+  "path": "skills/apify-audience-analysis",
+  "path_key": "skills/apify-audience-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

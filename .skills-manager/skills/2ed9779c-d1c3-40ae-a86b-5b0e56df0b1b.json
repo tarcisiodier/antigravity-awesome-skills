@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2ed9779c-d1c3-40ae-a86b-5b0e56df0b1b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/linkerd-patterns",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/linkerd-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

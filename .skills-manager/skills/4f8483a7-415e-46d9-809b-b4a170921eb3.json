@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4f8483a7-415e-46d9-809b-b4a170921eb3",
+  "path": "skills/cloud-devops",
+  "path_key": "skills/cloud-devops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

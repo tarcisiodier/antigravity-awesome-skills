@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "50ac9263-d012-4dd0-80b2-3ab4ede9c61f",
+  "path": "skills/rust-csv-logical-records",
+  "path_key": "skills/rust-csv-logical-records",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

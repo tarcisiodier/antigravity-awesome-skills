@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5ab1cee2-4d83-4269-9431-c0743d9aa043",
+  "path": "skills/godot-2d-movement",
+  "path_key": "skills/godot-2d-movement",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

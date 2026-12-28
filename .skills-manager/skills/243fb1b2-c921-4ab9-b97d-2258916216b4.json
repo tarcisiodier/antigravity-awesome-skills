@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "243fb1b2-c921-4ab9-b97d-2258916216b4",
+  "path": "skills/noaa-radar-satellite-fetching",
+  "path_key": "skills/noaa-radar-satellite-fetching",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

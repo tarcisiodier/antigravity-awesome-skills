@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9389eb4d-3081-4b18-886d-867be3874fd4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/sankhya-dashboard-html-jsp-custom-best-pratices",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/sankhya-dashboard-html-jsp-custom-best-pratices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

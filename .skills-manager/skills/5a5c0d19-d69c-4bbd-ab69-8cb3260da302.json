@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5a5c0d19-d69c-4bbd-ab69-8cb3260da302",
+  "path": "plugins/agentic-awesome-skills-claude/skills/postel-writing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/postel-writing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

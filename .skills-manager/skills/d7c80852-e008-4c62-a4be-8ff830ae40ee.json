@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d7c80852-e008-4c62-a4be-8ff830ae40ee",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-sci-fi-punk-worlds",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-sci-fi-punk-worlds",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fc6b091c-7129-4133-a069-7eb8c3a35f2d",
+  "path": "plugins/agentic-awesome-skills/skills/fixing-motion-performance",
+  "path_key": "plugins/agentic-awesome-skills/skills/fixing-motion-performance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

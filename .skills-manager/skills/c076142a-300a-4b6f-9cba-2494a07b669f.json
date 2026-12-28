@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c076142a-300a-4b6f-9cba-2494a07b669f",
+  "path": "skills/jet-browser",
+  "path_key": "skills/jet-browser",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

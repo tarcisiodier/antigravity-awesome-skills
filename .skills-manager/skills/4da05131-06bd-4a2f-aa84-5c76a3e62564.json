@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4da05131-06bd-4a2f-aa84-5c76a3e62564",
+  "path": "plugins/agentic-awesome-skills-claude/skills/macos-reverse",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/macos-reverse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

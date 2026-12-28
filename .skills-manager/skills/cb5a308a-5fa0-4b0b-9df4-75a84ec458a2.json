@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cb5a308a-5fa0-4b0b-9df4-75a84ec458a2",
+  "path": "plugins/agentic-awesome-skills/skills/blender-minimalist-style",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-minimalist-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

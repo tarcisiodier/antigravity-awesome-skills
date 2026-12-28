@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b85e735d-1f33-49db-8911-520c9f508116",
+  "path": "skills/domain-comparison-report-tool",
+  "path_key": "skills/domain-comparison-report-tool",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

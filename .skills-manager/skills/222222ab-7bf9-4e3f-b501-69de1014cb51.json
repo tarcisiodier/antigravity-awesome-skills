@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "222222ab-7bf9-4e3f-b501-69de1014cb51",
+  "path": "plugins/agentic-bundle-aas-marketing-seo-growth/skills/seo-content-auditor",
+  "path_key": "plugins/agentic-bundle-aas-marketing-seo-growth/skills/seo-content-auditor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

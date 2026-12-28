@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d8442746-2922-43b4-8aac-784d902e9262",
+  "path": "plugins/agentic-awesome-skills/skills/opentype-loca-glyph-offset-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/opentype-loca-glyph-offset-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

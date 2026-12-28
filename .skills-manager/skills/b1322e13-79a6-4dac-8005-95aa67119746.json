@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b1322e13-79a6-4dac-8005-95aa67119746",
+  "path": "plugins/agentic-awesome-skills/skills/json-schema-manual",
+  "path_key": "plugins/agentic-awesome-skills/skills/json-schema-manual",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

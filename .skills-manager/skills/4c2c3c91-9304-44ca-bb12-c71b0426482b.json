@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4c2c3c91-9304-44ca-bb12-c71b0426482b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/webapp-testing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/webapp-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

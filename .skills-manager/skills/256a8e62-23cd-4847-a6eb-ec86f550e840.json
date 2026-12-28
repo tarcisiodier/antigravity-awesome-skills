@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "256a8e62-23cd-4847-a6eb-ec86f550e840",
+  "path": "skills/game-development/2d-games",
+  "path_key": "skills/game-development/2d-games",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

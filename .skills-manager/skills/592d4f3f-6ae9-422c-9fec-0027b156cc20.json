@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "592d4f3f-6ae9-422c-9fec-0027b156cc20",
+  "path": "plugins/agentic-awesome-skills-claude/skills/asset-inventory",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/asset-inventory",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

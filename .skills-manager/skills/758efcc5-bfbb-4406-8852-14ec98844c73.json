@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "758efcc5-bfbb-4406-8852-14ec98844c73",
+  "path": "plugins/agentic-awesome-skills/skills/mac-api-connection-diagnostics",
+  "path_key": "plugins/agentic-awesome-skills/skills/mac-api-connection-diagnostics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

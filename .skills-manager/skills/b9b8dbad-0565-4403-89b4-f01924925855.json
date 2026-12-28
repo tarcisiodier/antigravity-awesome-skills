@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b9b8dbad-0565-4403-89b4-f01924925855",
+  "path": "plugins/agentic-awesome-skills-claude/skills/security-bluebook-builder",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/security-bluebook-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

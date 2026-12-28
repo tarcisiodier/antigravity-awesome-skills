@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2cbfa20d-c939-474b-ba2c-cba617fc754c",
+  "path": "skills/nsfw-ai-spicyapi",
+  "path_key": "skills/nsfw-ai-spicyapi",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

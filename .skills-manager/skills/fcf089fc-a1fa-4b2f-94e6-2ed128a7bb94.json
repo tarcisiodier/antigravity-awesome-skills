@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fcf089fc-a1fa-4b2f-94e6-2ed128a7bb94",
+  "path": "skills/code-to-video-cpp",
+  "path_key": "skills/code-to-video-cpp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

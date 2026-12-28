@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "555225e3-01bd-4c1c-9efe-fddc8c22c732",
+  "path": "plugins/aasb-aas-python-api-builder/skills/async-python-patterns",
+  "path_key": "plugins/aasb-aas-python-api-builder/skills/async-python-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

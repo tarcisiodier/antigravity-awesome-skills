@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "55c1576f-6f98-44aa-a468-a716e8684439",
+  "path": "skills/api-endpoint-builder",
+  "path_key": "skills/api-endpoint-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

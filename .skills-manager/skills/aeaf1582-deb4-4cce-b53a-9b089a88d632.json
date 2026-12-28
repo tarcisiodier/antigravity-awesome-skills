@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aeaf1582-deb4-4cce-b53a-9b089a88d632",
+  "path": "plugins/agentic-awesome-skills-claude/skills/notification-reminder-hub",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/notification-reminder-hub",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

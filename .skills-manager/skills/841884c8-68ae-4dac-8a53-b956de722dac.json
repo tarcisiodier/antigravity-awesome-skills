@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "841884c8-68ae-4dac-8a53-b956de722dac",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ai-behavior-trees-utility-ai",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ai-behavior-trees-utility-ai",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

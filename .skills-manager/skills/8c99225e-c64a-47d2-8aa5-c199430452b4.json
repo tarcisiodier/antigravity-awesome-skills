@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8c99225e-c64a-47d2-8aa5-c199430452b4",
+  "path": "plugins/agentic-bundle-aas-secure-app-builder/skills/auth-implementation-patterns",
+  "path_key": "plugins/agentic-bundle-aas-secure-app-builder/skills/auth-implementation-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

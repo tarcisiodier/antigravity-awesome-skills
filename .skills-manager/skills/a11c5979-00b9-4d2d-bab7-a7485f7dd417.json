@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a11c5979-00b9-4d2d-bab7-a7485f7dd417",
+  "path": "plugins/agentic-awesome-skills-claude/skills/backtesting-frameworks",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/backtesting-frameworks",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

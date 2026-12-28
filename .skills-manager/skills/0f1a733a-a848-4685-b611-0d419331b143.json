@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0f1a733a-a848-4685-b611-0d419331b143",
+  "path": "plugins/agentic-awesome-skills-claude/skills/boring-marketing-landing-page",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/boring-marketing-landing-page",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

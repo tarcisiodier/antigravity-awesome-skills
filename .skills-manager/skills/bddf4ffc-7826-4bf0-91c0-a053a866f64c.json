@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bddf4ffc-7826-4bf0-91c0-a053a866f64c",
+  "path": "plugins/aasb-aas-saas-launch-revenue/skills/launch-strategy",
+  "path_key": "plugins/aasb-aas-saas-launch-revenue/skills/launch-strategy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

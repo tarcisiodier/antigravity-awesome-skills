@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b81eddfd-3658-4f2e-9725-0c5d09827f08",
+  "path": "plugins/agentic-awesome-skills-claude/skills/equibles",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/equibles",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

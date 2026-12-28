@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fc548dec-dd5c-4a4b-8d0c-03c562a9d7dc",
+  "path": "plugins/agentic-awesome-skills/skills/hipaa-compliance",
+  "path_key": "plugins/agentic-awesome-skills/skills/hipaa-compliance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

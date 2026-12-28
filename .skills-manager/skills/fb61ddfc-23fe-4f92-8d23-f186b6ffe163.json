@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fb61ddfc-23fe-4f92-8d23-f186b6ffe163",
+  "path": "plugins/agentic-awesome-skills/skills/postmortem-writing",
+  "path_key": "plugins/agentic-awesome-skills/skills/postmortem-writing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

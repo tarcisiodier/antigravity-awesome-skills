@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "79946acf-2fed-4076-8fd5-e7aab5b59d1b",
+  "path": "plugins/agentic-awesome-skills/skills/mdm-device-management",
+  "path_key": "plugins/agentic-awesome-skills/skills/mdm-device-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

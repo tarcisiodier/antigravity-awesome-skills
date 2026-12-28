@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c19c1f1b-b6d8-4811-a46a-9973995a80af",
+  "path": "plugins/agentic-awesome-skills-claude/skills/agent-handoff-report",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/agent-handoff-report",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3f870d0d-32a0-427b-b8ac-bbee8b26d96f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ai-video-pricing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ai-video-pricing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0216a5b2-791e-49e1-bf9b-100e2a491875",
+  "path": "plugins/agentic-awesome-skills-claude/skills/vercel-react-view-transitions",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/vercel-react-view-transitions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

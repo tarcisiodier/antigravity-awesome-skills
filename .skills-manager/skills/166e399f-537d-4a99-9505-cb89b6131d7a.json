@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "166e399f-537d-4a99-9505-cb89b6131d7a",
+  "path": "skills/azure-ai-projects-java",
+  "path_key": "skills/azure-ai-projects-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

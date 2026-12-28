@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9d602ac2-1677-4d72-bd97-2d3e06d8c95f",
+  "path": "plugins/agentic-bundle-sybil-solutions/skills/effect-smol-migration-guidance",
+  "path_key": "plugins/agentic-bundle-sybil-solutions/skills/effect-smol-migration-guidance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

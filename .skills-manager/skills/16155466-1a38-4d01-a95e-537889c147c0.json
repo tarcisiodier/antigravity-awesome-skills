@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "16155466-1a38-4d01-a95e-537889c147c0",
+  "path": "plugins/agentic-awesome-skills/skills/ai-schema-markup-generator",
+  "path_key": "plugins/agentic-awesome-skills/skills/ai-schema-markup-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

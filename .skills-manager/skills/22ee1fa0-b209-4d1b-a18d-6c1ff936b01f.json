@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "22ee1fa0-b209-4d1b-a18d-6c1ff936b01f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/lead-magnets",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/lead-magnets",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

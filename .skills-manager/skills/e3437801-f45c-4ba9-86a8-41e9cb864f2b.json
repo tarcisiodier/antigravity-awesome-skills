@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e3437801-f45c-4ba9-86a8-41e9cb864f2b",
+  "path": "skills/nanobanana-ppt-skills",
+  "path_key": "skills/nanobanana-ppt-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

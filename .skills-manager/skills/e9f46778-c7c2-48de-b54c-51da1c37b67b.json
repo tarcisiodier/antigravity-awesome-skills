@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e9f46778-c7c2-48de-b54c-51da1c37b67b",
+  "path": "skills/marches-du-maroc",
+  "path_key": "skills/marches-du-maroc",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

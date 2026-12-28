@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d2fc377c-18f5-404c-956a-1b305b36c4b4",
+  "path": "skills/design-it/card-based-design",
+  "path_key": "skills/design-it/card-based-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

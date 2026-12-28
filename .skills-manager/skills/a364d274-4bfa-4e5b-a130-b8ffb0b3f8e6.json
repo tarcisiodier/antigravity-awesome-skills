@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a364d274-4bfa-4e5b-a130-b8ffb0b3f8e6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/rea-growth",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/rea-growth",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

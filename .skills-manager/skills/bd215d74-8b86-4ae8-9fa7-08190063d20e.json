@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bd215d74-8b86-4ae8-9fa7-08190063d20e",
+  "path": "plugins/agentic-bundle-aas-qa-test-automation/skills/test-driven-development",
+  "path_key": "plugins/agentic-bundle-aas-qa-test-automation/skills/test-driven-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

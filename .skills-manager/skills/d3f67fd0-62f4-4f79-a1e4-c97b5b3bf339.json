@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d3f67fd0-62f4-4f79-a1e4-c97b5b3bf339",
+  "path": "plugins/agentic-awesome-skills/skills/yann-lecun-debate",
+  "path_key": "plugins/agentic-awesome-skills/skills/yann-lecun-debate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

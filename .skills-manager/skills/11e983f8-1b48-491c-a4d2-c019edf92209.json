@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "11e983f8-1b48-491c-a4d2-c019edf92209",
+  "path": "plugins/agentic-awesome-skills/skills/blender-hair-groom",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-hair-groom",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

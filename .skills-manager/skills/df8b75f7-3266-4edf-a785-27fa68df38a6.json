@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "df8b75f7-3266-4edf-a785-27fa68df38a6",
+  "path": "plugins/agentic-awesome-skills/skills/claude-api",
+  "path_key": "plugins/agentic-awesome-skills/skills/claude-api",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

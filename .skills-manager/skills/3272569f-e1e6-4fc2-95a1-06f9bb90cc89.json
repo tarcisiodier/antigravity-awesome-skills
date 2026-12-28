@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3272569f-e1e6-4fc2-95a1-06f9bb90cc89",
+  "path": "skills/styleseed-design-review",
+  "path_key": "skills/styleseed-design-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

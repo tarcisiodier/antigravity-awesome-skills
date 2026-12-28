@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e2568e35-bafd-4f70-aade-c304692335f2",
+  "path": "plugins/aasb-aas-localization-international-growth/skills/i18n-localization",
+  "path_key": "plugins/aasb-aas-localization-international-growth/skills/i18n-localization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

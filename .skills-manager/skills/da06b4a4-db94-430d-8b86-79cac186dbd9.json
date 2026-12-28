@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "da06b4a4-db94-430d-8b86-79cac186dbd9",
+  "path": "skills/api-contract-testing",
+  "path_key": "skills/api-contract-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

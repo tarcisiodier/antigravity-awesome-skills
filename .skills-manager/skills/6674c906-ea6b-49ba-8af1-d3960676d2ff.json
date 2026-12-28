@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6674c906-ea6b-49ba-8af1-d3960676d2ff",
+  "path": "plugins/agentic-bundle-aas-secure-app-builder/skills/security-requirement-extraction",
+  "path_key": "plugins/agentic-bundle-aas-secure-app-builder/skills/security-requirement-extraction",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

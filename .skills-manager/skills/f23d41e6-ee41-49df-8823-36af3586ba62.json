@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f23d41e6-ee41-49df-8823-36af3586ba62",
+  "path": "plugins/agentic-awesome-skills/skills/saas-multi-tenant",
+  "path_key": "plugins/agentic-awesome-skills/skills/saas-multi-tenant",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

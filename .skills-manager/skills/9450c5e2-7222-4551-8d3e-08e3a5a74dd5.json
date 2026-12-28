@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9450c5e2-7222-4551-8d3e-08e3a5a74dd5",
+  "path": "skills/serply-search-mcp",
+  "path_key": "skills/serply-search-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

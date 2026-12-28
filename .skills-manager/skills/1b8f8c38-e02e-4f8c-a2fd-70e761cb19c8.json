@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1b8f8c38-e02e-4f8c-a2fd-70e761cb19c8",
+  "path": "skills/python-development",
+  "path_key": "skills/python-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

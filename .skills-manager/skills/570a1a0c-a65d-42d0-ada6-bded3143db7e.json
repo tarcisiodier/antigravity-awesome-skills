@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "570a1a0c-a65d-42d0-ada6-bded3143db7e",
+  "path": "skills/ui-states",
+  "path_key": "skills/ui-states",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

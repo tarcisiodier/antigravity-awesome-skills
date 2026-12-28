@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2068d9a6-552e-4da3-bd94-679bf75c5944",
+  "path": "plugins/agentic-awesome-skills/skills/business-website-setup",
+  "path_key": "plugins/agentic-awesome-skills/skills/business-website-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

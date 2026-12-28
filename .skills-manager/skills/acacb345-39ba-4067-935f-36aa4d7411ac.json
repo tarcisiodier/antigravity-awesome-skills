@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "acacb345-39ba-4067-935f-36aa4d7411ac",
+  "path": "plugins/agentic-awesome-skills/skills/blender-genre-card-party-idle",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-genre-card-party-idle",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

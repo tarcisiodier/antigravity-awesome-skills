@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cd270464-a980-47a3-857e-1bd95dbffd85",
+  "path": "plugins/agentic-awesome-skills/skills/postgresql-devsec",
+  "path_key": "plugins/agentic-awesome-skills/skills/postgresql-devsec",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

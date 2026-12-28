@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d316d864-1d37-4a1f-95c5-ac31420696f5",
+  "path": "plugins/agentic-awesome-skills/skills/ml-engineer",
+  "path_key": "plugins/agentic-awesome-skills/skills/ml-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

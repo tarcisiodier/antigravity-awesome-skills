@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "daa985d9-6e2f-48f9-abaf-2f03fe38fc3b",
+  "path": "skills/codebase-cleanup-refactor-clean",
+  "path_key": "skills/codebase-cleanup-refactor-clean",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "27f8f00a-a41d-47a0-8ce0-4ceeacadbf4d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/devcontainers-nix",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/devcontainers-nix",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

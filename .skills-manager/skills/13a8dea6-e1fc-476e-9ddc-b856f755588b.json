@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "13a8dea6-e1fc-476e-9ddc-b856f755588b",
+  "path": "plugins/agentic-awesome-skills/skills/comfyui-gateway",
+  "path_key": "plugins/agentic-awesome-skills/skills/comfyui-gateway",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

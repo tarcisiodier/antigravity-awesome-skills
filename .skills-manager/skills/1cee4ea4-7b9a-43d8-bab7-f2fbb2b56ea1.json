@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1cee4ea4-7b9a-43d8-bab7-f2fbb2b56ea1",
+  "path": "skills/soul-check",
+  "path_key": "skills/soul-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

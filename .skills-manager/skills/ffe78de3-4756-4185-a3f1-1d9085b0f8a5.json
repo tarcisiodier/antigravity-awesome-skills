@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ffe78de3-4756-4185-a3f1-1d9085b0f8a5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/trust-calibrator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/trust-calibrator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

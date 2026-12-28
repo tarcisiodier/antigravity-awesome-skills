@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1599d8fc-b06d-4b4e-b72e-ca1c7df2d6af",
+  "path": "plugins/agentic-awesome-skills-claude/skills/project-based-performance",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/project-based-performance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

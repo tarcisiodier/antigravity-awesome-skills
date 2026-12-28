@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b9ed1be0-ddc2-4162-9692-b1eab030495b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/product-design",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/product-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

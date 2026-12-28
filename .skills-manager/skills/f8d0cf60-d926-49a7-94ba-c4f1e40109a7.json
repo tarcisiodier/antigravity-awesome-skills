@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f8d0cf60-d926-49a7-94ba-c4f1e40109a7",
+  "path": "plugins/agentic-awesome-skills/skills/product-description-generator",
+  "path_key": "plugins/agentic-awesome-skills/skills/product-description-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

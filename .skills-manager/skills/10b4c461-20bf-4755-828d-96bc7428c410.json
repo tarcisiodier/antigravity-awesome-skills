@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "10b4c461-20bf-4755-828d-96bc7428c410",
+  "path": "skills/survival-crafting",
+  "path_key": "skills/survival-crafting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

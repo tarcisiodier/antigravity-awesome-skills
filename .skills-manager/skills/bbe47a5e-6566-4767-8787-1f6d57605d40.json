@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bbe47a5e-6566-4767-8787-1f6d57605d40",
+  "path": "skills/python-sqlite-transaction-control",
+  "path_key": "skills/python-sqlite-transaction-control",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

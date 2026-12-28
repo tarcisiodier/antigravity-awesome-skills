@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "63414fe9-e909-40ae-8bae-602c5758f2ec",
+  "path": "skills/siever-ci",
+  "path_key": "skills/siever-ci",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

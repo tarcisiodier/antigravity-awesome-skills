@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "55f4ff82-4185-4d92-a197-16efc871c17c",
+  "path": "skills/mac-mini-llm-lab",
+  "path_key": "skills/mac-mini-llm-lab",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

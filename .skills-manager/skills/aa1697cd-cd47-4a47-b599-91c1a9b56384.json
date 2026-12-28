@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aa1697cd-cd47-4a47-b599-91c1a9b56384",
+  "path": "plugins/agentic-awesome-skills/skills/trtc-sdk-log-analysis",
+  "path_key": "plugins/agentic-awesome-skills/skills/trtc-sdk-log-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

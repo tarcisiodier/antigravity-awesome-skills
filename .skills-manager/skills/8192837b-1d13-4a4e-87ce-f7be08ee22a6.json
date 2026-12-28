@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8192837b-1d13-4a4e-87ce-f7be08ee22a6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hybrid-cloud-architect",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hybrid-cloud-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

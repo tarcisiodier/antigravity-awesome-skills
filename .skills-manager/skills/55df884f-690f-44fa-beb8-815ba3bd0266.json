@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "55df884f-690f-44fa-beb8-815ba3bd0266",
+  "path": "plugins/agentic-awesome-skills/skills/azure-aks",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-aks",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

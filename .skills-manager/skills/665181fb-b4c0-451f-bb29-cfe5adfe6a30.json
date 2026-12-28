@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "665181fb-b4c0-451f-bb29-cfe5adfe6a30",
+  "path": "plugins/agentic-awesome-skills/skills/suzhe-ui",
+  "path_key": "plugins/agentic-awesome-skills/skills/suzhe-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8bd3504e-f953-4290-a2f9-0dc442657f63",
+  "path": "skills/agent-skill-security-audit",
+  "path_key": "skills/agent-skill-security-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

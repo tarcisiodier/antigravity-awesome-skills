@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "184ac0be-fe1b-4bb3-bf92-79c51d3fffde",
+  "path": "skills/roblox-networking",
+  "path_key": "skills/roblox-networking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

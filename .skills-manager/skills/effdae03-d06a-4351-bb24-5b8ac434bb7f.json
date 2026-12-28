@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "effdae03-d06a-4351-bb24-5b8ac434bb7f",
+  "path": "skills/game-development/vr-ar",
+  "path_key": "skills/game-development/vr-ar",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

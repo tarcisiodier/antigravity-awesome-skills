@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "67c9a753-3a48-42d9-8f19-57d82e0de522",
+  "path": "skills/azure-ai-contentunderstanding-py",
+  "path_key": "skills/azure-ai-contentunderstanding-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

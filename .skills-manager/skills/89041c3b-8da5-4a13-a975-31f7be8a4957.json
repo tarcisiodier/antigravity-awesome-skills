@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "89041c3b-8da5-4a13-a975-31f7be8a4957",
+  "path": "plugins/agentic-awesome-skills/skills/supply-chain-security",
+  "path_key": "plugins/agentic-awesome-skills/skills/supply-chain-security",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

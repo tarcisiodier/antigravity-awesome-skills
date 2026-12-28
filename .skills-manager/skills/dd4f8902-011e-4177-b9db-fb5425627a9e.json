@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dd4f8902-011e-4177-b9db-fb5425627a9e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ruby-pro",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ruby-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

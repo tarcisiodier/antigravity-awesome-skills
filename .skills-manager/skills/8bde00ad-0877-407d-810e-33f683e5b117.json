@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8bde00ad-0877-407d-810e-33f683e5b117",
+  "path": "skills/a2a-card-lint",
+  "path_key": "skills/a2a-card-lint",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

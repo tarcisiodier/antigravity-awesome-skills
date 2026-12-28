@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "442f01a8-acaa-43bc-bdd0-0d5025b54dc2",
+  "path": "skills/design-it/cyber-y2k",
+  "path_key": "skills/design-it/cyber-y2k",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

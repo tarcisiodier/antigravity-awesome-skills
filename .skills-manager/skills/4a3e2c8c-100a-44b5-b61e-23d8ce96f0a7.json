@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4a3e2c8c-100a-44b5-b61e-23d8ce96f0a7",
+  "path": "skills/changelog-entry",
+  "path_key": "skills/changelog-entry",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

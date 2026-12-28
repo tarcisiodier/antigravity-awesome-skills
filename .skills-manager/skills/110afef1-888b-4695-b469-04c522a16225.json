@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "110afef1-888b-4695-b469-04c522a16225",
+  "path": "plugins/agentic-bundle-web-app/skills/nextjs-app-router-patterns",
+  "path_key": "plugins/agentic-bundle-web-app/skills/nextjs-app-router-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

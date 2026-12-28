@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b4eae549-337d-4b7b-a860-c3bd25307b54",
+  "path": "plugins/aasb-aas-qa-test-automation/skills/playwright-skill",
+  "path_key": "plugins/aasb-aas-qa-test-automation/skills/playwright-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

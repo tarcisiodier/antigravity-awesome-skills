@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bbc94bc0-a063-4f82-92c5-231c6617d48a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/aas-discover",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/aas-discover",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

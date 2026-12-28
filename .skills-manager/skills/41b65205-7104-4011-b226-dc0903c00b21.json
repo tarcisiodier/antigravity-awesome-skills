@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "41b65205-7104-4011-b226-dc0903c00b21",
+  "path": "skills/matplotlib",
+  "path_key": "skills/matplotlib",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

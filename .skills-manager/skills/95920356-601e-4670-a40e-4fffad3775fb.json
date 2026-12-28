@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "95920356-601e-4670-a40e-4fffad3775fb",
+  "path": "skills/backtesting-frameworks",
+  "path_key": "skills/backtesting-frameworks",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

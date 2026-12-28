@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c1d3a7b9-6c1f-4e0d-aa0d-9b804f8edc0d",
+  "path": "skills/blog-refresher",
+  "path_key": "skills/blog-refresher",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

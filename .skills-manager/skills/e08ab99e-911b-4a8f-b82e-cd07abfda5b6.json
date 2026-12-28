@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e08ab99e-911b-4a8f-b82e-cd07abfda5b6",
+  "path": "skills/traderspy-market-screener",
+  "path_key": "skills/traderspy-market-screener",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

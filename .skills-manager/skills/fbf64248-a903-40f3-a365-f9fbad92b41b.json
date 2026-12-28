@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fbf64248-a903-40f3-a365-f9fbad92b41b",
+  "path": "plugins/agentic-awesome-skills/skills/file-organizer",
+  "path_key": "plugins/agentic-awesome-skills/skills/file-organizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

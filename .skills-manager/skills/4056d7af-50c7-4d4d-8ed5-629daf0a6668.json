@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4056d7af-50c7-4d4d-8ed5-629daf0a6668",
+  "path": "skills/recursive-context-pruning-token-budgeting",
+  "path_key": "skills/recursive-context-pruning-token-budgeting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

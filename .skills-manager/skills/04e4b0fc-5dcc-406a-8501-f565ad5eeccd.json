@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "04e4b0fc-5dcc-406a-8501-f565ad5eeccd",
+  "path": "plugins/agentic-awesome-skills/skills/effect-smol-vendored-assets",
+  "path_key": "plugins/agentic-awesome-skills/skills/effect-smol-vendored-assets",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

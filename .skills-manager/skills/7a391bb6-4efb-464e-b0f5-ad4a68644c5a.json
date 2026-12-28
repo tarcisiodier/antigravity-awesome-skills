@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7a391bb6-4efb-464e-b0f5-ad4a68644c5a",
+  "path": "skills/lambdatest-agent-skills",
+  "path_key": "skills/lambdatest-agent-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

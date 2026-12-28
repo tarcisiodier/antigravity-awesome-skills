@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e09510c2-89be-4ab4-8a22-9d814e1d770e",
+  "path": "skills/architecture-patterns",
+  "path_key": "skills/architecture-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "037254a4-6d57-45e8-8641-1e482b6ac95a",
+  "path": "skills/sred-project-organizer",
+  "path_key": "skills/sred-project-organizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

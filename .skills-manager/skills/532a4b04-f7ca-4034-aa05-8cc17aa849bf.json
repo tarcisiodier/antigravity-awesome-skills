@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "532a4b04-f7ca-4034-aa05-8cc17aa849bf",
+  "path": "plugins/agentic-awesome-skills-claude/skills/build-design",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/build-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

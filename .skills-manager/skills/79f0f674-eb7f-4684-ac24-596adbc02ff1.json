@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "79f0f674-eb7f-4684-ac24-596adbc02ff1",
+  "path": "skills/senior-fullstack",
+  "path_key": "skills/senior-fullstack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

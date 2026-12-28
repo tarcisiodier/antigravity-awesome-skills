@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "de364378-cb43-4c53-8c22-0ea077bf5bc8",
+  "path": "plugins/agentic-awesome-skills/skills/miro-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/miro-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

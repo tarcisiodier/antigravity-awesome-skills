@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "646ffe0f-aa24-428c-8fa2-f4a78fa9391e",
+  "path": "skills/metasploit-framework",
+  "path_key": "skills/metasploit-framework",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

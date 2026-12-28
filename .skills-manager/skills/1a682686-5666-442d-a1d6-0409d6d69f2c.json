@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1a682686-5666-442d-a1d6-0409d6d69f2c",
+  "path": "plugins/agentic-bundle-aas-secure-app-builder/skills/backend-security-coder",
+  "path_key": "plugins/agentic-bundle-aas-secure-app-builder/skills/backend-security-coder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

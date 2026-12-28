@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d45ed2ba-cfb8-4c88-a3b8-5065c396ec48",
+  "path": "skills/competency-matrix",
+  "path_key": "skills/competency-matrix",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

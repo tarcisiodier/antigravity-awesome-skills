@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "67ff1666-42d9-4e0d-857e-962c80b36b42",
+  "path": "plugins/agentic-bundle-aas-python-api-builder/skills/pydantic-models-py",
+  "path_key": "plugins/agentic-bundle-aas-python-api-builder/skills/pydantic-models-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

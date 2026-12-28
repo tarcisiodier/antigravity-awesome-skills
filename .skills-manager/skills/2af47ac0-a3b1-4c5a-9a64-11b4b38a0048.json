@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2af47ac0-a3b1-4c5a-9a64-11b4b38a0048",
+  "path": "skills/triage-validation",
+  "path_key": "skills/triage-validation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f42b56cd-e2af-485f-858f-03994b4343d5",
+  "path": "plugins/agentic-awesome-skills/skills/social-media-setup",
+  "path_key": "plugins/agentic-awesome-skills/skills/social-media-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

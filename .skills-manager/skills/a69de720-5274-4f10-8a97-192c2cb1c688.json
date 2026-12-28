@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a69de720-5274-4f10-8a97-192c2cb1c688",
+  "path": "skills/gcp-secret-manager",
+  "path_key": "skills/gcp-secret-manager",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "385a3401-ed4d-4613-a06e-a5293bbb52e7",
+  "path": "plugins/agentic-awesome-skills/skills/git-commit-message",
+  "path_key": "plugins/agentic-awesome-skills/skills/git-commit-message",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

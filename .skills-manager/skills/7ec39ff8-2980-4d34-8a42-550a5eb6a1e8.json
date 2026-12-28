@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7ec39ff8-2980-4d34-8a42-550a5eb6a1e8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hunt-csrf",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hunt-csrf",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

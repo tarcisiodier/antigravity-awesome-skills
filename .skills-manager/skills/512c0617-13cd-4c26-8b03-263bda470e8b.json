@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "512c0617-13cd-4c26-8b03-263bda470e8b",
+  "path": "plugins/agentic-awesome-skills/skills/ldraw-spacecraft",
+  "path_key": "plugins/agentic-awesome-skills/skills/ldraw-spacecraft",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

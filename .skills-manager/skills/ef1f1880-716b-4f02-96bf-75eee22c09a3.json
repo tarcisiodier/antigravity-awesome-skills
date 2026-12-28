@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef1f1880-716b-4f02-96bf-75eee22c09a3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/geo-brand-mentions",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/geo-brand-mentions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

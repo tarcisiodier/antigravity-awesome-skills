@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c0fd74c8-62bd-4311-9256-a6e4facd25e4",
+  "path": "plugins/agentic-awesome-skills/skills/idea-refine",
+  "path_key": "plugins/agentic-awesome-skills/skills/idea-refine",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

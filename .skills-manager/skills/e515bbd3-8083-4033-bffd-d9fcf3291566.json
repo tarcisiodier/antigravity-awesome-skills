@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e515bbd3-8083-4033-bffd-d9fcf3291566",
+  "path": "plugins/agentic-bundle-aas-devops-cloud/skills/environment-setup-guide",
+  "path_key": "plugins/agentic-bundle-aas-devops-cloud/skills/environment-setup-guide",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "305617e6-1f5e-42d7-8f9b-a1c197a3e3e1",
+  "path": "skills/mcp-wire-check",
+  "path_key": "skills/mcp-wire-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

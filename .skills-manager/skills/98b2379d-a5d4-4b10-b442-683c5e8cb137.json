@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "98b2379d-a5d4-4b10-b442-683c5e8cb137",
+  "path": "skills/uxui-principles",
+  "path_key": "skills/uxui-principles",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

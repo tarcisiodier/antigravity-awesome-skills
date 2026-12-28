@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f3be2014-4dfd-4a22-a3b5-e801d67b8a43",
+  "path": "plugins/aasb-aas-security-engineer/skills/burp-suite-testing",
+  "path_key": "plugins/aasb-aas-security-engineer/skills/burp-suite-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

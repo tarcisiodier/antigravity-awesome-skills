@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c3c49848-6abd-41fc-9dfc-fe10c8a9d51c",
+  "path": "skills/powershell-windows",
+  "path_key": "skills/powershell-windows",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

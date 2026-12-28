@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f0a75e2d-bed4-4910-80f1-e36862b858cf",
+  "path": "skills/blitz-copy",
+  "path_key": "skills/blitz-copy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

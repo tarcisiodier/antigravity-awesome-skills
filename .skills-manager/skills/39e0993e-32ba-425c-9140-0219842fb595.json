@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "39e0993e-32ba-425c-9140-0219842fb595",
+  "path": "plugins/agentic-awesome-skills/skills/roblox-datastores",
+  "path_key": "plugins/agentic-awesome-skills/skills/roblox-datastores",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "54db1c00-f6cb-49fc-b19f-c6fecccb233e",
+  "path": "plugins/agentic-awesome-skills/skills/guest-posting-opportunity-finder",
+  "path_key": "plugins/agentic-awesome-skills/skills/guest-posting-opportunity-finder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

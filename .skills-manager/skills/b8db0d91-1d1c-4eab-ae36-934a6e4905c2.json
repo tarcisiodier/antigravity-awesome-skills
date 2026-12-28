@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b8db0d91-1d1c-4eab-ae36-934a6e4905c2",
+  "path": "skills/template-library",
+  "path_key": "skills/template-library",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

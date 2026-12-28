@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3797ce7f-d267-403b-b59b-1c1836a4d72f",
+  "path": "skills/us-property-data",
+  "path_key": "skills/us-property-data",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

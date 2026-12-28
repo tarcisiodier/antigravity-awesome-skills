@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a7d234b8-a820-4f4d-9e11-cff427c918c9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hr-pro",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hr-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

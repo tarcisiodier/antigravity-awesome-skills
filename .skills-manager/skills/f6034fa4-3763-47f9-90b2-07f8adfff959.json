@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f6034fa4-3763-47f9-90b2-07f8adfff959",
+  "path": "skills/reel-kurzgesagt",
+  "path_key": "skills/reel-kurzgesagt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

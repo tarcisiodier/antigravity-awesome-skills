@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aa4292ec-a695-42a5-b73f-43142bd88d4c",
+  "path": "plugins/agentic-awesome-skills/skills/soundza",
+  "path_key": "plugins/agentic-awesome-skills/skills/soundza",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

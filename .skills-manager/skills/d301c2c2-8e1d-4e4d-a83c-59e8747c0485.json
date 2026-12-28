@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d301c2c2-8e1d-4e4d-a83c-59e8747c0485",
+  "path": "plugins/agentic-awesome-skills-claude/skills/agent-squad/alex",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/agent-squad/alex",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "55808910-4d26-42c4-9e3c-e6fab6f435b7",
+  "path": "plugins/agentic-awesome-skills/skills/voice-agents",
+  "path_key": "plugins/agentic-awesome-skills/skills/voice-agents",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

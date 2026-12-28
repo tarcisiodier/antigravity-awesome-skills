@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "084b940b-cd2f-4caf-9672-fa90abb326cc",
+  "path": "skills/x402-cors-and-tags-check",
+  "path_key": "skills/x402-cors-and-tags-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

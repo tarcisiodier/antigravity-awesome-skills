@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "391699b8-535a-4592-8703-4ac6fa637471",
+  "path": "plugins/agentic-awesome-skills-claude/skills/odoo-security-rules",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/odoo-security-rules",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

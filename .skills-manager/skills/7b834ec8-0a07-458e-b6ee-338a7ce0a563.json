@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7b834ec8-0a07-458e-b6ee-338a7ce0a563",
+  "path": "skills/x402-bazaar-check",
+  "path_key": "skills/x402-bazaar-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "be0c8534-e733-47e3-bdc6-ddc9a2a761db",
+  "path": "skills/policy-acknowledgement",
+  "path_key": "skills/policy-acknowledgement",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

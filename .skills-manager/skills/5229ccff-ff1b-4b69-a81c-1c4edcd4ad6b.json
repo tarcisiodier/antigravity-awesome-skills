@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5229ccff-ff1b-4b69-a81c-1c4edcd4ad6b",
+  "path": "skills/internal-communication",
+  "path_key": "skills/internal-communication",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6865fe02-f7c2-4f54-987b-b586a1ffc877",
+  "path": "skills/vexor-cli",
+  "path_key": "skills/vexor-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "37c47fc1-f75b-4465-a67a-2f1bbc98101d",
+  "path": "skills/design-theme-guide",
+  "path_key": "skills/design-theme-guide",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

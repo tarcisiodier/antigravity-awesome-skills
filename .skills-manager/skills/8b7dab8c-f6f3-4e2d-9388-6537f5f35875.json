@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8b7dab8c-f6f3-4e2d-9388-6537f5f35875",
+  "path": "plugins/agentic-awesome-skills/skills/parlayapi-archive-coverage",
+  "path_key": "plugins/agentic-awesome-skills/skills/parlayapi-archive-coverage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

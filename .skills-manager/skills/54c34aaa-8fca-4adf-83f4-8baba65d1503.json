@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "54c34aaa-8fca-4adf-83f4-8baba65d1503",
+  "path": "skills/makepad-deployment",
+  "path_key": "skills/makepad-deployment",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

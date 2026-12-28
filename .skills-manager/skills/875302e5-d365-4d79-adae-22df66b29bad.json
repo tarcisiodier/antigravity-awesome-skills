@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "875302e5-d365-4d79-adae-22df66b29bad",
+  "path": "plugins/agentic-awesome-skills/skills/javascript-typescript-typescript-scaffold",
+  "path_key": "plugins/agentic-awesome-skills/skills/javascript-typescript-typescript-scaffold",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7a9460da-ba6f-49e5-86d1-6520575439e8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/expo-ui-swift-ui",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/expo-ui-swift-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

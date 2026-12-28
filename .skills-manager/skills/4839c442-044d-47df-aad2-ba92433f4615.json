@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4839c442-044d-47df-aad2-ba92433f4615",
+  "path": "skills/gltf-sparse-accessor-override-audit",
+  "path_key": "skills/gltf-sparse-accessor-override-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

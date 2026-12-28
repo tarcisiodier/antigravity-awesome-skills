@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "35f2e6ce-c780-43f1-bb98-9722098a5487",
+  "path": "plugins/agentic-awesome-skills/skills/testing-qa",
+  "path_key": "plugins/agentic-awesome-skills/skills/testing-qa",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

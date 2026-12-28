@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b2b26b85-6eb2-4ace-8418-3a0e42f5ea7c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/promo-video",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/promo-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

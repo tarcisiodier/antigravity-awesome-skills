@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c0f83e58-e3ea-4f98-846d-bc706597d5a5",
+  "path": "skills/parlayapi-archive-coverage",
+  "path_key": "skills/parlayapi-archive-coverage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

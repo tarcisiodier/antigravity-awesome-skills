@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5b62e7db-20a1-4b50-a392-5a3aefb44acd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/community-building",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/community-building",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

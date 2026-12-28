@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7fba8867-e066-46a4-ad8a-86d7fda825d2",
+  "path": "plugins/aasb-aas-python-api-builder/skills/python-patterns",
+  "path_key": "plugins/aasb-aas-python-api-builder/skills/python-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

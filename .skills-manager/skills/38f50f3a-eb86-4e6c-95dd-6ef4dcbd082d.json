@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "38f50f3a-eb86-4e6c-95dd-6ef4dcbd082d",
+  "path": "plugins/aasb-aas-data-analytics/skills/sql-optimization-patterns",
+  "path_key": "plugins/aasb-aas-data-analytics/skills/sql-optimization-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

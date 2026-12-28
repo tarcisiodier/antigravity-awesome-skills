@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "35c51441-fead-42df-9100-59bf412bf54c",
+  "path": "plugins/agentic-awesome-skills/skills/wiki-changelog",
+  "path_key": "plugins/agentic-awesome-skills/skills/wiki-changelog",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

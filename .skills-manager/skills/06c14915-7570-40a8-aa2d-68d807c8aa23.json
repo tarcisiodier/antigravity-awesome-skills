@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "06c14915-7570-40a8-aa2d-68d807c8aa23",
+  "path": "skills/cc-skill-backend-patterns",
+  "path_key": "skills/cc-skill-backend-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

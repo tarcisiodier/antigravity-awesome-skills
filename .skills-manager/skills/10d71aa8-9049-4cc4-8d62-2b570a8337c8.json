@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "10d71aa8-9049-4cc4-8d62-2b570a8337c8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/cloudflare-pages",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/cloudflare-pages",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

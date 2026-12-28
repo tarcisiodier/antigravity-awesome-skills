@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f5f52de6-283b-4f48-a500-1f5ffe34809a",
+  "path": "skills/database-migration",
+  "path_key": "skills/database-migration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

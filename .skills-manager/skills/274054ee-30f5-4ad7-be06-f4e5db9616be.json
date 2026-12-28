@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "274054ee-30f5-4ad7-be06-f4e5db9616be",
+  "path": "plugins/aasb-design-studio/skills/ui-a11y",
+  "path_key": "plugins/aasb-design-studio/skills/ui-a11y",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

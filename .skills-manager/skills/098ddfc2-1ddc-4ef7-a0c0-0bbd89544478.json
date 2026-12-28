@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "098ddfc2-1ddc-4ef7-a0c0-0bbd89544478",
+  "path": "skills/zoom-automation",
+  "path_key": "skills/zoom-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

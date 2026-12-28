@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "db8973dc-0926-4b91-948e-c1f9a5d78a98",
+  "path": "plugins/agentic-awesome-skills/skills/vibecode-launch-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/vibecode-launch-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

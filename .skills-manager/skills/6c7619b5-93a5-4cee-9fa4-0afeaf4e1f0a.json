@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6c7619b5-93a5-4cee-9fa4-0afeaf4e1f0a",
+  "path": "skills/kotlin-coroutines-expert",
+  "path_key": "skills/kotlin-coroutines-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b250b239-fb46-4d5e-b91a-8042f0016764",
+  "path": "plugins/agentic-awesome-skills/skills/gsap-web",
+  "path_key": "plugins/agentic-awesome-skills/skills/gsap-web",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

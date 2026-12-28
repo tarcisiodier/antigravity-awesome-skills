@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "44fc1142-276c-4b0a-b073-4417265588dc",
+  "path": "skills/gemini-api-integration",
+  "path_key": "skills/gemini-api-integration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c76bd00d-36f6-483e-b793-4187b443ece7",
+  "path": "plugins/agentic-awesome-skills-claude/skills/rust-tokio-notify-waiter-registration",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/rust-tokio-notify-waiter-registration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

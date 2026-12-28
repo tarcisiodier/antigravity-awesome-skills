@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b19984c3-56a8-4b7a-9eab-1832b033b552",
+  "path": "skills/sops-encryption",
+  "path_key": "skills/sops-encryption",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

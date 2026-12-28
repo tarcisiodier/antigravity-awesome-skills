@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9875fa3a-0378-49fa-8101-be5a9f4eed5e",
+  "path": "plugins/agentic-awesome-skills/skills/agent-manager-skill",
+  "path_key": "plugins/agentic-awesome-skills/skills/agent-manager-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

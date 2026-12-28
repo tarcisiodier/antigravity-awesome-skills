@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "75ac7f7d-2e3a-4f10-b002-596c2b59485f",
+  "path": "skills/ai-engineer",
+  "path_key": "skills/ai-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

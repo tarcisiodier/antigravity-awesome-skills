@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dfb42227-cf1c-4584-b266-c5dda6227204",
+  "path": "skills/limecrawl-tiktok-creator-vetting",
+  "path_key": "skills/limecrawl-tiktok-creator-vetting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

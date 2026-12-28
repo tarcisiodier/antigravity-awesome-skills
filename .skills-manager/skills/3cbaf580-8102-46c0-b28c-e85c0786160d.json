@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3cbaf580-8102-46c0-b28c-e85c0786160d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/phaser-arcade-physics",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/phaser-arcade-physics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f47df0d2-2fc8-458f-abc0-5dd201cb0c38",
+  "path": "plugins/agentic-bundle-aas-automation-builder/skills/mcp-builder",
+  "path_key": "plugins/agentic-bundle-aas-automation-builder/skills/mcp-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

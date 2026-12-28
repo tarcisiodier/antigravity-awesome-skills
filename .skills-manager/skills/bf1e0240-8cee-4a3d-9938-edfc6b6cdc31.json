@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bf1e0240-8cee-4a3d-9938-edfc6b6cdc31",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ios-developer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ios-developer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "67f371d6-689f-47f3-9d64-435ab4f06441",
+  "path": "skills/gamedev-performance-optimization",
+  "path_key": "skills/gamedev-performance-optimization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

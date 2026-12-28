@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7564058c-893b-4d61-8b96-bfef41d8a463",
+  "path": "skills/theme-factory",
+  "path_key": "skills/theme-factory",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

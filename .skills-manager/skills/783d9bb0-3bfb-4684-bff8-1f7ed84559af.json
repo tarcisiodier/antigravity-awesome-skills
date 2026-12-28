@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "783d9bb0-3bfb-4684-bff8-1f7ed84559af",
+  "path": "plugins/agentic-awesome-skills-claude/skills/crypto-bd-agent",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/crypto-bd-agent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1034c81e-9118-4ae1-8c48-1f040efc18da",
+  "path": "plugins/agentic-awesome-skills-claude/skills/cold-email",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/cold-email",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c4ba3131-1d35-4f4e-ba0e-4440c7c35002",
+  "path": "plugins/agentic-awesome-skills-claude/skills/asin-mcp",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/asin-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "024f5ce4-6e4e-41e2-9a55-29a8b7f40e93",
+  "path": "plugins/agentic-awesome-skills-claude/skills/design-it/soft-pastel",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/design-it/soft-pastel",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

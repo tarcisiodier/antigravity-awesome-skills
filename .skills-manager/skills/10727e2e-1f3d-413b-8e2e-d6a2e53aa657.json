@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "10727e2e-1f3d-413b-8e2e-d6a2e53aa657",
+  "path": "plugins/agentic-awesome-skills/skills/online-community-research",
+  "path_key": "plugins/agentic-awesome-skills/skills/online-community-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "11eb27d9-8df1-4063-8db0-06c031a5ccea",
+  "path": "plugins/agentic-awesome-skills/skills/day-book",
+  "path_key": "plugins/agentic-awesome-skills/skills/day-book",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

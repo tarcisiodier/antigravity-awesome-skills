@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1527aace-8363-4e79-bbdf-a8a4a8b4b0fc",
+  "path": "skills/wiki-researcher",
+  "path_key": "skills/wiki-researcher",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

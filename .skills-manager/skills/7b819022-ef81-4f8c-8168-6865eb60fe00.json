@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7b819022-ef81-4f8c-8168-6865eb60fe00",
+  "path": "plugins/agentic-awesome-skills/skills/axum-development",
+  "path_key": "plugins/agentic-awesome-skills/skills/axum-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

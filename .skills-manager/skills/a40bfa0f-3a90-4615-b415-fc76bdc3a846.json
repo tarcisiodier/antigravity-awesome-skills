@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a40bfa0f-3a90-4615-b415-fc76bdc3a846",
+  "path": "plugins/agentic-awesome-skills/skills/azure-storage-queue-ts",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-storage-queue-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e0d8752b-1688-4d56-9ada-ea135ec48cb6",
+  "path": "plugins/agentic-awesome-skills/skills/design-md",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-md",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

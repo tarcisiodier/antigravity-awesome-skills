@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ace9012d-9411-4e30-b383-212ab8e569b2",
+  "path": "plugins/agentic-awesome-skills-claude/skills/youtube-summarizer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/youtube-summarizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

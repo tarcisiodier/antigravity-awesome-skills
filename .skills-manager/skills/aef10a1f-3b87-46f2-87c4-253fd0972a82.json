@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aef10a1f-3b87-46f2-87c4-253fd0972a82",
+  "path": "skills/generate-nanobanana",
+  "path_key": "skills/generate-nanobanana",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

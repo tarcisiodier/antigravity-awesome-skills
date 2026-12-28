@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "095bd22e-569d-4bfe-b631-df9f7117e428",
+  "path": "skills/ai-sre-incident-response",
+  "path_key": "skills/ai-sre-incident-response",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

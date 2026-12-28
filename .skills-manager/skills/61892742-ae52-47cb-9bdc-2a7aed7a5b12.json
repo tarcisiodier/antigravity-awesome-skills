@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "61892742-ae52-47cb-9bdc-2a7aed7a5b12",
+  "path": "plugins/agentic-awesome-skills/skills/alpha-vantage",
+  "path_key": "plugins/agentic-awesome-skills/skills/alpha-vantage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

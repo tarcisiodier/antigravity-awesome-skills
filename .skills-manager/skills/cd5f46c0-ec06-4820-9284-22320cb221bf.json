@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cd5f46c0-ec06-4820-9284-22320cb221bf",
+  "path": "plugins/agentic-awesome-skills/skills/ios-debugger-agent",
+  "path_key": "plugins/agentic-awesome-skills/skills/ios-debugger-agent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

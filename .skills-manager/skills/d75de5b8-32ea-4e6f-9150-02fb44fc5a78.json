@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d75de5b8-32ea-4e6f-9150-02fb44fc5a78",
+  "path": "plugins/agentic-bundle-aas-automation-builder/skills/zapier-make-patterns",
+  "path_key": "plugins/agentic-bundle-aas-automation-builder/skills/zapier-make-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

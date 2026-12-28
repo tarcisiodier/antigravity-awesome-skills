@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4cc9fa94-1f0f-4571-b1ea-6f3059419292",
+  "path": "plugins/agentic-awesome-skills/skills/llm-gateway",
+  "path_key": "plugins/agentic-awesome-skills/skills/llm-gateway",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

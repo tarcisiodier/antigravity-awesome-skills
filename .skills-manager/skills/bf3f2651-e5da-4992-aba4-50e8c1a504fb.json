@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bf3f2651-e5da-4992-aba4-50e8c1a504fb",
+  "path": "plugins/agentic-bundle-aas-secure-app-builder/skills/secrets-management",
+  "path_key": "plugins/agentic-bundle-aas-secure-app-builder/skills/secrets-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

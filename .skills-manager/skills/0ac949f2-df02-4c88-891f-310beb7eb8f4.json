@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0ac949f2-df02-4c88-891f-310beb7eb8f4",
+  "path": "plugins/aasb-aas-devops-cloud/skills/azure-search-documents-py",
+  "path_key": "plugins/aasb-aas-devops-cloud/skills/azure-search-documents-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

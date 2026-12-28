@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "55cffe0e-d1fc-4297-b37d-427e3e766d2d",
+  "path": "skills/youtube-automation",
+  "path_key": "skills/youtube-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8d7d8811-a9f5-4988-9633-4453da30e6e0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/technical-tutorials",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/technical-tutorials",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

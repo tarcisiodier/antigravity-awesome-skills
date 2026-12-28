@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0fe96798-fcd9-4210-b2be-9d33b43760a3",
+  "path": "skills/ui-update",
+  "path_key": "skills/ui-update",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

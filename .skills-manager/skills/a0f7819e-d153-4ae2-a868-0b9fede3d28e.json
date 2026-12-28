@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a0f7819e-d153-4ae2-a868-0b9fede3d28e",
+  "path": "plugins/agentic-awesome-skills/skills/delegate-setup",
+  "path_key": "plugins/agentic-awesome-skills/skills/delegate-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

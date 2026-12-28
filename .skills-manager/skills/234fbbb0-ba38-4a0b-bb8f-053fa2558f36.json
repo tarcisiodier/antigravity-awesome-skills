@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "234fbbb0-ba38-4a0b-bb8f-053fa2558f36",
+  "path": "plugins/agentic-awesome-skills/skills/work-humanizer",
+  "path_key": "plugins/agentic-awesome-skills/skills/work-humanizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

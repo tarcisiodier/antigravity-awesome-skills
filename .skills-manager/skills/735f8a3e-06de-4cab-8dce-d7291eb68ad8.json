@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "735f8a3e-06de-4cab-8dce-d7291eb68ad8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/rust-bufwriter-finalization",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/rust-bufwriter-finalization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

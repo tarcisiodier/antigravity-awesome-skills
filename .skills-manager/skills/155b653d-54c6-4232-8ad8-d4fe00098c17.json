@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "155b653d-54c6-4232-8ad8-d4fe00098c17",
+  "path": "plugins/agentic-awesome-skills/skills/cargurus-used-car-listings",
+  "path_key": "plugins/agentic-awesome-skills/skills/cargurus-used-car-listings",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

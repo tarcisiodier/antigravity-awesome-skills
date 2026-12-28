@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "457e05f8-2f06-44dc-87f2-83de2e0eab9f",
+  "path": "plugins/agentic-awesome-skills/skills/zipai-optimizer",
+  "path_key": "plugins/agentic-awesome-skills/skills/zipai-optimizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

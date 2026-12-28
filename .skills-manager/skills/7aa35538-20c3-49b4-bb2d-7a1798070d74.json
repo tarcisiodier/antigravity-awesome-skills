@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7aa35538-20c3-49b4-bb2d-7a1798070d74",
+  "path": "plugins/agentic-awesome-skills-claude/skills/shot-composition",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/shot-composition",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

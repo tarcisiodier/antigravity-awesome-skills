@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2f55485a-06e6-421d-85ca-4ea1afff80e5",
+  "path": "skills/free-tool-strategy",
+  "path_key": "skills/free-tool-strategy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

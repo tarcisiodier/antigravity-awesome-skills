@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "684cd0c6-8c9a-42fd-8fc0-4c5016f56f7d",
+  "path": "plugins/agentic-awesome-skills/skills/ai-agent-evaluation-benchmarking",
+  "path_key": "plugins/agentic-awesome-skills/skills/ai-agent-evaluation-benchmarking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

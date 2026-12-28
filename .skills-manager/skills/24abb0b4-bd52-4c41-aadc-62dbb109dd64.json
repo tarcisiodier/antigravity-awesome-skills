@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "24abb0b4-bd52-4c41-aadc-62dbb109dd64",
+  "path": "plugins/agentic-awesome-skills/skills/scanpy",
+  "path_key": "plugins/agentic-awesome-skills/skills/scanpy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

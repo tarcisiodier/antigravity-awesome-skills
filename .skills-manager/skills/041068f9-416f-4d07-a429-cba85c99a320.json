@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "041068f9-416f-4d07-a429-cba85c99a320",
+  "path": "plugins/agentic-bundle-aas-data-engineering-platform/skills/vector-database-engineer",
+  "path_key": "plugins/agentic-bundle-aas-data-engineering-platform/skills/vector-database-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

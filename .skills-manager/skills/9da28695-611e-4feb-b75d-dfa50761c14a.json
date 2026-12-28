@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9da28695-611e-4feb-b75d-dfa50761c14a",
+  "path": "plugins/agentic-awesome-skills/skills/system-prompt-lookup",
+  "path_key": "plugins/agentic-awesome-skills/skills/system-prompt-lookup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

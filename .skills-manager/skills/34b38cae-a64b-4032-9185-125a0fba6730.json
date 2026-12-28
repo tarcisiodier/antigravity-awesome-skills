@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "34b38cae-a64b-4032-9185-125a0fba6730",
+  "path": "plugins/agentic-awesome-skills-claude/skills/antigravity-maintainer-batch-release",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/antigravity-maintainer-batch-release",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

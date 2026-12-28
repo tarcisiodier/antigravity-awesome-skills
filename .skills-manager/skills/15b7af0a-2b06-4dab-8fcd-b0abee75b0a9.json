@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "15b7af0a-2b06-4dab-8fcd-b0abee75b0a9",
+  "path": "plugins/aasb-aas-automation-builder/skills/browser-automation",
+  "path_key": "plugins/aasb-aas-automation-builder/skills/browser-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

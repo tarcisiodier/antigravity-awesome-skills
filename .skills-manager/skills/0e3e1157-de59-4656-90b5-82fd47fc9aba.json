@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e3e1157-de59-4656-90b5-82fd47fc9aba",
+  "path": "skills/technical-tutorials",
+  "path_key": "skills/technical-tutorials",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

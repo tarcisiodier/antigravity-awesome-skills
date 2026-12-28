@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a8551c3e-fb4e-4956-9dd5-eb0f72efdc00",
+  "path": "skills/web-media-getter",
+  "path_key": "skills/web-media-getter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

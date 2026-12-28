@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4a20da02-8030-47e3-9a8b-49762b408403",
+  "path": "skills/rust-globset-path-separators",
+  "path_key": "skills/rust-globset-path-separators",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

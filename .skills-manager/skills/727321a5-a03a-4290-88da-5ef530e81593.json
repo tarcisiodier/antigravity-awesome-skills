@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "727321a5-a03a-4290-88da-5ef530e81593",
+  "path": "plugins/agentic-awesome-skills/skills/block-ai-scrapers",
+  "path_key": "plugins/agentic-awesome-skills/skills/block-ai-scrapers",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

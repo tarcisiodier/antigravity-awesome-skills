@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d1b221c9-432d-4abb-9a72-ebbcf6aa13f6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/vibe-game-publishing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/vibe-game-publishing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

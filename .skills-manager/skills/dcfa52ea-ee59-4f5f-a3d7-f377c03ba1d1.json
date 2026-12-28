@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dcfa52ea-ee59-4f5f-a3d7-f377c03ba1d1",
+  "path": "plugins/aasb-aas-documents-presentations/skills/office-productivity",
+  "path_key": "plugins/aasb-aas-documents-presentations/skills/office-productivity",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

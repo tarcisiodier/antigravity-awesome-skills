@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cb9a9482-6912-4e59-b099-116fc6794fdc",
+  "path": "plugins/aasb-aas-devops-cloud/skills/azure-identity-py",
+  "path_key": "plugins/aasb-aas-devops-cloud/skills/azure-identity-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

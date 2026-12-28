@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "96f46b5f-664b-4c7f-be3e-06f2ade2ff53",
+  "path": "plugins/agentic-awesome-skills-claude/skills/fal-audio",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/fal-audio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

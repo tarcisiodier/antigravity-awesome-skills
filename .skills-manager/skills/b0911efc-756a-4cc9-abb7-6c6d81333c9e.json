@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b0911efc-756a-4cc9-abb7-6c6d81333c9e",
+  "path": "plugins/agentic-awesome-skills/skills/learning-career-development",
+  "path_key": "plugins/agentic-awesome-skills/skills/learning-career-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

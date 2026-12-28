@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "32fe7625-b159-49fd-8120-88930674e05f",
+  "path": "skills/trtc-conference",
+  "path_key": "skills/trtc-conference",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

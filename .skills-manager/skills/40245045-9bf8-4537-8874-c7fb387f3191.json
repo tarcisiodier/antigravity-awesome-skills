@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "40245045-9bf8-4537-8874-c7fb387f3191",
+  "path": "skills/customer-research",
+  "path_key": "skills/customer-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

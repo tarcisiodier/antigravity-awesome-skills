@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a589f7aa-f8ab-4019-b4b8-1a883be403be",
+  "path": "plugins/agentic-awesome-skills-claude/skills/brand-guidelines",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/brand-guidelines",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

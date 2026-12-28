@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "45e3ef02-edbf-46ac-9911-22ad07421066",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hunt-ssti",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hunt-ssti",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

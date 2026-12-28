@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ddc855a-4049-4a5a-b69b-c8870d5aef42",
+  "path": "plugins/agentic-bundle-aas-accessibility-inclusive-ux/skills/accesslint-audit",
+  "path_key": "plugins/agentic-bundle-aas-accessibility-inclusive-ux/skills/accesslint-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

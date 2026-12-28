@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "86360d7c-7e75-4bf4-b5c2-bb061dbdeec8",
+  "path": "skills/verify-document",
+  "path_key": "skills/verify-document",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

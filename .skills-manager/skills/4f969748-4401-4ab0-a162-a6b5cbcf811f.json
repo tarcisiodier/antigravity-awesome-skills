@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4f969748-4401-4ab0-a162-a6b5cbcf811f",
+  "path": "skills/anti-deception",
+  "path_key": "skills/anti-deception",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1b6bf808-b791-4acd-8eac-210677f8766a",
+  "path": "skills/survey-generator",
+  "path_key": "skills/survey-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

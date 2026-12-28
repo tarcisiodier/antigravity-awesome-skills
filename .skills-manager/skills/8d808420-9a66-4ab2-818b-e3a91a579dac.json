@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8d808420-9a66-4ab2-818b-e3a91a579dac",
+  "path": "plugins/agentic-awesome-skills/skills/stac-catalog-validation",
+  "path_key": "plugins/agentic-awesome-skills/skills/stac-catalog-validation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

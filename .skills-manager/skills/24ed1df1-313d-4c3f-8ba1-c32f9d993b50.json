@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "24ed1df1-313d-4c3f-8ba1-c32f9d993b50",
+  "path": "plugins/agentic-awesome-skills-claude/skills/app-lifecycle",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/app-lifecycle",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

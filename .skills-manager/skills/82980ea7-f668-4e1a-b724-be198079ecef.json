@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "82980ea7-f668-4e1a-b724-be198079ecef",
+  "path": "plugins/agentic-awesome-skills/skills/react-flow-architect",
+  "path_key": "plugins/agentic-awesome-skills/skills/react-flow-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

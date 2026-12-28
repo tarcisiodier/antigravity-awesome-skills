@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bf6f7a0b-d464-4cb0-a94f-626cce3b0a49",
+  "path": "plugins/agentic-awesome-skills-claude/skills/defi-protocol-templates",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/defi-protocol-templates",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

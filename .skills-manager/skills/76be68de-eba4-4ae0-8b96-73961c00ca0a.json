@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "76be68de-eba4-4ae0-8b96-73961c00ca0a",
+  "path": "skills/trust-calibrator",
+  "path_key": "skills/trust-calibrator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

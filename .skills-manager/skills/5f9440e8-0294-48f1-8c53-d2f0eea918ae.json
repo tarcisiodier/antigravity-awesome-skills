@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5f9440e8-0294-48f1-8c53-d2f0eea918ae",
+  "path": "skills/design-orchestration",
+  "path_key": "skills/design-orchestration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6f5b5fc2-77c3-44a0-b95c-67d474bd0f26",
+  "path": "skills/byagent",
+  "path_key": "skills/byagent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

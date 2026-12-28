@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "683d4ec0-8824-4edb-a27b-79cc67e6823f",
+  "path": "plugins/agentic-awesome-skills/skills/xvary-stock-research",
+  "path_key": "plugins/agentic-awesome-skills/skills/xvary-stock-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

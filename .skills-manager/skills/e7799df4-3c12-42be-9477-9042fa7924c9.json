@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e7799df4-3c12-42be-9477-9042fa7924c9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/theme-factory",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/theme-factory",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

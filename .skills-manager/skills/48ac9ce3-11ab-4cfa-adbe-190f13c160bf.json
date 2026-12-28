@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "48ac9ce3-11ab-4cfa-adbe-190f13c160bf",
+  "path": "plugins/agentic-awesome-skills/skills/n8n-code-tool",
+  "path_key": "plugins/agentic-awesome-skills/skills/n8n-code-tool",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

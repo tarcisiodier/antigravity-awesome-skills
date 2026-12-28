@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7ce31a17-7520-4279-97ae-9c6b780b9a4f",
+  "path": "skills/frontend-optimistic-mutations",
+  "path_key": "skills/frontend-optimistic-mutations",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

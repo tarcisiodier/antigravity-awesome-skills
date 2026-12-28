@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "efb70435-82b1-4c32-aac8-f03dff1e40ef",
+  "path": "plugins/agentic-awesome-skills/skills/csvw-metadata-contract-testing",
+  "path_key": "plugins/agentic-awesome-skills/skills/csvw-metadata-contract-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

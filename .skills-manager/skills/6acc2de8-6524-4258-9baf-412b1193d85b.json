@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6acc2de8-6524-4258-9baf-412b1193d85b",
+  "path": "skills/disciplinary-pip-tracker",
+  "path_key": "skills/disciplinary-pip-tracker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

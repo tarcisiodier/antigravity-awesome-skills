@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c290eb39-57fd-41db-abbf-355266b96e5c",
+  "path": "plugins/agentic-awesome-skills/skills/imagera-media",
+  "path_key": "plugins/agentic-awesome-skills/skills/imagera-media",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

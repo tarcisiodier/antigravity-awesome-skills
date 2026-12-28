@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "40501a3c-3d13-4ce2-abf6-2597203eb4f2",
+  "path": "plugins/agentic-awesome-skills/skills/statsmodels",
+  "path_key": "plugins/agentic-awesome-skills/skills/statsmodels",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

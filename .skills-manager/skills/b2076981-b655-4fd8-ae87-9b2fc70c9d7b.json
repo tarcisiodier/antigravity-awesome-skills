@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b2076981-b655-4fd8-ae87-9b2fc70c9d7b",
+  "path": "plugins/agentic-awesome-skills/skills/evidence-hygiene",
+  "path_key": "plugins/agentic-awesome-skills/skills/evidence-hygiene",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

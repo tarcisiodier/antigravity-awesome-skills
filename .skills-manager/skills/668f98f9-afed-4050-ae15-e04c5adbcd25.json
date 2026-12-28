@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "668f98f9-afed-4050-ae15-e04c5adbcd25",
+  "path": "plugins/agentic-awesome-skills-claude/skills/binary-diff",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/binary-diff",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

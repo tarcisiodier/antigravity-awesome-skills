@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "791c6df9-b8b2-494a-83b2-d8a0e49efaec",
+  "path": "skills/makepad-reference",
+  "path_key": "skills/makepad-reference",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

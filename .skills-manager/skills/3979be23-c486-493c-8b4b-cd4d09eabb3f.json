@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3979be23-c486-493c-8b4b-cd4d09eabb3f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/reel-kurzgesagt",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/reel-kurzgesagt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

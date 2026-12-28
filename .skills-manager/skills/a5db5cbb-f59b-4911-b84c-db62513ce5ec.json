@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a5db5cbb-f59b-4911-b84c-db62513ce5ec",
+  "path": "skills/mathguard",
+  "path_key": "skills/mathguard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

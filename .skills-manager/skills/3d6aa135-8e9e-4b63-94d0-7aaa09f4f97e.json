@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3d6aa135-8e9e-4b63-94d0-7aaa09f4f97e",
+  "path": "plugins/agentic-awesome-skills/skills/gpu-server-management",
+  "path_key": "plugins/agentic-awesome-skills/skills/gpu-server-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

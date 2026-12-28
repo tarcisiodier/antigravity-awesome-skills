@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bea02cb3-fe67-496b-a546-73f98dad02d2",
+  "path": "plugins/agentic-awesome-skills/skills/mailtrap-setting-up-sending-domain",
+  "path_key": "plugins/agentic-awesome-skills/skills/mailtrap-setting-up-sending-domain",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

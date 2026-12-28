@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6b65e56f-42c7-4ada-8551-8abc9fe7d303",
+  "path": "plugins/agentic-awesome-skills-claude/skills/fal-generate",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/fal-generate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

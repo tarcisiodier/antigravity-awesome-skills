@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9b602766-2ccf-4db3-b095-220aa8e4ba5d",
+  "path": "skills/generative-illustration",
+  "path_key": "skills/generative-illustration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

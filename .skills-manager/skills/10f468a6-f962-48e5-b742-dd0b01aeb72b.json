@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "10f468a6-f962-48e5-b742-dd0b01aeb72b",
+  "path": "plugins/agentic-awesome-skills/skills/remote-gpu-trainer",
+  "path_key": "plugins/agentic-awesome-skills/skills/remote-gpu-trainer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

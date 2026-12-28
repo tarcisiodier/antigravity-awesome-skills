@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f61a5aec-bbc0-4bf5-903f-b3191d12fbdb",
+  "path": "skills/ui-tokens",
+  "path_key": "skills/ui-tokens",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

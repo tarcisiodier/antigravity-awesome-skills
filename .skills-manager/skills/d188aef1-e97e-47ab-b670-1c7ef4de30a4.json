@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d188aef1-e97e-47ab-b670-1c7ef4de30a4",
+  "path": "plugins/aasb-aas-automation-builder/skills/sendgrid-automation",
+  "path_key": "plugins/aasb-aas-automation-builder/skills/sendgrid-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

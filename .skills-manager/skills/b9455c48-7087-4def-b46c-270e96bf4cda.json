@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b9455c48-7087-4def-b46c-270e96bf4cda",
+  "path": "plugins/agentic-awesome-skills-claude/skills/cron-doctor",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/cron-doctor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

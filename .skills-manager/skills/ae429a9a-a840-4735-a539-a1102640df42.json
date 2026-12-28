@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ae429a9a-a840-4735-a539-a1102640df42",
+  "path": "plugins/agentic-bundle-sybil-solutions/skills/effect-smol-changesets",
+  "path_key": "plugins/agentic-bundle-sybil-solutions/skills/effect-smol-changesets",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

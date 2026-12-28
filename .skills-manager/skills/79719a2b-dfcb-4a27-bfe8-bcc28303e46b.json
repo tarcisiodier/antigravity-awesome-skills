@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "79719a2b-dfcb-4a27-bfe8-bcc28303e46b",
+  "path": "skills/monte-carlo-prevent",
+  "path_key": "skills/monte-carlo-prevent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

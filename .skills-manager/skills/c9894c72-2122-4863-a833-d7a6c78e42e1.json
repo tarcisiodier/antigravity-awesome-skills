@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c9894c72-2122-4863-a833-d7a6c78e42e1",
+  "path": "plugins/agentic-awesome-skills/skills/ldraw-fix-build-errors",
+  "path_key": "plugins/agentic-awesome-skills/skills/ldraw-fix-build-errors",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

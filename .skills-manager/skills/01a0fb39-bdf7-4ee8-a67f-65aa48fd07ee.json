@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "01a0fb39-bdf7-4ee8-a67f-65aa48fd07ee",
+  "path": "skills/azure-compute-batch-java",
+  "path_key": "skills/azure-compute-batch-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

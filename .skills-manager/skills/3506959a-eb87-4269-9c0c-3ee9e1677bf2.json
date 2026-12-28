@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3506959a-eb87-4269-9c0c-3ee9e1677bf2",
+  "path": "plugins/agentic-bundle-aas-devops-cloud/skills/azd-deployment",
+  "path_key": "plugins/agentic-bundle-aas-devops-cloud/skills/azd-deployment",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

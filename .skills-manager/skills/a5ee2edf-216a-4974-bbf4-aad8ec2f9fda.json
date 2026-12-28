@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a5ee2edf-216a-4974-bbf4-aad8ec2f9fda",
+  "path": "plugins/agentic-awesome-skills/skills/otc-fund-holding-period-check",
+  "path_key": "plugins/agentic-awesome-skills/skills/otc-fund-holding-period-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

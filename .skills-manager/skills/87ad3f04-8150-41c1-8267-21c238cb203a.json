@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "87ad3f04-8150-41c1-8267-21c238cb203a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/code-showcase-react-ui-patterns",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/code-showcase-react-ui-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

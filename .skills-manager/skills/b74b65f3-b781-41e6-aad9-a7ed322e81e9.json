@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b74b65f3-b781-41e6-aad9-a7ed322e81e9",
+  "path": "skills/vibe-code-cleanup",
+  "path_key": "skills/vibe-code-cleanup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

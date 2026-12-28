@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "15e6a770-775b-4cf5-b3c3-87888021945a",
+  "path": "skills/architecture",
+  "path_key": "skills/architecture",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

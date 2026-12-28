@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "841ebfda-3d8f-41c3-ade5-e310660eb529",
+  "path": "plugins/agentic-awesome-skills-claude/skills/browser-act",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/browser-act",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

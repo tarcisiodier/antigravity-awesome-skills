@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c26a9ec2-5fd9-41c9-adf6-f15089cc5afe",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ai-content-improver",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ai-content-improver",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

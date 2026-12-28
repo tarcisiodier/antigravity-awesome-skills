@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "013a742c-d857-475f-9af7-93773d7273a1",
+  "path": "plugins/agentic-awesome-skills/skills/alphasift",
+  "path_key": "plugins/agentic-awesome-skills/skills/alphasift",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

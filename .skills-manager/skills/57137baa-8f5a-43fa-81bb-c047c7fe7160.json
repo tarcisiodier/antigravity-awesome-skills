@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "57137baa-8f5a-43fa-81bb-c047c7fe7160",
+  "path": "skills/staticbox",
+  "path_key": "skills/staticbox",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

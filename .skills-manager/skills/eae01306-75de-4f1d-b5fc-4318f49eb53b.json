@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eae01306-75de-4f1d-b5fc-4318f49eb53b",
+  "path": "skills/pangolinfo-amazon-data-research",
+  "path_key": "skills/pangolinfo-amazon-data-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

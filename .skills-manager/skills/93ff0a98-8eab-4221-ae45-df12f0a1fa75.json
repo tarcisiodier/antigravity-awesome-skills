@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "93ff0a98-8eab-4221-ae45-df12f0a1fa75",
+  "path": "plugins/agentic-awesome-skills/skills/bash-scripting",
+  "path_key": "plugins/agentic-awesome-skills/skills/bash-scripting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

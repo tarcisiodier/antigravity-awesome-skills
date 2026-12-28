@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "16465915-3d4e-47a7-b124-9ff16bdae3fb",
+  "path": "skills/odoo-performance-tuner",
+  "path_key": "skills/odoo-performance-tuner",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

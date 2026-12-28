@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "76806469-12f2-4b38-9eb3-e72687c1bbcd",
+  "path": "plugins/agentic-awesome-skills/skills/plotly",
+  "path_key": "plugins/agentic-awesome-skills/skills/plotly",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

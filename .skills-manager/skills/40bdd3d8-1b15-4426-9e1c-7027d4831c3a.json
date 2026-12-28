@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "40bdd3d8-1b15-4426-9e1c-7027d4831c3a",
+  "path": "skills/sharp-coder",
+  "path_key": "skills/sharp-coder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

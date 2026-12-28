@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3b7ed7c6-761c-432a-aff9-e925aa24cd67",
+  "path": "skills/altorank",
+  "path_key": "skills/altorank",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

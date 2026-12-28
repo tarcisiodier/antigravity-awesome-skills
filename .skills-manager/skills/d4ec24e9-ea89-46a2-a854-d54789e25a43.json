@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d4ec24e9-ea89-46a2-a854-d54789e25a43",
+  "path": "plugins/agentic-awesome-skills-claude/skills/embedded-agents-agent-sdk",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/embedded-agents-agent-sdk",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

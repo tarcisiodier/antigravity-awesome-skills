@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4b130ed0-b998-46b5-91b6-813a7a708059",
+  "path": "plugins/aasb-architecture-design/skills/ddd-context-mapping",
+  "path_key": "plugins/aasb-architecture-design/skills/ddd-context-mapping",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

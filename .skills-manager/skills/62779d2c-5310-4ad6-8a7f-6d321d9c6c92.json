@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "62779d2c-5310-4ad6-8a7f-6d321d9c6c92",
+  "path": "plugins/agentic-awesome-skills/skills/restosignals",
+  "path_key": "plugins/agentic-awesome-skills/skills/restosignals",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

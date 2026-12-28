@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5627856c-5bbf-4a40-925a-f3fc967a7281",
+  "path": "skills/stripe-automation",
+  "path_key": "skills/stripe-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

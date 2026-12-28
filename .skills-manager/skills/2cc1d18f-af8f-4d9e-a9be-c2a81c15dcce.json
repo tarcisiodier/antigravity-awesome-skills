@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2cc1d18f-af8f-4d9e-a9be-c2a81c15dcce",
+  "path": "plugins/aasb-aas-privacy-compliance-engineering/skills/privacy-by-design",
+  "path_key": "plugins/aasb-aas-privacy-compliance-engineering/skills/privacy-by-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

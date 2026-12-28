@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "369208ee-2c44-40ca-b7d8-6892beafe716",
+  "path": "plugins/agentic-awesome-skills-claude/skills/super-code/python",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/super-code/python",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

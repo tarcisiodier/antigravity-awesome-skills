@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "15094de8-a542-4f3b-a1c0-1c98a03c9d89",
+  "path": "skills/bash-scripting",
+  "path_key": "skills/bash-scripting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

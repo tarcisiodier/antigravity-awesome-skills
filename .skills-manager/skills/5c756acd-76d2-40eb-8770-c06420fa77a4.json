@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5c756acd-76d2-40eb-8770-c06420fa77a4",
+  "path": "skills/keyword-density-checker",
+  "path_key": "skills/keyword-density-checker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

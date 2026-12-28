@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e41fd3dd-025e-4d09-9187-083aae5fb16e",
+  "path": "skills/hig-components-dialogs",
+  "path_key": "skills/hig-components-dialogs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

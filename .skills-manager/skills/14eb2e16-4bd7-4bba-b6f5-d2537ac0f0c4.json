@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "14eb2e16-4bd7-4bba-b6f5-d2537ac0f0c4",
+  "path": "plugins/aasb-aas-api-platform-builder/skills/database-design",
+  "path_key": "plugins/aasb-aas-api-platform-builder/skills/database-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

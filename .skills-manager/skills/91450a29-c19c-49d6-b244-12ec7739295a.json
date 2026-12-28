@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "91450a29-c19c-49d6-b244-12ec7739295a",
+  "path": "plugins/aasb-aas-localization-international-growth/skills/content-creator",
+  "path_key": "plugins/aasb-aas-localization-international-growth/skills/content-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

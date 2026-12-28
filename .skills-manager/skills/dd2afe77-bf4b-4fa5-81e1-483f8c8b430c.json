@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dd2afe77-bf4b-4fa5-81e1-483f8c8b430c",
+  "path": "plugins/agentic-awesome-skills/skills/rust-semver-prerelease-selection",
+  "path_key": "plugins/agentic-awesome-skills/skills/rust-semver-prerelease-selection",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

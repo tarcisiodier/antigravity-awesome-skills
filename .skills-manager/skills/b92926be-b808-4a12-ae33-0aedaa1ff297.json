@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b92926be-b808-4a12-ae33-0aedaa1ff297",
+  "path": "skills/agy-powerline",
+  "path_key": "skills/agy-powerline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

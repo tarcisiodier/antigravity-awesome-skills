@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b34ad27b-8e9f-4920-a92f-aaec41cb4b17",
+  "path": "skills/slo-implementation",
+  "path_key": "skills/slo-implementation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

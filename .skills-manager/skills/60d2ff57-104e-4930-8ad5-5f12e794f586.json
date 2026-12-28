@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "60d2ff57-104e-4930-8ad5-5f12e794f586",
+  "path": "skills/stakeholder-investor-reports",
+  "path_key": "skills/stakeholder-investor-reports",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

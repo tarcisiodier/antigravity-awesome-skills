@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6741ee0c-6bf2-4cd9-85a1-4aca22e400fb",
+  "path": "plugins/agentic-awesome-skills/skills/vscode-extension-guide-en",
+  "path_key": "plugins/agentic-awesome-skills/skills/vscode-extension-guide-en",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

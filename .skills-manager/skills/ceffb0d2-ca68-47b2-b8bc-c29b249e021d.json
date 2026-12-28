@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ceffb0d2-ca68-47b2-b8bc-c29b249e021d",
+  "path": "plugins/agentic-awesome-skills/skills/riffkit",
+  "path_key": "plugins/agentic-awesome-skills/skills/riffkit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

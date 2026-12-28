@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "20cbb03d-45b2-4c0b-a222-68079c8a4b6b",
+  "path": "skills/ios-flows",
+  "path_key": "skills/ios-flows",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d9469d59-45f9-4a76-939c-1d5894b78ab4",
+  "path": "skills/security-auditor",
+  "path_key": "skills/security-auditor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

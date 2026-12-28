@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1190a00e-5d18-4a22-b4d7-1f1d568bdc58",
+  "path": "plugins/agentic-awesome-skills/skills/traderspy-smart-money",
+  "path_key": "plugins/agentic-awesome-skills/skills/traderspy-smart-money",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

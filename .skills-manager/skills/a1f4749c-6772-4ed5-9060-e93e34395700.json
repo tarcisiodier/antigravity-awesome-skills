@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a1f4749c-6772-4ed5-9060-e93e34395700",
+  "path": "plugins/agentic-awesome-skills/skills/redesign-existing-projects",
+  "path_key": "plugins/agentic-awesome-skills/skills/redesign-existing-projects",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

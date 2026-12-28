@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1a207dc2-1bff-4fd6-964a-8619df3f4429",
+  "path": "skills/advogado-especialista",
+  "path_key": "skills/advogado-especialista",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

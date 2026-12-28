@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b4ecca73-abd7-434a-b3de-cbc4d768cbf2",
+  "path": "skills/container-security-hardening",
+  "path_key": "skills/container-security-hardening",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1a7fe49a-d2fa-4d5e-bf09-45614a00514d",
+  "path": "skills/fix-review",
+  "path_key": "skills/fix-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

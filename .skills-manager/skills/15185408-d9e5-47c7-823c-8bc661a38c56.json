@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "15185408-d9e5-47c7-823c-8bc661a38c56",
+  "path": "plugins/aasb-sybil-solutions/skills/effect-smol-ai-docs",
+  "path_key": "plugins/aasb-sybil-solutions/skills/effect-smol-ai-docs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

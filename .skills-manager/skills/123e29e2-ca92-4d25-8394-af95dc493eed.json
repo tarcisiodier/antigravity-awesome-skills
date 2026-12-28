@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "123e29e2-ca92-4d25-8394-af95dc493eed",
+  "path": "plugins/aasb-aas-automation-builder/skills/outlook-calendar-automation",
+  "path_key": "plugins/aasb-aas-automation-builder/skills/outlook-calendar-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

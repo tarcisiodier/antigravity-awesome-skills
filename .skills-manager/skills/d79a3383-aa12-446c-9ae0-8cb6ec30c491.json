@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d79a3383-aa12-446c-9ae0-8cb6ec30c491",
+  "path": "skills/cc-skill-security-review",
+  "path_key": "skills/cc-skill-security-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

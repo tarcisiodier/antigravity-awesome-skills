@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6486a3d4-a060-454b-90bb-0986d854b302",
+  "path": "plugins/agentic-awesome-skills/skills/ai-keyword-explainer",
+  "path_key": "plugins/agentic-awesome-skills/skills/ai-keyword-explainer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

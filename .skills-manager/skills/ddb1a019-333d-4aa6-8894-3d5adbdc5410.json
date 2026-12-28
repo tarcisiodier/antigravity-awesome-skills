@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ddb1a019-333d-4aa6-8894-3d5adbdc5410",
+  "path": "skills/finite-batch-job",
+  "path_key": "skills/finite-batch-job",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

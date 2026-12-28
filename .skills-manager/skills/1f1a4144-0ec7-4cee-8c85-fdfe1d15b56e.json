@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1f1a4144-0ec7-4cee-8c85-fdfe1d15b56e",
+  "path": "skills/ai-inference-service-mesh",
+  "path_key": "skills/ai-inference-service-mesh",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

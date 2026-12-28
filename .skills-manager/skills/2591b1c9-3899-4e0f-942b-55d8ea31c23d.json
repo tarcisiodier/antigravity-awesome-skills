@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2591b1c9-3899-4e0f-942b-55d8ea31c23d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/market-segments",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/market-segments",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

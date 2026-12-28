@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0458776c-222a-4d86-a882-6392e01f3645",
+  "path": "skills/ai-seo",
+  "path_key": "skills/ai-seo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

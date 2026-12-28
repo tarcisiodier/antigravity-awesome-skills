@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "243aac60-2637-4e68-9612-50e5a94e0304",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-resource-manager-playwright-dotnet",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-resource-manager-playwright-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

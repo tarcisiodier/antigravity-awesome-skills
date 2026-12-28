@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "edb9abe7-11c3-47c7-868c-6027cd11440c",
+  "path": "plugins/agentic-awesome-skills/skills/vexor",
+  "path_key": "plugins/agentic-awesome-skills/skills/vexor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

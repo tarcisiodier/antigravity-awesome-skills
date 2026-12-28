@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8def8656-766d-4110-895e-558eab9f492a",
+  "path": "plugins/agentic-awesome-skills/skills/threejs-materials-lighting",
+  "path_key": "plugins/agentic-awesome-skills/skills/threejs-materials-lighting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

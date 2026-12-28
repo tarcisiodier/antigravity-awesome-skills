@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "20695736-be37-4a99-bb52-ca2dee2f7657",
+  "path": "plugins/agentic-awesome-skills-claude/skills/incident-management",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/incident-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

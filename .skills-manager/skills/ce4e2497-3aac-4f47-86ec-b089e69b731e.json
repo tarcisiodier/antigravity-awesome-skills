@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ce4e2497-3aac-4f47-86ec-b089e69b731e",
+  "path": "skills/makepad-splash",
+  "path_key": "skills/makepad-splash",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

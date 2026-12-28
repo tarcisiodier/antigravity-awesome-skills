@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8e7bf877-8980-42f9-88c3-09992266bb03",
+  "path": "skills/gemini-deep-research",
+  "path_key": "skills/gemini-deep-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c5053aa3-38ca-404c-b8e5-b160034f83b3",
+  "path": "skills/tastegate",
+  "path_key": "skills/tastegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

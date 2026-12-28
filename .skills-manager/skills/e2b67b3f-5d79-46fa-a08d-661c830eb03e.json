@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e2b67b3f-5d79-46fa-a08d-661c830eb03e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/scanning-tools",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/scanning-tools",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

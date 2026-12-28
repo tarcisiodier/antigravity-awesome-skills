@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e6c41e7a-67f0-4727-89f0-e05ba730b24a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/plan-ledger-tasks-yylo",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/plan-ledger-tasks-yylo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6c4b92a7-8bd5-4856-9736-a73e38acdfd9",
+  "path": "plugins/agentic-awesome-skills/skills/chatgpt-plugin",
+  "path_key": "plugins/agentic-awesome-skills/skills/chatgpt-plugin",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

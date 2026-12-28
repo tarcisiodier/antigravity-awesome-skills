@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "305521f5-9302-4212-b9f4-529dfd9aef76",
+  "path": "skills/sequence-psychologist",
+  "path_key": "skills/sequence-psychologist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

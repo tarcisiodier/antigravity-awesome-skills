@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b9f146cf-2a1e-47ce-8454-3f19b409b3bd",
+  "path": "skills/lambda-lang",
+  "path_key": "skills/lambda-lang",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

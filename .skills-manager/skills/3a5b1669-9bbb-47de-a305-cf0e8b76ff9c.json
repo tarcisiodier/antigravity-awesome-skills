@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3a5b1669-9bbb-47de-a305-cf0e8b76ff9c",
+  "path": "plugins/aasb-aas-mobile-app-builder/skills/mobile-developer",
+  "path_key": "plugins/aasb-aas-mobile-app-builder/skills/mobile-developer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

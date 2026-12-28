@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3eed2528-a5c1-4bcf-bde5-a3d0c2af5aae",
+  "path": "plugins/agentic-awesome-skills/skills/tree-ring-memory",
+  "path_key": "plugins/agentic-awesome-skills/skills/tree-ring-memory",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

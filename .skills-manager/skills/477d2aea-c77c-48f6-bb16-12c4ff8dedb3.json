@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "477d2aea-c77c-48f6-bb16-12c4ff8dedb3",
+  "path": "plugins/aasb-aas-observability-ir/skills/langfuse",
+  "path_key": "plugins/aasb-aas-observability-ir/skills/langfuse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

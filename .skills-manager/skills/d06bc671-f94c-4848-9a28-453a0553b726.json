@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d06bc671-f94c-4848-9a28-453a0553b726",
+  "path": "plugins/agentic-awesome-skills-claude/skills/public-relations",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/public-relations",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

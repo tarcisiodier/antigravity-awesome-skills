@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c1178643-51e4-497a-9cce-25e3e2968bb9",
+  "path": "plugins/agentic-bundle-aas-localization-international-growth/skills/i18n-localization",
+  "path_key": "plugins/agentic-bundle-aas-localization-international-growth/skills/i18n-localization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

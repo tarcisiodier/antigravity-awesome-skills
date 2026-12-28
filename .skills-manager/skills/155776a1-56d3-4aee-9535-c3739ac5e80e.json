@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "155776a1-56d3-4aee-9535-c3739ac5e80e",
+  "path": "skills/cdn-setup",
+  "path_key": "skills/cdn-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

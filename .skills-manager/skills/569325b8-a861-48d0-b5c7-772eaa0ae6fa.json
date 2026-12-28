@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "569325b8-a861-48d0-b5c7-772eaa0ae6fa",
+  "path": "skills/trtc-docs",
+  "path_key": "skills/trtc-docs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5a4d7509-5537-4590-ad14-4742a1fbd11b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-vector-style",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-vector-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

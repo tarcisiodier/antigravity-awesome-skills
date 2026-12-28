@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2c0a56ef-d02e-4c6e-9104-8ea5dc487435",
+  "path": "skills/design-it/cyberpunk-ui",
+  "path_key": "skills/design-it/cyberpunk-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

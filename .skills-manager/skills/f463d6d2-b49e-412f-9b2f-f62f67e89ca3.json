@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f463d6d2-b49e-412f-9b2f-f62f67e89ca3",
+  "path": "skills/mac-maintenance",
+  "path_key": "skills/mac-maintenance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

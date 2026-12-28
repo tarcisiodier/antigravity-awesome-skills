@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f1081bc2-d8bc-4ec2-b97c-e9f6eea6f12d",
+  "path": "skills/database-cloud-optimization-cost-optimize",
+  "path_key": "skills/database-cloud-optimization-cost-optimize",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

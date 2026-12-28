@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "33385fcc-7904-49ab-93e4-eda7c78d1779",
+  "path": "plugins/agentic-awesome-skills/skills/seo-structure-architect",
+  "path_key": "plugins/agentic-awesome-skills/skills/seo-structure-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

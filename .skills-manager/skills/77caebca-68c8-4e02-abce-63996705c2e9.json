@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "77caebca-68c8-4e02-abce-63996705c2e9",
+  "path": "skills/react-component-performance",
+  "path_key": "skills/react-component-performance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

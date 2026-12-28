@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "899423dd-04c4-4cd5-9a98-aa912f20bf75",
+  "path": "skills/leiloeiro-mercado",
+  "path_key": "skills/leiloeiro-mercado",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

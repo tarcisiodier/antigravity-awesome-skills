@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d18966f5-6cab-4978-ad85-1cfe07aafffe",
+  "path": "skills/logistics-exception-management",
+  "path_key": "skills/logistics-exception-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

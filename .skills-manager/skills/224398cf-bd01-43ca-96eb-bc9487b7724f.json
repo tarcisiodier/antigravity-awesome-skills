@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "224398cf-bd01-43ca-96eb-bc9487b7724f",
+  "path": "skills/verify-citations",
+  "path_key": "skills/verify-citations",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

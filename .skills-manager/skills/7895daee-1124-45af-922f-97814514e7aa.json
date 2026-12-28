@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7895daee-1124-45af-922f-97814514e7aa",
+  "path": "skills/meta-description-writer",
+  "path_key": "skills/meta-description-writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

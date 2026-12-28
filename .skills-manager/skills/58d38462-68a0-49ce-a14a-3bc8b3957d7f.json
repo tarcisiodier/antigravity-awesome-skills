@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "58d38462-68a0-49ce-a14a-3bc8b3957d7f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/silicon-cafe",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/silicon-cafe",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

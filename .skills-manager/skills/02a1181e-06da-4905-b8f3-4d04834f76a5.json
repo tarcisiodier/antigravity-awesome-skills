@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "02a1181e-06da-4905-b8f3-4d04834f76a5",
+  "path": "skills/windows-privilege-escalation",
+  "path_key": "skills/windows-privilege-escalation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e65cdd1c-b171-4999-8f5c-c8775df91f32",
+  "path": "plugins/agentic-awesome-skills/skills/firecrawl-scraper",
+  "path_key": "plugins/agentic-awesome-skills/skills/firecrawl-scraper",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

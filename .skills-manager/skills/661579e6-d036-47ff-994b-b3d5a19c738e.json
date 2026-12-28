@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "661579e6-d036-47ff-994b-b3d5a19c738e",
+  "path": "skills/apify-lead-generation",
+  "path_key": "skills/apify-lead-generation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

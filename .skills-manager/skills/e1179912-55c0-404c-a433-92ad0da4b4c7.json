@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e1179912-55c0-404c-a433-92ad0da4b4c7",
+  "path": "plugins/agentic-awesome-skills/skills/geopackage-srs-catalog-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/geopackage-srs-catalog-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

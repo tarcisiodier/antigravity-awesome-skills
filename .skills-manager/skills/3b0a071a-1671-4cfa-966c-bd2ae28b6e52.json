@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3b0a071a-1671-4cfa-966c-bd2ae28b6e52",
+  "path": "skills/blog-title-generator",
+  "path_key": "skills/blog-title-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

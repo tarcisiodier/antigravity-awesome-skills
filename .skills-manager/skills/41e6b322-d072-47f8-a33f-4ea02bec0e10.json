@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "41e6b322-d072-47f8-a33f-4ea02bec0e10",
+  "path": "plugins/aasb-aas-accessibility-inclusive-ux/skills/fixing-accessibility",
+  "path_key": "plugins/aasb-aas-accessibility-inclusive-ux/skills/fixing-accessibility",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

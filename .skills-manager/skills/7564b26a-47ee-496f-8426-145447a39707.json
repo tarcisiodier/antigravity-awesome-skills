@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7564b26a-47ee-496f-8426-145447a39707",
+  "path": "plugins/agentic-bundle-aas-ai-product-evaluation-ops/skills/skill-security-audit",
+  "path_key": "plugins/agentic-bundle-aas-ai-product-evaluation-ops/skills/skill-security-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

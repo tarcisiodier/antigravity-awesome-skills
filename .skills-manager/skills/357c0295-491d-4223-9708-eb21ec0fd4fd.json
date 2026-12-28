@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "357c0295-491d-4223-9708-eb21ec0fd4fd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/image-studio",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/image-studio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

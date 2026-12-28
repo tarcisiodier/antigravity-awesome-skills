@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "03e267f9-ceeb-4b10-9e12-ab6334d934da",
+  "path": "skills/domain-authority-simulator",
+  "path_key": "skills/domain-authority-simulator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

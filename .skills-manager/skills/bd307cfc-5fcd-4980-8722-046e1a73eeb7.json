@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bd307cfc-5fcd-4980-8722-046e1a73eeb7",
+  "path": "skills/dbos-python",
+  "path_key": "skills/dbos-python",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

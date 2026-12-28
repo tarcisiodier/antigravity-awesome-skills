@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9bebbff7-89ea-4028-91ae-77738205bd4d",
+  "path": "skills/eu-web-compliance",
+  "path_key": "skills/eu-web-compliance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

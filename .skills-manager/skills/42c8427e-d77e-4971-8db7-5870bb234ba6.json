@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "42c8427e-d77e-4971-8db7-5870bb234ba6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/security-and-hardening",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/security-and-hardening",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

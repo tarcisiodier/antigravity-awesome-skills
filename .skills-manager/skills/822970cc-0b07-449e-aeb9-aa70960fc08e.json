@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "822970cc-0b07-449e-aeb9-aa70960fc08e",
+  "path": "plugins/agentic-bundle-aas-devops-cloud/skills/terraform-specialist",
+  "path_key": "plugins/agentic-bundle-aas-devops-cloud/skills/terraform-specialist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

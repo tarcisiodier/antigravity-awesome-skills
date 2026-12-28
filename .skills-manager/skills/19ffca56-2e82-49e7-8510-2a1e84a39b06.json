@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "19ffca56-2e82-49e7-8510-2a1e84a39b06",
+  "path": "plugins/aasb-aas-mobile-app-builder/skills/flutter-expert",
+  "path_key": "plugins/aasb-aas-mobile-app-builder/skills/flutter-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

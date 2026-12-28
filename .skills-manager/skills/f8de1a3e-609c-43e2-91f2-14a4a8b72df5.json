@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f8de1a3e-609c-43e2-91f2-14a4a8b72df5",
+  "path": "plugins/agentic-bundle-architecture-design/skills/cqrs-implementation",
+  "path_key": "plugins/agentic-bundle-architecture-design/skills/cqrs-implementation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

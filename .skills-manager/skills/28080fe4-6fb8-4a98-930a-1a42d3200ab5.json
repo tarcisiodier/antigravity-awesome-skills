@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "28080fe4-6fb8-4a98-930a-1a42d3200ab5",
+  "path": "skills/scanning-tools",
+  "path_key": "skills/scanning-tools",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

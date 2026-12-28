@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "229abf0d-1430-4e7b-9825-bd92f4da8853",
+  "path": "skills/canva-automation",
+  "path_key": "skills/canva-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

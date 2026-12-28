@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7d94d640-f7c9-4394-8f07-3bf30f40205b",
+  "path": "skills/neon-postgres-branches",
+  "path_key": "skills/neon-postgres-branches",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ed505b1a-83d4-4ae3-890d-b5a1ab928bc3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/backend-architect",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/backend-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

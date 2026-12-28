@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "30ae06b0-0319-411f-9da4-9a9f94bd176b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/mcp-server",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/mcp-server",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

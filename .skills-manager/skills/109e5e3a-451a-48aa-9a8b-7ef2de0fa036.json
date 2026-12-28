@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "109e5e3a-451a-48aa-9a8b-7ef2de0fa036",
+  "path": "skills/bevy-ecs-expert",
+  "path_key": "skills/bevy-ecs-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

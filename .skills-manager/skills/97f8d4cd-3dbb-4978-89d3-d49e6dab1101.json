@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "97f8d4cd-3dbb-4978-89d3-d49e6dab1101",
+  "path": "plugins/aasb-aas-privacy-compliance-engineering/skills/data-privacy-controls",
+  "path_key": "plugins/aasb-aas-privacy-compliance-engineering/skills/data-privacy-controls",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

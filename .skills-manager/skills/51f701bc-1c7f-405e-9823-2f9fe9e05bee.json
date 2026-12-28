@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "51f701bc-1c7f-405e-9823-2f9fe9e05bee",
+  "path": "plugins/agentic-awesome-skills/skills/elk-stack",
+  "path_key": "plugins/agentic-awesome-skills/skills/elk-stack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

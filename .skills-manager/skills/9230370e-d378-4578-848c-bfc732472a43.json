@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9230370e-d378-4578-848c-bfc732472a43",
+  "path": "plugins/agentic-awesome-skills/skills/environments",
+  "path_key": "plugins/agentic-awesome-skills/skills/environments",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

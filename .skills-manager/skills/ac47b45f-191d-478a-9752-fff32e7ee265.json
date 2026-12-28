@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ac47b45f-191d-478a-9752-fff32e7ee265",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hunt-sharepoint",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hunt-sharepoint",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

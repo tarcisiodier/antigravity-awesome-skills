@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "055b59e2-7406-409a-abc2-85ee09749e8f",
+  "path": "skills/blender-genre-open-world-sandbox",
+  "path_key": "skills/blender-genre-open-world-sandbox",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "460f0243-3df5-4884-8e55-7b55fb59690b",
+  "path": "skills/sentry-automation",
+  "path_key": "skills/sentry-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

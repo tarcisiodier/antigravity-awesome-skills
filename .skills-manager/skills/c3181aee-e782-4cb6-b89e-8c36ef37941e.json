@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c3181aee-e782-4cb6-b89e-8c36ef37941e",
+  "path": "skills/yann-lecun-filosofia",
+  "path_key": "skills/yann-lecun-filosofia",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

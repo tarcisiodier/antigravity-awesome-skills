@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "10d08f71-9a36-4e5a-aeba-a8fce4a85402",
+  "path": "plugins/agentic-awesome-skills/skills/render-reel",
+  "path_key": "plugins/agentic-awesome-skills/skills/render-reel",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

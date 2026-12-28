@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "218c417b-71b0-49da-9ddc-a2c09649eb6a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/aegisops-ai",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/aegisops-ai",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

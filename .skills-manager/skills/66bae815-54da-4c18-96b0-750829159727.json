@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "66bae815-54da-4c18-96b0-750829159727",
+  "path": "plugins/agentic-awesome-skills-claude/skills/chat-widget",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/chat-widget",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e194fafe-5ebb-4d59-8bc3-f04986598fa7",
+  "path": "plugins/aasb-aas-automation-builder/skills/hubspot-automation",
+  "path_key": "plugins/aasb-aas-automation-builder/skills/hubspot-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

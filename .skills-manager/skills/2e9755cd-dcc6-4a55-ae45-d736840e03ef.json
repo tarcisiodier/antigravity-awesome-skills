@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2e9755cd-dcc6-4a55-ae45-d736840e03ef",
+  "path": "skills/define-my-content-pillars",
+  "path_key": "skills/define-my-content-pillars",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

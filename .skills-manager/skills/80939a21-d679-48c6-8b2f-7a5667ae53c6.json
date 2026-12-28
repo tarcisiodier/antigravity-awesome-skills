@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "80939a21-d679-48c6-8b2f-7a5667ae53c6",
+  "path": "skills/takeout-coupon",
+  "path_key": "skills/takeout-coupon",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

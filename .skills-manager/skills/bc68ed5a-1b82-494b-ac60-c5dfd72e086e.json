@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bc68ed5a-1b82-494b-ac60-c5dfd72e086e",
+  "path": "plugins/agentic-awesome-skills/skills/github-actions-debugger",
+  "path_key": "plugins/agentic-awesome-skills/skills/github-actions-debugger",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

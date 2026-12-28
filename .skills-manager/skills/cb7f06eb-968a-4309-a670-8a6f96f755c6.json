@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cb7f06eb-968a-4309-a670-8a6f96f755c6",
+  "path": "plugins/agentic-awesome-skills/skills/pipecat-friday-agent",
+  "path_key": "plugins/agentic-awesome-skills/skills/pipecat-friday-agent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

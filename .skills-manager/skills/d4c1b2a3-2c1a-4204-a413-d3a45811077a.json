@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d4c1b2a3-2c1a-4204-a413-d3a45811077a",
+  "path": "skills/hermes-blind",
+  "path_key": "skills/hermes-blind",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

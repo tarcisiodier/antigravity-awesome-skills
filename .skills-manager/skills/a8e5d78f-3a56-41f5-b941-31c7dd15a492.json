@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a8e5d78f-3a56-41f5-b941-31c7dd15a492",
+  "path": "plugins/agentic-awesome-skills/skills/dropbox-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/dropbox-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

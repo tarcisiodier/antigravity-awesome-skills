@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3efef0ed-d64e-4332-a797-3bb4bab1fb33",
+  "path": "skills/better-colors",
+  "path_key": "skills/better-colors",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

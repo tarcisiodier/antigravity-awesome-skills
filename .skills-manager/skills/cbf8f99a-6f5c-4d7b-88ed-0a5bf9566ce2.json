@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cbf8f99a-6f5c-4d7b-88ed-0a5bf9566ce2",
+  "path": "skills/vector-index-tuning",
+  "path_key": "skills/vector-index-tuning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

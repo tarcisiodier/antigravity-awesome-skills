@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8b078689-d962-4a56-a5bb-b6408ef9e9eb",
+  "path": "plugins/agentic-awesome-skills/skills/flutter-expert",
+  "path_key": "plugins/agentic-awesome-skills/skills/flutter-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

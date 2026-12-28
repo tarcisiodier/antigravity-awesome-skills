@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef1136de-dc12-4def-8e75-1ea4547f2f8b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/break",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/break",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

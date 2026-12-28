@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fb1d729b-b617-4b08-b1e9-fc7cd971eee4",
+  "path": "skills/youtube-sponsor-discovery",
+  "path_key": "skills/youtube-sponsor-discovery",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f3d769b2-b7db-41cc-b458-5af29d15f7aa",
+  "path": "plugins/agentic-awesome-skills/skills/trip-coupon",
+  "path_key": "plugins/agentic-awesome-skills/skills/trip-coupon",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

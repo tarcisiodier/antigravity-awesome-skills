@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d037f1da-35ad-4adb-9a2c-27c3f0355488",
+  "path": "skills/burp-suite-testing",
+  "path_key": "skills/burp-suite-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

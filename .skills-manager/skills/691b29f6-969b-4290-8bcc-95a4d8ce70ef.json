@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "691b29f6-969b-4290-8bcc-95a4d8ce70ef",
+  "path": "skills/deployment-procedures",
+  "path_key": "skills/deployment-procedures",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

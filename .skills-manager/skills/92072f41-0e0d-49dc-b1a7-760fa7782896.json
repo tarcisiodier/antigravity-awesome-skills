@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "92072f41-0e0d-49dc-b1a7-760fa7782896",
+  "path": "plugins/agentic-awesome-skills/skills/azure-keyvault",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-keyvault",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e381b020-4cd4-4f86-b9df-ca750135d084",
+  "path": "skills/performance-engineer",
+  "path_key": "skills/performance-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

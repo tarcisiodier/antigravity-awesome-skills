@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c8df8501-3183-4d67-a6e6-01394b7304f7",
+  "path": "plugins/agentic-awesome-skills/skills/boring-marketing-ads-incrementality-check",
+  "path_key": "plugins/agentic-awesome-skills/skills/boring-marketing-ads-incrementality-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

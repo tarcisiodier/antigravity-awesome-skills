@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a257b38b-e806-41fd-9636-23635516589a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/defuddle",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/defuddle",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

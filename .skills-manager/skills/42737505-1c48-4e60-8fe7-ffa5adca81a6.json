@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "42737505-1c48-4e60-8fe7-ffa5adca81a6",
+  "path": "skills/git-pushing",
+  "path_key": "skills/git-pushing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

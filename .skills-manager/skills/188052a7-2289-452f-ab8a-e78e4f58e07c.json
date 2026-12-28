@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "188052a7-2289-452f-ab8a-e78e4f58e07c",
+  "path": "plugins/aasb-aas-devops-cloud/skills/azd-deployment",
+  "path_key": "plugins/aasb-aas-devops-cloud/skills/azd-deployment",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "803f8ef2-130d-4d42-a474-438c37d3bd11",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-ai-contentsafety-py",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-ai-contentsafety-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eb9b42ff-77a8-45cc-b49f-eb04c33613b7",
+  "path": "plugins/aasb-makepad-builder/skills/makepad-event-action",
+  "path_key": "plugins/aasb-makepad-builder/skills/makepad-event-action",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a0ba7ad4-e8aa-450c-a75d-9c09addbbeb7",
+  "path": "skills/directory-listing-liveness-audit",
+  "path_key": "skills/directory-listing-liveness-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

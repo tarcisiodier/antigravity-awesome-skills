@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b33fb3bd-b4f1-4115-b764-20c6480fd4b0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/reverse-browser-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/reverse-browser-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b443e7bc-55c7-4ec6-b788-1c6c3ec2db22",
+  "path": "skills/review-response-generator",
+  "path_key": "skills/review-response-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f490e9e6-d288-4f49-b9b2-90f4d1b200a5",
+  "path": "plugins/agentic-awesome-skills/skills/agent-squad/mason",
+  "path_key": "plugins/agentic-awesome-skills/skills/agent-squad/mason",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eab35cfe-8eae-4336-96d0-e194cd4de429",
+  "path": "plugins/agentic-awesome-skills-claude/skills/reddit-serp",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/reddit-serp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

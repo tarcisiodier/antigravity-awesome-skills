@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "82741984-0189-4e92-b968-e8aef9966d9e",
+  "path": "plugins/agentic-bundle-essentials/skills/lint-and-validate",
+  "path_key": "plugins/agentic-bundle-essentials/skills/lint-and-validate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

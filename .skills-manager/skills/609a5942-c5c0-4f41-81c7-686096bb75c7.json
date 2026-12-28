@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "609a5942-c5c0-4f41-81c7-686096bb75c7",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-physics-sim",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-physics-sim",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "48e32bbd-74d9-49ad-ab26-10f249479c74",
+  "path": "skills/ai-image-generation-studio",
+  "path_key": "skills/ai-image-generation-studio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

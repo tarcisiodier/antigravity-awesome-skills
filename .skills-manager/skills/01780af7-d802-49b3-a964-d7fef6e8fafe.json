@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "01780af7-d802-49b3-a964-d7fef6e8fafe",
+  "path": "skills/pygame-core",
+  "path_key": "skills/pygame-core",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

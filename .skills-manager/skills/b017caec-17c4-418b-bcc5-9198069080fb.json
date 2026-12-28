@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b017caec-17c4-418b-bcc5-9198069080fb",
+  "path": "plugins/aasb-design-studio/skills/interactive-portfolio",
+  "path_key": "plugins/aasb-design-studio/skills/interactive-portfolio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

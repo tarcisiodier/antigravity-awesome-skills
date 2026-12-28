@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fc7d19d4-b432-4e43-9a55-b9d9d5cc03ff",
+  "path": "plugins/agentic-awesome-skills-claude/skills/box-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/box-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

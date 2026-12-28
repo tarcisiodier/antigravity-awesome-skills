@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "26a9ad5b-d525-4f08-8d1f-2fc70e4d8f1b",
+  "path": "skills/platformer",
+  "path_key": "skills/platformer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

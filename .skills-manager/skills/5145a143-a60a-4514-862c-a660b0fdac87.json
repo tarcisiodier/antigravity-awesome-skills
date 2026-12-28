@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5145a143-a60a-4514-862c-a660b0fdac87",
+  "path": "skills/veille-mcp",
+  "path_key": "skills/veille-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

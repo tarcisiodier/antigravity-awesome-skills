@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8764273d-9f25-4087-9c17-403f6b5b8d7f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-identity-dotnet",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-identity-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

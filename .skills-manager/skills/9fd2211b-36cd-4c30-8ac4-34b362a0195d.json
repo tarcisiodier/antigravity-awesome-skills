@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9fd2211b-36cd-4c30-8ac4-34b362a0195d",
+  "path": "skills/motion-art-direction",
+  "path_key": "skills/motion-art-direction",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

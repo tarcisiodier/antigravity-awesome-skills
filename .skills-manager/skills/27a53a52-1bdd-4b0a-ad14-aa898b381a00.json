@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "27a53a52-1bdd-4b0a-ad14-aa898b381a00",
+  "path": "plugins/agentic-awesome-skills-claude/skills/intended-vs-implemented",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/intended-vs-implemented",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

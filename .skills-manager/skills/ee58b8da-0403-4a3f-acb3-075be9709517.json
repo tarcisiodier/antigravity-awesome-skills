@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ee58b8da-0403-4a3f-acb3-075be9709517",
+  "path": "skills/x402-express-wrapper",
+  "path_key": "skills/x402-express-wrapper",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

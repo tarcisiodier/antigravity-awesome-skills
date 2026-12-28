@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "151c45da-b8fa-457e-9775-b62c62428a45",
+  "path": "plugins/agentic-awesome-skills-claude/skills/nft-standards",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/nft-standards",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

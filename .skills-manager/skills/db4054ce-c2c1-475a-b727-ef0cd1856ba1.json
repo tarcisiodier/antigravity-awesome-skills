@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "db4054ce-c2c1-475a-b727-ef0cd1856ba1",
+  "path": "skills/code-reviewer",
+  "path_key": "skills/code-reviewer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0016c32b-0cf7-4873-a499-9ec9a428de83",
+  "path": "skills/unity-physics",
+  "path_key": "skills/unity-physics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

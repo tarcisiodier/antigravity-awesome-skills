@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8462e6a6-6bdc-4316-9f72-74e3049c64f3",
+  "path": "skills/render-automation",
+  "path_key": "skills/render-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

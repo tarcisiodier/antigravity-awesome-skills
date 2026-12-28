@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b2611abe-8751-4ae4-a601-42134c7e87e1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/bagit-payload-fixity-verification",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/bagit-payload-fixity-verification",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

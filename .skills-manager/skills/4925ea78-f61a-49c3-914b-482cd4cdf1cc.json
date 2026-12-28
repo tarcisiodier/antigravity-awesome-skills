@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4925ea78-f61a-49c3-914b-482cd4cdf1cc",
+  "path": "skills/unity-ecs-patterns",
+  "path_key": "skills/unity-ecs-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

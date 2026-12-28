@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "05e2b786-ca5c-49d4-9988-0e720a1aecc0",
+  "path": "skills/ast-grep-codemods",
+  "path_key": "skills/ast-grep-codemods",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

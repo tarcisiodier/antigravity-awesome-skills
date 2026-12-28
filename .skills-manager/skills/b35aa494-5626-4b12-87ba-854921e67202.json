@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b35aa494-5626-4b12-87ba-854921e67202",
+  "path": "skills/libreoffice/calc",
+  "path_key": "skills/libreoffice/calc",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

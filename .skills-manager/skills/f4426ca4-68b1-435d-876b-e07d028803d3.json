@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f4426ca4-68b1-435d-876b-e07d028803d3",
+  "path": "plugins/agentic-awesome-skills/skills/podcast-generation",
+  "path_key": "plugins/agentic-awesome-skills/skills/podcast-generation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

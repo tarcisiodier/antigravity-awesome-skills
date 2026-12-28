@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "daf46810-51fe-40aa-9e1c-3223c5b31690",
+  "path": "plugins/agentic-awesome-skills/skills/devlog-poster",
+  "path_key": "plugins/agentic-awesome-skills/skills/devlog-poster",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

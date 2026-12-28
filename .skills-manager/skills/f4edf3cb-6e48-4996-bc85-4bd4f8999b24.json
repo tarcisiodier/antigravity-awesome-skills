@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f4edf3cb-6e48-4996-bc85-4bd4f8999b24",
+  "path": "plugins/agentic-awesome-skills-claude/skills/godot-multiplayer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/godot-multiplayer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

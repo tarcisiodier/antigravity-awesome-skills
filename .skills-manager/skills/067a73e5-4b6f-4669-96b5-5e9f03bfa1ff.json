@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "067a73e5-4b6f-4669-96b5-5e9f03bfa1ff",
+  "path": "plugins/agentic-awesome-skills-claude/skills/nia-teams-agent-bridge",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/nia-teams-agent-bridge",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

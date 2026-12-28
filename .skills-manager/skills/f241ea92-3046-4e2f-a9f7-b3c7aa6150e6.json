@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f241ea92-3046-4e2f-a9f7-b3c7aa6150e6",
+  "path": "skills/avalonia-layout-zafiro",
+  "path_key": "skills/avalonia-layout-zafiro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

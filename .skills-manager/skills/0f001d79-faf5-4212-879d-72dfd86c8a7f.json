@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0f001d79-faf5-4212-879d-72dfd86c8a7f",
+  "path": "skills/developer-churn",
+  "path_key": "skills/developer-churn",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

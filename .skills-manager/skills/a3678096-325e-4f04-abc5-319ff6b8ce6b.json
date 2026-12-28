@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a3678096-325e-4f04-abc5-319ff6b8ce6b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/harvey-specter",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/harvey-specter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

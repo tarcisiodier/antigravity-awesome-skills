@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "15d97c61-e865-4b87-abc2-7fc98d600a88",
+  "path": "plugins/agentic-awesome-skills/skills/capturekit-mcp",
+  "path_key": "plugins/agentic-awesome-skills/skills/capturekit-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

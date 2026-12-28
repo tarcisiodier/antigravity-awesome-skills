@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3ac7bec5-8f6b-4e0c-9ed6-e0e40250c229",
+  "path": "plugins/agentic-awesome-skills-claude/skills/yir-media",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/yir-media",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

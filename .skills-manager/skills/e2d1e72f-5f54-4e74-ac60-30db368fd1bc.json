@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e2d1e72f-5f54-4e74-ac60-30db368fd1bc",
+  "path": "skills/rexphone",
+  "path_key": "skills/rexphone",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

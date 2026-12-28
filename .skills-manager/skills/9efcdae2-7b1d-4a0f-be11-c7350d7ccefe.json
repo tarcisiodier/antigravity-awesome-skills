@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9efcdae2-7b1d-4a0f-be11-c7350d7ccefe",
+  "path": "plugins/agentic-awesome-skills/skills/python-subprocess-pipe-capture",
+  "path_key": "plugins/agentic-awesome-skills/skills/python-subprocess-pipe-capture",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

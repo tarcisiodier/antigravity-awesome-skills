@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e9996078-8e05-4b06-b8de-067d6ebec07f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/music-generation-studio",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/music-generation-studio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

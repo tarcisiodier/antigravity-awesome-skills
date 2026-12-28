@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "320c50a9-0235-4569-b5bb-c5d10a2b621c",
+  "path": "skills/blender-medical-animation",
+  "path_key": "skills/blender-medical-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

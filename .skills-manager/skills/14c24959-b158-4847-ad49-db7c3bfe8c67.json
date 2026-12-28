@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "14c24959-b158-4847-ad49-db7c3bfe8c67",
+  "path": "skills/vendor-management",
+  "path_key": "skills/vendor-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b5603e6a-2476-4af1-9510-c1ce620a89d1",
+  "path": "skills/shopify-firebase-app",
+  "path_key": "skills/shopify-firebase-app",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

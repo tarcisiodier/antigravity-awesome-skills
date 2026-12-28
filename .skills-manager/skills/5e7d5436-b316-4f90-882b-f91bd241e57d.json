@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5e7d5436-b316-4f90-882b-f91bd241e57d",
+  "path": "skills/fp-types-ref",
+  "path_key": "skills/fp-types-ref",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

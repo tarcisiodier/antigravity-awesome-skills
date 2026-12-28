@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ea437c78-8cb5-4d5c-99a4-859b166e8a7e",
+  "path": "skills/apify-ecommerce",
+  "path_key": "skills/apify-ecommerce",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

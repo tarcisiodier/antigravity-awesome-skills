@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bbbfd412-8eb7-44f1-a0e8-3c701766ac79",
+  "path": "plugins/aasb-aas-devops-cloud/skills/deployment-procedures",
+  "path_key": "plugins/aasb-aas-devops-cloud/skills/deployment-procedures",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

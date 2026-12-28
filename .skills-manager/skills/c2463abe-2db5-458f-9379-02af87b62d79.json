@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c2463abe-2db5-458f-9379-02af87b62d79",
+  "path": "plugins/agentic-awesome-skills/skills/using-lwc",
+  "path_key": "plugins/agentic-awesome-skills/skills/using-lwc",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

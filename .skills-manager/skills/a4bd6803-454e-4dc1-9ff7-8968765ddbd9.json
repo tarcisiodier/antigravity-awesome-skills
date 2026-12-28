@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a4bd6803-454e-4dc1-9ff7-8968765ddbd9",
+  "path": "skills/obsidian-cli",
+  "path_key": "skills/obsidian-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

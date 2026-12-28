@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c370ab35-caf2-4ad6-8286-2e44c84648ea",
+  "path": "skills/vietqr-emv-offline",
+  "path_key": "skills/vietqr-emv-offline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

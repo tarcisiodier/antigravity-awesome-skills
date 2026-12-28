@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e2f88bce-e9a6-4eaa-9058-d944ee16ecf2",
+  "path": "plugins/agentic-awesome-skills/skills/developer-listening",
+  "path_key": "plugins/agentic-awesome-skills/skills/developer-listening",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

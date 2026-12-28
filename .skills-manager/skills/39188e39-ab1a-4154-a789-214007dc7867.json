@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "39188e39-ab1a-4154-a789-214007dc7867",
+  "path": "skills/ai-code-review-triage",
+  "path_key": "skills/ai-code-review-triage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

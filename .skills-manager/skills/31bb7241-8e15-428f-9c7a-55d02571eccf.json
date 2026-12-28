@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "31bb7241-8e15-428f-9c7a-55d02571eccf",
+  "path": "plugins/agentic-awesome-skills/skills/interview-coach",
+  "path_key": "plugins/agentic-awesome-skills/skills/interview-coach",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

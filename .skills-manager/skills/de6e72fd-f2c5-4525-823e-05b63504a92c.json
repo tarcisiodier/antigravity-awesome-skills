@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "de6e72fd-f2c5-4525-823e-05b63504a92c",
+  "path": "skills/apify-integration-development",
+  "path_key": "skills/apify-integration-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

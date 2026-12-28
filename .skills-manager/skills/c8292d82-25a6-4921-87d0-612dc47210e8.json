@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c8292d82-25a6-4921-87d0-612dc47210e8",
+  "path": "plugins/agentic-awesome-skills/skills/lintlang-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/lintlang-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7c7c5549-a7f8-4ed0-b893-f8392a56cfc4",
+  "path": "skills/perq",
+  "path_key": "skills/perq",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

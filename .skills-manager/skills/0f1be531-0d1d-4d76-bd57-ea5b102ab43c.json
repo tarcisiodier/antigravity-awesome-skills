@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0f1be531-0d1d-4d76-bd57-ea5b102ab43c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/mcp-registry-lint",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/mcp-registry-lint",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

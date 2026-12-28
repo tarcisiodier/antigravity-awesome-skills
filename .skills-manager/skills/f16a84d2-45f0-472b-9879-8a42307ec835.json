@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f16a84d2-45f0-472b-9879-8a42307ec835",
+  "path": "plugins/agentic-awesome-skills-claude/skills/api-patterns",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/api-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

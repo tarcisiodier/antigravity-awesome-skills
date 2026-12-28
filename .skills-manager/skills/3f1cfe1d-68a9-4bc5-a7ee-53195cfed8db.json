@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3f1cfe1d-68a9-4bc5-a7ee-53195cfed8db",
+  "path": "skills/returns-reverse-logistics",
+  "path_key": "skills/returns-reverse-logistics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

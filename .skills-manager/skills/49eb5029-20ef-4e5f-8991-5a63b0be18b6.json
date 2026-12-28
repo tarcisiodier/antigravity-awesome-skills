@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "49eb5029-20ef-4e5f-8991-5a63b0be18b6",
+  "path": "plugins/agentic-awesome-skills/skills/test-framework-migration-skill",
+  "path_key": "plugins/agentic-awesome-skills/skills/test-framework-migration-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

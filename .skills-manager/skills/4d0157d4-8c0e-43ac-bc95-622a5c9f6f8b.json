@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4d0157d4-8c0e-43ac-bc95-622a5c9f6f8b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/stellar-anchor-integration",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/stellar-anchor-integration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

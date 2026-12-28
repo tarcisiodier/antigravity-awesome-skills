@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b469693f-84da-46d3-8141-3c067153180a",
+  "path": "skills/azure-resource-manager-cosmosdb-dotnet",
+  "path_key": "skills/azure-resource-manager-cosmosdb-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

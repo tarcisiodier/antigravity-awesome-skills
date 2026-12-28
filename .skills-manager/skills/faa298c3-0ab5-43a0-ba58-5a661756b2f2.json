@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "faa298c3-0ab5-43a0-ba58-5a661756b2f2",
+  "path": "plugins/agentic-awesome-skills-claude/skills/rust-pro",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/rust-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "01290f57-37f6-448a-a289-eac025a41767",
+  "path": "skills/browser-bridge",
+  "path_key": "skills/browser-bridge",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

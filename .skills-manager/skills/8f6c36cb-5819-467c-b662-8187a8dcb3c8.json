@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8f6c36cb-5819-467c-b662-8187a8dcb3c8",
+  "path": "skills/obtain-coupons-all-in-one",
+  "path_key": "skills/obtain-coupons-all-in-one",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dd6c4316-ffde-4622-8428-9e9756c5e55e",
+  "path": "skills/cicd-automation-workflow-automate",
+  "path_key": "skills/cicd-automation-workflow-automate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

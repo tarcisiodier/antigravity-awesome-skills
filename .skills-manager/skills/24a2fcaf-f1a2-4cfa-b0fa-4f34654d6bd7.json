@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "24a2fcaf-f1a2-4cfa-b0fa-4f34654d6bd7",
+  "path": "skills/gbp-local-seo-intent",
+  "path_key": "skills/gbp-local-seo-intent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

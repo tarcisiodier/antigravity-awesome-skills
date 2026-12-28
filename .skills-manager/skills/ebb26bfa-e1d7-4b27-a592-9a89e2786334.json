@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ebb26bfa-e1d7-4b27-a592-9a89e2786334",
+  "path": "plugins/agentic-awesome-skills/skills/social-post-writer-seo",
+  "path_key": "plugins/agentic-awesome-skills/skills/social-post-writer-seo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

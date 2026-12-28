@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f4a57333-40fd-41bc-a123-c8f39309df03",
+  "path": "skills/accept-session",
+  "path_key": "skills/accept-session",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

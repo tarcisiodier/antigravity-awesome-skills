@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "179e77b7-6131-4450-a49a-020fa9f50fa4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-servicebus-rust",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-servicebus-rust",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0981b6d9-786f-4630-bdb4-82300207b912",
+  "path": "skills/unsloth-finetuning",
+  "path_key": "skills/unsloth-finetuning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

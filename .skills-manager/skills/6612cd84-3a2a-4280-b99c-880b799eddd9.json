@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6612cd84-3a2a-4280-b99c-880b799eddd9",
+  "path": "skills/threat-intelligence",
+  "path_key": "skills/threat-intelligence",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

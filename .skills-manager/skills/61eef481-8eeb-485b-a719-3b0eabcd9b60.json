@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "61eef481-8eeb-485b-a719-3b0eabcd9b60",
+  "path": "plugins/agentic-awesome-skills-claude/skills/headline-psychologist",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/headline-psychologist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

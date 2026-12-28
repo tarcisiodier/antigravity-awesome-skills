@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5dd9fff4-540a-49f3-81e3-289cfba4e49d",
+  "path": "skills/announcement-board",
+  "path_key": "skills/announcement-board",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

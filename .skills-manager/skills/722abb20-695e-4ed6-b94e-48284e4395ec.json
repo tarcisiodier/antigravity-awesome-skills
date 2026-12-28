@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "722abb20-695e-4ed6-b94e-48284e4395ec",
+  "path": "plugins/agentic-awesome-skills-claude/skills/break-ui",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/break-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

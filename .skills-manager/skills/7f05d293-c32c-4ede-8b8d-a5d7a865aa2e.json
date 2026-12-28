@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7f05d293-c32c-4ede-8b8d-a5d7a865aa2e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/pagespeed-enhancer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/pagespeed-enhancer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "07a43fd8-4f6a-4478-be9d-ec54e6353876",
+  "path": "skills/session-reels",
+  "path_key": "skills/session-reels",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

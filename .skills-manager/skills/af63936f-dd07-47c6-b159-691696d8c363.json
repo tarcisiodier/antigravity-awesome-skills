@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "af63936f-dd07-47c6-b159-691696d8c363",
+  "path": "skills/social-post-writer-seo",
+  "path_key": "skills/social-post-writer-seo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

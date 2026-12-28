@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "488851d9-f1a8-4288-9a8e-fb664fb75fbb",
+  "path": "plugins/aasb-aas-api-platform-builder/skills/auth-implementation-patterns",
+  "path_key": "plugins/aasb-aas-api-platform-builder/skills/auth-implementation-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

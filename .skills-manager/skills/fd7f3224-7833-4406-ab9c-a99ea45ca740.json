@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fd7f3224-7833-4406-ab9c-a99ea45ca740",
+  "path": "skills/hunt-idor",
+  "path_key": "skills/hunt-idor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

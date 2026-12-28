@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "62ccfc55-7f51-4368-89a1-7768d967d52e",
+  "path": "plugins/agentic-awesome-skills/skills/mcp-builder-ms",
+  "path_key": "plugins/agentic-awesome-skills/skills/mcp-builder-ms",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

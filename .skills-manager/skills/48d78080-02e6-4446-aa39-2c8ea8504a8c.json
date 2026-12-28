@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "48d78080-02e6-4446-aa39-2c8ea8504a8c",
+  "path": "skills/design-it/holographic-ui",
+  "path_key": "skills/design-it/holographic-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

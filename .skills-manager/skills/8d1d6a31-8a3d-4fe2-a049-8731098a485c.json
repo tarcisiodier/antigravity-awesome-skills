@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8d1d6a31-8a3d-4fe2-a049-8731098a485c",
+  "path": "skills/city2graph",
+  "path_key": "skills/city2graph",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

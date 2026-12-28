@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5773e633-e59c-4a03-95e5-9ac2e5028378",
+  "path": "skills/instructree",
+  "path_key": "skills/instructree",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

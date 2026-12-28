@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "921dcd51-69d3-4e1a-bd49-d9d84d5142b2",
+  "path": "plugins/agentic-awesome-skills/skills/inspect-ai-regression-check",
+  "path_key": "plugins/agentic-awesome-skills/skills/inspect-ai-regression-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

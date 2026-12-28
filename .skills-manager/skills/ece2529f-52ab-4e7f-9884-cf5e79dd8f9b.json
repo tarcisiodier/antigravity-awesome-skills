@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ece2529f-52ab-4e7f-9884-cf5e79dd8f9b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/wiki-qa",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/wiki-qa",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

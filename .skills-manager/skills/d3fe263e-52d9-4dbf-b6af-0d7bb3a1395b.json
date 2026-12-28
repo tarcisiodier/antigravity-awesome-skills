@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d3fe263e-52d9-4dbf-b6af-0d7bb3a1395b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/chrome-extension-developer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/chrome-extension-developer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

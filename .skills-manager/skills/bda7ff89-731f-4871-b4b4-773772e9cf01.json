@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bda7ff89-731f-4871-b4b4-773772e9cf01",
+  "path": "plugins/agentic-awesome-skills-claude/skills/proof-kb",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/proof-kb",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8880f399-758a-4b33-88f5-a49c8db1692c",
+  "path": "skills/access-review",
+  "path_key": "skills/access-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f23f48d8-31a1-426f-a1ba-f737a5bf3e66",
+  "path": "plugins/agentic-awesome-skills/skills/genie-4-live-world",
+  "path_key": "plugins/agentic-awesome-skills/skills/genie-4-live-world",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5815946d-5f88-4b03-816f-610036d68088",
+  "path": "skills/score-eval",
+  "path_key": "skills/score-eval",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

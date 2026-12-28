@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7bf5530c-828f-4294-af60-45906344ca3a",
+  "path": "plugins/agentic-awesome-skills/skills/go-in-depth",
+  "path_key": "plugins/agentic-awesome-skills/skills/go-in-depth",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

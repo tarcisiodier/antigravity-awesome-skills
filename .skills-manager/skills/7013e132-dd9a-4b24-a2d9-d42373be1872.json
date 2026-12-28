@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7013e132-dd9a-4b24-a2d9-d42373be1872",
+  "path": "plugins/agentic-awesome-skills-claude/skills/offer-appointment",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/offer-appointment",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3e77e6d0-06c6-40cc-95b0-b809439f97ef",
+  "path": "plugins/agentic-awesome-skills-claude/skills/brendangregg-use-tsa",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/brendangregg-use-tsa",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

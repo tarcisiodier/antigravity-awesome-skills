@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ede39c27-4f9f-471f-80ee-da01f73e51ea",
+  "path": "skills/basecamp-automation",
+  "path_key": "skills/basecamp-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

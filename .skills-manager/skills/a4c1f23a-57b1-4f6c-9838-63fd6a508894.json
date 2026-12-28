@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a4c1f23a-57b1-4f6c-9838-63fd6a508894",
+  "path": "plugins/aasb-skill-author/skills/writing-skills",
+  "path_key": "plugins/aasb-skill-author/skills/writing-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

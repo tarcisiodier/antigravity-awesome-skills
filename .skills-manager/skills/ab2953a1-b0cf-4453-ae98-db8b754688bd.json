@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ab2953a1-b0cf-4453-ae98-db8b754688bd",
+  "path": "skills/blender-scene-assembly",
+  "path_key": "skills/blender-scene-assembly",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

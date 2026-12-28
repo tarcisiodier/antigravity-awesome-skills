@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "19eb35eb-f48e-425e-ae27-352cf4987ca8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ponder",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ponder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

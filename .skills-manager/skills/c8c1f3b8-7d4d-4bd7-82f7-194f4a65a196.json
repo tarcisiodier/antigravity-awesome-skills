@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c8c1f3b8-7d4d-4bd7-82f7-194f4a65a196",
+  "path": "skills/offboarding-exit",
+  "path_key": "skills/offboarding-exit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

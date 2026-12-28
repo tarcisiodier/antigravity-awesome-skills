@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b7e2c809-1c85-423d-a5a8-f540d7a3523c",
+  "path": "skills/segment-cdp",
+  "path_key": "skills/segment-cdp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

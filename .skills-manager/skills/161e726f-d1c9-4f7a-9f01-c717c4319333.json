@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "161e726f-d1c9-4f7a-9f01-c717c4319333",
+  "path": "plugins/agentic-awesome-skills-claude/skills/itwalks",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/itwalks",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

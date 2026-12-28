@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "224e4d91-33fd-4627-8caf-e0efd42bac76",
+  "path": "plugins/agentic-awesome-skills/skills/python-multiprocessing-queue-drain",
+  "path_key": "plugins/agentic-awesome-skills/skills/python-multiprocessing-queue-drain",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

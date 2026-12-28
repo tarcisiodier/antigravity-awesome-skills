@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c8c0063f-4019-437a-9af8-614c47481b64",
+  "path": "skills/unpolish-ai-writing",
+  "path_key": "skills/unpolish-ai-writing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

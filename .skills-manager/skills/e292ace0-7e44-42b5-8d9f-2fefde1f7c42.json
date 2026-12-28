@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e292ace0-7e44-42b5-8d9f-2fefde1f7c42",
+  "path": "plugins/agentic-awesome-skills-claude/skills/doubt-driven-development",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/doubt-driven-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

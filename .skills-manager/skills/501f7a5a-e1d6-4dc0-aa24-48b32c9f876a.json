@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "501f7a5a-e1d6-4dc0-aa24-48b32c9f876a",
+  "path": "skills/product-decision-agent",
+  "path_key": "skills/product-decision-agent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

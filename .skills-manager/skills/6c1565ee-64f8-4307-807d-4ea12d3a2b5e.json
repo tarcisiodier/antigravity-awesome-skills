@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6c1565ee-64f8-4307-807d-4ea12d3a2b5e",
+  "path": "skills/boring-marketing-meta-ads",
+  "path_key": "skills/boring-marketing-meta-ads",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e8f0e359-b46f-4d97-b6f7-c2e5470a6adc",
+  "path": "plugins/agentic-awesome-skills-claude/skills/long-tail-keyword-generator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/long-tail-keyword-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

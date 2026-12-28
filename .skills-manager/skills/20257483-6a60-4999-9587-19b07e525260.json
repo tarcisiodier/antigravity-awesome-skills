@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "20257483-6a60-4999-9587-19b07e525260",
+  "path": "skills/gitlab-automation",
+  "path_key": "skills/gitlab-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

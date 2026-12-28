@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bf99c7c7-052d-42c6-9c8c-00a79f2b1290",
+  "path": "plugins/agentic-awesome-skills/skills/brooks-test",
+  "path_key": "plugins/agentic-awesome-skills/skills/brooks-test",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4e032032-eae0-4d11-8a88-26fb23ba6c04",
+  "path": "skills/odoo-l10n-compliance",
+  "path_key": "skills/odoo-l10n-compliance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

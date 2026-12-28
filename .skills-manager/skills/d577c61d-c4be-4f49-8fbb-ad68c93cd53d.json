@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d577c61d-c4be-4f49-8fbb-ad68c93cd53d",
+  "path": "skills/seo-meta-optimizer",
+  "path_key": "skills/seo-meta-optimizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

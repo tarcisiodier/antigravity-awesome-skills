@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "05bae937-d554-4d0a-830b-c435120bed89",
+  "path": "skills/zapier-make-patterns",
+  "path_key": "skills/zapier-make-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

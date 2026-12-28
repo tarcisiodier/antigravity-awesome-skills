@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1a0947b5-0e41-40a8-8dcb-d245e64a1cca",
+  "path": "skills/accint-frames",
+  "path_key": "skills/accint-frames",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

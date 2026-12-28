@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "db941b09-6e84-46e4-a76c-d44c65a41130",
+  "path": "skills/ebitengine-game",
+  "path_key": "skills/ebitengine-game",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

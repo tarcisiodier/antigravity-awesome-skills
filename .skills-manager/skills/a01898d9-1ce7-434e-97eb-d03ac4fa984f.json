@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a01898d9-1ce7-434e-97eb-d03ac4fa984f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hyperframes-cli",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hyperframes-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

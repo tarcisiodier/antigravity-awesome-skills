@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a59dc23c-5b8d-4321-bddf-d190f734a3c2",
+  "path": "plugins/agentic-awesome-skills/skills/tastegate",
+  "path_key": "plugins/agentic-awesome-skills/skills/tastegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

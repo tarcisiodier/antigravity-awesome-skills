@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e2990f1a-17b4-4c40-aa11-37013eab7dcf",
+  "path": "skills/game-development/multiplayer",
+  "path_key": "skills/game-development/multiplayer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f3c5fe63-ec98-44da-8022-ac03dab6f39e",
+  "path": "plugins/agentic-awesome-skills/skills/cucumber-skill",
+  "path_key": "plugins/agentic-awesome-skills/skills/cucumber-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

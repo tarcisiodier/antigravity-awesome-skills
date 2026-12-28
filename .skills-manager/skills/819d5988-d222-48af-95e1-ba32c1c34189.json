@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "819d5988-d222-48af-95e1-ba32c1c34189",
+  "path": "skills/crossframe-notebook",
+  "path_key": "skills/crossframe-notebook",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

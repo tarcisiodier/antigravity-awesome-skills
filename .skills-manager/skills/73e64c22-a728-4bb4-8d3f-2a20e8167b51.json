@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "73e64c22-a728-4bb4-8d3f-2a20e8167b51",
+  "path": "plugins/agentic-awesome-skills-claude/skills/design-research-check",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/design-research-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

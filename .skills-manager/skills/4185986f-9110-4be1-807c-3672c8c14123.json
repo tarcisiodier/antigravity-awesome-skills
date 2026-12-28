@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4185986f-9110-4be1-807c-3672c8c14123",
+  "path": "plugins/aasb-aas-data-analytics/skills/claude-d3js-skill",
+  "path_key": "plugins/aasb-aas-data-analytics/skills/claude-d3js-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "51b1b224-a87f-465f-8dba-3663fd855caf",
+  "path": "plugins/agentic-awesome-skills/skills/vpn-setup",
+  "path_key": "plugins/agentic-awesome-skills/skills/vpn-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

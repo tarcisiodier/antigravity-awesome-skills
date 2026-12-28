@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a52a744c-0e71-4db8-8073-ec9638af17b9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/minecraft-bukkit-pro",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/minecraft-bukkit-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1138802b-33d1-4add-8361-bd4ae166e1dc",
+  "path": "skills/error-handling-patterns",
+  "path_key": "skills/error-handling-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

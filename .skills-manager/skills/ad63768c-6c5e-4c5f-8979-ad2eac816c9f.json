@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ad63768c-6c5e-4c5f-8979-ad2eac816c9f",
+  "path": "skills/azure-ai-transcription-py",
+  "path_key": "skills/azure-ai-transcription-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

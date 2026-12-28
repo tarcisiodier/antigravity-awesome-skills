@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0d5d5473-6c11-4bcd-8c1c-39881ddb718c",
+  "path": "skills/powershell-process-argument-list",
+  "path_key": "skills/powershell-process-argument-list",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

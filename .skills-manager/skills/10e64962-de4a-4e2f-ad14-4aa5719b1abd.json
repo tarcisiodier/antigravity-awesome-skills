@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "10e64962-de4a-4e2f-ad14-4aa5719b1abd",
+  "path": "skills/firebase",
+  "path_key": "skills/firebase",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

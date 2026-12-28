@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ceea83a2-660b-4c93-ba55-6628940f03f9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/gcp-cloud-run",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/gcp-cloud-run",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

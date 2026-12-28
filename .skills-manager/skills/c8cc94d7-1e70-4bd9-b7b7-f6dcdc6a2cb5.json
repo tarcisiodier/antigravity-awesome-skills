@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c8cc94d7-1e70-4bd9-b7b7-f6dcdc6a2cb5",
+  "path": "skills/shipping-and-launch",
+  "path_key": "skills/shipping-and-launch",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

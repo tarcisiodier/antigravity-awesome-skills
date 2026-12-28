@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b8ac3087-aba7-46bf-99e4-ab42853511d9",
+  "path": "skills/robots-txt-validator",
+  "path_key": "skills/robots-txt-validator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

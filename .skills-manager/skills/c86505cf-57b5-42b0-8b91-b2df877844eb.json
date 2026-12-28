@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c86505cf-57b5-42b0-8b91-b2df877844eb",
+  "path": "skills/eas-observe",
+  "path_key": "skills/eas-observe",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

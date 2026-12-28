@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4ffb20a8-db9d-4649-8001-fe280d676533",
+  "path": "skills/memory-systems",
+  "path_key": "skills/memory-systems",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

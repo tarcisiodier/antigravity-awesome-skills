@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1ac65830-c38c-40d6-9185-6cf2b3d08120",
+  "path": "plugins/agentic-awesome-skills/skills/blender-genre-action-combat",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-genre-action-combat",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

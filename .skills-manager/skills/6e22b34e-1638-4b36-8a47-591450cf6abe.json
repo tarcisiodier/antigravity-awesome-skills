@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6e22b34e-1638-4b36-8a47-591450cf6abe",
+  "path": "skills/ci-cd-and-automation",
+  "path_key": "skills/ci-cd-and-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

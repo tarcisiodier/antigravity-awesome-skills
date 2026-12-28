@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fc569a8a-03cc-41f0-8fed-385d5db88183",
+  "path": "plugins/aasb-web-app/skills/nextjs-app-router-patterns",
+  "path_key": "plugins/aasb-web-app/skills/nextjs-app-router-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

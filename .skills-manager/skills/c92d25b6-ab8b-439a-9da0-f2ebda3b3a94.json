@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c92d25b6-ab8b-439a-9da0-f2ebda3b3a94",
+  "path": "skills/eas-app-stores",
+  "path_key": "skills/eas-app-stores",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

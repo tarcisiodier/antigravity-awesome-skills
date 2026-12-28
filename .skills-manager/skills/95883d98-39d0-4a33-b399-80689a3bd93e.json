@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "95883d98-39d0-4a33-b399-80689a3bd93e",
+  "path": "plugins/agentic-awesome-skills/skills/web3-rate-limiting-circuit-breaker",
+  "path_key": "plugins/agentic-awesome-skills/skills/web3-rate-limiting-circuit-breaker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

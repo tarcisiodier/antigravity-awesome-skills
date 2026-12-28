@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7dba4136-3408-4df0-923c-17ec29f824de",
+  "path": "plugins/agentic-awesome-skills/skills/opentype-sfnt-table-checksum-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/opentype-sfnt-table-checksum-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

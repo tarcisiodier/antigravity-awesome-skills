@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bd8df3bc-6253-470f-a8ad-90177dbdadfe",
+  "path": "plugins/agentic-awesome-skills-claude/skills/interview-coach",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/interview-coach",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

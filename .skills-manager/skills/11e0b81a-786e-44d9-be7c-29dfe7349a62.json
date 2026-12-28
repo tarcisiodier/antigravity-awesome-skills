@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "11e0b81a-786e-44d9-be7c-29dfe7349a62",
+  "path": "skills/django-access-review",
+  "path_key": "skills/django-access-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

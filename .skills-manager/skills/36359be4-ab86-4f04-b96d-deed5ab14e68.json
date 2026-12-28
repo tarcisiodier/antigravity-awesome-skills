@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "36359be4-ab86-4f04-b96d-deed5ab14e68",
+  "path": "plugins/agentic-awesome-skills/skills/jet-browser",
+  "path_key": "plugins/agentic-awesome-skills/skills/jet-browser",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

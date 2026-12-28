@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b747bcd3-d580-46cd-87b1-c6a5f582ef37",
+  "path": "plugins/agentic-awesome-skills/skills/nitrosend-klaviyo-migration",
+  "path_key": "plugins/agentic-awesome-skills/skills/nitrosend-klaviyo-migration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

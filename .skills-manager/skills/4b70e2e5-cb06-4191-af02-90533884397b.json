@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4b70e2e5-cb06-4191-af02-90533884397b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/dependency-management-deps-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/dependency-management-deps-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0af5406b-28c5-4b1e-b3e6-e7dcc37db1ea",
+  "path": "plugins/agentic-awesome-skills-claude/skills/bagit-payload-manifest-coverage-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/bagit-payload-manifest-coverage-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0cdecc89-78ec-4096-ab26-321c61b4cdd1",
+  "path": "skills/brooks-lint",
+  "path_key": "skills/brooks-lint",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

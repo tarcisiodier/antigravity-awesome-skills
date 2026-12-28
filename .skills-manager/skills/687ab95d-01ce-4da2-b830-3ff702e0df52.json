@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "687ab95d-01ce-4da2-b830-3ff702e0df52",
+  "path": "skills/linkedin-post-writer",
+  "path_key": "skills/linkedin-post-writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

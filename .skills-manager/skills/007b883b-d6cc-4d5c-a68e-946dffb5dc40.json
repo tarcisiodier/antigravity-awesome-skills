@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "007b883b-d6cc-4d5c-a68e-946dffb5dc40",
+  "path": "plugins/agentic-awesome-skills-claude/skills/sveltekit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/sveltekit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

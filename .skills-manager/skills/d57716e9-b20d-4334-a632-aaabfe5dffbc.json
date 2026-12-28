@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d57716e9-b20d-4334-a632-aaabfe5dffbc",
+  "path": "plugins/agentic-awesome-skills/skills/agent-harness-fault-injection",
+  "path_key": "plugins/agentic-awesome-skills/skills/agent-harness-fault-injection",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

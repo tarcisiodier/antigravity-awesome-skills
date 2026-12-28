@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b97beee6-8994-452a-9873-7fecc4b3f3e9",
+  "path": "skills/pilot-protocol",
+  "path_key": "skills/pilot-protocol",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

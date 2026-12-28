@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9c861fb0-c75e-42a5-a1ed-c024b6025828",
+  "path": "skills/domain-name-finder",
+  "path_key": "skills/domain-name-finder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

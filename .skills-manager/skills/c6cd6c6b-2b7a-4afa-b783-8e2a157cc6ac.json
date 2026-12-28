@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c6cd6c6b-2b7a-4afa-b783-8e2a157cc6ac",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hunt-llm-ai",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hunt-llm-ai",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

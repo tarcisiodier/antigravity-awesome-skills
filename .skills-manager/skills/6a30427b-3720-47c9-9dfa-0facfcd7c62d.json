@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6a30427b-3720-47c9-9dfa-0facfcd7c62d",
+  "path": "plugins/agentic-awesome-skills/skills/godot-physics",
+  "path_key": "plugins/agentic-awesome-skills/skills/godot-physics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7b5a73d4-4a58-4181-aa0c-8f99376bd997",
+  "path": "plugins/agentic-awesome-skills/skills/startup-it-troubleshooting",
+  "path_key": "plugins/agentic-awesome-skills/skills/startup-it-troubleshooting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

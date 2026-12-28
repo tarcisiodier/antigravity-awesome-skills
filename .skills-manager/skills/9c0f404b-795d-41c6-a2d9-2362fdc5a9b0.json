@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9c0f404b-795d-41c6-a2d9-2362fdc5a9b0",
+  "path": "skills/hunt-nosqli",
+  "path_key": "skills/hunt-nosqli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

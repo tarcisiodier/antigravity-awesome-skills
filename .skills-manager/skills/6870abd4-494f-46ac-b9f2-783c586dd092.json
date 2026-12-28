@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6870abd4-494f-46ac-b9f2-783c586dd092",
+  "path": "plugins/agentic-awesome-skills/skills/outreachagent",
+  "path_key": "plugins/agentic-awesome-skills/skills/outreachagent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

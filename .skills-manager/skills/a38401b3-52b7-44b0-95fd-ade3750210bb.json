@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a38401b3-52b7-44b0-95fd-ade3750210bb",
+  "path": "skills/claude-d3js-skill",
+  "path_key": "skills/claude-d3js-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

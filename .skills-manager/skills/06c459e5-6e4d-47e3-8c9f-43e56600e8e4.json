@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "06c459e5-6e4d-47e3-8c9f-43e56600e8e4",
+  "path": "skills/context-management-context-restore",
+  "path_key": "skills/context-management-context-restore",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

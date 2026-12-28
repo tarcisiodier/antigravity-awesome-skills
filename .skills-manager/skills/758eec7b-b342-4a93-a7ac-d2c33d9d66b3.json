@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "758eec7b-b342-4a93-a7ac-d2c33d9d66b3",
+  "path": "plugins/aasb-web-app/skills/javascript-pro",
+  "path_key": "plugins/aasb-web-app/skills/javascript-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

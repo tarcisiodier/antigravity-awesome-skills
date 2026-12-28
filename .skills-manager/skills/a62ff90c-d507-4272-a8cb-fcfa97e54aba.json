@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a62ff90c-d507-4272-a8cb-fcfa97e54aba",
+  "path": "skills/blender-prop-artist",
+  "path_key": "skills/blender-prop-artist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

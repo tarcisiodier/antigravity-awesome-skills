@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dd5a0719-0a11-40ce-b6ef-78a9d6d454da",
+  "path": "skills/malware-analysis",
+  "path_key": "skills/malware-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

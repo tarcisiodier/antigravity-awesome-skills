@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "40d0f24b-c283-42a6-9a5e-5bd6ab6b674a",
+  "path": "plugins/aasb-aas-security-engineer/skills/api-security-testing",
+  "path_key": "plugins/aasb-aas-security-engineer/skills/api-security-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

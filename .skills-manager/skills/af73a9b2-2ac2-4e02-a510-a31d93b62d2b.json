@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "af73a9b2-2ac2-4e02-a510-a31d93b62d2b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/malware-analyst",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/malware-analyst",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e35138c7-b220-4b51-a6dd-a606075cae39",
+  "path": "plugins/agentic-awesome-skills/skills/makepad-dsl",
+  "path_key": "plugins/agentic-awesome-skills/skills/makepad-dsl",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

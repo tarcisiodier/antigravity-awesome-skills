@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0eee5d3e-0649-4f6a-8c86-a2fda8f87178",
+  "path": "skills/apk-redteam-pipeline",
+  "path_key": "skills/apk-redteam-pipeline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

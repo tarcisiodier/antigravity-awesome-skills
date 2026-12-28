@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1295047f-a7bb-41b4-b2f7-88b9ffe4e669",
+  "path": "skills/gltf-material-uv-binding-audit",
+  "path_key": "skills/gltf-material-uv-binding-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

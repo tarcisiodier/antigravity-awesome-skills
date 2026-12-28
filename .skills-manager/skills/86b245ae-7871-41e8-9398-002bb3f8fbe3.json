@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "86b245ae-7871-41e8-9398-002bb3f8fbe3",
+  "path": "skills/culture-retention",
+  "path_key": "skills/culture-retention",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

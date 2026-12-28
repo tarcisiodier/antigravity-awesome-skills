@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d09530e2-181e-487c-9407-5981ad93eac0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/dora-metrics",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/dora-metrics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

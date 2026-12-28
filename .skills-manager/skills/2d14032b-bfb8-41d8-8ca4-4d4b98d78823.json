@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2d14032b-bfb8-41d8-8ca4-4d4b98d78823",
+  "path": "skills/post-quantum-crypto-audit",
+  "path_key": "skills/post-quantum-crypto-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

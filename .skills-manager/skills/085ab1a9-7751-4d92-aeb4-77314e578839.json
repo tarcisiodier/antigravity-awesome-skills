@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "085ab1a9-7751-4d92-aeb4-77314e578839",
+  "path": "skills/bug-hunter",
+  "path_key": "skills/bug-hunter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

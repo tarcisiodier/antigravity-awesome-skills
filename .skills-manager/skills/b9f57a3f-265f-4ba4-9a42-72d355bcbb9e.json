@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b9f57a3f-265f-4ba4-9a42-72d355bcbb9e",
+  "path": "skills/effect-smol-migration-guidance",
+  "path_key": "skills/effect-smol-migration-guidance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

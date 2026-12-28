@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "549fe4aa-9a88-4a62-a310-d4f2d2056a8f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/research-prompt",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/research-prompt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

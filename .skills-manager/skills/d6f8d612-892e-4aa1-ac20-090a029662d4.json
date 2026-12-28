@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d6f8d612-892e-4aa1-ac20-090a029662d4",
+  "path": "skills/zk-proof-verification-pipeline",
+  "path_key": "skills/zk-proof-verification-pipeline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

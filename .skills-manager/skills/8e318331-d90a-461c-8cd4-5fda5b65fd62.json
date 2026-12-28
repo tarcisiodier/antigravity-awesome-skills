@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8e318331-d90a-461c-8cd4-5fda5b65fd62",
+  "path": "skills/blender-genre-action-combat",
+  "path_key": "skills/blender-genre-action-combat",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

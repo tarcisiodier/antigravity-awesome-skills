@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9c2f79d0-9ab1-426b-b0a2-5dd1dd5c9755",
+  "path": "skills/backend-security-coder",
+  "path_key": "skills/backend-security-coder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

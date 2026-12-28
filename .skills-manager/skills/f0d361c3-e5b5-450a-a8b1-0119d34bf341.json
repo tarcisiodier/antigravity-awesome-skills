@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f0d361c3-e5b5-450a-a8b1-0119d34bf341",
+  "path": "skills/hig-technologies",
+  "path_key": "skills/hig-technologies",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

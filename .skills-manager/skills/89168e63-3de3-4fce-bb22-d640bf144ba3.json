@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "89168e63-3de3-4fce-bb22-d640bf144ba3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/liuguang-banlan-ui",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/liuguang-banlan-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

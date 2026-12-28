@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a88f6ec2-8dc9-45bd-b120-484bf9425982",
+  "path": "plugins/agentic-awesome-skills/skills/waf-setup",
+  "path_key": "plugins/agentic-awesome-skills/skills/waf-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

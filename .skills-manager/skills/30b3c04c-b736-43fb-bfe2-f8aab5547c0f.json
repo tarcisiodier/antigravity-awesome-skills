@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "30b3c04c-b736-43fb-bfe2-f8aab5547c0f",
+  "path": "plugins/agentic-awesome-skills/skills/remotion-to-hyperframes",
+  "path_key": "plugins/agentic-awesome-skills/skills/remotion-to-hyperframes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

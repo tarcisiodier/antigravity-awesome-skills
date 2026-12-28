@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e51620bc-e867-485e-83da-7c89c78a40a6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-appconfiguration-py",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-appconfiguration-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

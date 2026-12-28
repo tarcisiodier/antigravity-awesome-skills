@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "58656aa9-bb3d-48cd-91c5-84464ec2aa0a",
+  "path": "skills/molykit",
+  "path_key": "skills/molykit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "221cb46d-c9d1-4551-9b51-d409523ebfab",
+  "path": "plugins/agentic-awesome-skills-claude/skills/react-doctor-verified-cleanup",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/react-doctor-verified-cleanup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

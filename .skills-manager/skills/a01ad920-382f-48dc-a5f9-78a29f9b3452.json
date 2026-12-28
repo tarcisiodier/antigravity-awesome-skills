@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a01ad920-382f-48dc-a5f9-78a29f9b3452",
+  "path": "plugins/agentic-awesome-skills/skills/azure-ai-formrecognizer-java",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-ai-formrecognizer-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

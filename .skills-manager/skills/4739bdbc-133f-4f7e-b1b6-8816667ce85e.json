@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4739bdbc-133f-4f7e-b1b6-8816667ce85e",
+  "path": "skills/azure-eventgrid-py",
+  "path_key": "skills/azure-eventgrid-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

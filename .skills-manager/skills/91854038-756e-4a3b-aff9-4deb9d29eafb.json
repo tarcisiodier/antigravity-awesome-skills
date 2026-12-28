@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "91854038-756e-4a3b-aff9-4deb9d29eafb",
+  "path": "plugins/agentic-awesome-skills-claude/skills/telegram-channel-ads",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/telegram-channel-ads",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

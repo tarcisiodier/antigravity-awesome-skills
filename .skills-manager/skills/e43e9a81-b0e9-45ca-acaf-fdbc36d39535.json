@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e43e9a81-b0e9-45ca-acaf-fdbc36d39535",
+  "path": "plugins/agentic-awesome-skills/skills/xdg-mime-default-handler-resolution-testing",
+  "path_key": "plugins/agentic-awesome-skills/skills/xdg-mime-default-handler-resolution-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

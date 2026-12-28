@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5940cb09-dd1f-40d0-ab55-dc3d131d8af7",
+  "path": "plugins/agentic-awesome-skills-claude/skills/zero-trust",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/zero-trust",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

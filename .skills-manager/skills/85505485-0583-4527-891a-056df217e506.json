@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "85505485-0583-4527-891a-056df217e506",
+  "path": "plugins/agentic-awesome-skills/skills/email-marketing-bible",
+  "path_key": "plugins/agentic-awesome-skills/skills/email-marketing-bible",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c82db24d-e108-4edb-a5fd-0e995920b556",
+  "path": "skills/s3-multipart-completion-manifest-audit",
+  "path_key": "skills/s3-multipart-completion-manifest-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

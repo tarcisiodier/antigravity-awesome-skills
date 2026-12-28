@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "64394a7c-4406-40a2-b489-480bfa107635",
+  "path": "skills/a4a",
+  "path_key": "skills/a4a",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

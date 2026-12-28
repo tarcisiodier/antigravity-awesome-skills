@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f777d4b5-a623-4d52-9bb9-78f6d90f5327",
+  "path": "skills/azure-storage-queue-ts",
+  "path_key": "skills/azure-storage-queue-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

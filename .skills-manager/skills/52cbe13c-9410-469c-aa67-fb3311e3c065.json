@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "52cbe13c-9410-469c-aa67-fb3311e3c065",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-chibi-style",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-chibi-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

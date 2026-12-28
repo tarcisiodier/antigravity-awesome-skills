@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "16d1d52f-ab6a-448a-80b0-52c89dfd806c",
+  "path": "skills/project-development",
+  "path_key": "skills/project-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

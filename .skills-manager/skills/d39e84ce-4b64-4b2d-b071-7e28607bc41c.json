@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d39e84ce-4b64-4b2d-b071-7e28607bc41c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/reel-low-poly",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/reel-low-poly",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

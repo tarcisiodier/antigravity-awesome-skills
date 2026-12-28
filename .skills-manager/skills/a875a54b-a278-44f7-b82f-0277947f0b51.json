@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a875a54b-a278-44f7-b82f-0277947f0b51",
+  "path": "plugins/agentic-awesome-skills-claude/skills/device-frames",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/device-frames",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

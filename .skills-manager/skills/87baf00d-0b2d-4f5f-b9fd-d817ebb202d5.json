@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "87baf00d-0b2d-4f5f-b9fd-d817ebb202d5",
+  "path": "skills/whisperx-diarized-captions",
+  "path_key": "skills/whisperx-diarized-captions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

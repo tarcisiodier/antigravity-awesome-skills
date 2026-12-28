@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6c64869a-ad78-49f8-86af-1e0f7e379c1a",
+  "path": "skills/idea-darwin",
+  "path_key": "skills/idea-darwin",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

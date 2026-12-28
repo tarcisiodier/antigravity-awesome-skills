@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "86951f10-46ea-4c8e-9709-d5cde312b65f",
+  "path": "skills/expo-ui",
+  "path_key": "skills/expo-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

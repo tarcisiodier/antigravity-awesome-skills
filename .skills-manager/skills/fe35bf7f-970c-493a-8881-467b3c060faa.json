@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fe35bf7f-970c-493a-8881-467b3c060faa",
+  "path": "plugins/agentic-awesome-skills/skills/agy-delegate",
+  "path_key": "plugins/agentic-awesome-skills/skills/agy-delegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

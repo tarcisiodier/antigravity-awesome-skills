@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "181d26f7-5c1a-4ab2-a3c5-49b4395fd31c",
+  "path": "skills/arrowspace",
+  "path_key": "skills/arrowspace",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

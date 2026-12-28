@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "295bcd2a-5848-4d13-bd2f-3898c71715ee",
+  "path": "plugins/agentic-awesome-skills-claude/skills/kubernetes-deployment",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/kubernetes-deployment",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

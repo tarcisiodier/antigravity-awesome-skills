@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a3036b22-2175-4bb7-83fc-59b548c9c44f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/web-project-brainstorming",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/web-project-brainstorming",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

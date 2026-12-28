@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ffeb44aa-afe6-43a5-b572-9b5ae252290a",
+  "path": "plugins/aasb-aas-ai-product-evaluation-ops/skills/advanced-evaluation",
+  "path_key": "plugins/aasb-aas-ai-product-evaluation-ops/skills/advanced-evaluation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

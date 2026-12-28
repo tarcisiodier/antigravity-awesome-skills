@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4ede007a-bfec-47cc-832b-7420e22abfc6",
+  "path": "skills/windows-hardening",
+  "path_key": "skills/windows-hardening",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

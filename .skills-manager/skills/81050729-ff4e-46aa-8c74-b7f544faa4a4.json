@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "81050729-ff4e-46aa-8c74-b7f544faa4a4",
+  "path": "skills/square-automation",
+  "path_key": "skills/square-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

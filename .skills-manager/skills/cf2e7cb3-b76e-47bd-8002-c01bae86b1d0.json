@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cf2e7cb3-b76e-47bd-8002-c01bae86b1d0",
+  "path": "skills/avoid-ai-writing",
+  "path_key": "skills/avoid-ai-writing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

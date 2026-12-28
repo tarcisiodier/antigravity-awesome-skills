@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e347c73-1c5b-48b8-ae1f-12bd0c4eefaa",
+  "path": "plugins/agentic-bundle-aas-mobile-app-builder/skills/mobile-developer",
+  "path_key": "plugins/agentic-bundle-aas-mobile-app-builder/skills/mobile-developer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

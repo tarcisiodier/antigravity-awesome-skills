@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "776c4434-6a3c-4862-b855-4c03f7c1daf3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hunt-dispatch",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hunt-dispatch",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

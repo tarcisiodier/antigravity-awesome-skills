@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d54de8a7-466c-4b99-a714-b45d7481bd86",
+  "path": "skills/azure-ai-ml-py",
+  "path_key": "skills/azure-ai-ml-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

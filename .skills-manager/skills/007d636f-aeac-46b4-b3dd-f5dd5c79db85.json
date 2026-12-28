@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "007d636f-aeac-46b4-b3dd-f5dd5c79db85",
+  "path": "plugins/agentic-awesome-skills/skills/gbp-local-seo-intent",
+  "path_key": "plugins/agentic-awesome-skills/skills/gbp-local-seo-intent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

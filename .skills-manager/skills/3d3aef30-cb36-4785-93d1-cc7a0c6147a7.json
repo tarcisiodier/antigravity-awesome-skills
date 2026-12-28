@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3d3aef30-cb36-4785-93d1-cc7a0c6147a7",
+  "path": "plugins/agentic-awesome-skills/skills/parallel-workstream-delegation",
+  "path_key": "plugins/agentic-awesome-skills/skills/parallel-workstream-delegation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f385378f-1edd-4f40-b9d8-4cad0250f900",
+  "path": "skills/using-agent-skills",
+  "path_key": "skills/using-agent-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

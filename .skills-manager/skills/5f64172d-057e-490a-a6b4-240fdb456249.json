@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5f64172d-057e-490a-a6b4-240fdb456249",
+  "path": "plugins/agentic-awesome-skills/skills/podcast-local-notes",
+  "path_key": "plugins/agentic-awesome-skills/skills/podcast-local-notes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

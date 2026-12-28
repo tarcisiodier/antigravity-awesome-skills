@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a57067a4-08a1-43e2-99ef-2cca5dd5b145",
+  "path": "plugins/agentic-awesome-skills/skills/accounting-audit-system-builder",
+  "path_key": "plugins/agentic-awesome-skills/skills/accounting-audit-system-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

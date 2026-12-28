@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "03be7725-5991-4fd6-a56c-66188d318b4e",
+  "path": "plugins/agentic-awesome-skills/skills/cohesivity",
+  "path_key": "plugins/agentic-awesome-skills/skills/cohesivity",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "53435c64-6da6-4421-9edd-afeed9ccaa72",
+  "path": "plugins/agentic-awesome-skills/skills/zapier-make-patterns",
+  "path_key": "plugins/agentic-awesome-skills/skills/zapier-make-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

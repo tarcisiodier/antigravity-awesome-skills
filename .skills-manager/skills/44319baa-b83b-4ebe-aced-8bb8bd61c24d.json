@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "44319baa-b83b-4ebe-aced-8bb8bd61c24d",
+  "path": "skills/attack-chain",
+  "path_key": "skills/attack-chain",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cc678cf7-39fd-4ae1-90e1-9c479f0227d7",
+  "path": "plugins/agentic-awesome-skills/skills/stitch-ui-design",
+  "path_key": "plugins/agentic-awesome-skills/skills/stitch-ui-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

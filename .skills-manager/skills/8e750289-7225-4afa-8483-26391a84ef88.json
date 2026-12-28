@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8e750289-7225-4afa-8483-26391a84ef88",
+  "path": "plugins/agentic-awesome-skills-claude/skills/mcp-security-evidence-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/mcp-security-evidence-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

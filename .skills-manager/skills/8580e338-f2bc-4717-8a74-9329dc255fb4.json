@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8580e338-f2bc-4717-8a74-9329dc255fb4",
+  "path": "skills/reverse-any-video",
+  "path_key": "skills/reverse-any-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

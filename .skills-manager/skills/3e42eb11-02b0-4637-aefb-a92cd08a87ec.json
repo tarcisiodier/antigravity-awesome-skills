@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3e42eb11-02b0-4637-aefb-a92cd08a87ec",
+  "path": "plugins/agentic-awesome-skills-claude/skills/kpi-dashboard-design",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/kpi-dashboard-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

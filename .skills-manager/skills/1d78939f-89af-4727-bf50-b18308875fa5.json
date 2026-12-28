@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1d78939f-89af-4727-bf50-b18308875fa5",
+  "path": "skills/project-memory-log",
+  "path_key": "skills/project-memory-log",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

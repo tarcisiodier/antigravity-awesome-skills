@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cea1c11a-0f5e-42a6-b108-f86cd6d3f2ce",
+  "path": "plugins/agentic-awesome-skills/skills/zk-proof-verification-pipeline",
+  "path_key": "plugins/agentic-awesome-skills/skills/zk-proof-verification-pipeline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

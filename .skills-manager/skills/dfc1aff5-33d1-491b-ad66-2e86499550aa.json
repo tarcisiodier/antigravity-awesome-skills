@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dfc1aff5-33d1-491b-ad66-2e86499550aa",
+  "path": "plugins/aasb-aas-mobile-app-builder/skills/hig-inputs",
+  "path_key": "plugins/aasb-aas-mobile-app-builder/skills/hig-inputs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

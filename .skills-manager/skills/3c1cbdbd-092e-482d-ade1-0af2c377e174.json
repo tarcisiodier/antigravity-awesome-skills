@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3c1cbdbd-092e-482d-ade1-0af2c377e174",
+  "path": "skills/personal-tool-builder",
+  "path_key": "skills/personal-tool-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

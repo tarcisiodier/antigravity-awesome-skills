@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "30a22451-0e88-4fe1-a91b-22828ccd8e05",
+  "path": "plugins/agentic-awesome-skills/skills/idor-testing",
+  "path_key": "plugins/agentic-awesome-skills/skills/idor-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

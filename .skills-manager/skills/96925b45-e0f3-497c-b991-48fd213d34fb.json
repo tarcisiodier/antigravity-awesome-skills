@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "96925b45-e0f3-497c-b991-48fd213d34fb",
+  "path": "skills/javascript-typescript-typescript-scaffold",
+  "path_key": "skills/javascript-typescript-typescript-scaffold",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

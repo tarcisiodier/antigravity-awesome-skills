@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "339ad579-d2c4-4eab-8688-fcdfb8a97ad2",
+  "path": "plugins/agentic-awesome-skills/skills/structured-data-validator",
+  "path_key": "plugins/agentic-awesome-skills/skills/structured-data-validator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

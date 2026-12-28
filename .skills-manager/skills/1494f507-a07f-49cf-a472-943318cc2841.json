@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1494f507-a07f-49cf-a472-943318cc2841",
+  "path": "plugins/agentic-awesome-skills-claude/skills/webdriverio-skill",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/webdriverio-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

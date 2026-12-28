@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "726bd3e1-75b8-44ff-b37b-2c3a0a23b4b2",
+  "path": "plugins/agentic-awesome-skills/skills/ssh-configuration",
+  "path_key": "plugins/agentic-awesome-skills/skills/ssh-configuration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

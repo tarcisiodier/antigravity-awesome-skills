@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cdaa475e-e5af-4f67-9601-094b946d1bcb",
+  "path": "skills/shopify-review-triage",
+  "path_key": "skills/shopify-review-triage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

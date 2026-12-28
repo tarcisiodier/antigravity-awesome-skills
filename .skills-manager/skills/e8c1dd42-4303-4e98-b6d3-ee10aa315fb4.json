@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e8c1dd42-4303-4e98-b6d3-ee10aa315fb4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/aws-secrets-manager",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/aws-secrets-manager",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

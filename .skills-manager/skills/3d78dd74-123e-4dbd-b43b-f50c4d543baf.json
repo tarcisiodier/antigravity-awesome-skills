@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3d78dd74-123e-4dbd-b43b-f50c4d543baf",
+  "path": "skills/00-andruia-consultant",
+  "path_key": "skills/00-andruia-consultant",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "846fe550-8f2e-4917-93ae-ac9568d454d4",
+  "path": "plugins/agentic-awesome-skills/skills/weightloss-analyzer",
+  "path_key": "plugins/agentic-awesome-skills/skills/weightloss-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

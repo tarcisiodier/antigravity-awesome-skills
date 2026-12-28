@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8857c6dd-8596-4c73-a442-0ffdc91c5f4b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/angular-migration",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/angular-migration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

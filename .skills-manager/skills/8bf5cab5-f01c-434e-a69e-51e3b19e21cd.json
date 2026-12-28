@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8bf5cab5-f01c-434e-a69e-51e3b19e21cd",
+  "path": "plugins/agentic-awesome-skills/skills/ui-from-screenshot",
+  "path_key": "plugins/agentic-awesome-skills/skills/ui-from-screenshot",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

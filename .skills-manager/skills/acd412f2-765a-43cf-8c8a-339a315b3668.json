@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "acd412f2-765a-43cf-8c8a-339a315b3668",
+  "path": "skills/better-typography",
+  "path_key": "skills/better-typography",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "358d8c31-729f-4ee7-b839-68e0fb41c54a",
+  "path": "skills/kling-ai-generate-video",
+  "path_key": "skills/kling-ai-generate-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

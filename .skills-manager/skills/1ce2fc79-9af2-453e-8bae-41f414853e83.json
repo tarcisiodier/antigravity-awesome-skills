@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1ce2fc79-9af2-453e-8bae-41f414853e83",
+  "path": "plugins/agentic-bundle-aas-agent-mcp-builder/skills/ai-agents-architect",
+  "path_key": "plugins/agentic-bundle-aas-agent-mcp-builder/skills/ai-agents-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

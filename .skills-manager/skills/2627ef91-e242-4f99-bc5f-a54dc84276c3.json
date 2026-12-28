@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2627ef91-e242-4f99-bc5f-a54dc84276c3",
+  "path": "plugins/agentic-awesome-skills/skills/level-design",
+  "path_key": "plugins/agentic-awesome-skills/skills/level-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

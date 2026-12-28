@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fb6766a2-8bf0-4e5f-ac66-70b03796cbf3",
+  "path": "skills/hybrid-cloud-networking",
+  "path_key": "skills/hybrid-cloud-networking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

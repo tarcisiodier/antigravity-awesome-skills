@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b0e9c5f5-0740-44d3-aca1-b494b7ac0c8b",
+  "path": "plugins/agentic-awesome-skills/skills/golang-pro",
+  "path_key": "plugins/agentic-awesome-skills/skills/golang-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

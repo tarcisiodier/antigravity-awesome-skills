@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e7a65b75-6e83-40df-b224-115a9d2d2dac",
+  "path": "plugins/agentic-awesome-skills-claude/skills/claude-d3js-skill",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/claude-d3js-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

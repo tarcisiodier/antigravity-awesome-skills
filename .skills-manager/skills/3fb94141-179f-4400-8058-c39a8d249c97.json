@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3fb94141-179f-4400-8058-c39a8d249c97",
+  "path": "plugins/agentic-awesome-skills/skills/api-fuzzing-bug-bounty",
+  "path_key": "plugins/agentic-awesome-skills/skills/api-fuzzing-bug-bounty",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

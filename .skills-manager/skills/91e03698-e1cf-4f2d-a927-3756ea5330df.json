@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "91e03698-e1cf-4f2d-a927-3756ea5330df",
+  "path": "skills/kaizen",
+  "path_key": "skills/kaizen",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

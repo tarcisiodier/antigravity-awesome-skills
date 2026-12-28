@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e3090a04-b30e-494c-a618-8c54721a3870",
+  "path": "plugins/agentic-awesome-skills/skills/apk-redteam-pipeline",
+  "path_key": "plugins/agentic-awesome-skills/skills/apk-redteam-pipeline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

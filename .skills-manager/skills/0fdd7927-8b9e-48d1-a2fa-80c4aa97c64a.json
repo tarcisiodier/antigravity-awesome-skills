@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0fdd7927-8b9e-48d1-a2fa-80c4aa97c64a",
+  "path": "skills/woo-guard",
+  "path_key": "skills/woo-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

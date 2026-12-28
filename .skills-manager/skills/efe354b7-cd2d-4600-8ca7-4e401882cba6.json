@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "efe354b7-cd2d-4600-8ca7-4e401882cba6",
+  "path": "plugins/aasb-aas-api-platform-builder/skills/api-documentation",
+  "path_key": "plugins/aasb-aas-api-platform-builder/skills/api-documentation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

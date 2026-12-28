@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f25a0bb3-0964-4362-86a8-45333e21b66e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/mise-configurator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/mise-configurator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

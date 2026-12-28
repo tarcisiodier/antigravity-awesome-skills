@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "24b3cf83-063e-4864-bf28-f490cf73de16",
+  "path": "skills/assay",
+  "path_key": "skills/assay",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

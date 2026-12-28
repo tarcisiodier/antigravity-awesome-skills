@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d305510a-01e2-48da-a5e3-a2033e514196",
+  "path": "plugins/agentic-awesome-skills-claude/skills/monetization",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/monetization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

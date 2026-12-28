@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b7322e6c-e539-44b6-b320-5c12fbdb4d96",
+  "path": "skills/wasp-add-feature",
+  "path_key": "skills/wasp-add-feature",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "74f258dd-96d4-4e2f-a15a-53f1b0b6a635",
+  "path": "skills/podcast-local-notes",
+  "path_key": "skills/podcast-local-notes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

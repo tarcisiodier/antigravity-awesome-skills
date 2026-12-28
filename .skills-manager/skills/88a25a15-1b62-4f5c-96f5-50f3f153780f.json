@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "88a25a15-1b62-4f5c-96f5-50f3f153780f",
+  "path": "skills/agy-auto",
+  "path_key": "skills/agy-auto",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

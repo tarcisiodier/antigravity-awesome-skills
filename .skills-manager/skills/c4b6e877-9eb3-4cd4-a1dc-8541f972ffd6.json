@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c4b6e877-9eb3-4cd4-a1dc-8541f972ffd6",
+  "path": "plugins/agentic-awesome-skills/skills/mcp-server-security",
+  "path_key": "plugins/agentic-awesome-skills/skills/mcp-server-security",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

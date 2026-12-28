@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6f3d6a35-623b-4adc-81a7-0f938a6f516c",
+  "path": "skills/entropy-box",
+  "path_key": "skills/entropy-box",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

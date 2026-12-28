@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d2ba39c7-3e97-4925-b4ad-5b10c793aac1",
+  "path": "skills/talking-head-b-roll",
+  "path_key": "skills/talking-head-b-roll",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7f74db9e-d188-4a03-8eb0-236bf715fd8e",
+  "path": "skills/epistemic-claim-hygiene",
+  "path_key": "skills/epistemic-claim-hygiene",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

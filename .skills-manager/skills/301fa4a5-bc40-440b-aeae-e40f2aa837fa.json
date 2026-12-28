@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "301fa4a5-bc40-440b-aeae-e40f2aa837fa",
+  "path": "plugins/agentic-awesome-skills-claude/skills/unreal-packaging",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/unreal-packaging",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e148c6d2-0146-402a-a021-5bf2c0c36aff",
+  "path": "skills/meta-tag-generator",
+  "path_key": "skills/meta-tag-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

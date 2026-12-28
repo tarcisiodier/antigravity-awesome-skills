@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cf739060-fdab-4b90-979e-1474a0792ca7",
+  "path": "skills/blender-geometry-nodes",
+  "path_key": "skills/blender-geometry-nodes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

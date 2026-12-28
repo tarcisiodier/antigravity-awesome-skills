@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "be4cabc5-c5ad-4fe6-9279-f779249e88ed",
+  "path": "plugins/agentic-awesome-skills/skills/mare-liberum",
+  "path_key": "plugins/agentic-awesome-skills/skills/mare-liberum",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

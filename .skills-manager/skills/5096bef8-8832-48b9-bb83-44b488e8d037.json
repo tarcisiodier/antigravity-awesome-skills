@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5096bef8-8832-48b9-bb83-44b488e8d037",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-asset-optimization",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-asset-optimization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

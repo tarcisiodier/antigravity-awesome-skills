@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b155728e-35ea-44a6-a98f-61ee0bbbbd8a",
+  "path": "plugins/agentic-awesome-skills/skills/blender-indie-horror-aesthetics",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-indie-horror-aesthetics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

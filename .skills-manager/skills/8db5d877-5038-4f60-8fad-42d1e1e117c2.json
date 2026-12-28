@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8db5d877-5038-4f60-8fad-42d1e1e117c2",
+  "path": "skills/ship-check",
+  "path_key": "skills/ship-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

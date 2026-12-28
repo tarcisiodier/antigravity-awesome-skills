@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1dd59a23-269b-46ec-a415-4ea79efca124",
+  "path": "skills/odoo-shopify-integration",
+  "path_key": "skills/odoo-shopify-integration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

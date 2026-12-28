@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f395ee59-6ceb-4e31-bd78-8eff6a644071",
+  "path": "plugins/agentic-awesome-skills/skills/payment-accounting",
+  "path_key": "plugins/agentic-awesome-skills/skills/payment-accounting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

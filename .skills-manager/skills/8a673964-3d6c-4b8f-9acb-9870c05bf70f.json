@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8a673964-3d6c-4b8f-9acb-9870c05bf70f",
+  "path": "plugins/agentic-awesome-skills/skills/rust-flate2-gzip-members",
+  "path_key": "plugins/agentic-awesome-skills/skills/rust-flate2-gzip-members",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0ca4a10a-05b0-42c1-8dc1-ebd15d6746ed",
+  "path": "skills/ffmpeg-screen-recording-zoom-polish",
+  "path_key": "skills/ffmpeg-screen-recording-zoom-polish",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

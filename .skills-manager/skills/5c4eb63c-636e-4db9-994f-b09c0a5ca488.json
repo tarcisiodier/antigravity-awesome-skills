@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5c4eb63c-636e-4db9-994f-b09c0a5ca488",
+  "path": "plugins/agentic-awesome-skills/skills/shark",
+  "path_key": "plugins/agentic-awesome-skills/skills/shark",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "57066f81-4b07-44bb-a99c-7ca52986a1fc",
+  "path": "plugins/agentic-awesome-skills-claude/skills/difftorule",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/difftorule",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

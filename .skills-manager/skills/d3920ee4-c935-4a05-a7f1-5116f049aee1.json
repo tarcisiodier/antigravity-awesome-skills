@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d3920ee4-c935-4a05-a7f1-5116f049aee1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/domain-name-finder",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/domain-name-finder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

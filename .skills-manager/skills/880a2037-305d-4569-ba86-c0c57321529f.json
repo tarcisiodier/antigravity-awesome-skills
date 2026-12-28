@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "880a2037-305d-4569-ba86-c0c57321529f",
+  "path": "plugins/agentic-awesome-skills/skills/floo",
+  "path_key": "plugins/agentic-awesome-skills/skills/floo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

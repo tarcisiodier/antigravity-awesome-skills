@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9712c86f-e85b-40e8-b777-17c7bea0677a",
+  "path": "skills/stitch-ui-design",
+  "path_key": "skills/stitch-ui-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

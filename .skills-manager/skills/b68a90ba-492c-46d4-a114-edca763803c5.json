@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b68a90ba-492c-46d4-a114-edca763803c5",
+  "path": "skills/grok-build",
+  "path_key": "skills/grok-build",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

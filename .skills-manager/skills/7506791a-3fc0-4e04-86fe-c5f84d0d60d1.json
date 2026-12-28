@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7506791a-3fc0-4e04-86fe-c5f84d0d60d1",
+  "path": "plugins/agentic-awesome-skills/skills/broken-link-finder",
+  "path_key": "plugins/agentic-awesome-skills/skills/broken-link-finder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

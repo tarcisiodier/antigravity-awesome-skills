@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "89d477d4-3e75-4eb5-94ac-0289a4effd97",
+  "path": "plugins/agentic-awesome-skills-claude/skills/screen-adverse-media",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/screen-adverse-media",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "89bf9d10-923c-43ad-84f7-eced4003ffcf",
+  "path": "skills/desearch-mcp",
+  "path_key": "skills/desearch-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

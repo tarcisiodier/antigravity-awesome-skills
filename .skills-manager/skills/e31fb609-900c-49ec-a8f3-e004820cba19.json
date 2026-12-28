@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e31fb609-900c-49ec-a8f3-e004820cba19",
+  "path": "skills/blog-writing-guide",
+  "path_key": "skills/blog-writing-guide",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

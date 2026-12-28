@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b7f4210d-7020-4011-81a3-63601c200ff0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-isometric-style",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-isometric-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

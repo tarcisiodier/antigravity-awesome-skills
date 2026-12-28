@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2e63b2ae-35c9-478c-a612-beba435b8a48",
+  "path": "plugins/aasb-aas-agent-mcp-builder/skills/agent-harness-fault-injection",
+  "path_key": "plugins/aasb-aas-agent-mcp-builder/skills/agent-harness-fault-injection",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

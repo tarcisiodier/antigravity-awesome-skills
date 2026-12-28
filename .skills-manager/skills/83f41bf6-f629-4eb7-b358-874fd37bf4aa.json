@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "83f41bf6-f629-4eb7-b358-874fd37bf4aa",
+  "path": "skills/boring-marketing-email-sequences",
+  "path_key": "skills/boring-marketing-email-sequences",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

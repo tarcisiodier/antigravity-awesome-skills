@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e18f7c3b-7d97-4e89-a714-42ac79b08301",
+  "path": "skills/design-it/spatial-computing-ui",
+  "path_key": "skills/design-it/spatial-computing-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

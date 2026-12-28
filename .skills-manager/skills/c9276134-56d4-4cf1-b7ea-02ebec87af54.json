@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c9276134-56d4-4cf1-b7ea-02ebec87af54",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-storage-file-datalake-py",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-storage-file-datalake-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

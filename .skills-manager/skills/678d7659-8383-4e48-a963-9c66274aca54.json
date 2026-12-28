@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "678d7659-8383-4e48-a963-9c66274aca54",
+  "path": "plugins/aasb-aas-privacy-compliance-engineering/skills/cc-skill-security-review",
+  "path_key": "plugins/aasb-aas-privacy-compliance-engineering/skills/cc-skill-security-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

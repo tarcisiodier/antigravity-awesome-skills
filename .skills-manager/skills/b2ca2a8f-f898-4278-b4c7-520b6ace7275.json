@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b2ca2a8f-f898-4278-b4c7-520b6ace7275",
+  "path": "plugins/agentic-awesome-skills/skills/prometheus-configuration",
+  "path_key": "plugins/agentic-awesome-skills/skills/prometheus-configuration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

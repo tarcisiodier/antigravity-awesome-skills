@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0ec15590-9f67-4dd0-8c3e-5d36e9ef0532",
+  "path": "skills/apify-youtube-transcript-scraper",
+  "path_key": "skills/apify-youtube-transcript-scraper",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

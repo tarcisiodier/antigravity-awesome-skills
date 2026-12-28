@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "45abaac5-734a-4da4-927b-303e6ba0cf30",
+  "path": "plugins/agentic-awesome-skills/skills/azure-resource-manager-sql-dotnet",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-resource-manager-sql-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

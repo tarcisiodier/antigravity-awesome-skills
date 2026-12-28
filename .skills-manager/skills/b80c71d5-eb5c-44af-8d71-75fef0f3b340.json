@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b80c71d5-eb5c-44af-8d71-75fef0f3b340",
+  "path": "skills/illyism-intro",
+  "path_key": "skills/illyism-intro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

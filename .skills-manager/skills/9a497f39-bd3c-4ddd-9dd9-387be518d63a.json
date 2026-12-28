@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9a497f39-bd3c-4ddd-9dd9-387be518d63a",
+  "path": "skills/emergency-card",
+  "path_key": "skills/emergency-card",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

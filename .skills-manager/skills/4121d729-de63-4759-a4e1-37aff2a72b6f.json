@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4121d729-de63-4759-a4e1-37aff2a72b6f",
+  "path": "plugins/agentic-awesome-skills/skills/styleseed-design-review",
+  "path_key": "plugins/agentic-awesome-skills/skills/styleseed-design-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

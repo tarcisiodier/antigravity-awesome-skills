@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "64118d41-88dc-45aa-a252-31e32abeed25",
+  "path": "skills/browser-extension-builder",
+  "path_key": "skills/browser-extension-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

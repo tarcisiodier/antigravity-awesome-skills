@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "037cad57-091f-42aa-a612-6a713f327a4e",
+  "path": "plugins/agentic-awesome-skills/skills/expo-brownfield",
+  "path_key": "plugins/agentic-awesome-skills/skills/expo-brownfield",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

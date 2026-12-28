@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2da2248c-d913-46ef-8b3a-f49b7229b3b5",
+  "path": "skills/seo-aeo-keyword-research",
+  "path_key": "skills/seo-aeo-keyword-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

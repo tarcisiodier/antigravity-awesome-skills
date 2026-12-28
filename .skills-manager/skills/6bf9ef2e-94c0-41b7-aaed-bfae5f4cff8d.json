@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6bf9ef2e-94c0-41b7-aaed-bfae5f4cff8d",
+  "path": "skills/traxy-outbound",
+  "path_key": "skills/traxy-outbound",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

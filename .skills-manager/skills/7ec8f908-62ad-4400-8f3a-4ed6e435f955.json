@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7ec8f908-62ad-4400-8f3a-4ed6e435f955",
+  "path": "plugins/agentic-awesome-skills-claude/skills/computer-use-agents",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/computer-use-agents",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

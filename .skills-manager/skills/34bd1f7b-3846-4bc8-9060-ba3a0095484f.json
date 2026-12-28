@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "34bd1f7b-3846-4bc8-9060-ba3a0095484f",
+  "path": "skills/tower-defense",
+  "path_key": "skills/tower-defense",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

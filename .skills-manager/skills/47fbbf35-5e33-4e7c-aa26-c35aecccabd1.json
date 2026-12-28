@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "47fbbf35-5e33-4e7c-aa26-c35aecccabd1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/web-media-getter",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/web-media-getter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

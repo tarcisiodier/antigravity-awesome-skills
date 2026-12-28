@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4986dba0-8f4d-49cc-b91f-bfd069c10663",
+  "path": "skills/hig-foundations",
+  "path_key": "skills/hig-foundations",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d05b7a7c-feaa-4a85-8787-2a0f6124cf09",
+  "path": "plugins/agentic-awesome-skills-claude/skills/environment-setup-guide",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/environment-setup-guide",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

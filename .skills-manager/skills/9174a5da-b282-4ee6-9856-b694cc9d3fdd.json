@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9174a5da-b282-4ee6-9856-b694cc9d3fdd",
+  "path": "skills/weather-data-reproducibility",
+  "path_key": "skills/weather-data-reproducibility",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

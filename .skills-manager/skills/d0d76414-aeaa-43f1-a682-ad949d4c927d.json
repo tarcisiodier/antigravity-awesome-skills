@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d0d76414-aeaa-43f1-a682-ad949d4c927d",
+  "path": "skills/expo-module",
+  "path_key": "skills/expo-module",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

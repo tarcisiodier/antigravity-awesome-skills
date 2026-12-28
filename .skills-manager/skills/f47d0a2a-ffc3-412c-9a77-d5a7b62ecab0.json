@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f47d0a2a-ffc3-412c-9a77-d5a7b62ecab0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/airflow-dag-patterns",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/airflow-dag-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

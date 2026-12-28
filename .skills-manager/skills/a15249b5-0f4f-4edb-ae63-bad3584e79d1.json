@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a15249b5-0f4f-4edb-ae63-bad3584e79d1",
+  "path": "skills/falsify",
+  "path_key": "skills/falsify",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

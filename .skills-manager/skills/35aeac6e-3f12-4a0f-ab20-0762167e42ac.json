@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "35aeac6e-3f12-4a0f-ab20-0762167e42ac",
+  "path": "plugins/agentic-awesome-skills/skills/onboard",
+  "path_key": "plugins/agentic-awesome-skills/skills/onboard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

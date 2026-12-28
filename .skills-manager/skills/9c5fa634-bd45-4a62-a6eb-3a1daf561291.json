@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9c5fa634-bd45-4a62-a6eb-3a1daf561291",
+  "path": "plugins/agentic-awesome-skills-claude/skills/code-to-video-cpp",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/code-to-video-cpp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

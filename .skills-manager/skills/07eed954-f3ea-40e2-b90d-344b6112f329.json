@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "07eed954-f3ea-40e2-b90d-344b6112f329",
+  "path": "plugins/agentic-awesome-skills/skills/llm-structured-output",
+  "path_key": "plugins/agentic-awesome-skills/skills/llm-structured-output",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

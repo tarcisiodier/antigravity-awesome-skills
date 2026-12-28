@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8d1db610-23c3-4c17-b040-f1bb0998ef80",
+  "path": "plugins/agentic-awesome-skills-claude/skills/instructree",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/instructree",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

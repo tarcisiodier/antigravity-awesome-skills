@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7b81bd9e-59ec-4c01-a829-1b8f967a4c61",
+  "path": "skills/battle-training-compete",
+  "path_key": "skills/battle-training-compete",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

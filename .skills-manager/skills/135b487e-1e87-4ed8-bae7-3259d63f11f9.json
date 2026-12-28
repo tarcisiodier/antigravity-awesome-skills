@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "135b487e-1e87-4ed8-bae7-3259d63f11f9",
+  "path": "skills/issue-grievance-tracker",
+  "path_key": "skills/issue-grievance-tracker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

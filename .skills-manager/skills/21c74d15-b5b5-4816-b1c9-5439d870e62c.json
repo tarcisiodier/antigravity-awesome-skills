@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "21c74d15-b5b5-4816-b1c9-5439d870e62c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/kubernetes-pdb-eviction-feasibility-review",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/kubernetes-pdb-eviction-feasibility-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

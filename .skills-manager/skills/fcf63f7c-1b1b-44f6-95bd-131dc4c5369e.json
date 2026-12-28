@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fcf63f7c-1b1b-44f6-95bd-131dc4c5369e",
+  "path": "skills/chatgpt-plugin",
+  "path_key": "skills/chatgpt-plugin",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

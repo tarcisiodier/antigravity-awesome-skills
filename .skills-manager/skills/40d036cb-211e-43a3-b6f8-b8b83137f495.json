@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "40d036cb-211e-43a3-b6f8-b8b83137f495",
+  "path": "plugins/agentic-awesome-skills-claude/skills/using-neon",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/using-neon",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

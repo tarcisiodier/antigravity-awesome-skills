@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70f2bb3d-3bb1-4b6f-9e9c-849be4e25255",
+  "path": "skills/audit-log",
+  "path_key": "skills/audit-log",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

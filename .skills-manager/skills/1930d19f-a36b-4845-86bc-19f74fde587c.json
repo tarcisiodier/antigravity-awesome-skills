@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1930d19f-a36b-4845-86bc-19f74fde587c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/reel-stick-figure",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/reel-stick-figure",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

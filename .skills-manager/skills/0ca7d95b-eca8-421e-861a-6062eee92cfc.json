@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0ca7d95b-eca8-421e-861a-6062eee92cfc",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ai-pipeline-orchestration",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ai-pipeline-orchestration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

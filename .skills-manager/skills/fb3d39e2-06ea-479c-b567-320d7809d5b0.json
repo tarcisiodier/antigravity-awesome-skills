@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fb3d39e2-06ea-479c-b567-320d7809d5b0",
+  "path": "skills/talking-avatar-video",
+  "path_key": "skills/talking-avatar-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

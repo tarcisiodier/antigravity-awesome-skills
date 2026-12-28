@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d1568c95-3bcc-4476-b229-6e470f330b4b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/tweetapi",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/tweetapi",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7d18b7ee-a972-4b4a-914f-ecd298115c75",
+  "path": "plugins/agentic-awesome-skills-claude/skills/organization-design",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/organization-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

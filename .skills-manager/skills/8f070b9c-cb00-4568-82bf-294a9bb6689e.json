@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8f070b9c-cb00-4568-82bf-294a9bb6689e",
+  "path": "skills/crewai",
+  "path_key": "skills/crewai",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bcf3099e-ef64-4f65-8a4c-d0c6c2460788",
+  "path": "skills/aws-cdk-development",
+  "path_key": "skills/aws-cdk-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

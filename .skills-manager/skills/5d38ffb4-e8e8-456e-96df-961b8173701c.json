@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5d38ffb4-e8e8-456e-96df-961b8173701c",
+  "path": "skills/hunt-laravel",
+  "path_key": "skills/hunt-laravel",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

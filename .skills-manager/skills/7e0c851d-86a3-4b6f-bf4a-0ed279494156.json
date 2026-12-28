@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7e0c851d-86a3-4b6f-bf4a-0ed279494156",
+  "path": "skills/esop-equity-tracker",
+  "path_key": "skills/esop-equity-tracker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

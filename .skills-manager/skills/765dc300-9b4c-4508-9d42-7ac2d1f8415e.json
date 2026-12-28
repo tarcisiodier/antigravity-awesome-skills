@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "765dc300-9b4c-4508-9d42-7ac2d1f8415e",
+  "path": "plugins/agentic-awesome-skills/skills/attack-tree-construction",
+  "path_key": "plugins/agentic-awesome-skills/skills/attack-tree-construction",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

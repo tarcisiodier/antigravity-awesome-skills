@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7edf1401-d0d0-4079-9e86-8f7552c863cd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/monorepo-management",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/monorepo-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

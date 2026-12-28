@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8d64eaf7-9a52-469d-927e-9ee120c60776",
+  "path": "skills/protect-mcp-governance",
+  "path_key": "skills/protect-mcp-governance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

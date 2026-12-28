@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eb229ed8-e79b-42c9-b595-ee315cd42d2c",
+  "path": "skills/agentfolio",
+  "path_key": "skills/agentfolio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

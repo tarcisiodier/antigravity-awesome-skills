@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b31e20f3-39f5-48e4-b0b0-68e50e682a77",
+  "path": "skills/iconsax-library",
+  "path_key": "skills/iconsax-library",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

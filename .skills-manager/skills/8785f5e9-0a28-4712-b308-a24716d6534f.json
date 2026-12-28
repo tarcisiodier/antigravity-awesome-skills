@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8785f5e9-0a28-4712-b308-a24716d6534f",
+  "path": "plugins/agentic-awesome-skills/skills/data-privacy-controls",
+  "path_key": "plugins/agentic-awesome-skills/skills/data-privacy-controls",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

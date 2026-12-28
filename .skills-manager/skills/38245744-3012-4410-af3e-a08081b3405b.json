@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "38245744-3012-4410-af3e-a08081b3405b",
+  "path": "skills/meeting-distiller-pro",
+  "path_key": "skills/meeting-distiller-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

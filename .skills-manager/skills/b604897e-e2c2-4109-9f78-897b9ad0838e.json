@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b604897e-e2c2-4109-9f78-897b9ad0838e",
+  "path": "skills/context-degradation",
+  "path_key": "skills/context-degradation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

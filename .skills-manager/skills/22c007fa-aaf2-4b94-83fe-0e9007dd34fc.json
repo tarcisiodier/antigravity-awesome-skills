@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "22c007fa-aaf2-4b94-83fe-0e9007dd34fc",
+  "path": "plugins/agentic-awesome-skills-claude/skills/spreadsheet-manual-build",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/spreadsheet-manual-build",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

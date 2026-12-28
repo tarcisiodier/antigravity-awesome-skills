@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fcf60b2a-1b47-4608-9ba3-be3e40b923fc",
+  "path": "skills/outlook-calendar-automation",
+  "path_key": "skills/outlook-calendar-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

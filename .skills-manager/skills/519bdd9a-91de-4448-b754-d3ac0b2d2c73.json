@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "519bdd9a-91de-4448-b754-d3ac0b2d2c73",
+  "path": "skills/design-it/command-center-ui",
+  "path_key": "skills/design-it/command-center-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3fdccf02-8fec-4dc6-a4a5-b123d1c198b8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/scrapingrabbit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/scrapingrabbit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

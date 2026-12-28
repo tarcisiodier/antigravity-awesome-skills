@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3203462b-94e2-43cb-82b0-f4cc8efe1d35",
+  "path": "skills/helm-chart-scaffolding",
+  "path_key": "skills/helm-chart-scaffolding",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

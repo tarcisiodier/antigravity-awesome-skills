@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aecffcdc-4518-4174-a760-1c2b1db9db02",
+  "path": "plugins/agentic-awesome-skills-claude/skills/aws-rds",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/aws-rds",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

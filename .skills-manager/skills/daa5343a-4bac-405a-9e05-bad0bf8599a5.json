@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "daa5343a-4bac-405a-9e05-bad0bf8599a5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/workflow-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/workflow-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

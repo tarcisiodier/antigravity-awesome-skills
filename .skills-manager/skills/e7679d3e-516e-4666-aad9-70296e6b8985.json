@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e7679d3e-516e-4666-aad9-70296e6b8985",
+  "path": "plugins/agentic-awesome-skills/skills/accesslint-diff",
+  "path_key": "plugins/agentic-awesome-skills/skills/accesslint-diff",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

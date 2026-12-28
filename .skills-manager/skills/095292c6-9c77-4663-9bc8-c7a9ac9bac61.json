@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "095292c6-9c77-4663-9bc8-c7a9ac9bac61",
+  "path": "skills/visual-diff-gate-lite",
+  "path_key": "skills/visual-diff-gate-lite",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

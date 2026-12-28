@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0cec3de6-1013-40d2-8958-9f669c66490a",
+  "path": "skills/layer-guard",
+  "path_key": "skills/layer-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

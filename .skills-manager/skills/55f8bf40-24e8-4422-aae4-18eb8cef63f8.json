@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "55f8bf40-24e8-4422-aae4-18eb8cef63f8",
+  "path": "plugins/agentic-awesome-skills/skills/openshift",
+  "path_key": "plugins/agentic-awesome-skills/skills/openshift",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

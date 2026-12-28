@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6eee56a9-a84d-4e98-ac7b-4c24c01fb2e1",
+  "path": "plugins/agentic-bundle-odoo-erp/skills/odoo-module-developer",
+  "path_key": "plugins/agentic-bundle-odoo-erp/skills/odoo-module-developer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

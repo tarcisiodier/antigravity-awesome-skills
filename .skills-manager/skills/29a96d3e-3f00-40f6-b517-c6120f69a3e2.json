@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "29a96d3e-3f00-40f6-b517-c6120f69a3e2",
+  "path": "skills/restosignals",
+  "path_key": "skills/restosignals",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

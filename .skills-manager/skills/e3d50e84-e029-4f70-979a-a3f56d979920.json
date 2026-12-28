@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e3d50e84-e029-4f70-979a-a3f56d979920",
+  "path": "plugins/agentic-bundle-skill-author/skills/skill-creator",
+  "path_key": "plugins/agentic-bundle-skill-author/skills/skill-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

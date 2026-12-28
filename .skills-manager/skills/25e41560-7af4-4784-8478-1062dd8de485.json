@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "25e41560-7af4-4784-8478-1062dd8de485",
+  "path": "skills/social-metadata-hardening",
+  "path_key": "skills/social-metadata-hardening",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

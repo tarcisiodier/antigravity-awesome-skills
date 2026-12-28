@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "630b34bc-f891-4dbc-8d14-1494df02a8e9",
+  "path": "skills/supabase-automation",
+  "path_key": "skills/supabase-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

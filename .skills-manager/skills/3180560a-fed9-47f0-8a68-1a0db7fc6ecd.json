@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3180560a-fed9-47f0-8a68-1a0db7fc6ecd",
+  "path": "skills/broken-authentication",
+  "path_key": "skills/broken-authentication",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

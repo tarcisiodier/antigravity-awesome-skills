@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2cfa9d8e-dffc-4256-9ebe-e9c8f3bc3dcb",
+  "path": "skills/edr-bypass-re",
+  "path_key": "skills/edr-bypass-re",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

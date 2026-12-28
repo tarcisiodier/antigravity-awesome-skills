@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7591772a-0918-4b65-9d6a-c53523c6e67a",
+  "path": "plugins/agentic-awesome-skills/skills/lemmaly",
+  "path_key": "plugins/agentic-awesome-skills/skills/lemmaly",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

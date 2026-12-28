@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fb9099a7-063d-4a70-9358-9317960f7d94",
+  "path": "skills/pre-ship-gate",
+  "path_key": "skills/pre-ship-gate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

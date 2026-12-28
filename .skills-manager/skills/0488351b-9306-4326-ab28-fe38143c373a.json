@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0488351b-9306-4326-ab28-fe38143c373a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/zip-filename-encoding-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/zip-filename-encoding-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

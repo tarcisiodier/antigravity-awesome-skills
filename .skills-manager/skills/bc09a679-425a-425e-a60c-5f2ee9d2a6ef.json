@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bc09a679-425a-425e-a60c-5f2ee9d2a6ef",
+  "path": "plugins/agentic-awesome-skills-claude/skills/lambdatest-agent-skills",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/lambdatest-agent-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

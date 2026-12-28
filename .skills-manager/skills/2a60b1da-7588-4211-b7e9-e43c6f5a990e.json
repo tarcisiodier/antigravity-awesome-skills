@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2a60b1da-7588-4211-b7e9-e43c6f5a990e",
+  "path": "plugins/agentic-awesome-skills/skills/customer-journey",
+  "path_key": "plugins/agentic-awesome-skills/skills/customer-journey",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

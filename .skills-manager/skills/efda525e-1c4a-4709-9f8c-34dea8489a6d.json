@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "efda525e-1c4a-4709-9f8c-34dea8489a6d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/goal-loop",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/goal-loop",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

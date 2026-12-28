@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8f33b543-0ec8-4bf1-b09d-f6f3e806fd30",
+  "path": "skills/odoo-project-timesheet",
+  "path_key": "skills/odoo-project-timesheet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

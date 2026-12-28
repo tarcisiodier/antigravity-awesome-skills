@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0d59a115-5e19-4904-a422-0f5441faa811",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ocfl-inventory-sidecar-fixity-verification",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ocfl-inventory-sidecar-fixity-verification",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

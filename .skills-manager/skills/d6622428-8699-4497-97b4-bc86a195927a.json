@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d6622428-8699-4497-97b4-bc86a195927a",
+  "path": "skills/pyiceberg-schema-field-identity",
+  "path_key": "skills/pyiceberg-schema-field-identity",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

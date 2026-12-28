@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "769296d2-308b-4d22-912d-8b3b968074cb",
+  "path": "plugins/agentic-awesome-skills/skills/odoo-docker-deployment",
+  "path_key": "plugins/agentic-awesome-skills/skills/odoo-docker-deployment",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

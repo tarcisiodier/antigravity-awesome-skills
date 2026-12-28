@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a70074c4-19cf-4d71-b261-e114574169be",
+  "path": "plugins/agentic-awesome-skills/skills/angular-best-practices",
+  "path_key": "plugins/agentic-awesome-skills/skills/angular-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

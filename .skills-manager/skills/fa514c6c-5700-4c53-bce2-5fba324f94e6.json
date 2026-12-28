@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fa514c6c-5700-4c53-bce2-5fba324f94e6",
+  "path": "skills/terraform-module-library",
+  "path_key": "skills/terraform-module-library",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

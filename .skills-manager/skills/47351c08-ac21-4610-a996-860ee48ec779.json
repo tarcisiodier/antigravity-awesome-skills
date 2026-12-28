@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "47351c08-ac21-4610-a996-860ee48ec779",
+  "path": "skills/ldraw-lifts-and-linkages",
+  "path_key": "skills/ldraw-lifts-and-linkages",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

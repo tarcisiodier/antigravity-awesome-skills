@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c03e5927-7c4b-4c89-95c0-a411ef836c45",
+  "path": "plugins/agentic-awesome-skills/skills/design-orchestration",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-orchestration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

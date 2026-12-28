@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e33ed7c0-bcf0-48e2-95dc-df1185b9f04f",
+  "path": "plugins/aasb-web-app/skills/ui-states",
+  "path_key": "plugins/aasb-web-app/skills/ui-states",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

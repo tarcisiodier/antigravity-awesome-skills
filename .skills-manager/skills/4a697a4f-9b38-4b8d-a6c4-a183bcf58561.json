@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4a697a4f-9b38-4b8d-a6c4-a183bcf58561",
+  "path": "plugins/agentic-awesome-skills/skills/os-scripting",
+  "path_key": "plugins/agentic-awesome-skills/skills/os-scripting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

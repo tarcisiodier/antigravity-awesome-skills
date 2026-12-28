@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a8a6f24a-1597-4812-898a-0c10f4f91309",
+  "path": "skills/ldraw-xray",
+  "path_key": "skills/ldraw-xray",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a36b3894-3cd4-4d01-bb93-0ed95260c5ba",
+  "path": "plugins/agentic-awesome-skills-claude/skills/autonomous-agents",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/autonomous-agents",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

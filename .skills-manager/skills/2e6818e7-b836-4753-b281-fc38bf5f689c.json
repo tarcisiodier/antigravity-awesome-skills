@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2e6818e7-b836-4753-b281-fc38bf5f689c",
+  "path": "skills/antigravity-maintainer-batch-release",
+  "path_key": "skills/antigravity-maintainer-batch-release",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

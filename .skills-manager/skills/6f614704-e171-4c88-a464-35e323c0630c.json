@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6f614704-e171-4c88-a464-35e323c0630c",
+  "path": "skills/context-kit",
+  "path_key": "skills/context-kit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

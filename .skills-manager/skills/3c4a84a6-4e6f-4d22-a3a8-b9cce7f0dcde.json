@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3c4a84a6-4e6f-4d22-a3a8-b9cce7f0dcde",
+  "path": "skills/unity-scriptableobjects",
+  "path_key": "skills/unity-scriptableobjects",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6d75ded1-c3ba-4da0-a02b-de8f6dd00ffd",
+  "path": "skills/blitz-seo",
+  "path_key": "skills/blitz-seo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

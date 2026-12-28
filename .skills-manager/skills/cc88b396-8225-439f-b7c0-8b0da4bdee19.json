@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cc88b396-8225-439f-b7c0-8b0da4bdee19",
+  "path": "plugins/agentic-awesome-skills-claude/skills/okr-system",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/okr-system",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

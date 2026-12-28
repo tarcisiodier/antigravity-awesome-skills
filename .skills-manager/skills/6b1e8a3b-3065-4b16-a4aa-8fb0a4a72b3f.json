@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6b1e8a3b-3065-4b16-a4aa-8fb0a4a72b3f",
+  "path": "skills/sqlmap-database-pentesting",
+  "path_key": "skills/sqlmap-database-pentesting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

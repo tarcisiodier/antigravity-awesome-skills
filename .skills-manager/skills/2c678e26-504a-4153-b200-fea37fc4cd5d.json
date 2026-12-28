@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2c678e26-504a-4153-b200-fea37fc4cd5d",
+  "path": "plugins/agentic-bundle-oss-maintainer/skills/pr-writer",
+  "path_key": "plugins/agentic-bundle-oss-maintainer/skills/pr-writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

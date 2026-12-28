@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cf51a9d1-3d63-4d8d-8ba8-b656e971a050",
+  "path": "skills/wordpress-centric-high-seo-optimized-blogwriting-skill",
+  "path_key": "skills/wordpress-centric-high-seo-optimized-blogwriting-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

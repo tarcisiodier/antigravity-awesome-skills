@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "415c35b4-a1f2-4092-8612-bd211cb6307e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/kotlin-coroutines-expert",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/kotlin-coroutines-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1894b3ab-32a5-457c-85a6-8903bca1c436",
+  "path": "plugins/agentic-awesome-skills/skills/markstream-migration",
+  "path_key": "plugins/agentic-awesome-skills/skills/markstream-migration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

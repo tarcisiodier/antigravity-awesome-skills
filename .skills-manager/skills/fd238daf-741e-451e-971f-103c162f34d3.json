@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fd238daf-741e-451e-971f-103c162f34d3",
+  "path": "skills/b2b-lead-github-hn-data-intel",
+  "path_key": "skills/b2b-lead-github-hn-data-intel",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

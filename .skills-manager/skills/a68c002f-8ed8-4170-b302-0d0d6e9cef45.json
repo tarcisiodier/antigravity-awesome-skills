@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a68c002f-8ed8-4170-b302-0d0d6e9cef45",
+  "path": "skills/longbridge-research",
+  "path_key": "skills/longbridge-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

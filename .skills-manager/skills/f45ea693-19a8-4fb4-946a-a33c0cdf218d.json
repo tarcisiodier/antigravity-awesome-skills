@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f45ea693-19a8-4fb4-946a-a33c0cdf218d",
+  "path": "plugins/agentic-awesome-skills/skills/voiceover-narration-studio",
+  "path_key": "plugins/agentic-awesome-skills/skills/voiceover-narration-studio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

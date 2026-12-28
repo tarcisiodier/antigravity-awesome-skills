@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b3f22813-8c3a-4511-8424-56a104bea618",
+  "path": "plugins/agentic-awesome-skills/skills/design-it/synthwave",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-it/synthwave",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

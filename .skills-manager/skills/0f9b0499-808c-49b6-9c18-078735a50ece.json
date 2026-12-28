@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0f9b0499-808c-49b6-9c18-078735a50ece",
+  "path": "plugins/agentic-awesome-skills/skills/dbt-transformation-patterns",
+  "path_key": "plugins/agentic-awesome-skills/skills/dbt-transformation-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

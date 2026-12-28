@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4bd79798-0306-41fc-907c-9f49f5e607ff",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hunt-mfa-bypass",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hunt-mfa-bypass",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

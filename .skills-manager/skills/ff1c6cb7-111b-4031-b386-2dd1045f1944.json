@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ff1c6cb7-111b-4031-b386-2dd1045f1944",
+  "path": "plugins/agentic-awesome-skills/skills/platformer",
+  "path_key": "plugins/agentic-awesome-skills/skills/platformer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

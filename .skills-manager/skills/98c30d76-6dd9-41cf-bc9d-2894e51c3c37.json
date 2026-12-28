@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "98c30d76-6dd9-41cf-bc9d-2894e51c3c37",
+  "path": "plugins/agentic-awesome-skills/skills/rust-child-stdin-eof",
+  "path_key": "plugins/agentic-awesome-skills/skills/rust-child-stdin-eof",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

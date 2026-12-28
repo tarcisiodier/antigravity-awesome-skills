@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a3b8fe1f-384c-4f9e-8cfb-99e64f4e8f0e",
+  "path": "plugins/agentic-awesome-skills/skills/cloud-k8s",
+  "path_key": "plugins/agentic-awesome-skills/skills/cloud-k8s",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

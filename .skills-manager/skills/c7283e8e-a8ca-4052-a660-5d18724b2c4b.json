@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c7283e8e-a8ca-4052-a660-5d18724b2c4b",
+  "path": "plugins/agentic-awesome-skills/skills/redis-cli",
+  "path_key": "plugins/agentic-awesome-skills/skills/redis-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

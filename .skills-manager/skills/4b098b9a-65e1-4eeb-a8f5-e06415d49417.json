@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4b098b9a-65e1-4eeb-a8f5-e06415d49417",
+  "path": "plugins/agentic-awesome-skills-claude/skills/typescript-expert",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/typescript-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3ddc5b60-c863-4b7a-abb3-237562e39b53",
+  "path": "skills/create-branch",
+  "path_key": "skills/create-branch",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

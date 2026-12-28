@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "876fb4d3-9d59-486d-9226-92292971ce22",
+  "path": "skills/effect-smol-performance-analysis",
+  "path_key": "skills/effect-smol-performance-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

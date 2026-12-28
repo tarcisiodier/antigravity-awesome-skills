@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "500c4b69-e676-4523-a730-1366072e88fd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ai-native-cli",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ai-native-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

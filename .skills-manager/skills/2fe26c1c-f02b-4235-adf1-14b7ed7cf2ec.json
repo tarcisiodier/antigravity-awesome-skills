@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2fe26c1c-f02b-4235-adf1-14b7ed7cf2ec",
+  "path": "plugins/agentic-awesome-skills-claude/skills/stitch-loop",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/stitch-loop",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

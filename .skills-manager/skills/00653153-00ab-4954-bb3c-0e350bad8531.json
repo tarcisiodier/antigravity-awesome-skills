@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "00653153-00ab-4954-bb3c-0e350bad8531",
+  "path": "plugins/agentic-awesome-skills/skills/security/aws-iam-best-practices",
+  "path_key": "plugins/agentic-awesome-skills/skills/security/aws-iam-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

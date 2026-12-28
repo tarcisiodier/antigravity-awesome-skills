@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f56b6d83-b2d9-4818-9e67-aee6244e0a6d",
+  "path": "plugins/agentic-awesome-skills/skills/git-pr-workflows-onboard",
+  "path_key": "plugins/agentic-awesome-skills/skills/git-pr-workflows-onboard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

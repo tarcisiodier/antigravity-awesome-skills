@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5b1146a3-264b-4059-8069-655113725b49",
+  "path": "skills/better-ui",
+  "path_key": "skills/better-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7a9f13d9-d70b-410d-8339-b6f1b1d039a0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/telegram-bot-messaging",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/telegram-bot-messaging",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

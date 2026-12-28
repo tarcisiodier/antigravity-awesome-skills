@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1f24cac6-56cc-49a6-b383-903cff7e3587",
+  "path": "plugins/aasb-aas-saas-launch-revenue/skills/onboarding-cro",
+  "path_key": "plugins/aasb-aas-saas-launch-revenue/skills/onboarding-cro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

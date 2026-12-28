@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "00d4a9f9-c1e5-4b33-8029-103d010619ab",
+  "path": "skills/ai-audiobook-narration",
+  "path_key": "skills/ai-audiobook-narration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

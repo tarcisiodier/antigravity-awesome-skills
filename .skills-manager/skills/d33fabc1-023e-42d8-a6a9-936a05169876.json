@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d33fabc1-023e-42d8-a6a9-936a05169876",
+  "path": "plugins/agentic-awesome-skills-claude/skills/design-it/dark-mode",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/design-it/dark-mode",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

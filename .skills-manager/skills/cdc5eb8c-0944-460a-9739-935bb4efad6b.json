@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cdc5eb8c-0944-460a-9739-935bb4efad6b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/nanobanana-ppt-skills",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/nanobanana-ppt-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

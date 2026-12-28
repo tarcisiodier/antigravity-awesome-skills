@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a7c7fd19-bae6-4adc-8ebf-7d1ff1b76df4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-rendering",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-rendering",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

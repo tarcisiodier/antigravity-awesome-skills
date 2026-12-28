@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "022de912-519f-4bb9-882f-860cfdb5b7fb",
+  "path": "plugins/agentic-awesome-skills-claude/skills/fps-shooter",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/fps-shooter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

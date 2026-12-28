@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "458fc71f-e2dd-447d-8cb9-5daca5d8ac8d",
+  "path": "skills/leiloeiro-risco",
+  "path_key": "skills/leiloeiro-risco",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ec7c8d0b-a67d-46dc-bd4d-5702cea8e71d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/godot-export",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/godot-export",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

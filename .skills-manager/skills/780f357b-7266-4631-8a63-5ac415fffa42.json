@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "780f357b-7266-4631-8a63-5ac415fffa42",
+  "path": "skills/folder-specific-claude-and-agents-md",
+  "path_key": "skills/folder-specific-claude-and-agents-md",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

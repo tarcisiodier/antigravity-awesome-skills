@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c8426462-bca0-41ec-b83e-ed46034be77d",
+  "path": "plugins/agentic-awesome-skills/skills/inventory-demand-planning",
+  "path_key": "plugins/agentic-awesome-skills/skills/inventory-demand-planning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

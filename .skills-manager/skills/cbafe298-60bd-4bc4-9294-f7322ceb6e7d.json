@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cbafe298-60bd-4bc4-9294-f7322ceb6e7d",
+  "path": "skills/onboarding-cro",
+  "path_key": "skills/onboarding-cro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4494d629-1c3c-441c-8b56-30bee93abe12",
+  "path": "skills/agent-observability",
+  "path_key": "skills/agent-observability",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

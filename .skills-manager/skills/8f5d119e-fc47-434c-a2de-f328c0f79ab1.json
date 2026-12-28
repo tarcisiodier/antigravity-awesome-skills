@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8f5d119e-fc47-434c-a2de-f328c0f79ab1",
+  "path": "skills/boring-marketing-content-atomizer",
+  "path_key": "skills/boring-marketing-content-atomizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

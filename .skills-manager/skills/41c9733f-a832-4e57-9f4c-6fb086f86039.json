@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "41c9733f-a832-4e57-9f4c-6fb086f86039",
+  "path": "skills/price-psychology-strategist",
+  "path_key": "skills/price-psychology-strategist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

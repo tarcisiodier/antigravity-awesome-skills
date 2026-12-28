@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3eac2a10-3877-4a62-813d-5e08c32d749e",
+  "path": "skills/zip-filename-encoding-audit",
+  "path_key": "skills/zip-filename-encoding-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

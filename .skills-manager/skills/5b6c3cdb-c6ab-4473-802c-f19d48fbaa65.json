@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5b6c3cdb-c6ab-4473-802c-f19d48fbaa65",
+  "path": "skills/monorepo-management",
+  "path_key": "skills/monorepo-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

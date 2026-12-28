@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "74f3aec4-3e8c-488a-82b7-d1cea1d5280c",
+  "path": "skills/database-migrations-sql-migrations",
+  "path_key": "skills/database-migrations-sql-migrations",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

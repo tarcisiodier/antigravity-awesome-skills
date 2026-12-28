@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "670605f9-9c79-4e32-945e-603e3c355ec0",
+  "path": "skills/vscode-extension-guide-en",
+  "path_key": "skills/vscode-extension-guide-en",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "91984cd8-842b-4a42-8e22-a7cd8498be76",
+  "path": "plugins/agentic-awesome-skills/skills/fixing-metadata",
+  "path_key": "plugins/agentic-awesome-skills/skills/fixing-metadata",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

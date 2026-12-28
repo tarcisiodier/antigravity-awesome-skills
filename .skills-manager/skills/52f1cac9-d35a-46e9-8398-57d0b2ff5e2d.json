@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "52f1cac9-d35a-46e9-8398-57d0b2ff5e2d",
+  "path": "skills/vulnerability-scanner",
+  "path_key": "skills/vulnerability-scanner",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

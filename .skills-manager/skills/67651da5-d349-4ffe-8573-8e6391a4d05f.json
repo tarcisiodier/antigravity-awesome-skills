@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "67651da5-d349-4ffe-8573-8e6391a4d05f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hugging-face-jobs",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hugging-face-jobs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

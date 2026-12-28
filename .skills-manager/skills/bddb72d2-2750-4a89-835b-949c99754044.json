@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bddb72d2-2750-4a89-835b-949c99754044",
+  "path": "skills/n8n-agents",
+  "path_key": "skills/n8n-agents",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

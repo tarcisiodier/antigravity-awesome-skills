@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e72b0f14-8150-43f1-878b-cf521c39fe96",
+  "path": "plugins/agentic-awesome-skills/skills/developer-sandbox",
+  "path_key": "plugins/agentic-awesome-skills/skills/developer-sandbox",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "87c83cc9-51bb-4ae0-8bc4-35900ec7a4ea",
+  "path": "plugins/agentic-awesome-skills/skills/sql-pro",
+  "path_key": "plugins/agentic-awesome-skills/skills/sql-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

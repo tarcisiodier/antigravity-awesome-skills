@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "43693b2e-4401-4f24-9859-2a9d6789aa8f",
+  "path": "skills/chartquery-mcp",
+  "path_key": "skills/chartquery-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

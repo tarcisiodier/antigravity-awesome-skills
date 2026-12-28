@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b8181bae-580b-4987-adc5-144aad8d3c85",
+  "path": "skills/course-upskilling-requests",
+  "path_key": "skills/course-upskilling-requests",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

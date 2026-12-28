@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e13bb301-1803-41bd-8643-8ac08ba1e621",
+  "path": "skills/board-governance",
+  "path_key": "skills/board-governance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

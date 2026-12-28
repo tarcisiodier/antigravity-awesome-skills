@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6bae2a9d-20aa-4312-9a51-6a6d687c421b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/seo-forensic-incident-response",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/seo-forensic-incident-response",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

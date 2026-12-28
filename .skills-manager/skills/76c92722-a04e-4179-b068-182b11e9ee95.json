@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "76c92722-a04e-4179-b068-182b11e9ee95",
+  "path": "plugins/agentic-bundle-indie-game-dev/skills/godot-gdscript-patterns",
+  "path_key": "plugins/agentic-bundle-indie-game-dev/skills/godot-gdscript-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

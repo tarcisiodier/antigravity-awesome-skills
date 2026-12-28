@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0a982ed0-3103-4ac7-8c54-6ed1251b729a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/de-ai-writer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/de-ai-writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3e36a3fa-6a54-40b1-b1de-24b83f9483f5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/frontend-slides",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/frontend-slides",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "76205a45-a82d-4e8c-9a6e-6729e8b77545",
+  "path": "skills/publora-social-posting",
+  "path_key": "skills/publora-social-posting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

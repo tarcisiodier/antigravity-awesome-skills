@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "60865959-6844-45ad-9a3a-82341885c3da",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ai-travel-booking-safety",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ai-travel-booking-safety",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

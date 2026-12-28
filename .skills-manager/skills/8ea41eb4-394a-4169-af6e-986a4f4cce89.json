@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ea41eb4-394a-4169-af6e-986a4f4cce89",
+  "path": "plugins/aasb-aas-automation-builder/skills/api-integration",
+  "path_key": "plugins/aasb-aas-automation-builder/skills/api-integration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

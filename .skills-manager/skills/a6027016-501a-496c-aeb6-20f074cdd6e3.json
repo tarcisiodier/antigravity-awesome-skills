@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a6027016-501a-496c-aeb6-20f074cdd6e3",
+  "path": "skills/neon-functions",
+  "path_key": "skills/neon-functions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d12c2eb4-aee0-4a43-8dd8-9b1f9624b16e",
+  "path": "skills/makepad-2-0-dsl",
+  "path_key": "skills/makepad-2-0-dsl",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a89d708f-9891-483e-9b5b-d88b781163a9",
+  "path": "plugins/agentic-awesome-skills/skills/seo",
+  "path_key": "plugins/agentic-awesome-skills/skills/seo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

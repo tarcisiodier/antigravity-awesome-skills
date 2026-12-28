@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ca316e2d-fbe5-4f82-9969-a7893d1da8d9",
+  "path": "plugins/aasb-design-how/skills/design-how-build-design-system",
+  "path_key": "plugins/aasb-design-how/skills/design-how-build-design-system",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

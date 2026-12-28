@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0bde473e-03c7-42d5-a9e1-817c4ac6e699",
+  "path": "plugins/agentic-awesome-skills-claude/skills/fixing-accessibility",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/fixing-accessibility",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

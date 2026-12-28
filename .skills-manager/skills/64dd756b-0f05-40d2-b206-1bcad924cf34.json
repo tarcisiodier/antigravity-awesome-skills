@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "64dd756b-0f05-40d2-b206-1bcad924cf34",
+  "path": "plugins/agentic-awesome-skills-claude/skills/loop-library",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/loop-library",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

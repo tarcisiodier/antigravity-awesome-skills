@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "611ae5b7-3a79-4283-beac-b72df56d4f5a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/traderspy-market-screener",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/traderspy-market-screener",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

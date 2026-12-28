@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "876ec828-965e-4365-a576-de1b789280d7",
+  "path": "plugins/agentic-awesome-skills/skills/hunt-shadow-api",
+  "path_key": "plugins/agentic-awesome-skills/skills/hunt-shadow-api",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

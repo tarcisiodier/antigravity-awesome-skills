@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c876946f-3f89-4d1e-8080-20e507c32647",
+  "path": "plugins/agentic-awesome-skills-claude/skills/google-calendar-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/google-calendar-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

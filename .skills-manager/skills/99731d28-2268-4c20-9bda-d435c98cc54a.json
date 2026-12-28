@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "99731d28-2268-4c20-9bda-d435c98cc54a",
+  "path": "skills/soroban-token-minter",
+  "path_key": "skills/soroban-token-minter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

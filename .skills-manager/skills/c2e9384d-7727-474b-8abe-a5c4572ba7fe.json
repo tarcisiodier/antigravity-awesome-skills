@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c2e9384d-7727-474b-8abe-a5c4572ba7fe",
+  "path": "plugins/agentic-awesome-skills-claude/skills/remotion-best-practices",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/remotion-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

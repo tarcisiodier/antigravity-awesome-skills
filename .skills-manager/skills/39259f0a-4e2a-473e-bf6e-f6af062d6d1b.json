@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "39259f0a-4e2a-473e-bf6e-f6af062d6d1b",
+  "path": "skills/code-polish",
+  "path_key": "skills/code-polish",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ad296996-9dd9-4266-a4ef-b4882cd3e717",
+  "path": "skills/optim-agent",
+  "path_key": "skills/optim-agent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

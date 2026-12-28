@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "94a8772b-761f-48c3-97cf-bcc5dcea6ffb",
+  "path": "skills/nextjs-supabase-auth",
+  "path_key": "skills/nextjs-supabase-auth",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

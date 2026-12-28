@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "65e04d77-2543-48ac-ad1a-7b4b01e7f98b",
+  "path": "skills/options-flow-analyzer",
+  "path_key": "skills/options-flow-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

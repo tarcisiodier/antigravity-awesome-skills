@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "64292640-c225-4f83-984d-1d805097fd57",
+  "path": "skills/vps-server-management",
+  "path_key": "skills/vps-server-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

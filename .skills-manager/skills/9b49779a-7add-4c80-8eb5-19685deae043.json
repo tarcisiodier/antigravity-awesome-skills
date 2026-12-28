@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9b49779a-7add-4c80-8eb5-19685deae043",
+  "path": "plugins/agentic-awesome-skills-claude/skills/super-code/dart",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/super-code/dart",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

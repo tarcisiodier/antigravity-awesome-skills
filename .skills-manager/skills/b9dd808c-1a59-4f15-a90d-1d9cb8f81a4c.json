@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b9dd808c-1a59-4f15-a90d-1d9cb8f81a4c",
+  "path": "plugins/agentic-awesome-skills/skills/azure-postgres-ts",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-postgres-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8aa5ec7d-e7c0-4dd3-8a98-92aede54d40c",
+  "path": "skills/hunt-ato",
+  "path_key": "skills/hunt-ato",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

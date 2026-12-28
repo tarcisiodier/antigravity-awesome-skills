@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9447191b-542c-4899-9a48-4bb868586d86",
+  "path": "plugins/agentic-awesome-skills/skills/notion-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/notion-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

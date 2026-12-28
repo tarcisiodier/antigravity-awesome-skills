@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "100b050d-8baf-40ea-a83d-40dfddb27871",
+  "path": "skills/duplicate-content-checker",
+  "path_key": "skills/duplicate-content-checker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

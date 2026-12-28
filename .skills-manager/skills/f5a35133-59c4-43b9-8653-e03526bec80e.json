@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f5a35133-59c4-43b9-8653-e03526bec80e",
+  "path": "plugins/agentic-awesome-skills/skills/design-it/brutalism",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-it/brutalism",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

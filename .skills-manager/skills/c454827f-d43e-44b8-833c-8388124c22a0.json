@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c454827f-d43e-44b8-833c-8388124c22a0",
+  "path": "plugins/aasb-oss-maintainer/skills/requesting-code-review",
+  "path_key": "plugins/aasb-oss-maintainer/skills/requesting-code-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

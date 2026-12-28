@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "15ead952-2d3d-49a7-802b-c8873359606b",
+  "path": "plugins/aasb-design-studio/skills/canvas-design",
+  "path_key": "plugins/aasb-design-studio/skills/canvas-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

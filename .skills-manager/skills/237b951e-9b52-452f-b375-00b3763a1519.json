@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "237b951e-9b52-452f-b375-00b3763a1519",
+  "path": "plugins/agentic-awesome-skills/skills/vercel-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/vercel-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "87e45cfe-01d3-4564-a526-1ca860d3280c",
+  "path": "skills/logic-diff",
+  "path_key": "skills/logic-diff",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

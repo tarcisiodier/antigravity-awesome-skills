@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "efa0f6f3-7d78-4d20-827b-b8c8d3986998",
+  "path": "skills/wireshark-analysis",
+  "path_key": "skills/wireshark-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

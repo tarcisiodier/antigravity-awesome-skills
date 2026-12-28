@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "207af6a3-b6df-4ea2-86c5-b3f0250587ec",
+  "path": "plugins/agentic-awesome-skills-claude/skills/mobile-design",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/mobile-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

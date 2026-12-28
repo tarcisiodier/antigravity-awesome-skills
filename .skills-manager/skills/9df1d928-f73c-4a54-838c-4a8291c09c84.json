@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9df1d928-f73c-4a54-838c-4a8291c09c84",
+  "path": "plugins/agentic-awesome-skills/skills/finishing-a-development-branch",
+  "path_key": "plugins/agentic-awesome-skills/skills/finishing-a-development-branch",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

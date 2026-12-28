@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3a510a51-f2ff-4d9f-b247-1e3cce48fe2a",
+  "path": "skills/hono",
+  "path_key": "skills/hono",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

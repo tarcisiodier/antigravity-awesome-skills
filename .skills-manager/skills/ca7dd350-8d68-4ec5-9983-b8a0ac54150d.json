@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ca7dd350-8d68-4ec5-9983-b8a0ac54150d",
+  "path": "skills/vllm-server",
+  "path_key": "skills/vllm-server",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

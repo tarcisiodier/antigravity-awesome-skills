@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c8e8defb-ce54-46a4-a1fd-31d12ad4e468",
+  "path": "plugins/agentic-awesome-skills-claude/skills/odoo-module-developer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/odoo-module-developer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

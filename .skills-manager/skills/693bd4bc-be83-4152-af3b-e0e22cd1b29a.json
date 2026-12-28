@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "693bd4bc-be83-4152-af3b-e0e22cd1b29a",
+  "path": "skills/fsi-compliance-checker",
+  "path_key": "skills/fsi-compliance-checker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

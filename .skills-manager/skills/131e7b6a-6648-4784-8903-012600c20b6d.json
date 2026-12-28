@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "131e7b6a-6648-4784-8903-012600c20b6d",
+  "path": "skills/anti-ui-slop",
+  "path_key": "skills/anti-ui-slop",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

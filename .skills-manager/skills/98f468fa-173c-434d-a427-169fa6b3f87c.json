@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "98f468fa-173c-434d-a427-169fa6b3f87c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-genre-survival",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-genre-survival",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

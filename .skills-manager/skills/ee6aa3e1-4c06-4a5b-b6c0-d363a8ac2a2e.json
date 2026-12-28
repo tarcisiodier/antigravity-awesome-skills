@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ee6aa3e1-4c06-4a5b-b6c0-d363a8ac2a2e",
+  "path": "skills/vs-and-alternatives",
+  "path_key": "skills/vs-and-alternatives",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

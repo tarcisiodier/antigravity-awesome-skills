@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d9d444c7-c933-4919-a327-39fe4db0d121",
+  "path": "skills/structured-data-validator",
+  "path_key": "skills/structured-data-validator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

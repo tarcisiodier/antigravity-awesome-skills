@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cf8e7be9-f1c5-4134-9335-5660ae35d8a2",
+  "path": "plugins/aasb-aas-automation-builder/skills/googlesheets-automation",
+  "path_key": "plugins/aasb-aas-automation-builder/skills/googlesheets-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a2a6d4dd-0229-4042-a36b-feb642409af1",
+  "path": "skills/affectui",
+  "path_key": "skills/affectui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

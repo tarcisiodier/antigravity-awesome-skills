@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c6c12464-dc07-48ed-8dad-267f0d2e57b0",
+  "path": "skills/kpi-tracker",
+  "path_key": "skills/kpi-tracker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

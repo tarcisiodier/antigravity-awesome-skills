@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5769a322-9a25-4c64-b836-69d8f2231840",
+  "path": "plugins/agentic-bundle-aas-secure-app-builder/skills/api-security-best-practices",
+  "path_key": "plugins/agentic-bundle-aas-secure-app-builder/skills/api-security-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

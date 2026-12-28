@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7c5259f2-773f-47e2-95c8-fe00cafafa84",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ascii-animation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ascii-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "92d2426f-1383-4c4f-851d-9fc687f85ad2",
+  "path": "skills/design-token-alias-validation",
+  "path_key": "skills/design-token-alias-validation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

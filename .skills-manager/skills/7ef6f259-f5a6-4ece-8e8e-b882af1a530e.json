@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7ef6f259-f5a6-4ece-8e8e-b882af1a530e",
+  "path": "skills/creative-psychology-hooks",
+  "path_key": "skills/creative-psychology-hooks",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

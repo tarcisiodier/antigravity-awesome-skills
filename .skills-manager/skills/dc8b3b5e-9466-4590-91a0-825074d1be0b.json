@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dc8b3b5e-9466-4590-91a0-825074d1be0b",
+  "path": "skills/alpha-cutout",
+  "path_key": "skills/alpha-cutout",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

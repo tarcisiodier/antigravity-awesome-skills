@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a4ee8fce-49c3-4100-b069-7ec1e654cb62",
+  "path": "skills/autom-mcp",
+  "path_key": "skills/autom-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7c56c29b-c6ba-4626-8b1d-bbe0d04f8829",
+  "path": "skills/vibe-game-publishing",
+  "path_key": "skills/vibe-game-publishing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

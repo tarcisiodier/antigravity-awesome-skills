@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "07668f7e-05c9-4160-91de-11f0f8c941fa",
+  "path": "plugins/agentic-awesome-skills-claude/skills/reverse-any-video",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/reverse-any-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

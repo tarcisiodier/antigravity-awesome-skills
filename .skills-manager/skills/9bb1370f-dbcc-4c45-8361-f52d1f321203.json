@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9bb1370f-dbcc-4c45-8361-f52d1f321203",
+  "path": "plugins/agentic-awesome-skills-claude/skills/lightning-channel-factories",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/lightning-channel-factories",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

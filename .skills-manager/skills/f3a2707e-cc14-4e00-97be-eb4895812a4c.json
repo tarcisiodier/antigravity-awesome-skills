@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f3a2707e-cc14-4e00-97be-eb4895812a4c",
+  "path": "skills/emotional-arc-designer",
+  "path_key": "skills/emotional-arc-designer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

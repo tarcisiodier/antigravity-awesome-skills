@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "794aedfc-f650-4d7a-b76c-a8e7037f0f93",
+  "path": "skills/ilya-sutskever",
+  "path_key": "skills/ilya-sutskever",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

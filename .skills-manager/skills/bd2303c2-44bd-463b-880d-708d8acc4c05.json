@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bd2303c2-44bd-463b-880d-708d8acc4c05",
+  "path": "plugins/agentic-awesome-skills-claude/skills/keyword-expansion-tool",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/keyword-expansion-tool",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

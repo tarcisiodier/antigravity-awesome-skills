@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c0cf7675-0cbc-4d61-b17c-6060481f2235",
+  "path": "skills/hyperexecute-skill",
+  "path_key": "skills/hyperexecute-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "603ca010-a19c-45a1-816c-f53cbd3483bc",
+  "path": "skills/ruby-pro",
+  "path_key": "skills/ruby-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

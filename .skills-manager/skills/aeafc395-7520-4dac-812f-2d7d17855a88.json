@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aeafc395-7520-4dac-812f-2d7d17855a88",
+  "path": "plugins/agentic-awesome-skills-claude/skills/idea-darwin",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/idea-darwin",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

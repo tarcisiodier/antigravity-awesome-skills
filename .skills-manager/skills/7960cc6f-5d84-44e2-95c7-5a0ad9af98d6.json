@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7960cc6f-5d84-44e2-95c7-5a0ad9af98d6",
+  "path": "plugins/agentic-awesome-skills/skills/gitlab-ci-patterns",
+  "path_key": "plugins/agentic-awesome-skills/skills/gitlab-ci-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

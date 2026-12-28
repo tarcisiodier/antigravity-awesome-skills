@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "94cb34b5-9839-46fd-982e-b69f0b02a27a",
+  "path": "plugins/aasb-aas-documents-presentations/skills/copy-editing",
+  "path_key": "plugins/aasb-aas-documents-presentations/skills/copy-editing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

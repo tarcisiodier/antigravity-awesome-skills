@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4bd49c2f-ca62-4913-b18a-48f8348451c9",
+  "path": "plugins/agentic-awesome-skills/skills/google-docs-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/google-docs-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

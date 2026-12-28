@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b883fca3-3db3-4b87-8895-c5f6c4bebccd",
+  "path": "skills/api-security-testing",
+  "path_key": "skills/api-security-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

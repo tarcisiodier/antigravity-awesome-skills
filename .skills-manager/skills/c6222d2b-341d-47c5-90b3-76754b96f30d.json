@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c6222d2b-341d-47c5-90b3-76754b96f30d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/roblox-studio-workflow",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/roblox-studio-workflow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

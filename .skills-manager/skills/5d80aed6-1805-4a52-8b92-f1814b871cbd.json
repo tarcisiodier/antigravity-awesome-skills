@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5d80aed6-1805-4a52-8b92-f1814b871cbd",
+  "path": "plugins/agentic-bundle-skill-author/skills/effective-agent-skills",
+  "path_key": "plugins/agentic-bundle-skill-author/skills/effective-agent-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

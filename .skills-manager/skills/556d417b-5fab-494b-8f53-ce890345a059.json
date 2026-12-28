@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "556d417b-5fab-494b-8f53-ce890345a059",
+  "path": "skills/redirect-checker",
+  "path_key": "skills/redirect-checker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

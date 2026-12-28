@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b59b7c71-add8-46e4-a861-d52cfdf01489",
+  "path": "skills/mentorship-program",
+  "path_key": "skills/mentorship-program",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

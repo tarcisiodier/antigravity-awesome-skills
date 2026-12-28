@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9eb59dca-b852-4795-a837-1a353d891eb3",
+  "path": "skills/routerbase-model-gateway",
+  "path_key": "skills/routerbase-model-gateway",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

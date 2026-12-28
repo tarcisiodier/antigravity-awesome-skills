@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "df4aebc9-deb5-40bc-bf90-8b79fc69f84d",
+  "path": "skills/teardown",
+  "path_key": "skills/teardown",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "246ab046-fa8b-4f63-a290-13bf10a4bd82",
+  "path": "skills/gcp-cloud-sql",
+  "path_key": "skills/gcp-cloud-sql",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

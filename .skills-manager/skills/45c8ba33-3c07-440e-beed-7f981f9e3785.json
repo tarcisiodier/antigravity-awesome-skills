@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "45c8ba33-3c07-440e-beed-7f981f9e3785",
+  "path": "plugins/agentic-awesome-skills-claude/skills/beat-sync-editing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/beat-sync-editing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

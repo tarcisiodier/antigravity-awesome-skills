@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "21b93d69-fdd7-43f9-ae22-b768199952ea",
+  "path": "skills/error-detective",
+  "path_key": "skills/error-detective",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

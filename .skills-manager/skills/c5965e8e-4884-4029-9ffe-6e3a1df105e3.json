@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c5965e8e-4884-4029-9ffe-6e3a1df105e3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ldraw-nova",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ldraw-nova",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

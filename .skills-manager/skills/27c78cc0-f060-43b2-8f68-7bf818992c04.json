@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "27c78cc0-f060-43b2-8f68-7bf818992c04",
+  "path": "skills/nx-workspace-patterns",
+  "path_key": "skills/nx-workspace-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eb7c595d-067d-4e10-be63-e4b8fd54a475",
+  "path": "skills/seo-aeo-blog-writer",
+  "path_key": "skills/seo-aeo-blog-writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

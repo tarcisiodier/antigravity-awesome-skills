@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eaf1042b-c3a3-41bd-b17f-ab5ae7988efa",
+  "path": "plugins/agentic-awesome-skills-claude/skills/competency-matrix",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/competency-matrix",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

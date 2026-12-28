@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b87e67e0-530a-45c0-83fe-1663447dcbb4",
+  "path": "skills/mcpmails-physical",
+  "path_key": "skills/mcpmails-physical",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

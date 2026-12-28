@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "705e604d-e8d9-4b53-9600-d2272d5a88c2",
+  "path": "skills/using-n8n-mcp-skills",
+  "path_key": "skills/using-n8n-mcp-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

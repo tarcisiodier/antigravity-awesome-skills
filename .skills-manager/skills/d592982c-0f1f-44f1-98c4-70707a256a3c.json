@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d592982c-0f1f-44f1-98c4-70707a256a3c",
+  "path": "plugins/agentic-awesome-skills/skills/ai-seo-report",
+  "path_key": "plugins/agentic-awesome-skills/skills/ai-seo-report",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

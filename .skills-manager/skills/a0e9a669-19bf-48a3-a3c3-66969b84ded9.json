@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a0e9a669-19bf-48a3-a3c3-66969b84ded9",
+  "path": "skills/iso27001-compliance",
+  "path_key": "skills/iso27001-compliance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

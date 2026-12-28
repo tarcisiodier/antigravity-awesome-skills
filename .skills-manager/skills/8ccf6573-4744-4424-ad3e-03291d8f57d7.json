@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ccf6573-4744-4424-ad3e-03291d8f57d7",
+  "path": "plugins/agentic-awesome-skills/skills/ldraw-find-constructions-and-parts",
+  "path_key": "plugins/agentic-awesome-skills/skills/ldraw-find-constructions-and-parts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

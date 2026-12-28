@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "28d1095b-2d39-41a6-9b08-86370bb76dbf",
+  "path": "skills/handover",
+  "path_key": "skills/handover",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

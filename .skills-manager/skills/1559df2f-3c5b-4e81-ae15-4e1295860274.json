@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1559df2f-3c5b-4e81-ae15-4e1295860274",
+  "path": "plugins/agentic-awesome-skills/skills/plan-writing",
+  "path_key": "plugins/agentic-awesome-skills/skills/plan-writing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

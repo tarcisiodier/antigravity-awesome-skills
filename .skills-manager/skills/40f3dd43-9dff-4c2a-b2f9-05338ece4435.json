@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "40f3dd43-9dff-4c2a-b2f9-05338ece4435",
+  "path": "plugins/agentic-awesome-skills-claude/skills/stellar-escrow-timelock",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/stellar-escrow-timelock",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

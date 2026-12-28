@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ae60abcf-d60c-4629-8143-965bbdf2063d",
+  "path": "plugins/agentic-awesome-skills/skills/tus-upload-offset-recovery-testing",
+  "path_key": "plugins/agentic-awesome-skills/skills/tus-upload-offset-recovery-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

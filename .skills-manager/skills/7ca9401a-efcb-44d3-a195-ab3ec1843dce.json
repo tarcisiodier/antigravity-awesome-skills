@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7ca9401a-efcb-44d3-a195-ab3ec1843dce",
+  "path": "skills/muapi-media",
+  "path_key": "skills/muapi-media",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

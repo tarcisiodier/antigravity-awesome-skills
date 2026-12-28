@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bbf8dc77-08fa-4d64-8f70-127922241129",
+  "path": "skills/web-scraper",
+  "path_key": "skills/web-scraper",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7cb6d4ba-4744-472d-949c-2a6bb5f6b18c",
+  "path": "skills/container-scanning",
+  "path_key": "skills/container-scanning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

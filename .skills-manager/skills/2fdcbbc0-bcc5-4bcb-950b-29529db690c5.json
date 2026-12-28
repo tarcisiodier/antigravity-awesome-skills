@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2fdcbbc0-bcc5-4bcb-950b-29529db690c5",
+  "path": "plugins/aasb-aas-saas-launch-revenue/skills/analytics-product",
+  "path_key": "plugins/aasb-aas-saas-launch-revenue/skills/analytics-product",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

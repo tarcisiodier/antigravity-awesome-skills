@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8a01337e-c20f-48bd-8c46-c6c717d14693",
+  "path": "plugins/aasb-aas-agent-mcp-builder/skills/context-window-management",
+  "path_key": "plugins/aasb-aas-agent-mcp-builder/skills/context-window-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

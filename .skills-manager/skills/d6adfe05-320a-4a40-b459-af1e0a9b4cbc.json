@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d6adfe05-320a-4a40-b459-af1e0a9b4cbc",
+  "path": "skills/citation-management",
+  "path_key": "skills/citation-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e9845a3d-35b5-4d98-94a2-84985b85fcee",
+  "path": "plugins/agentic-awesome-skills-claude/skills/git-submodule-release-archive-coverage",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/git-submodule-release-archive-coverage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

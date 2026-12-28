@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b0673576-ddd1-45b6-a4e3-1d3c53235bbd",
+  "path": "skills/payroll-finance",
+  "path_key": "skills/payroll-finance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

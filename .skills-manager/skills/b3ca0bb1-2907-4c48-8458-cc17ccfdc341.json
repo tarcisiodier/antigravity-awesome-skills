@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b3ca0bb1-2907-4c48-8458-cc17ccfdc341",
+  "path": "plugins/agentic-awesome-skills-claude/skills/affectui",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/affectui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "257cb982-0cd6-4f78-ab7a-4a95988671be",
+  "path": "plugins/agentic-bundle-architecture-design/skills/architecture-decision-records",
+  "path_key": "plugins/agentic-bundle-architecture-design/skills/architecture-decision-records",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

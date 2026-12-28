@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aaabb751-a6ae-4b04-9925-94a9dacedf6f",
+  "path": "skills/whatsapp-cloud-api",
+  "path_key": "skills/whatsapp-cloud-api",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

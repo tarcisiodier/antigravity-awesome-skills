@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c2a563ca-5dae-4ecc-b690-107440670556",
+  "path": "skills/agent-framework-azure-ai-py",
+  "path_key": "skills/agent-framework-azure-ai-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

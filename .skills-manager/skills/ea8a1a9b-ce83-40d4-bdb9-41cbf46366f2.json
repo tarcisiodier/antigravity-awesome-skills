@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ea8a1a9b-ce83-40d4-bdb9-41cbf46366f2",
+  "path": "skills/traderspy-smart-money",
+  "path_key": "skills/traderspy-smart-money",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

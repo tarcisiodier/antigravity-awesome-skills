@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b1797e60-8c60-482c-9eda-7c4e2b3bb606",
+  "path": "skills/legal-compliance-vault",
+  "path_key": "skills/legal-compliance-vault",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

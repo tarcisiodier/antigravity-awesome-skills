@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aa6c0d61-3737-4ab5-a5d0-7f3f3cbee17a",
+  "path": "skills/meeting-notes",
+  "path_key": "skills/meeting-notes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

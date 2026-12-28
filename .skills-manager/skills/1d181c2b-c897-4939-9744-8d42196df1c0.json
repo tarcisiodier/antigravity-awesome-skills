@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1d181c2b-c897-4939-9744-8d42196df1c0",
+  "path": "skills/azure-storage-blob-ts",
+  "path_key": "skills/azure-storage-blob-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

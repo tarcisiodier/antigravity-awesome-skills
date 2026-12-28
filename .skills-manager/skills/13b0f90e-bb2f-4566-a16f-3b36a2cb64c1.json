@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "13b0f90e-bb2f-4566-a16f-3b36a2cb64c1",
+  "path": "skills/azure-monitor-opentelemetry-ts",
+  "path_key": "skills/azure-monitor-opentelemetry-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

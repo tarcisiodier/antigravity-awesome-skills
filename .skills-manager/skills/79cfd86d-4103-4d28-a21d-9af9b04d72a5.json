@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "79cfd86d-4103-4d28-a21d-9af9b04d72a5",
+  "path": "skills/landing-page",
+  "path_key": "skills/landing-page",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

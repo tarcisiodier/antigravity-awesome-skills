@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "069211c9-7671-4a1e-8860-61d916b57daf",
+  "path": "plugins/agentic-bundle-commerce-payments/skills/twilio-communications",
+  "path_key": "plugins/agentic-bundle-commerce-payments/skills/twilio-communications",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b1526372-4e83-4d80-aa76-fbfb057ba311",
+  "path": "plugins/agentic-awesome-skills-claude/skills/nitrosend-shopify-email-marketing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/nitrosend-shopify-email-marketing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

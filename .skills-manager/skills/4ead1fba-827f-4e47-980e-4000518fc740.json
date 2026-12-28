@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4ead1fba-827f-4e47-980e-4000518fc740",
+  "path": "plugins/agentic-awesome-skills-claude/skills/aws-iam",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/aws-iam",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

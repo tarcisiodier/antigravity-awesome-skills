@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "be240951-8eb6-4f16-b8dd-17e511584129",
+  "path": "plugins/agentic-awesome-skills-claude/skills/n8n-multi-instance",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/n8n-multi-instance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "16f01428-2711-4f68-8395-57d9bf6eb43c",
+  "path": "skills/lightning-factory-explainer",
+  "path_key": "skills/lightning-factory-explainer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

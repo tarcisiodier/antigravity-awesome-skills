@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "24c16338-5ed7-4710-81b5-7149e2e628f9",
+  "path": "skills/git-advanced-workflows",
+  "path_key": "skills/git-advanced-workflows",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2dd2f8ac-1508-4c79-b304-c762da74bfb4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/markstream-install",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/markstream-install",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

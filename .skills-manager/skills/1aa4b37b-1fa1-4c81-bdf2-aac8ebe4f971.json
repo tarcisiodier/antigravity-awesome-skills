@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1aa4b37b-1fa1-4c81-bdf2-aac8ebe4f971",
+  "path": "plugins/agentic-awesome-skills-claude/skills/event-staffing-ordering",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/event-staffing-ordering",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

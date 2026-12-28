@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fdee4a26-4197-4837-9051-1205035d5663",
+  "path": "plugins/agentic-awesome-skills/skills/aglit",
+  "path_key": "plugins/agentic-awesome-skills/skills/aglit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

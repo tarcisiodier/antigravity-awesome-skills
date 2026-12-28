@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "696d039c-4792-46f6-8181-7cd75ae1de00",
+  "path": "plugins/agentic-awesome-skills/skills/typescript-pro",
+  "path_key": "plugins/agentic-awesome-skills/skills/typescript-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f82a08bd-35d9-445b-abc4-f2b174c19bfd",
+  "path": "skills/intern-program",
+  "path_key": "skills/intern-program",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

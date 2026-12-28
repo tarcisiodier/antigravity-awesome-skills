@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b5bf58fd-6ade-4ce9-8cf7-7bb8ee13be4c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/n8n-subworkflows",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/n8n-subworkflows",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bd54cd91-e939-4de6-9561-a115444d0db9",
+  "path": "plugins/agentic-awesome-skills/skills/maxia",
+  "path_key": "plugins/agentic-awesome-skills/skills/maxia",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

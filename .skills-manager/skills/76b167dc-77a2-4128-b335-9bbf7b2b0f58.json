@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "76b167dc-77a2-4128-b335-9bbf7b2b0f58",
+  "path": "skills/inngest",
+  "path_key": "skills/inngest",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

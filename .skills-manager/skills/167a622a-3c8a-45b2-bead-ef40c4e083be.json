@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "167a622a-3c8a-45b2-bead-ef40c4e083be",
+  "path": "plugins/agentic-awesome-skills-claude/skills/uv-package-manager",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/uv-package-manager",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

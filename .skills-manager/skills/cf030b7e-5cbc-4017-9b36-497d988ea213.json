@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cf030b7e-5cbc-4017-9b36-497d988ea213",
+  "path": "skills/soundza",
+  "path_key": "skills/soundza",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

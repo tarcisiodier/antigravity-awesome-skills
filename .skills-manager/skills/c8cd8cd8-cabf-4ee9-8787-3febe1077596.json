@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c8cd8cd8-cabf-4ee9-8787-3febe1077596",
+  "path": "skills/carbium-solana-api",
+  "path_key": "skills/carbium-solana-api",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

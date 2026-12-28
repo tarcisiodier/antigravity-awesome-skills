@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d6ec4737-ca48-4e56-a792-9199e5aab2f5",
+  "path": "plugins/agentic-bundle-aas-security-engineer/skills/burp-suite-testing",
+  "path_key": "plugins/agentic-bundle-aas-security-engineer/skills/burp-suite-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

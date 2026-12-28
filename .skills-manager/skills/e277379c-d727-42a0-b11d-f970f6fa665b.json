@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e277379c-d727-42a0-b11d-f970f6fa665b",
+  "path": "plugins/agentic-awesome-skills/skills/traffic-potential-calculator",
+  "path_key": "plugins/agentic-awesome-skills/skills/traffic-potential-calculator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fd2722ab-43bc-4f38-9378-73ea58ee37d5",
+  "path": "skills/interview-style-doc-building",
+  "path_key": "skills/interview-style-doc-building",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

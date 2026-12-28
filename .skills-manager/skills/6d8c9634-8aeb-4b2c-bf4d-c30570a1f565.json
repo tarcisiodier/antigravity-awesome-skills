@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6d8c9634-8aeb-4b2c-bf4d-c30570a1f565",
+  "path": "skills/seo-content-planner",
+  "path_key": "skills/seo-content-planner",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

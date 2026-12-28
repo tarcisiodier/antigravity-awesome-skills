@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "761fb150-1fd0-47c7-875c-33fb73f74dd1",
+  "path": "plugins/agentic-awesome-skills/skills/moltnode-chain-reader",
+  "path_key": "plugins/agentic-awesome-skills/skills/moltnode-chain-reader",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

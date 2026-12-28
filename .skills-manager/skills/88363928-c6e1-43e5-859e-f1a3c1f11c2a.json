@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "88363928-c6e1-43e5-859e-f1a3c1f11c2a",
+  "path": "skills/mermaid-expert",
+  "path_key": "skills/mermaid-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

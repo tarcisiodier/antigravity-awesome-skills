@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d9268cfc-9e36-456f-aed9-4616e7741fe1",
+  "path": "skills/permission-manager",
+  "path_key": "skills/permission-manager",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

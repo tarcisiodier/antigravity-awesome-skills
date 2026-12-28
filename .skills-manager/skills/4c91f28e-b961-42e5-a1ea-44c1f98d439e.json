@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4c91f28e-b961-42e5-a1ea-44c1f98d439e",
+  "path": "plugins/agentic-awesome-skills/skills/us-watchlist-alerts",
+  "path_key": "plugins/agentic-awesome-skills/skills/us-watchlist-alerts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

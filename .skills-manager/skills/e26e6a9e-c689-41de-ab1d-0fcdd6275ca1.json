@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e26e6a9e-c689-41de-ab1d-0fcdd6275ca1",
+  "path": "plugins/agentic-awesome-skills/skills/ai-content-detector",
+  "path_key": "plugins/agentic-awesome-skills/skills/ai-content-detector",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

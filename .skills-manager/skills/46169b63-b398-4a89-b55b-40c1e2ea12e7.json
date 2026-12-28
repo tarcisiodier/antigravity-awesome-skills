@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "46169b63-b398-4a89-b55b-40c1e2ea12e7",
+  "path": "plugins/agentic-bundle-aas-data-analytics/skills/data-quality-frameworks",
+  "path_key": "plugins/agentic-bundle-aas-data-analytics/skills/data-quality-frameworks",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

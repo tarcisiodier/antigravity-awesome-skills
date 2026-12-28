@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "afede10e-de0e-486b-b58a-6bb7f9755392",
+  "path": "plugins/agentic-awesome-skills/skills/aiboom-ai-studio",
+  "path_key": "plugins/agentic-awesome-skills/skills/aiboom-ai-studio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

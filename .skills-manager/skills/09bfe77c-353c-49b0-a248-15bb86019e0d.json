@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "09bfe77c-353c-49b0-a248-15bb86019e0d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/cloud-iam-deep",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/cloud-iam-deep",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

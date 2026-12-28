@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9d39ab38-7fc5-4839-8865-5da6e1235989",
+  "path": "plugins/agentic-awesome-skills/skills/dialectic-citation-guard",
+  "path_key": "plugins/agentic-awesome-skills/skills/dialectic-citation-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

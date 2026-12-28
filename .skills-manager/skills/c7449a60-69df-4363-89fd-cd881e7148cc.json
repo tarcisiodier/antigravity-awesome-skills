@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c7449a60-69df-4363-89fd-cd881e7148cc",
+  "path": "plugins/agentic-awesome-skills-claude/skills/agent-memory-discipline",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/agent-memory-discipline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

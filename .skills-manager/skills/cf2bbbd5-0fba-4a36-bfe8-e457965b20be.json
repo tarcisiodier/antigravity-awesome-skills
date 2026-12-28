@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cf2bbbd5-0fba-4a36-bfe8-e457965b20be",
+  "path": "plugins/agentic-awesome-skills/skills/git-pushing",
+  "path_key": "plugins/agentic-awesome-skills/skills/git-pushing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

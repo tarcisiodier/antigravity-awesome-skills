@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b7d4afff-2d68-4bd6-ba0e-394eb6888b82",
+  "path": "skills/ldraw-engines",
+  "path_key": "skills/ldraw-engines",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

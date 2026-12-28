@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "71ada8d9-5db3-4076-92b5-1f4c3836462e",
+  "path": "skills/eas-hosting",
+  "path_key": "skills/eas-hosting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

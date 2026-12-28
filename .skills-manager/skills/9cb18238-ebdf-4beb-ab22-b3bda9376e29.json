@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9cb18238-ebdf-4beb-ab22-b3bda9376e29",
+  "path": "plugins/agentic-awesome-skills/skills/markstream-vue",
+  "path_key": "plugins/agentic-awesome-skills/skills/markstream-vue",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

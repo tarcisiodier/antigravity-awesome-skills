@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c1cadd63-29da-4e87-bb12-c29a6fa1fc5d",
+  "path": "skills/diff-marketing",
+  "path_key": "skills/diff-marketing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4f1ea7ee-916c-43f2-b51c-31c8ecbd9fe0",
+  "path": "skills/comprehensive-review-pr-enhance",
+  "path_key": "skills/comprehensive-review-pr-enhance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

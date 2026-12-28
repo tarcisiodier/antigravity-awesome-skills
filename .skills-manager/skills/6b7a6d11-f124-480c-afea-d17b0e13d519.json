@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6b7a6d11-f124-480c-afea-d17b0e13d519",
+  "path": "skills/mobile-reverse",
+  "path_key": "skills/mobile-reverse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

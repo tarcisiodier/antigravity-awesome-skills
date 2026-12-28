@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "45582c7f-93a6-4a36-9423-2276e92640b7",
+  "path": "plugins/agentic-awesome-skills-claude/skills/jenkins",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/jenkins",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

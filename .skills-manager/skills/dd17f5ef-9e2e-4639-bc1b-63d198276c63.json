@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dd17f5ef-9e2e-4639-bc1b-63d198276c63",
+  "path": "plugins/agentic-awesome-skills-claude/skills/composition-patterns",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/composition-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

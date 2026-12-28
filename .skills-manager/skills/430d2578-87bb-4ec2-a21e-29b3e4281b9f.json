@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "430d2578-87bb-4ec2-a21e-29b3e4281b9f",
+  "path": "skills/agent-memory",
+  "path_key": "skills/agent-memory",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

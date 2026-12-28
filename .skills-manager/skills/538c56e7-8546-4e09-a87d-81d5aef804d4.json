@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "538c56e7-8546-4e09-a87d-81d5aef804d4",
+  "path": "plugins/agentic-awesome-skills/skills/context-window-management",
+  "path_key": "plugins/agentic-awesome-skills/skills/context-window-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

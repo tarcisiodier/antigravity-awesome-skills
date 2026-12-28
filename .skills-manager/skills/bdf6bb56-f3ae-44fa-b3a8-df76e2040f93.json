@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bdf6bb56-f3ae-44fa-b3a8-df76e2040f93",
+  "path": "skills/wgm",
+  "path_key": "skills/wgm",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

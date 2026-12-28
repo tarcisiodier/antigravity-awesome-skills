@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c2887fb4-7a6b-49c8-8cee-24776d074312",
+  "path": "plugins/agentic-awesome-skills/skills/compose-migration-preflight",
+  "path_key": "plugins/agentic-awesome-skills/skills/compose-migration-preflight",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

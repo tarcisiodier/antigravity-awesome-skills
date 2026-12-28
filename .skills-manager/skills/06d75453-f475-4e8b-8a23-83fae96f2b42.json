@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "06d75453-f475-4e8b-8a23-83fae96f2b42",
+  "path": "plugins/aasb-architecture-design/skills/domain-driven-design",
+  "path_key": "plugins/aasb-architecture-design/skills/domain-driven-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

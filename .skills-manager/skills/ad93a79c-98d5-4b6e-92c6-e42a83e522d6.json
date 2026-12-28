@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ad93a79c-98d5-4b6e-92c6-e42a83e522d6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/upstash-redis",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/upstash-redis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

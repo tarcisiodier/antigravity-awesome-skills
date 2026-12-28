@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ea36b53f-2ff3-4439-86a9-3791ce1998c9",
+  "path": "skills/web-project-brainstorming",
+  "path_key": "skills/web-project-brainstorming",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

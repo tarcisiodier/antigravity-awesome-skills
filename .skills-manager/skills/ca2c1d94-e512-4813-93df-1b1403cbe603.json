@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ca2c1d94-e512-4813-93df-1b1403cbe603",
+  "path": "plugins/agentic-awesome-skills/skills/opentype-name-platform-record-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/opentype-name-platform-record-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

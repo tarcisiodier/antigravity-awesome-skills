@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "206ae8c1-9316-4998-8285-d251d6e6fa23",
+  "path": "skills/deploy-to-vercel",
+  "path_key": "skills/deploy-to-vercel",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

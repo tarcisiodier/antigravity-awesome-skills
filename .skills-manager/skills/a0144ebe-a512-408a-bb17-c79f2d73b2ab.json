@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a0144ebe-a512-408a-bb17-c79f2d73b2ab",
+  "path": "skills/angular-ui-patterns",
+  "path_key": "skills/angular-ui-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2a22ca24-6bec-49a9-a2e3-4c5a39f2580f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/windows-agent-shell",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/windows-agent-shell",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

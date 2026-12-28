@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2c32d110-dea1-4dff-b7cc-5b41d8d241e8",
+  "path": "skills/frontend-mobile-security-xss-scan",
+  "path_key": "skills/frontend-mobile-security-xss-scan",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d6beca7f-bd95-4b2c-b14d-a0e278725031",
+  "path": "plugins/agentic-awesome-skills-claude/skills/aomi-transact",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/aomi-transact",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

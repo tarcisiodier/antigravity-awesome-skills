@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "662a3199-bda5-4199-8cb1-f1e1a1f49c39",
+  "path": "plugins/agentic-awesome-skills-claude/skills/social-proof-architect",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/social-proof-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e109520a-aeca-47d3-a819-e939a6ca1528",
+  "path": "skills/gmb-optimization-helper",
+  "path_key": "skills/gmb-optimization-helper",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

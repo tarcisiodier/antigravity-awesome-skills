@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bdb88d60-0c0a-4b32-a038-da0dc963070b",
+  "path": "skills/zod-validation-expert",
+  "path_key": "skills/zod-validation-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

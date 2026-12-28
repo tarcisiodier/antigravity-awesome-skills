@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cfcaa279-0ec9-4cb9-b1c4-f59d0fd8e2ec",
+  "path": "skills/production-code-audit",
+  "path_key": "skills/production-code-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d4ca18ae-76a5-45ef-81cc-ff8cc6dc3deb",
+  "path": "plugins/agentic-awesome-skills-claude/skills/shapers-x402",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/shapers-x402",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

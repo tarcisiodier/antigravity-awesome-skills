@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "04d2db25-ee35-485f-a0f7-9e0e1a17d332",
+  "path": "plugins/agentic-awesome-skills-claude/skills/neon-postgres-egress-optimizer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/neon-postgres-egress-optimizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

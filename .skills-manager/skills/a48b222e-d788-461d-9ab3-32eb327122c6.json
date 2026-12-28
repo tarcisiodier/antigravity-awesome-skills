@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a48b222e-d788-461d-9ab3-32eb327122c6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-compositing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-compositing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

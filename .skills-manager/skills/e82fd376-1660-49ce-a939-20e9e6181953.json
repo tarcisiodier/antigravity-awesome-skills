@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e82fd376-1660-49ce-a939-20e9e6181953",
+  "path": "skills/azure-mgmt-apimanagement-dotnet",
+  "path_key": "skills/azure-mgmt-apimanagement-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

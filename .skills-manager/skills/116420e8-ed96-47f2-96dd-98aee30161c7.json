@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "116420e8-ed96-47f2-96dd-98aee30161c7",
+  "path": "plugins/agentic-awesome-skills/skills/internal-linking",
+  "path_key": "plugins/agentic-awesome-skills/skills/internal-linking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

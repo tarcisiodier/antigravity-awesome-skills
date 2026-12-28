@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "84a791eb-e249-4f6a-b088-63644f96a43d",
+  "path": "plugins/agentic-awesome-skills/skills/copywriting-psychologist",
+  "path_key": "plugins/agentic-awesome-skills/skills/copywriting-psychologist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

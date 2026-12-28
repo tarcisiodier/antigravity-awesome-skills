@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b0172c4e-2139-46b3-ba9c-42b25c1395ec",
+  "path": "plugins/agentic-awesome-skills/skills/monopoly/tech-matrix",
+  "path_key": "plugins/agentic-awesome-skills/skills/monopoly/tech-matrix",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

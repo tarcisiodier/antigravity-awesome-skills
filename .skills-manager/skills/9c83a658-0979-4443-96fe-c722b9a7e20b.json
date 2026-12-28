@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9c83a658-0979-4443-96fe-c722b9a7e20b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/pydantic-ai",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/pydantic-ai",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

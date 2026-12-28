@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3cc13395-7685-4a90-8fe4-9a98a4d77783",
+  "path": "skills/elk-stack",
+  "path_key": "skills/elk-stack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

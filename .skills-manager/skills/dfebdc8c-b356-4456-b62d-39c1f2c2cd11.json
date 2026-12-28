@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dfebdc8c-b356-4456-b62d-39c1f2c2cd11",
+  "path": "plugins/agentic-awesome-skills/skills/markstream-svelte",
+  "path_key": "plugins/agentic-awesome-skills/skills/markstream-svelte",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

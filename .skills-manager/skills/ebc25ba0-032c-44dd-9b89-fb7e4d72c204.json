@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ebc25ba0-032c-44dd-9b89-fb7e4d72c204",
+  "path": "skills/rust-flate2-gzip-members",
+  "path_key": "skills/rust-flate2-gzip-members",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

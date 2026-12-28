@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "34dcee0a-0dd1-4687-b21f-016b40551dbb",
+  "path": "plugins/agentic-awesome-skills/skills/file-uploads",
+  "path_key": "plugins/agentic-awesome-skills/skills/file-uploads",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "68b8f65f-e1c0-4035-a176-dc7909ad5423",
+  "path": "skills/hreflang-tag-generator",
+  "path_key": "skills/hreflang-tag-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

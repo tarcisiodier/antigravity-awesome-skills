@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e9ec5efe-c9b5-4e70-b455-0113f46542cb",
+  "path": "skills/zipai-optimizer",
+  "path_key": "skills/zipai-optimizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

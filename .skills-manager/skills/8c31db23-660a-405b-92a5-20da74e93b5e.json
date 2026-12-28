@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8c31db23-660a-405b-92a5-20da74e93b5e",
+  "path": "skills/obsidian-markdown",
+  "path_key": "skills/obsidian-markdown",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

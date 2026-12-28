@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a30f3064-cd7c-44e8-93bc-992341e8cd80",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ai-snippet-generator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ai-snippet-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

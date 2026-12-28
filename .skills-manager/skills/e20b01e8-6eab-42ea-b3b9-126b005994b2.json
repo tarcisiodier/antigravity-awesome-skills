@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e20b01e8-6eab-42ea-b3b9-126b005994b2",
+  "path": "plugins/agentic-awesome-skills/skills/travel-planner",
+  "path_key": "plugins/agentic-awesome-skills/skills/travel-planner",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

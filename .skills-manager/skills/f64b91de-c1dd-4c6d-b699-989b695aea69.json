@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f64b91de-c1dd-4c6d-b699-989b695aea69",
+  "path": "skills/audiogram",
+  "path_key": "skills/audiogram",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

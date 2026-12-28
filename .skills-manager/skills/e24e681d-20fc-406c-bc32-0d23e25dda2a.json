@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e24e681d-20fc-406c-bc32-0d23e25dda2a",
+  "path": "plugins/agentic-awesome-skills/skills/coda-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/coda-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

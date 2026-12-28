@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fddab86b-f630-49cc-a998-43d43abc6503",
+  "path": "plugins/agentic-bundle-aas-data-engineering-platform/skills/data-engineer",
+  "path_key": "plugins/agentic-bundle-aas-data-engineering-platform/skills/data-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

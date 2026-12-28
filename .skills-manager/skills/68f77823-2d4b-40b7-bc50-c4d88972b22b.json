@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "68f77823-2d4b-40b7-bc50-c4d88972b22b",
+  "path": "plugins/aasb-indie-game-dev/skills/unity-developer",
+  "path_key": "plugins/aasb-indie-game-dev/skills/unity-developer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

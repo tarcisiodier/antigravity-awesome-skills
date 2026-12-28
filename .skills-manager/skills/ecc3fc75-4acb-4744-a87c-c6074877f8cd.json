@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ecc3fc75-4acb-4744-a87c-c6074877f8cd",
+  "path": "plugins/agentic-awesome-skills/skills/andrej-karpathy",
+  "path_key": "plugins/agentic-awesome-skills/skills/andrej-karpathy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "baf2d9ec-f8e4-464c-8e10-b94bdb287d5b",
+  "path": "skills/reverse-engineering/dsl-vm-reverse",
+  "path_key": "skills/reverse-engineering/dsl-vm-reverse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

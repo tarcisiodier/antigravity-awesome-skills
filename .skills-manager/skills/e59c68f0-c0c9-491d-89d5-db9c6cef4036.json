@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e59c68f0-c0c9-491d-89d5-db9c6cef4036",
+  "path": "skills/blender-rigging",
+  "path_key": "skills/blender-rigging",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

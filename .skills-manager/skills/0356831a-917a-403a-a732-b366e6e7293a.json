@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0356831a-917a-403a-a732-b366e6e7293a",
+  "path": "plugins/agentic-awesome-skills/skills/web3-transaction-relayer-pool",
+  "path_key": "plugins/agentic-awesome-skills/skills/web3-transaction-relayer-pool",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

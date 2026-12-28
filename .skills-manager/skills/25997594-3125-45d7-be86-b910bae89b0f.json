@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "25997594-3125-45d7-be86-b910bae89b0f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/m365-entra-attack",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/m365-entra-attack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

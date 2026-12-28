@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c8892630-8fc2-4fe6-b17d-2be456c1c55c",
+  "path": "skills/email-security",
+  "path_key": "skills/email-security",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

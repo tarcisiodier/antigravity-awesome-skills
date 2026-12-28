@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7e11a60d-8d0b-425f-a702-a9bd2e7ce673",
+  "path": "skills/time-machine-recovery",
+  "path_key": "skills/time-machine-recovery",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

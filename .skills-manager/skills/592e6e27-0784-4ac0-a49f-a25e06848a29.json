@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "592e6e27-0784-4ac0-a49f-a25e06848a29",
+  "path": "skills/google-docs-automation",
+  "path_key": "skills/google-docs-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

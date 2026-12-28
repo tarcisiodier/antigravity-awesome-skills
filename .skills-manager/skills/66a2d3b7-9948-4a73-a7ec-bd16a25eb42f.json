@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "66a2d3b7-9948-4a73-a7ec-bd16a25eb42f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/startup-metrics-framework",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/startup-metrics-framework",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

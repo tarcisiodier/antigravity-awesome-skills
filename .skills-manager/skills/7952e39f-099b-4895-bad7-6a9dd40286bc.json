@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7952e39f-099b-4895-bad7-6a9dd40286bc",
+  "path": "skills/pre-release-review",
+  "path_key": "skills/pre-release-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

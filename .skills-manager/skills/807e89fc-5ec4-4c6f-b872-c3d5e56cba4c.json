@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "807e89fc-5ec4-4c6f-b872-c3d5e56cba4c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/lesson-generator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/lesson-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

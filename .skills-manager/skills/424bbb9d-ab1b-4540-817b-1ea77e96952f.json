@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "424bbb9d-ab1b-4540-817b-1ea77e96952f",
+  "path": "plugins/agentic-awesome-skills/skills/tech-writing-proofread",
+  "path_key": "plugins/agentic-awesome-skills/skills/tech-writing-proofread",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

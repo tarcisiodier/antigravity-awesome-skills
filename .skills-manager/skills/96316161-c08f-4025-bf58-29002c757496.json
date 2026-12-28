@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "96316161-c08f-4025-bf58-29002c757496",
+  "path": "plugins/agentic-awesome-skills-claude/skills/huggingface-best",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/huggingface-best",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

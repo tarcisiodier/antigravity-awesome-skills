@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4767e69b-d2b4-4dd5-a0b5-46905cbc0fdd",
+  "path": "plugins/agentic-awesome-skills/skills/micro-interaction",
+  "path_key": "plugins/agentic-awesome-skills/skills/micro-interaction",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

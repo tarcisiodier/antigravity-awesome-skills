@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1a063748-7abb-4add-bfa9-868d7a86d00f",
+  "path": "plugins/aasb-sybil-solutions/skills/effect-smol-performance-analysis",
+  "path_key": "plugins/aasb-sybil-solutions/skills/effect-smol-performance-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

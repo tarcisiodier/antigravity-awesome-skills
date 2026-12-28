@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e3b963f8-c6db-473f-8f82-a0fcfbeb5505",
+  "path": "skills/cis-benchmarks",
+  "path_key": "skills/cis-benchmarks",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

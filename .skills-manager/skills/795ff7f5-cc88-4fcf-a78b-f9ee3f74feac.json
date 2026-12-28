@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "795ff7f5-cc88-4fcf-a78b-f9ee3f74feac",
+  "path": "skills/redock-mobile-workflow",
+  "path_key": "skills/redock-mobile-workflow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

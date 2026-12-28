@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "04b4afd1-a4c9-4d9e-a561-a8bc2c626737",
+  "path": "plugins/agentic-awesome-skills/skills/azure-mgmt-fabric-py",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-mgmt-fabric-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

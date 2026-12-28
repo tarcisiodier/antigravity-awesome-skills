@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d67bcda8-2496-484c-adc0-9efd40e3a7a7",
+  "path": "plugins/agentic-awesome-skills-claude/skills/production-code-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/production-code-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "34216474-e665-4e83-8373-abae9d3e117c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/defend-and-log",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/defend-and-log",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

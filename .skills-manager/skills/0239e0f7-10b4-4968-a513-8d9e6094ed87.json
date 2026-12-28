@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0239e0f7-10b4-4968-a513-8d9e6094ed87",
+  "path": "skills/tds-booking-payment",
+  "path_key": "skills/tds-booking-payment",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

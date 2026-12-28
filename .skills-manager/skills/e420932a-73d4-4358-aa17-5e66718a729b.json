@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e420932a-73d4-4358-aa17-5e66718a729b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/fal-platform",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/fal-platform",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

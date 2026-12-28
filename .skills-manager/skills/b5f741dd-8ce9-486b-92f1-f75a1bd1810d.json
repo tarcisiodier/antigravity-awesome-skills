@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b5f741dd-8ce9-486b-92f1-f75a1bd1810d",
+  "path": "skills/jira-automation",
+  "path_key": "skills/jira-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

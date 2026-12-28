@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1d629526-c043-4f47-93bd-05cb68f70c0f",
+  "path": "skills/component-canvas",
+  "path_key": "skills/component-canvas",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

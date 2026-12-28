@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "62e2a990-cabe-4a60-8604-6d09218c9e22",
+  "path": "plugins/agentic-awesome-skills/skills/parallel-agents",
+  "path_key": "plugins/agentic-awesome-skills/skills/parallel-agents",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

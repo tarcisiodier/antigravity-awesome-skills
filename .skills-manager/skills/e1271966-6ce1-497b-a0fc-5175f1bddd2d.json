@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e1271966-6ce1-497b-a0fc-5175f1bddd2d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/reel-zach-d-films",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/reel-zach-d-films",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

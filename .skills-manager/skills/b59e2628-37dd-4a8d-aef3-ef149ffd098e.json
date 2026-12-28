@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b59e2628-37dd-4a8d-aef3-ef149ffd098e",
+  "path": "skills/not-human-search-mcp",
+  "path_key": "skills/not-human-search-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

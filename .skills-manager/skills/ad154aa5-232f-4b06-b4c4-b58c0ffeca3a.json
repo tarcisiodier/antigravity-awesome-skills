@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ad154aa5-232f-4b06-b4c4-b58c0ffeca3a",
+  "path": "plugins/agentic-awesome-skills/skills/godot-gdscript-headless-testing",
+  "path_key": "plugins/agentic-awesome-skills/skills/godot-gdscript-headless-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

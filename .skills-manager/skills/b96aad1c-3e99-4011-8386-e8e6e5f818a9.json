@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b96aad1c-3e99-4011-8386-e8e6e5f818a9",
+  "path": "plugins/aasb-aas-ai-product-evaluation-ops/skills/llm-app-patterns",
+  "path_key": "plugins/aasb-aas-ai-product-evaluation-ops/skills/llm-app-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

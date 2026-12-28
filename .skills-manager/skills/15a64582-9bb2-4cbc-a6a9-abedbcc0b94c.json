@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "15a64582-9bb2-4cbc-a6a9-abedbcc0b94c",
+  "path": "plugins/aasb-design-studio/skills/algorithmic-art",
+  "path_key": "plugins/aasb-design-studio/skills/algorithmic-art",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7752aeed-467d-4de0-86c2-85caa6f38dc7",
+  "path": "skills/sybil-local-studio-contribution-triage",
+  "path_key": "skills/sybil-local-studio-contribution-triage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

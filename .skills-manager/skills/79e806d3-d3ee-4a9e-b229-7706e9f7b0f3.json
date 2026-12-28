@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "79e806d3-d3ee-4a9e-b229-7706e9f7b0f3",
+  "path": "plugins/agentic-awesome-skills/skills/design-it/vibrant-maximalism",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-it/vibrant-maximalism",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

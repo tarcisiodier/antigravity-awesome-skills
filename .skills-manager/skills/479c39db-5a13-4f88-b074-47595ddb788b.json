@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "479c39db-5a13-4f88-b074-47595ddb788b",
+  "path": "skills/trip-coupon",
+  "path_key": "skills/trip-coupon",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

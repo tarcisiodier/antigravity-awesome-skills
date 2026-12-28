@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "076e838b-15f6-4af0-b874-dc22e4cfc53c",
+  "path": "plugins/agentic-awesome-skills/skills/astropy",
+  "path_key": "plugins/agentic-awesome-skills/skills/astropy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

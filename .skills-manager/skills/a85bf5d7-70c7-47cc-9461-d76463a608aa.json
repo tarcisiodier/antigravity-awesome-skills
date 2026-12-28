@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a85bf5d7-70c7-47cc-9461-d76463a608aa",
+  "path": "skills/turn-this-into-a-thread",
+  "path_key": "skills/turn-this-into-a-thread",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

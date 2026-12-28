@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3a13e335-eb65-4dca-ae9d-2003b922e735",
+  "path": "skills/tiktok-video-lower-thirds",
+  "path_key": "skills/tiktok-video-lower-thirds",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

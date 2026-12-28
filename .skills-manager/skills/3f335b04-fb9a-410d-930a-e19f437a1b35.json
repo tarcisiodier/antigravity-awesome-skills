@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3f335b04-fb9a-410d-930a-e19f437a1b35",
+  "path": "skills/game-ui-ux",
+  "path_key": "skills/game-ui-ux",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

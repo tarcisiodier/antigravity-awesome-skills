@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4ab7020e-3fc5-431b-b390-8692192ac407",
+  "path": "plugins/agentic-awesome-skills-claude/skills/3d-web-experience",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/3d-web-experience",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

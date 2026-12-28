@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "feec64ee-f1a0-4984-ab8f-5c20b74392c7",
+  "path": "skills/bash-linux",
+  "path_key": "skills/bash-linux",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0fa74a15-23ca-4ffc-af15-a9f75024a6a5",
+  "path": "skills/remotion-render",
+  "path_key": "skills/remotion-render",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

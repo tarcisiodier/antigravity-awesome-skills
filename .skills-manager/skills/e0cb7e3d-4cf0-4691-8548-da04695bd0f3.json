@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e0cb7e3d-4cf0-4691-8548-da04695bd0f3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/astro",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/astro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

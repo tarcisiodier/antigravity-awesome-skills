@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "183b8ef2-05aa-4f89-840e-ec58d9cac9f0",
+  "path": "skills/party-ledger-reconciliation",
+  "path_key": "skills/party-ledger-reconciliation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "601faf62-d269-4bf7-b64a-a852037304f1",
+  "path": "skills/osint-recon-opsec",
+  "path_key": "skills/osint-recon-opsec",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

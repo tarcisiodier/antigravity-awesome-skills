@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9b43e6c5-459b-494d-aeba-b1211060cc52",
+  "path": "plugins/agentic-awesome-skills/skills/blender-supreme",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-supreme",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

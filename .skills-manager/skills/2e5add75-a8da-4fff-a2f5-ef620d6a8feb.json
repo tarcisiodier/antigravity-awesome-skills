@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2e5add75-a8da-4fff-a2f5-ef620d6a8feb",
+  "path": "plugins/agentic-awesome-skills-claude/skills/detect-ai-text",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/detect-ai-text",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9acde597-8197-4809-b91f-aebb91a5e9b7",
+  "path": "plugins/agentic-bundle-aas-marketing-seo-growth/skills/seo-fundamentals",
+  "path_key": "plugins/agentic-bundle-aas-marketing-seo-growth/skills/seo-fundamentals",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "727db6f7-924f-43db-b944-678bc960cfa7",
+  "path": "plugins/agentic-awesome-skills/skills/obtain-coupons-all-in-one",
+  "path_key": "plugins/agentic-awesome-skills/skills/obtain-coupons-all-in-one",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

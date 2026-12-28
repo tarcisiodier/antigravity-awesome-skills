@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0dceaf53-91d3-437b-9a3e-ffe7e182c2ef",
+  "path": "skills/gitops-workflow",
+  "path_key": "skills/gitops-workflow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

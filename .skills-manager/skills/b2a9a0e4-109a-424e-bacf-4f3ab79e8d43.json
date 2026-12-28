@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b2a9a0e4-109a-424e-bacf-4f3ab79e8d43",
+  "path": "plugins/agentic-awesome-skills/skills/decision-navigator",
+  "path_key": "plugins/agentic-awesome-skills/skills/decision-navigator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

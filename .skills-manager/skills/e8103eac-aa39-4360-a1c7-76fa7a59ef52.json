@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e8103eac-aa39-4360-a1c7-76fa7a59ef52",
+  "path": "skills/decision-navigator",
+  "path_key": "skills/decision-navigator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

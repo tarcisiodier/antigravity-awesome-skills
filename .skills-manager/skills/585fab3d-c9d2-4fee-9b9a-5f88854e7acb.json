@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "585fab3d-c9d2-4fee-9b9a-5f88854e7acb",
+  "path": "skills/interface-review",
+  "path_key": "skills/interface-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

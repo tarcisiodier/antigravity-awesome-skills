@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "60963dee-943a-4a1c-955d-1680beee28bd",
+  "path": "plugins/agentic-awesome-skills/skills/frontend-ui-dark-ts",
+  "path_key": "plugins/agentic-awesome-skills/skills/frontend-ui-dark-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

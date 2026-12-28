@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "507e6d05-f5b6-46f7-ac5e-d98d113ca98a",
+  "path": "skills/blender-set-dressing",
+  "path_key": "skills/blender-set-dressing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

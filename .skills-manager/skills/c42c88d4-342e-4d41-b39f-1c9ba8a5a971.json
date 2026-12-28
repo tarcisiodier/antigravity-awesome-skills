@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c42c88d4-342e-4d41-b39f-1c9ba8a5a971",
+  "path": "skills/fal-generate",
+  "path_key": "skills/fal-generate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

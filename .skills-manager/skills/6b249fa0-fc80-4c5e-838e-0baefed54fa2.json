@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6b249fa0-fc80-4c5e-838e-0baefed54fa2",
+  "path": "plugins/agentic-awesome-skills/skills/gitops-workflow",
+  "path_key": "plugins/agentic-awesome-skills/skills/gitops-workflow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

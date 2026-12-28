@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9781d8c8-2523-4572-87f8-69d06819398c",
+  "path": "skills/temporal-golang-pro",
+  "path_key": "skills/temporal-golang-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

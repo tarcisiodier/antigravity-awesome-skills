@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0d85f1bd-5ea7-43e7-9067-45a810818191",
+  "path": "plugins/agentic-awesome-skills/skills/tokenleak",
+  "path_key": "plugins/agentic-awesome-skills/skills/tokenleak",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

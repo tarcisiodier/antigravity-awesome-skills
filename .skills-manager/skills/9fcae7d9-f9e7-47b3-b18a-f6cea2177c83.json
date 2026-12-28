@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9fcae7d9-f9e7-47b3-b18a-f6cea2177c83",
+  "path": "plugins/agentic-awesome-skills/skills/customs-trade-compliance",
+  "path_key": "plugins/agentic-awesome-skills/skills/customs-trade-compliance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

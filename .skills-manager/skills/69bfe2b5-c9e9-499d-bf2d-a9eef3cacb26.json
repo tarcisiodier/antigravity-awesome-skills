@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "69bfe2b5-c9e9-499d-bf2d-a9eef3cacb26",
+  "path": "plugins/aasb-aas-localization-international-growth/skills/apify-market-research",
+  "path_key": "plugins/aasb-aas-localization-international-growth/skills/apify-market-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

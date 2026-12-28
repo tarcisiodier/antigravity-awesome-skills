@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "18deebc8-fc62-4eb1-b954-aba6fd791d82",
+  "path": "skills/tmux",
+  "path_key": "skills/tmux",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

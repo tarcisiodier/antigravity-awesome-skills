@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70468020-0a66-402f-aebb-5d0fbd4411c1",
+  "path": "skills/outlook-automation",
+  "path_key": "skills/outlook-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

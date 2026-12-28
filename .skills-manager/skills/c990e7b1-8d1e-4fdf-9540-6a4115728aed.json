@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c990e7b1-8d1e-4fdf-9540-6a4115728aed",
+  "path": "plugins/agentic-awesome-skills/skills/design-thinking",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-thinking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

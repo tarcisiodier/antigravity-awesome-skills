@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "17c67d42-374d-4662-9173-1168ca986539",
+  "path": "skills/hunt-xxe",
+  "path_key": "skills/hunt-xxe",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

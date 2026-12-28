@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "675ac902-55e3-46e5-95bb-df5b677589cd",
+  "path": "skills/rust-tokio-broadcast-lag",
+  "path_key": "skills/rust-tokio-broadcast-lag",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

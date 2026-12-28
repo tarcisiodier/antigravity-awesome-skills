@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "37dcd162-6b21-4f66-82fe-a6e3e8a89cdc",
+  "path": "skills/youtube-shorts-originality-firstframe-audit",
+  "path_key": "skills/youtube-shorts-originality-firstframe-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ceba80f0-7a41-48a6-81e2-495211505a60",
+  "path": "skills/passkey-webauthn-implementation",
+  "path_key": "skills/passkey-webauthn-implementation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

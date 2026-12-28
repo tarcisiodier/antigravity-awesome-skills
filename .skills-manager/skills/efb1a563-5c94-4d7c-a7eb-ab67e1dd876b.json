@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "efb1a563-5c94-4d7c-a7eb-ab67e1dd876b",
+  "path": "skills/rust-semver-prerelease-selection",
+  "path_key": "skills/rust-semver-prerelease-selection",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

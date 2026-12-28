@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "30ba39a9-ef6b-478e-a7f8-8d4ead33e26f",
+  "path": "plugins/agentic-awesome-skills/skills/aws-skills",
+  "path_key": "plugins/agentic-awesome-skills/skills/aws-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

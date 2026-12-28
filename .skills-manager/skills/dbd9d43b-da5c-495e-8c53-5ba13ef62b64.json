@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dbd9d43b-da5c-495e-8c53-5ba13ef62b64",
+  "path": "plugins/agentic-awesome-skills/skills/progressive-web-app",
+  "path_key": "plugins/agentic-awesome-skills/skills/progressive-web-app",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

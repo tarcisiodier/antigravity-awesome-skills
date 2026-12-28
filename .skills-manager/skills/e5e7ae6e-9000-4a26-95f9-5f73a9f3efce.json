@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e5e7ae6e-9000-4a26-95f9-5f73a9f3efce",
+  "path": "plugins/agentic-awesome-skills/skills/backend-development-feature-development",
+  "path_key": "plugins/agentic-awesome-skills/skills/backend-development-feature-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

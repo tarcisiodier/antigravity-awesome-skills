@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "910dd79f-a97b-46b3-932b-0e6b750072c7",
+  "path": "skills/arm-templates",
+  "path_key": "skills/arm-templates",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

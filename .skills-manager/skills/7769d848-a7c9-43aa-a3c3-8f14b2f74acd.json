@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7769d848-a7c9-43aa-a3c3-8f14b2f74acd",
+  "path": "skills/genie-4-live-world",
+  "path_key": "skills/genie-4-live-world",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

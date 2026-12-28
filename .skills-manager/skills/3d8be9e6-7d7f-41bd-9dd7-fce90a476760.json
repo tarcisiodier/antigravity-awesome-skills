@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3d8be9e6-7d7f-41bd-9dd7-fce90a476760",
+  "path": "skills/blender-sci-fi-punk-worlds",
+  "path_key": "skills/blender-sci-fi-punk-worlds",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

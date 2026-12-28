@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a5cf990e-e006-4cb1-b7c5-f55c653cd5f2",
+  "path": "skills/hig-inputs",
+  "path_key": "skills/hig-inputs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

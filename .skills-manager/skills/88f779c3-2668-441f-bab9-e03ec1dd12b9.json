@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "88f779c3-2668-441f-bab9-e03ec1dd12b9",
+  "path": "skills/creative-brief",
+  "path_key": "skills/creative-brief",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

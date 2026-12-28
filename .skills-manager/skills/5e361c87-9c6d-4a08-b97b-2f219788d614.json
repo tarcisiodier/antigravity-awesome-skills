@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5e361c87-9c6d-4a08-b97b-2f219788d614",
+  "path": "plugins/agentic-awesome-skills-claude/skills/container-scanning",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/container-scanning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

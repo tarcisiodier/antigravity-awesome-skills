@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1f63cb00-b121-416f-a6ce-5d7c7a8a9156",
+  "path": "skills/churn-prevention",
+  "path_key": "skills/churn-prevention",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

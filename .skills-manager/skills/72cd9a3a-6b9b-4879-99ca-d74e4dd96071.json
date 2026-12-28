@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "72cd9a3a-6b9b-4879-99ca-d74e4dd96071",
+  "path": "skills/threejs-loaders",
+  "path_key": "skills/threejs-loaders",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

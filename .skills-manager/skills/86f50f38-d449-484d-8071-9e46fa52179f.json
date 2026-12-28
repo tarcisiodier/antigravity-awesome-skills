@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "86f50f38-d449-484d-8071-9e46fa52179f",
+  "path": "plugins/aasb-aas-qa-test-automation/skills/code-review-checklist",
+  "path_key": "plugins/aasb-aas-qa-test-automation/skills/code-review-checklist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

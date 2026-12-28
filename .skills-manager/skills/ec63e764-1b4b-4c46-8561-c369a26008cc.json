@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ec63e764-1b4b-4c46-8561-c369a26008cc",
+  "path": "skills/rust-pro",
+  "path_key": "skills/rust-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6d4957c1-ca7c-4ae0-937b-528d8314f17a",
+  "path": "plugins/aasb-architecture-design/skills/event-sourcing-architect",
+  "path_key": "plugins/aasb-architecture-design/skills/event-sourcing-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

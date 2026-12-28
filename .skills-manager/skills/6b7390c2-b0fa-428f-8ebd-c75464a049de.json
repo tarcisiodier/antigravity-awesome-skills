@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6b7390c2-b0fa-428f-8ebd-c75464a049de",
+  "path": "skills/hig-project-context",
+  "path_key": "skills/hig-project-context",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

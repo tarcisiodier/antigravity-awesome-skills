@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a750c06a-f7cd-481e-9025-5bf60839850d",
+  "path": "skills/rust-vectored-short-writes",
+  "path_key": "skills/rust-vectored-short-writes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

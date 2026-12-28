@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "24e575d0-d6fb-458d-9d49-9d8a6d79e9d7",
+  "path": "plugins/agentic-awesome-skills-claude/skills/staticbox",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/staticbox",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

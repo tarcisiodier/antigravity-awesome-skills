@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2d9ad1c8-2842-47db-b703-e3a0519608da",
+  "path": "skills/security/aws-secrets-rotation",
+  "path_key": "skills/security/aws-secrets-rotation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

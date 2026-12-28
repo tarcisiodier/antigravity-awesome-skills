@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7e3edb2d-fb41-4c75-bb74-ac00bca6ceea",
+  "path": "plugins/agentic-awesome-skills/skills/clearstream-sec-edgar-xbrl",
+  "path_key": "plugins/agentic-awesome-skills/skills/clearstream-sec-edgar-xbrl",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

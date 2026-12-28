@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8fd54d6a-4e82-4dc4-a9e4-e0afef8575ae",
+  "path": "plugins/agentic-awesome-skills-claude/skills/powershell-json-timestamp-roundtrip",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/powershell-json-timestamp-roundtrip",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

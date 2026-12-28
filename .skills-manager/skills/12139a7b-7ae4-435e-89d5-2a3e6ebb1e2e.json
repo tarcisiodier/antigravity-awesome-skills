@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "12139a7b-7ae4-435e-89d5-2a3e6ebb1e2e",
+  "path": "skills/game-development/web-games",
+  "path_key": "skills/game-development/web-games",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

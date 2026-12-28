@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c97cf5eb-439a-4362-8e8a-dc1e00cd5e7f",
+  "path": "plugins/agentic-awesome-skills/skills/linux-hardening",
+  "path_key": "plugins/agentic-awesome-skills/skills/linux-hardening",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

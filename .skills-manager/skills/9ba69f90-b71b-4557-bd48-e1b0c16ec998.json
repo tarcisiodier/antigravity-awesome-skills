@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9ba69f90-b71b-4557-bd48-e1b0c16ec998",
+  "path": "skills/fontsona-brand-fonts",
+  "path_key": "skills/fontsona-brand-fonts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

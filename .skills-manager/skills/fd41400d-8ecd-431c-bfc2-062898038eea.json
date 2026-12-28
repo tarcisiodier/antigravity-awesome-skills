@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fd41400d-8ecd-431c-bfc2-062898038eea",
+  "path": "skills/use-dom",
+  "path_key": "skills/use-dom",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

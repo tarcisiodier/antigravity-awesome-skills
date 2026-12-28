@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "62692858-045d-4dad-8783-367393647bcd",
+  "path": "skills/delegating-to-agents",
+  "path_key": "skills/delegating-to-agents",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

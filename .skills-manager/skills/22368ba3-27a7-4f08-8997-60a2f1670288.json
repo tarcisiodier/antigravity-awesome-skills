@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "22368ba3-27a7-4f08-8997-60a2f1670288",
+  "path": "plugins/agentic-awesome-skills/skills/rust-tree-sitter-queries",
+  "path_key": "plugins/agentic-awesome-skills/skills/rust-tree-sitter-queries",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

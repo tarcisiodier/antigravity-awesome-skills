@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "06e602a3-52ed-4326-a9e0-49c0f16e304f",
+  "path": "plugins/agentic-awesome-skills/skills/doomsday-escrow",
+  "path_key": "plugins/agentic-awesome-skills/skills/doomsday-escrow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

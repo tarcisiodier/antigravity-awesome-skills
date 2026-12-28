@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8679acbc-30e8-43a9-8c53-79330611cba5",
+  "path": "plugins/agentic-awesome-skills/skills/evolution-concept",
+  "path_key": "plugins/agentic-awesome-skills/skills/evolution-concept",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

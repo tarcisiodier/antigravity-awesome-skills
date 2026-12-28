@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9ab659b4-276c-4e11-ae9b-9198c8d759ef",
+  "path": "plugins/agentic-awesome-skills-claude/skills/returns-reverse-logistics",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/returns-reverse-logistics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

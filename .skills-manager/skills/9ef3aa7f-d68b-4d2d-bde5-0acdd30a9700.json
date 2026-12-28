@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9ef3aa7f-d68b-4d2d-bde5-0acdd30a9700",
+  "path": "plugins/agentic-awesome-skills-claude/skills/langfuse",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/langfuse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

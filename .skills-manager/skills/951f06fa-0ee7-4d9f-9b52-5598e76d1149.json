@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "951f06fa-0ee7-4d9f-9b52-5598e76d1149",
+  "path": "skills/amplitude-automation",
+  "path_key": "skills/amplitude-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

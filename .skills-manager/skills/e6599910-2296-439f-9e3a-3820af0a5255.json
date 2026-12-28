@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e6599910-2296-439f-9e3a-3820af0a5255",
+  "path": "skills/directory-submissions",
+  "path_key": "skills/directory-submissions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

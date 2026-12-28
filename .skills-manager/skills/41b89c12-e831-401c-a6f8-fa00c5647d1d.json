@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "41b89c12-e831-401c-a6f8-fa00c5647d1d",
+  "path": "skills/web-glassmorphism",
+  "path_key": "skills/web-glassmorphism",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

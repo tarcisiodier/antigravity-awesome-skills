@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "789d3b0a-b4a6-49d9-b826-8adee3bdb8d7",
+  "path": "skills/unreal-engine-cpp-pro",
+  "path_key": "skills/unreal-engine-cpp-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

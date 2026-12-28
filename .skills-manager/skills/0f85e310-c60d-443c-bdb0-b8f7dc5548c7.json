@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0f85e310-c60d-443c-bdb0-b8f7dc5548c7",
+  "path": "skills/weaviate-cookbooks",
+  "path_key": "skills/weaviate-cookbooks",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

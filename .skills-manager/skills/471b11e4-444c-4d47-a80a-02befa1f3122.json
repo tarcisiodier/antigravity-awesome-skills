@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "471b11e4-444c-4d47-a80a-02befa1f3122",
+  "path": "plugins/agentic-awesome-skills/skills/growth-engine",
+  "path_key": "plugins/agentic-awesome-skills/skills/growth-engine",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

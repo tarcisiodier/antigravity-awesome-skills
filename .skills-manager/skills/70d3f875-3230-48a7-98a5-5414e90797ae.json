@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70d3f875-3230-48a7-98a5-5414e90797ae",
+  "path": "skills/claude-motion-mcp",
+  "path_key": "skills/claude-motion-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

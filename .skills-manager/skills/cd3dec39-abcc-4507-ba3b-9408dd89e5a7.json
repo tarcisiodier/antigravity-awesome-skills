@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cd3dec39-abcc-4507-ba3b-9408dd89e5a7",
+  "path": "skills/transformers-js",
+  "path_key": "skills/transformers-js",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

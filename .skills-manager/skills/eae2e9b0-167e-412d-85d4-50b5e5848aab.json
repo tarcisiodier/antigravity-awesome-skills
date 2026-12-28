@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eae2e9b0-167e-412d-85d4-50b5e5848aab",
+  "path": "plugins/aasb-web-app/skills/react-patterns",
+  "path_key": "plugins/aasb-web-app/skills/react-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

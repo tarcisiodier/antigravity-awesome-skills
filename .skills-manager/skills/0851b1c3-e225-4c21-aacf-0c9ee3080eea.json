@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0851b1c3-e225-4c21-aacf-0c9ee3080eea",
+  "path": "plugins/agentic-awesome-skills/skills/b2b-hiring-intent-radar",
+  "path_key": "plugins/agentic-awesome-skills/skills/b2b-hiring-intent-radar",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

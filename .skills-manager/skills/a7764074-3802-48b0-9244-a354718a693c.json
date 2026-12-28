@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a7764074-3802-48b0-9244-a354718a693c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/expense-accounting",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/expense-accounting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

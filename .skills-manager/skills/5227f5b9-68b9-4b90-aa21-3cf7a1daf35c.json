@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5227f5b9-68b9-4b90-aa21-3cf7a1daf35c",
+  "path": "skills/looot",
+  "path_key": "skills/looot",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

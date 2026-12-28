@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "55dca3fa-6089-4463-84da-7d773b20d9e2",
+  "path": "plugins/agentic-awesome-skills/skills/resolving-merge-conflicts",
+  "path_key": "plugins/agentic-awesome-skills/skills/resolving-merge-conflicts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

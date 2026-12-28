@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3f73faea-4142-43c7-bfeb-39baf227abe5",
+  "path": "skills/agent-self-scheduling",
+  "path_key": "skills/agent-self-scheduling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

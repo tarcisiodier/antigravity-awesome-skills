@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c8f87cfb-108b-4a0f-8e4e-56a3f5bdbfa1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/mtls-configuration",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/mtls-configuration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

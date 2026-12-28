@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "125e6a9f-2eb7-4c0b-bfad-bf230dcaac82",
+  "path": "skills/cohesivity",
+  "path_key": "skills/cohesivity",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

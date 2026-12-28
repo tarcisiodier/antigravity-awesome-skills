@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f2cfbe27-1170-428e-aa58-957c27961544",
+  "path": "plugins/agentic-awesome-skills-claude/skills/threejs-shaders",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/threejs-shaders",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

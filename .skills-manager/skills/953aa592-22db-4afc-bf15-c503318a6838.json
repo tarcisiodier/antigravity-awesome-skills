@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "953aa592-22db-4afc-bf15-c503318a6838",
+  "path": "plugins/agentic-awesome-skills/skills/llm-cost-optimization",
+  "path_key": "plugins/agentic-awesome-skills/skills/llm-cost-optimization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

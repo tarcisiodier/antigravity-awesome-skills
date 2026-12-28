@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b9c6aa46-3a21-4eb2-85fa-bbb00f8d1575",
+  "path": "plugins/agentic-awesome-skills/skills/blender-unreal-export",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-unreal-export",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

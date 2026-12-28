@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "176ef790-b93d-4155-be15-cdbfa0db238e",
+  "path": "skills/developer-advocacy",
+  "path_key": "skills/developer-advocacy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

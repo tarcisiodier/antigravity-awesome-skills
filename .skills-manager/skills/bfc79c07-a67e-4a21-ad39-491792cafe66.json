@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bfc79c07-a67e-4a21-ad39-491792cafe66",
+  "path": "skills/push-skill-to-github",
+  "path_key": "skills/push-skill-to-github",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

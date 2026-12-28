@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3153960f-1b73-4a49-966f-44f404772a22",
+  "path": "plugins/agentic-awesome-skills/skills/fp-taskeither-ref",
+  "path_key": "plugins/agentic-awesome-skills/skills/fp-taskeither-ref",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

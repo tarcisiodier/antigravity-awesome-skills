@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3052a7e4-877a-487a-8843-5ae98e10471a",
+  "path": "plugins/aasb-aas-mobile-app-builder/skills/app-store-optimization",
+  "path_key": "plugins/aasb-aas-mobile-app-builder/skills/app-store-optimization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

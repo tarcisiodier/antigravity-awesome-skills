@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a7e177e3-562c-4d5d-b112-ba4476b5904b",
+  "path": "plugins/aasb-aas-mobile-app-builder/skills/expo-tailwind-setup",
+  "path_key": "plugins/aasb-aas-mobile-app-builder/skills/expo-tailwind-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3b5284d9-4dc1-4351-9789-021371fc86c1",
+  "path": "plugins/agentic-awesome-skills/skills/reel-dan-koe",
+  "path_key": "plugins/agentic-awesome-skills/skills/reel-dan-koe",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

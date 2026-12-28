@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1b92d442-5244-4209-ac95-3aaac2068b90",
+  "path": "plugins/agentic-awesome-skills-claude/skills/haryai-mcp",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/haryai-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

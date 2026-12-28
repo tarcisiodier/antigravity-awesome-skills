@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6e93a416-b4f0-45ac-9641-6e4188e08a6c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/arrowspace",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/arrowspace",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

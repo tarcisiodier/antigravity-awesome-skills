@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a47fe9f1-598d-4195-9d06-2b9f28d5dff4",
+  "path": "skills/hunt-mfa-bypass",
+  "path_key": "skills/hunt-mfa-bypass",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

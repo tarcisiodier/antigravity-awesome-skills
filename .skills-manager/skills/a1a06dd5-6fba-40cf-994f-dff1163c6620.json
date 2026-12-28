@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a1a06dd5-6fba-40cf-994f-dff1163c6620",
+  "path": "skills/hunt-deserialization",
+  "path_key": "skills/hunt-deserialization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

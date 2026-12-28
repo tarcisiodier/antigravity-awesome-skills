@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d50adcd8-5a7a-4e89-b9aa-e0b58a545d17",
+  "path": "skills/c4-context",
+  "path_key": "skills/c4-context",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

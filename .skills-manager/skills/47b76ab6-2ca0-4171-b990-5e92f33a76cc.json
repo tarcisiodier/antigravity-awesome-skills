@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "47b76ab6-2ca0-4171-b990-5e92f33a76cc",
+  "path": "plugins/agentic-awesome-skills-claude/skills/price-psychology-strategist",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/price-psychology-strategist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

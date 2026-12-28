@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "74ed773b-7448-403b-8261-29ab5f89d929",
+  "path": "skills/android-app-link-association-audit",
+  "path_key": "skills/android-app-link-association-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

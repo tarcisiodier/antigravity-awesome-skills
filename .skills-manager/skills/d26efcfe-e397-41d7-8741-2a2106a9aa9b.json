@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d26efcfe-e397-41d7-8741-2a2106a9aa9b",
+  "path": "skills/crossframe-debate",
+  "path_key": "skills/crossframe-debate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0faeba0b-6765-4cb2-a34b-f182d4a473db",
+  "path": "plugins/agentic-awesome-skills/skills/spark-optimization",
+  "path_key": "plugins/agentic-awesome-skills/skills/spark-optimization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

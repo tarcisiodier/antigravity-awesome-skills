@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dd8968cc-a2a1-45cc-bd6c-d59171338f14",
+  "path": "skills/fixing-accessibility",
+  "path_key": "skills/fixing-accessibility",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

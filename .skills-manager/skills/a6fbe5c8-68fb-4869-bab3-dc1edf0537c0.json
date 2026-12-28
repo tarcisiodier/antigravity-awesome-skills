@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a6fbe5c8-68fb-4869-bab3-dc1edf0537c0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/datacircle",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/datacircle",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

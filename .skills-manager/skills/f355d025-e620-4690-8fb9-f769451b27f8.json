@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f355d025-e620-4690-8fb9-f769451b27f8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/api-integration-architect",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/api-integration-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "da6bd94c-8a0c-4f22-804f-0f1497aaebcf",
+  "path": "plugins/agentic-awesome-skills-claude/skills/accessible-list-reordering",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/accessible-list-reordering",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

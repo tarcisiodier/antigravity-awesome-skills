@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "194d8ad9-288a-4963-9e80-821863b83592",
+  "path": "plugins/agentic-awesome-skills/skills/aws-cost-cleanup",
+  "path_key": "plugins/agentic-awesome-skills/skills/aws-cost-cleanup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

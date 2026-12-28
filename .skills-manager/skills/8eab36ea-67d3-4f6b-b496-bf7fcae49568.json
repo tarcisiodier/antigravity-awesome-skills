@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8eab36ea-67d3-4f6b-b496-bf7fcae49568",
+  "path": "skills/cmux",
+  "path_key": "skills/cmux",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e4dfe891-1193-44ab-95f2-58e17330a11f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/brooks-debt",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/brooks-debt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

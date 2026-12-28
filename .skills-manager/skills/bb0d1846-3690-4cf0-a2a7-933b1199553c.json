@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bb0d1846-3690-4cf0-a2a7-933b1199553c",
+  "path": "skills/employment-contract-templates",
+  "path_key": "skills/employment-contract-templates",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

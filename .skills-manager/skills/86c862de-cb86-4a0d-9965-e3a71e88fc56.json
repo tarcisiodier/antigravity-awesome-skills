@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "86c862de-cb86-4a0d-9965-e3a71e88fc56",
+  "path": "plugins/agentic-awesome-skills/skills/roblox-ui",
+  "path_key": "plugins/agentic-awesome-skills/skills/roblox-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

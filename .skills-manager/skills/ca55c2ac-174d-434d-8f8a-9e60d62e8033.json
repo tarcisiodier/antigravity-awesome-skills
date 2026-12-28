@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ca55c2ac-174d-434d-8f8a-9e60d62e8033",
+  "path": "skills/alerting-oncall",
+  "path_key": "skills/alerting-oncall",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

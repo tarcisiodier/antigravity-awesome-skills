@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3eb81881-8a34-42b7-88e9-a82fc427900b",
+  "path": "plugins/agentic-awesome-skills/skills/hugging-face-gradio",
+  "path_key": "plugins/agentic-awesome-skills/skills/hugging-face-gradio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

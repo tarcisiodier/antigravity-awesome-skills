@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ac91f4dd-c3bf-480e-93c2-33000f223ba2",
+  "path": "plugins/agentic-awesome-skills-claude/skills/extract-document-data",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/extract-document-data",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

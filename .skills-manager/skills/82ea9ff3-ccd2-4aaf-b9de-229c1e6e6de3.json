@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "82ea9ff3-ccd2-4aaf-b9de-229c1e6e6de3",
+  "path": "plugins/agentic-awesome-skills/skills/health-wellness",
+  "path_key": "plugins/agentic-awesome-skills/skills/health-wellness",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

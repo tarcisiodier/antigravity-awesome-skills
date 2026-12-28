@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5de1d19e-50d8-44f9-9f94-479eaf65e410",
+  "path": "plugins/agentic-awesome-skills-claude/skills/travel-health-analyzer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/travel-health-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

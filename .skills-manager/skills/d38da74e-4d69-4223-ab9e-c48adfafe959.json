@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d38da74e-4d69-4223-ab9e-c48adfafe959",
+  "path": "plugins/agentic-awesome-skills/skills/dependency-scanning",
+  "path_key": "plugins/agentic-awesome-skills/skills/dependency-scanning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

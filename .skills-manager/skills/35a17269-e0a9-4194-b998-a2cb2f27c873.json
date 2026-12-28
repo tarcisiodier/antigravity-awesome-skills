@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "35a17269-e0a9-4194-b998-a2cb2f27c873",
+  "path": "skills/code-of-conduct",
+  "path_key": "skills/code-of-conduct",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

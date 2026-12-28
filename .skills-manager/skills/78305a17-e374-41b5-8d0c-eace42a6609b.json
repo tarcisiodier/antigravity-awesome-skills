@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "78305a17-e374-41b5-8d0c-eace42a6609b",
+  "path": "skills/super-code/c",
+  "path_key": "skills/super-code/c",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

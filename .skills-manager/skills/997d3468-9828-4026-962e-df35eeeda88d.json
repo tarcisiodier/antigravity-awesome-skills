@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "997d3468-9828-4026-962e-df35eeeda88d",
+  "path": "plugins/agentic-awesome-skills/skills/uncle-bob-craft",
+  "path_key": "plugins/agentic-awesome-skills/skills/uncle-bob-craft",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

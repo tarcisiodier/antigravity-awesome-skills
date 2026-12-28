@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e5397ff3-58e2-4cbe-b09d-bd2cd17ac457",
+  "path": "skills/pi-web-search",
+  "path_key": "skills/pi-web-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

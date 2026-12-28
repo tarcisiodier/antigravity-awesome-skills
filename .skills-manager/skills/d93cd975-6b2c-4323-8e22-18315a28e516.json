@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d93cd975-6b2c-4323-8e22-18315a28e516",
+  "path": "plugins/agentic-awesome-skills/skills/nexrad-radar-visualization",
+  "path_key": "plugins/agentic-awesome-skills/skills/nexrad-radar-visualization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

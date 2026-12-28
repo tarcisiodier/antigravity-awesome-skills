@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7e5a9ee7-67ed-48d1-baed-f1c65ae955f9",
+  "path": "skills/remote-work-tracker",
+  "path_key": "skills/remote-work-tracker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

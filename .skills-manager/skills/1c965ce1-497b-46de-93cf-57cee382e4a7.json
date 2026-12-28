@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1c965ce1-497b-46de-93cf-57cee382e4a7",
+  "path": "skills/shodan-reconnaissance",
+  "path_key": "skills/shodan-reconnaissance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

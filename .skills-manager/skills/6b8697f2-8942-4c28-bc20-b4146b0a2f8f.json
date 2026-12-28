@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6b8697f2-8942-4c28-bc20-b4146b0a2f8f",
+  "path": "skills/rust-yrs-shared-map-identity",
+  "path_key": "skills/rust-yrs-shared-map-identity",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

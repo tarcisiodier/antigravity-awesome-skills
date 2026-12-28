@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3b7a506d-e6cc-44e9-84ef-f98c11483140",
+  "path": "plugins/agentic-awesome-skills-claude/skills/smart-contract-formal-verification",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/smart-contract-formal-verification",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

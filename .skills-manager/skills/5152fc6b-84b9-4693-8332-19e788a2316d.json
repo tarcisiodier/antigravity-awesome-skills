@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5152fc6b-84b9-4693-8332-19e788a2316d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/dark-money",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/dark-money",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

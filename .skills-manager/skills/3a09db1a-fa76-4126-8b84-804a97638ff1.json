@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3a09db1a-fa76-4126-8b84-804a97638ff1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/conversation-memory",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/conversation-memory",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1c4d0891-801d-4cbd-9271-733e98a48423",
+  "path": "plugins/agentic-awesome-skills-claude/skills/uptime-monitoring",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/uptime-monitoring",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

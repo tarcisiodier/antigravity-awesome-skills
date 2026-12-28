@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "73882891-7aa5-4f6a-aa9d-6353fc1e3d6b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/find-animation-opportunities",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/find-animation-opportunities",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "39c8abd8-32da-44a3-81ea-2596f0d1adb2",
+  "path": "plugins/agentic-bundle-aas-mobile-app-builder/skills/hig-patterns",
+  "path_key": "plugins/agentic-bundle-aas-mobile-app-builder/skills/hig-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

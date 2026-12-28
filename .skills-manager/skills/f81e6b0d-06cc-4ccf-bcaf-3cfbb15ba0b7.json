@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f81e6b0d-06cc-4ccf-bcaf-3cfbb15ba0b7",
+  "path": "plugins/agentic-awesome-skills/skills/design-it/dashboard-design",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-it/dashboard-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

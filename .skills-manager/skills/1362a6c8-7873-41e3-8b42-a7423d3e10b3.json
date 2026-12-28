@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1362a6c8-7873-41e3-8b42-a7423d3e10b3",
+  "path": "skills/notion-template-business",
+  "path_key": "skills/notion-template-business",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

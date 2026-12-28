@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "570032ab-9f31-4378-9f11-7f86b5a9ef95",
+  "path": "plugins/agentic-awesome-skills/skills/windows-server",
+  "path_key": "plugins/agentic-awesome-skills/skills/windows-server",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

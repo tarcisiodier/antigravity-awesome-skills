@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cfea3225-e431-4d13-8434-87e4a52e72f8",
+  "path": "skills/break-ui",
+  "path_key": "skills/break-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

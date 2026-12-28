@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aa651a75-505e-4ea8-9fa9-79d866bf0891",
+  "path": "skills/sleep-analyzer",
+  "path_key": "skills/sleep-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

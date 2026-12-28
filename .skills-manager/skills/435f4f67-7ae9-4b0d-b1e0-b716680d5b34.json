@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "435f4f67-7ae9-4b0d-b1e0-b716680d5b34",
+  "path": "plugins/agentic-awesome-skills-claude/skills/makepad-splash",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/makepad-splash",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

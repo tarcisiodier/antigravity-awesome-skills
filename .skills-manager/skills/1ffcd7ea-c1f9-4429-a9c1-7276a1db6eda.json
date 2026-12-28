@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1ffcd7ea-c1f9-4429-a9c1-7276a1db6eda",
+  "path": "skills/slideshow",
+  "path_key": "skills/slideshow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

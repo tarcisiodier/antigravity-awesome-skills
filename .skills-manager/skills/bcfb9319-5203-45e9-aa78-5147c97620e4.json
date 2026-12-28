@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bcfb9319-5203-45e9-aa78-5147c97620e4",
+  "path": "skills/hunt-rce",
+  "path_key": "skills/hunt-rce",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

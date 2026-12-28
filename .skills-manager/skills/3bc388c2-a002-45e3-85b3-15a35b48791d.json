@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3bc388c2-a002-45e3-85b3-15a35b48791d",
+  "path": "skills/design-it/brutalist-typography",
+  "path_key": "skills/design-it/brutalist-typography",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

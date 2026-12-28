@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1799778b-9229-4f7b-b127-690cbf816acb",
+  "path": "plugins/agentic-awesome-skills/skills/value-proposition",
+  "path_key": "plugins/agentic-awesome-skills/skills/value-proposition",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

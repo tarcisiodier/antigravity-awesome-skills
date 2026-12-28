@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "291b5b9b-8e20-49f6-82e3-12da56089c59",
+  "path": "plugins/agentic-awesome-skills-claude/skills/premium-3d-website",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/premium-3d-website",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

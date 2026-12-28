@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "edbd424e-6798-4539-a441-0a1fa5288673",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-genre-open-world-sandbox",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-genre-open-world-sandbox",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

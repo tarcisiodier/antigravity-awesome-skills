@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d49198e9-865d-4fbc-856c-d1dbd05e123c",
+  "path": "skills/accint-commitments",
+  "path_key": "skills/accint-commitments",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

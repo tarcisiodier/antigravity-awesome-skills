@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "153118af-c202-49c3-add3-1b79e15e5f99",
+  "path": "plugins/agentic-bundle-aas-devops-cloud/skills/azure-identity-py",
+  "path_key": "plugins/agentic-bundle-aas-devops-cloud/skills/azure-identity-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

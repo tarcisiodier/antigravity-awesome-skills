@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4de68ff3-3c65-4e62-8b9c-dae99e826329",
+  "path": "plugins/agentic-awesome-skills/skills/canonical-tag-checker",
+  "path_key": "plugins/agentic-awesome-skills/skills/canonical-tag-checker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

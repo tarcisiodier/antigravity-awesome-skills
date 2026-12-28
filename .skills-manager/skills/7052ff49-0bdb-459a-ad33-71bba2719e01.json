@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7052ff49-0bdb-459a-ad33-71bba2719e01",
+  "path": "plugins/agentic-awesome-skills-claude/skills/dotnet-reverse",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/dotnet-reverse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

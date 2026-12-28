@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5409e87e-74ad-4d23-a3b3-eaa803cfc673",
+  "path": "plugins/agentic-awesome-skills/skills/geopackage-header-conformance-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/geopackage-header-conformance-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

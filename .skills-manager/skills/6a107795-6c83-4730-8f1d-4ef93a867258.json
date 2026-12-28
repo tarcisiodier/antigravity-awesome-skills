@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6a107795-6c83-4730-8f1d-4ef93a867258",
+  "path": "skills/design-it/y2k-design",
+  "path_key": "skills/design-it/y2k-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

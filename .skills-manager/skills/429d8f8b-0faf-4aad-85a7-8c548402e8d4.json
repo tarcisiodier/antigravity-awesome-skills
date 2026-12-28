@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "429d8f8b-0faf-4aad-85a7-8c548402e8d4",
+  "path": "skills/codebase-cleanup-deps-audit",
+  "path_key": "skills/codebase-cleanup-deps-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

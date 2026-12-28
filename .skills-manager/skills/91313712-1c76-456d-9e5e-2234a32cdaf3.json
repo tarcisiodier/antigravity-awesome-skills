@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "91313712-1c76-456d-9e5e-2234a32cdaf3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/gltf-glb-chunk-layout-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/gltf-glb-chunk-layout-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

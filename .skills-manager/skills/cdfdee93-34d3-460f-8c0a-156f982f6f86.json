@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cdfdee93-34d3-460f-8c0a-156f982f6f86",
+  "path": "plugins/agentic-awesome-skills/skills/salesforce-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/salesforce-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

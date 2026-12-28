@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2a2dec7c-deeb-480f-a0ff-0f608be8d7c2",
+  "path": "skills/geopackage-contents-table-link-audit",
+  "path_key": "skills/geopackage-contents-table-link-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

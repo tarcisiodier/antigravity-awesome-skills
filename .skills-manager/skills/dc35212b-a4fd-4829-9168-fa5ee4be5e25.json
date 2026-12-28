@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dc35212b-a4fd-4829-9168-fa5ee4be5e25",
+  "path": "plugins/agentic-awesome-skills-claude/skills/robots-txt-validator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/robots-txt-validator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

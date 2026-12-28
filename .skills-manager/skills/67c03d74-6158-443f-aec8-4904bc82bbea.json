@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "67c03d74-6158-443f-aec8-4904bc82bbea",
+  "path": "plugins/agentic-awesome-skills/skills/xarray-coordinate-alignment",
+  "path_key": "plugins/agentic-awesome-skills/skills/xarray-coordinate-alignment",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

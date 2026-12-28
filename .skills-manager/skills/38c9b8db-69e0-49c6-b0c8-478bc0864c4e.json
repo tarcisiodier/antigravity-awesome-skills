@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "38c9b8db-69e0-49c6-b0c8-478bc0864c4e",
+  "path": "skills/azure-monitor-opentelemetry-py",
+  "path_key": "skills/azure-monitor-opentelemetry-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

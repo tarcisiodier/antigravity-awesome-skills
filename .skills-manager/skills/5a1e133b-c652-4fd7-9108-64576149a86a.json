@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5a1e133b-c652-4fd7-9108-64576149a86a",
+  "path": "plugins/aasb-aas-secure-app-builder/skills/security-requirement-extraction",
+  "path_key": "plugins/aasb-aas-secure-app-builder/skills/security-requirement-extraction",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

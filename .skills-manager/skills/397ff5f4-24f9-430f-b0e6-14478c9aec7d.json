@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "397ff5f4-24f9-430f-b0e6-14478c9aec7d",
+  "path": "plugins/aasb-aas-accessibility-inclusive-ux/skills/playwright-skill",
+  "path_key": "plugins/aasb-aas-accessibility-inclusive-ux/skills/playwright-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

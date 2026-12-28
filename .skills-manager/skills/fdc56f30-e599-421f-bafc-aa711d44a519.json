@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fdc56f30-e599-421f-bafc-aa711d44a519",
+  "path": "skills/internal-comms-anthropic",
+  "path_key": "skills/internal-comms-anthropic",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

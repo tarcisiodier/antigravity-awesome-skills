@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "791b8206-a402-470f-a9ae-9e1cb973196d",
+  "path": "skills/filesystem-context",
+  "path_key": "skills/filesystem-context",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "200f5bdb-574b-4dec-82f1-8d5893f6e13e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/article-illustrations",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/article-illustrations",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

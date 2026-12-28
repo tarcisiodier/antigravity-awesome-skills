@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0a94796d-36af-4f57-b3fc-8f0a893ce419",
+  "path": "skills/extract-document-data",
+  "path_key": "skills/extract-document-data",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

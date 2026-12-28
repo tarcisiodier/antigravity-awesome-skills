@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "34a182f9-aed4-4f67-bbb8-66465e529fa2",
+  "path": "plugins/agentic-awesome-skills-claude/skills/rust-slice-duplicate-key-ranges",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/rust-slice-duplicate-key-ranges",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

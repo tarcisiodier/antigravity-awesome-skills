@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "29204628-d6e8-4ec6-b514-ba3bb2da5c0b",
+  "path": "skills/supabase-postgres-best-practices",
+  "path_key": "skills/supabase-postgres-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

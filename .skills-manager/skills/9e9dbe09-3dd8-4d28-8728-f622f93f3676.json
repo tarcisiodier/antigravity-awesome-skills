@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9e9dbe09-3dd8-4d28-8728-f622f93f3676",
+  "path": "skills/postman-newman-automation",
+  "path_key": "skills/postman-newman-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "14b9bdb6-62ca-46dc-b4de-a0133b281937",
+  "path": "skills/azure-ai-projects-dotnet",
+  "path_key": "skills/azure-ai-projects-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

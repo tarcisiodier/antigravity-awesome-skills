@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "80ffab2c-0f3f-4cae-b8d9-a23719d7d677",
+  "path": "plugins/agentic-awesome-skills-claude/skills/code-documentation-doc-generate",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/code-documentation-doc-generate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

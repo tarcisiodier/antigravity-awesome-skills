@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bbc9c6b9-b585-4027-9e6f-1a8568069344",
+  "path": "skills/family-health-analyzer",
+  "path_key": "skills/family-health-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

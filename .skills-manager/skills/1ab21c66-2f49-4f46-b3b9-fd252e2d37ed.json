@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1ab21c66-2f49-4f46-b3b9-fd252e2d37ed",
+  "path": "plugins/agentic-awesome-skills/skills/adhx",
+  "path_key": "plugins/agentic-awesome-skills/skills/adhx",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

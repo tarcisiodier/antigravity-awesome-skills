@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "24613235-8b26-49c8-8d10-72e89e4f3608",
+  "path": "skills/droidxray-debug",
+  "path_key": "skills/droidxray-debug",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

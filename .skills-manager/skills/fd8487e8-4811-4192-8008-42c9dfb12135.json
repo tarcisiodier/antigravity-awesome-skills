@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fd8487e8-4811-4192-8008-42c9dfb12135",
+  "path": "plugins/agentic-awesome-skills/skills/product-analytics",
+  "path_key": "plugins/agentic-awesome-skills/skills/product-analytics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

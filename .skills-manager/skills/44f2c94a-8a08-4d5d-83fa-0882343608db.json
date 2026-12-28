@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "44f2c94a-8a08-4d5d-83fa-0882343608db",
+  "path": "skills/blender-liminal-space-style",
+  "path_key": "skills/blender-liminal-space-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

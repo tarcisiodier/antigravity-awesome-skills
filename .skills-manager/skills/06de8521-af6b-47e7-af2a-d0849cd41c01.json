@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "06de8521-af6b-47e7-af2a-d0849cd41c01",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-ai-agents-persistent-java",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-ai-agents-persistent-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

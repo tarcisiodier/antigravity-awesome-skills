@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e9e3db38-83c3-45cc-b886-f41c976eb4fd",
+  "path": "plugins/agentic-awesome-skills/skills/global-chat-agent-discovery",
+  "path_key": "plugins/agentic-awesome-skills/skills/global-chat-agent-discovery",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

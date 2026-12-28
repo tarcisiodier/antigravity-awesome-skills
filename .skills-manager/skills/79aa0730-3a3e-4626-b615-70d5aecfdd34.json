@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "79aa0730-3a3e-4626-b615-70d5aecfdd34",
+  "path": "skills/load-balancing",
+  "path_key": "skills/load-balancing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0bbe8106-8db3-4eea-bc72-ede806634ba9",
+  "path": "skills/comment-to-dm-cta",
+  "path_key": "skills/comment-to-dm-cta",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

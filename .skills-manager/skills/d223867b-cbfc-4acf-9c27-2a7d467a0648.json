@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d223867b-cbfc-4acf-9c27-2a7d467a0648",
+  "path": "skills/super-code/java",
+  "path_key": "skills/super-code/java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

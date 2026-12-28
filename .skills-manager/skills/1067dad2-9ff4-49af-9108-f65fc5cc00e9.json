@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1067dad2-9ff4-49af-9108-f65fc5cc00e9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/shopify-firebase-app",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/shopify-firebase-app",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

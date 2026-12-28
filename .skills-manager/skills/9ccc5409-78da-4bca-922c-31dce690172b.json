@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9ccc5409-78da-4bca-922c-31dce690172b",
+  "path": "plugins/agentic-awesome-skills/skills/concise-planning",
+  "path_key": "plugins/agentic-awesome-skills/skills/concise-planning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

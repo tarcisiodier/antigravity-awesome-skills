@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0059c21b-835c-4229-9548-2c1bb02324b3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/diypets-creator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/diypets-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

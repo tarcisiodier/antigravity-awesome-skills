@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8f8b363f-0e2b-45bd-833d-98b38aca5fff",
+  "path": "plugins/agentic-awesome-skills-claude/skills/pangolinfo-amazon-data-research",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/pangolinfo-amazon-data-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

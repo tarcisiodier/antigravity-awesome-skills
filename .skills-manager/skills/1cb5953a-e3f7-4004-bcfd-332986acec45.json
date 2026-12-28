@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1cb5953a-e3f7-4004-bcfd-332986acec45",
+  "path": "skills/godot-tilemap",
+  "path_key": "skills/godot-tilemap",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

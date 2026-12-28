@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c5dd2669-3aae-45a3-81e0-fc6a9dbba7c9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/llm-application-dev-ai-assistant",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/llm-application-dev-ai-assistant",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

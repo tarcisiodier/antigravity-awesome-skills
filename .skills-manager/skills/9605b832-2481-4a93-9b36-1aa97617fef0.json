@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9605b832-2481-4a93-9b36-1aa97617fef0",
+  "path": "plugins/agentic-bundle-aas-accessibility-inclusive-ux/skills/ui-a11y",
+  "path_key": "plugins/agentic-bundle-aas-accessibility-inclusive-ux/skills/ui-a11y",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

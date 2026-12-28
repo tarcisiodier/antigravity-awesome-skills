@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "517ce5e7-102a-4793-8bbe-99beaa45cbe3",
+  "path": "plugins/agentic-bundle-aas-automation-builder/skills/google-calendar-automation",
+  "path_key": "plugins/agentic-bundle-aas-automation-builder/skills/google-calendar-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

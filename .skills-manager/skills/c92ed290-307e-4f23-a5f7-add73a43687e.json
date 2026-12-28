@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c92ed290-307e-4f23-a5f7-add73a43687e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ai-image-generation-studio",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ai-image-generation-studio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

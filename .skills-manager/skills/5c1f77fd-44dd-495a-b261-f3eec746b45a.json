@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5c1f77fd-44dd-495a-b261-f3eec746b45a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/duplicate-content-checker",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/duplicate-content-checker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

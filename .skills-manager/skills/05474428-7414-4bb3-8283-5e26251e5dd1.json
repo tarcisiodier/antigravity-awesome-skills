@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "05474428-7414-4bb3-8283-5e26251e5dd1",
+  "path": "skills/ios-build-and-test",
+  "path_key": "skills/ios-build-and-test",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "38ccba3c-9bc3-4990-8d0e-3fc17b345798",
+  "path": "plugins/agentic-bundle-odoo-erp/skills/odoo-orm-expert",
+  "path_key": "plugins/agentic-bundle-odoo-erp/skills/odoo-orm-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

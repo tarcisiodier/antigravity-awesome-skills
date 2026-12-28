@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "43da0291-fe3e-4aa9-ae84-c11fc5041317",
+  "path": "skills/google-calendar-automation",
+  "path_key": "skills/google-calendar-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

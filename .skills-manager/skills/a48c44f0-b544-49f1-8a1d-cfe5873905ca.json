@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a48c44f0-b544-49f1-8a1d-cfe5873905ca",
+  "path": "plugins/agentic-awesome-skills-claude/skills/lex",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/lex",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

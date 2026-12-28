@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "40e3be7f-a2e0-4c4a-9737-4a1b4b6970c2",
+  "path": "skills/wiki-builder",
+  "path_key": "skills/wiki-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

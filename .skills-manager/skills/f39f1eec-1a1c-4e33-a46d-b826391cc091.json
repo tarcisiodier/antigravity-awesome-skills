@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f39f1eec-1a1c-4e33-a46d-b826391cc091",
+  "path": "plugins/agentic-awesome-skills/skills/oursmeme-bnb-perp-mcp",
+  "path_key": "plugins/agentic-awesome-skills/skills/oursmeme-bnb-perp-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

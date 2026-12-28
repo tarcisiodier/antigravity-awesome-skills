@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ddf2781c-8fea-4250-a378-f8ad7eb9b004",
+  "path": "plugins/agentic-awesome-skills/skills/frontend-seo",
+  "path_key": "plugins/agentic-awesome-skills/skills/frontend-seo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

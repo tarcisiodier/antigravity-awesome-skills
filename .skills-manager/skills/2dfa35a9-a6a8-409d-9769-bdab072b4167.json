@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2dfa35a9-a6a8-409d-9769-bdab072b4167",
+  "path": "skills/semantic-versioning",
+  "path_key": "skills/semantic-versioning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a69ca2e3-22c1-479d-ac65-108849d56cef",
+  "path": "plugins/agentic-awesome-skills-claude/skills/cloudflare-zero-trust",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/cloudflare-zero-trust",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

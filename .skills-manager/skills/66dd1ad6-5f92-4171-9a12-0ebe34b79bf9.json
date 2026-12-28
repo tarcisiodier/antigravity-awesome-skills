@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "66dd1ad6-5f92-4171-9a12-0ebe34b79bf9",
+  "path": "plugins/agentic-awesome-skills/skills/docs-as-marketing",
+  "path_key": "plugins/agentic-awesome-skills/skills/docs-as-marketing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "efe5902f-3496-4d50-8b4d-1fbc22b3ffca",
+  "path": "plugins/agentic-awesome-skills/skills/ollama-stack",
+  "path_key": "plugins/agentic-awesome-skills/skills/ollama-stack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

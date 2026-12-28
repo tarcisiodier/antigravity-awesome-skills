@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d49f3401-2474-42d9-9646-c23810e1fb68",
+  "path": "skills/fedramp-compliance",
+  "path_key": "skills/fedramp-compliance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

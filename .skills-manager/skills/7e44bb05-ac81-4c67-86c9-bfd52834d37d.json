@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7e44bb05-ac81-4c67-86c9-bfd52834d37d",
+  "path": "skills/ebpf-observability",
+  "path_key": "skills/ebpf-observability",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

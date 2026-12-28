@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "36a1c3b7-baf1-4e27-88e5-fcef892bc372",
+  "path": "skills/party-planning",
+  "path_key": "skills/party-planning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

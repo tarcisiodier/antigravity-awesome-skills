@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a32b127d-af96-4e2d-8c79-a857f772d3ec",
+  "path": "skills/clerk-auth",
+  "path_key": "skills/clerk-auth",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

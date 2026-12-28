@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "542a104b-51a3-47b1-960f-5f7810661857",
+  "path": "plugins/agentic-awesome-skills-claude/skills/csharp-pro",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/csharp-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

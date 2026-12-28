@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a9c554a7-451d-4245-ab09-dde5639e5aa0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/gdpr-data-handling",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/gdpr-data-handling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

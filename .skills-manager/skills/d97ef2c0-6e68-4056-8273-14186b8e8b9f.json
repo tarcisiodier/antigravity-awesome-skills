@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d97ef2c0-6e68-4056-8273-14186b8e8b9f",
+  "path": "skills/bugcrowd-reporting",
+  "path_key": "skills/bugcrowd-reporting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

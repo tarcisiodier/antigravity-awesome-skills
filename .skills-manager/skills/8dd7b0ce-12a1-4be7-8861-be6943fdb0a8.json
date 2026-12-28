@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8dd7b0ce-12a1-4be7-8861-be6943fdb0a8",
+  "path": "plugins/agentic-awesome-skills/skills/weaviate-cookbooks",
+  "path_key": "plugins/agentic-awesome-skills/skills/weaviate-cookbooks",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

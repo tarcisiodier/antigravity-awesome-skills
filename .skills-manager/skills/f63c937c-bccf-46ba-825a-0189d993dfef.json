@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f63c937c-bccf-46ba-825a-0189d993dfef",
+  "path": "plugins/agentic-awesome-skills-claude/skills/fact-check-x-unified",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/fact-check-x-unified",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f61b7de1-a291-43a1-80e2-96663ae6b3ff",
+  "path": "skills/frontend-api-integration-patterns",
+  "path_key": "skills/frontend-api-integration-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

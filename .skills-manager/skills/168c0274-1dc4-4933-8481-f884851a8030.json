@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "168c0274-1dc4-4933-8481-f884851a8030",
+  "path": "skills/rust-cargo-patch-resolution",
+  "path_key": "skills/rust-cargo-patch-resolution",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

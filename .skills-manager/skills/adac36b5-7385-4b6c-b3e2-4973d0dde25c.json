@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "adac36b5-7385-4b6c-b3e2-4973d0dde25c",
+  "path": "plugins/agentic-awesome-skills/skills/animated-infographic",
+  "path_key": "plugins/agentic-awesome-skills/skills/animated-infographic",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

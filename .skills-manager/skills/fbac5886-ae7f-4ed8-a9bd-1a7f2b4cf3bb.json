@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fbac5886-ae7f-4ed8-a9bd-1a7f2b4cf3bb",
+  "path": "plugins/agentic-awesome-skills-claude/skills/render-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/render-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

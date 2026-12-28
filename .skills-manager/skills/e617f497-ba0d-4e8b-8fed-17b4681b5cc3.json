@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e617f497-ba0d-4e8b-8fed-17b4681b5cc3",
+  "path": "plugins/agentic-bundle-oss-maintainer/skills/create-pr",
+  "path_key": "plugins/agentic-bundle-oss-maintainer/skills/create-pr",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

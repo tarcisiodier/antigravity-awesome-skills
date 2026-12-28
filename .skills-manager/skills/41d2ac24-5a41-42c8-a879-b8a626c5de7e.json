@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "41d2ac24-5a41-42c8-a879-b8a626c5de7e",
+  "path": "skills/azure-monitor-audit",
+  "path_key": "skills/azure-monitor-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

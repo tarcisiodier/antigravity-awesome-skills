@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8821e4c2-5d58-4ffa-bcce-af9480a5cb60",
+  "path": "plugins/agentic-bundle-aas-security-engineer/skills/web-security-testing",
+  "path_key": "plugins/agentic-bundle-aas-security-engineer/skills/web-security-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

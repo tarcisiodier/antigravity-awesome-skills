@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ac1a80f7-3ee9-4f5c-be4e-a419401dce5e",
+  "path": "plugins/agentic-awesome-skills/skills/debug-buttercup",
+  "path_key": "plugins/agentic-awesome-skills/skills/debug-buttercup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

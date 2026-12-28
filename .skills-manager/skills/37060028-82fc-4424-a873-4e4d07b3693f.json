@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "37060028-82fc-4424-a873-4e4d07b3693f",
+  "path": "skills/dopamine-talk",
+  "path_key": "skills/dopamine-talk",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

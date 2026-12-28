@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "89d86dde-c8e3-478e-a57b-bebc2568d93c",
+  "path": "skills/content-strategy",
+  "path_key": "skills/content-strategy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

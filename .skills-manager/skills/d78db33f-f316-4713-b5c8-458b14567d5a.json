@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d78db33f-f316-4713-b5c8-458b14567d5a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/networkx",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/networkx",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

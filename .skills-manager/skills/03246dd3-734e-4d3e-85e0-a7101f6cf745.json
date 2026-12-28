@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "03246dd3-734e-4d3e-85e0-a7101f6cf745",
+  "path": "plugins/agentic-awesome-skills/skills/azure-mgmt-botservice-py",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-mgmt-botservice-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

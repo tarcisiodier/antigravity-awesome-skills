@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0b64b495-445f-4e2a-9a0e-f38d6ee0fbb4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-monitor-query-java",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-monitor-query-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

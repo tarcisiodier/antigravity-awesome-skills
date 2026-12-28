@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f9fbb44d-167f-45a0-a01f-76d45fa62ebb",
+  "path": "plugins/agentic-awesome-skills/skills/super-code/ruby",
+  "path_key": "plugins/agentic-awesome-skills/skills/super-code/ruby",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

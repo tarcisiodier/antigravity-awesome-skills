@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d9f77e54-14db-4b36-91a3-71480aa515f1",
+  "path": "plugins/agentic-awesome-skills/skills/azure-identity-ts",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-identity-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

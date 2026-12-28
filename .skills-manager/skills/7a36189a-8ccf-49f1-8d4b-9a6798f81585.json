@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7a36189a-8ccf-49f1-8d4b-9a6798f81585",
+  "path": "plugins/agentic-awesome-skills-claude/skills/bdistill-knowledge-extraction",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/bdistill-knowledge-extraction",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

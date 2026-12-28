@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "03c29335-f90a-4e4f-bbcd-99fc4adee31e",
+  "path": "skills/wp-acf-to-blocks",
+  "path_key": "skills/wp-acf-to-blocks",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

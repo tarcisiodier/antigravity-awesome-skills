@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b926cfc1-39a3-44f5-9a64-c3bae3911933",
+  "path": "skills/article-illustrations",
+  "path_key": "skills/article-illustrations",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

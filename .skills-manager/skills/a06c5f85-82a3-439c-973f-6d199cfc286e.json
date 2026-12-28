@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a06c5f85-82a3-439c-973f-6d199cfc286e",
+  "path": "plugins/aasb-makepad-builder/skills/makepad-deployment",
+  "path_key": "plugins/aasb-makepad-builder/skills/makepad-deployment",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

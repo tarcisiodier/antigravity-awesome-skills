@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6a4638f1-f72b-4058-8578-c07e8c4bfe28",
+  "path": "plugins/agentic-awesome-skills-claude/skills/outreach-email-template-generator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/outreach-email-template-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

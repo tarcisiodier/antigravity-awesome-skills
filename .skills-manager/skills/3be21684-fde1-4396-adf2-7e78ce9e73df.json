@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3be21684-fde1-4396-adf2-7e78ce9e73df",
+  "path": "skills/design-it/synthwave",
+  "path_key": "skills/design-it/synthwave",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "456de7c1-0ba9-4b93-b70c-cbe698fcb897",
+  "path": "skills/career-ops",
+  "path_key": "skills/career-ops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

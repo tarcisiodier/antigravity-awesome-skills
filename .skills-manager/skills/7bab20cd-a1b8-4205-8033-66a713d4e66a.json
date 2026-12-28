@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7bab20cd-a1b8-4205-8033-66a713d4e66a",
+  "path": "plugins/agentic-awesome-skills/skills/xdg-desktop-entry-localized-key-resolution-testing",
+  "path_key": "plugins/agentic-awesome-skills/skills/xdg-desktop-entry-localized-key-resolution-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

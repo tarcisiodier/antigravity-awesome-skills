@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5a2fb685-6b0c-4b02-8f7b-61fcb4b54795",
+  "path": "skills/python-development-python-scaffold",
+  "path_key": "skills/python-development-python-scaffold",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

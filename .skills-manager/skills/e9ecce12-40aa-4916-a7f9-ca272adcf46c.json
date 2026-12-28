@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e9ecce12-40aa-4916-a7f9-ca272adcf46c",
+  "path": "plugins/agentic-awesome-skills/skills/url-to-markdown",
+  "path_key": "plugins/agentic-awesome-skills/skills/url-to-markdown",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d24ca26f-7f3f-4f92-807b-31a8b0902e58",
+  "path": "plugins/agentic-awesome-skills/skills/color-motion",
+  "path_key": "plugins/agentic-awesome-skills/skills/color-motion",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

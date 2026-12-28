@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dd17e9aa-d457-472d-b330-1a1fcb1924ea",
+  "path": "plugins/agentic-awesome-skills-claude/skills/gltf-animation-sampler-timing-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/gltf-animation-sampler-timing-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "363802aa-8877-4a94-9629-37bb6865945f",
+  "path": "plugins/agentic-awesome-skills/skills/complexity-cuts",
+  "path_key": "plugins/agentic-awesome-skills/skills/complexity-cuts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0bbfdcdd-115e-480f-b3ae-d9850abd5fc5",
+  "path": "skills/bash-pro",
+  "path_key": "skills/bash-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

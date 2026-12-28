@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "828d98ac-dba5-4383-ad4c-e397b7503bbc",
+  "path": "skills/skill-writer",
+  "path_key": "skills/skill-writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

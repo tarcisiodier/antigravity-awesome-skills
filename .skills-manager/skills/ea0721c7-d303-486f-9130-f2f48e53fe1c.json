@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ea0721c7-d303-486f-9130-f2f48e53fe1c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/anti-sleep",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/anti-sleep",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

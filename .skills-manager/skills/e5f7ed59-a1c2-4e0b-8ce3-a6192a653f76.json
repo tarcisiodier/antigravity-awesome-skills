@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e5f7ed59-a1c2-4e0b-8ce3-a6192a653f76",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-ai-voicelive-ts",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-ai-voicelive-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

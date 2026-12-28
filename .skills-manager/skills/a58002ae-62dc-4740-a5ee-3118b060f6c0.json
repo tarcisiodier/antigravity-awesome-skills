@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a58002ae-62dc-4740-a5ee-3118b060f6c0",
+  "path": "plugins/agentic-awesome-skills/skills/context-fundamentals",
+  "path_key": "plugins/agentic-awesome-skills/skills/context-fundamentals",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

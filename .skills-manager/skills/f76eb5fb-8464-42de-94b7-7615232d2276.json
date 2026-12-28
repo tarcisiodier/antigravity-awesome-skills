@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f76eb5fb-8464-42de-94b7-7615232d2276",
+  "path": "skills/chat-widget",
+  "path_key": "skills/chat-widget",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

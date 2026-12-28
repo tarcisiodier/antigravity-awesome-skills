@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2bd3fdb3-1ed0-4eb1-a441-1dd0bfbe31ce",
+  "path": "skills/huggingface-zerogpu",
+  "path_key": "skills/huggingface-zerogpu",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

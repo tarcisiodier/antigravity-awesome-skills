@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "22136fc6-1521-4923-9c06-806cabe90cc0",
+  "path": "plugins/agentic-awesome-skills/skills/anti-slop-design",
+  "path_key": "plugins/agentic-awesome-skills/skills/anti-slop-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

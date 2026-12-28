@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a1d110ec-651b-4ba8-ac32-28cf480c2e6a",
+  "path": "plugins/agentic-awesome-skills/skills/devops-troubleshooter",
+  "path_key": "plugins/agentic-awesome-skills/skills/devops-troubleshooter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

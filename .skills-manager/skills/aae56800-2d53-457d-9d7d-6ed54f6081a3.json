@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aae56800-2d53-457d-9d7d-6ed54f6081a3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/gsc-pap",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/gsc-pap",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

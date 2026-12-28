@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "22a77c2a-dd35-445f-bb91-231cf93bab21",
+  "path": "skills/fp-data-transforms",
+  "path_key": "skills/fp-data-transforms",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

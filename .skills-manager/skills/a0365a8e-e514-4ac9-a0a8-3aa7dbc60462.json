@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a0365a8e-e514-4ac9-a0a8-3aa7dbc60462",
+  "path": "skills/ldraw-design-models",
+  "path_key": "skills/ldraw-design-models",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

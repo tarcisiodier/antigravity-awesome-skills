@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d950ada5-e131-406c-ab5c-7b70b82d7241",
+  "path": "plugins/agentic-awesome-skills/skills/argocd-gitops",
+  "path_key": "plugins/agentic-awesome-skills/skills/argocd-gitops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

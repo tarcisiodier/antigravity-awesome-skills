@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2ae62639-1d48-4d74-bd7d-c24ad6079581",
+  "path": "plugins/agentic-awesome-skills/skills/dotnet-backend",
+  "path_key": "plugins/agentic-awesome-skills/skills/dotnet-backend",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

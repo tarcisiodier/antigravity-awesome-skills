@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2ebe47f1-0143-43cc-9be8-8907aaeeb710",
+  "path": "plugins/agentic-awesome-skills-claude/skills/mesh-memory",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/mesh-memory",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

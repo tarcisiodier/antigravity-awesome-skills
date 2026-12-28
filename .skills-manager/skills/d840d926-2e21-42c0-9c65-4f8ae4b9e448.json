@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d840d926-2e21-42c0-9c65-4f8ae4b9e448",
+  "path": "plugins/agentic-awesome-skills-claude/skills/fda-medtech-compliance-auditor",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/fda-medtech-compliance-auditor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

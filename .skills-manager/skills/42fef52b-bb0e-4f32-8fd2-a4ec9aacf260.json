@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "42fef52b-bb0e-4f32-8fd2-a4ec9aacf260",
+  "path": "plugins/agentic-awesome-skills/skills/skill-sentinel",
+  "path_key": "plugins/agentic-awesome-skills/skills/skill-sentinel",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

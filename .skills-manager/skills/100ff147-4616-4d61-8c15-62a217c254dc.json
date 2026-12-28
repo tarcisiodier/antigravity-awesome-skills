@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "100ff147-4616-4d61-8c15-62a217c254dc",
+  "path": "plugins/agentic-awesome-skills/skills/postgresql",
+  "path_key": "plugins/agentic-awesome-skills/skills/postgresql",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

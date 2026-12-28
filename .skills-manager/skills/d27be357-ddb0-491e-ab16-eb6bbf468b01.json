@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d27be357-ddb0-491e-ab16-eb6bbf468b01",
+  "path": "skills/receipts",
+  "path_key": "skills/receipts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

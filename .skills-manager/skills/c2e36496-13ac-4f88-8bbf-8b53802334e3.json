@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c2e36496-13ac-4f88-8bbf-8b53802334e3",
+  "path": "plugins/agentic-awesome-skills/skills/windows-ad",
+  "path_key": "plugins/agentic-awesome-skills/skills/windows-ad",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

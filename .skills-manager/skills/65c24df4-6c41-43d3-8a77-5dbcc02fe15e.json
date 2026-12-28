@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "65c24df4-6c41-43d3-8a77-5dbcc02fe15e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/burpsuite-project-parser",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/burpsuite-project-parser",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

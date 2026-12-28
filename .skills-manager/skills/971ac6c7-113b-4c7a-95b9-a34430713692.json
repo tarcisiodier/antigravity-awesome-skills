@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "971ac6c7-113b-4c7a-95b9-a34430713692",
+  "path": "plugins/agentic-awesome-skills/skills/hubspot-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/hubspot-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

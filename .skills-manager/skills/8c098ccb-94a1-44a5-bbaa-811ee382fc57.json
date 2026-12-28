@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8c098ccb-94a1-44a5-bbaa-811ee382fc57",
+  "path": "skills/red-team-tools",
+  "path_key": "skills/red-team-tools",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

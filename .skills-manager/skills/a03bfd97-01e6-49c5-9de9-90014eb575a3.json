@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a03bfd97-01e6-49c5-9de9-90014eb575a3",
+  "path": "plugins/agentic-awesome-skills/skills/deepapi",
+  "path_key": "plugins/agentic-awesome-skills/skills/deepapi",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

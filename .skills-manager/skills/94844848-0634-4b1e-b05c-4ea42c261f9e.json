@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "94844848-0634-4b1e-b05c-4ea42c261f9e",
+  "path": "plugins/agentic-awesome-skills/skills/design-it/frutiger-aero",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-it/frutiger-aero",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

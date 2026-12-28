@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fd45b842-7db4-48f0-a7a2-3313aa23e12c",
+  "path": "plugins/agentic-awesome-skills/skills/geo-prospect",
+  "path_key": "plugins/agentic-awesome-skills/skills/geo-prospect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3af7d754-2fa8-4072-86a6-7090eaa5552f",
+  "path": "plugins/aasb-aas-mobile-app-builder/skills/multi-platform-apps-multi-platform",
+  "path_key": "plugins/aasb-aas-mobile-app-builder/skills/multi-platform-apps-multi-platform",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

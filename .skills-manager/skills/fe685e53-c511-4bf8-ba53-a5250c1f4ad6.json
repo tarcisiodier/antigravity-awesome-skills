@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fe685e53-c511-4bf8-ba53-a5250c1f4ad6",
+  "path": "skills/security-automation",
+  "path_key": "skills/security-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

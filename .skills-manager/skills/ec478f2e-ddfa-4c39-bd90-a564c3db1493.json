@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ec478f2e-ddfa-4c39-bd90-a564c3db1493",
+  "path": "skills/markstream-nuxt",
+  "path_key": "skills/markstream-nuxt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

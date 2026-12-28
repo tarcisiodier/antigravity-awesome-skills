@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0d5d00a7-f107-4347-9c64-20c68cfcc54e",
+  "path": "plugins/agentic-awesome-skills/skills/not-a-vibe-coder",
+  "path_key": "plugins/agentic-awesome-skills/skills/not-a-vibe-coder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

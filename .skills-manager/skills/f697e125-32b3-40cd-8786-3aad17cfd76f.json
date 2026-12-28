@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f697e125-32b3-40cd-8786-3aad17cfd76f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/unreal-niagara",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/unreal-niagara",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

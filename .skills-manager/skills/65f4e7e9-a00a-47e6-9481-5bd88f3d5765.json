@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "65f4e7e9-a00a-47e6-9481-5bd88f3d5765",
+  "path": "plugins/agentic-awesome-skills/skills/youtube-notetaker",
+  "path_key": "plugins/agentic-awesome-skills/skills/youtube-notetaker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

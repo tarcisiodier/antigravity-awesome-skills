@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "55e652f9-c954-43a2-9c12-9b05e95c605b",
+  "path": "plugins/agentic-awesome-skills/skills/traderspy-position-check",
+  "path_key": "plugins/agentic-awesome-skills/skills/traderspy-position-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

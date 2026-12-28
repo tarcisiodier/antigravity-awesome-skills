@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4c38b2e5-91ea-4fb3-8e36-7e2194e52b6a",
+  "path": "skills/code-refactoring-tech-debt",
+  "path_key": "skills/code-refactoring-tech-debt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

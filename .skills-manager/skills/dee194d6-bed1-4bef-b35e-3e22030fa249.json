@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dee194d6-bed1-4bef-b35e-3e22030fa249",
+  "path": "skills/design-it/skeuomorphism",
+  "path_key": "skills/design-it/skeuomorphism",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

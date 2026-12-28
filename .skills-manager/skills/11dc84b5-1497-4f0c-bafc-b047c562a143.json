@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "11dc84b5-1497-4f0c-bafc-b047c562a143",
+  "path": "skills/visual-novel",
+  "path_key": "skills/visual-novel",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

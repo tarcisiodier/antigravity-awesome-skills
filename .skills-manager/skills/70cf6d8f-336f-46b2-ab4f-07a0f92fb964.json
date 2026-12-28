@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70cf6d8f-336f-46b2-ab4f-07a0f92fb964",
+  "path": "plugins/agentic-bundle-aas-mobile-app-builder/skills/hig-components-system",
+  "path_key": "plugins/agentic-bundle-aas-mobile-app-builder/skills/hig-components-system",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

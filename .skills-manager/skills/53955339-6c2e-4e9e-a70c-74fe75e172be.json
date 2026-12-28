@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "53955339-6c2e-4e9e-a70c-74fe75e172be",
+  "path": "plugins/agentic-awesome-skills-claude/skills/apify-actorization",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/apify-actorization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

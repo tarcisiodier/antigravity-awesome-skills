@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9ca0c08d-c006-4d13-96c5-6967d1bd400a",
+  "path": "skills/weather-model-data-fetching",
+  "path_key": "skills/weather-model-data-fetching",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

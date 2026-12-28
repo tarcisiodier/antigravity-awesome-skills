@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70d637ff-6d0a-471d-8d80-9f34e40eeda1",
+  "path": "skills/buywhere-product-catalog",
+  "path_key": "skills/buywhere-product-catalog",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

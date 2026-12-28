@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5f8ccd04-97c7-4b09-a445-9489525379e5",
+  "path": "plugins/agentic-awesome-skills/skills/context-guardian",
+  "path_key": "plugins/agentic-awesome-skills/skills/context-guardian",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

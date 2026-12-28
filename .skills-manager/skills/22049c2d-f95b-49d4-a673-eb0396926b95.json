@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "22049c2d-f95b-49d4-a673-eb0396926b95",
+  "path": "plugins/agentic-awesome-skills/skills/hunt-brute-force",
+  "path_key": "plugins/agentic-awesome-skills/skills/hunt-brute-force",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

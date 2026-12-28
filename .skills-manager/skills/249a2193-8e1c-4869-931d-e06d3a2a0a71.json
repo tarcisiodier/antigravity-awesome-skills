@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "249a2193-8e1c-4869-931d-e06d3a2a0a71",
+  "path": "plugins/agentic-awesome-skills-claude/skills/shader-programming-glsl",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/shader-programming-glsl",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ccf75275-b820-45ab-864d-876fac5e38a8",
+  "path": "skills/sales-profit-health-audit",
+  "path_key": "skills/sales-profit-health-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

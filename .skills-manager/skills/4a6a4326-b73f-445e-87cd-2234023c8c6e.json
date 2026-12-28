@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4a6a4326-b73f-445e-87cd-2234023c8c6e",
+  "path": "skills/aws-cost-operations",
+  "path_key": "skills/aws-cost-operations",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "69ded5b7-012c-4071-91e6-1c24cf4e2122",
+  "path": "plugins/agentic-bundle-aas-localization-international-growth/skills/copy-editing",
+  "path_key": "plugins/agentic-bundle-aas-localization-international-growth/skills/copy-editing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

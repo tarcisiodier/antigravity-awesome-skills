@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f0c5b01b-8c1a-445f-8698-64935515ed3a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/sentry-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/sentry-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

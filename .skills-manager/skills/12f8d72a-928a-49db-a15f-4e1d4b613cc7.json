@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "12f8d72a-928a-49db-a15f-4e1d4b613cc7",
+  "path": "plugins/agentic-awesome-skills/skills/design-it/neo-brutalism",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-it/neo-brutalism",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

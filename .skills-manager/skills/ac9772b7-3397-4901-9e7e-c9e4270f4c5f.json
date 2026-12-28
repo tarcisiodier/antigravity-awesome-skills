@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ac9772b7-3397-4901-9e7e-c9e4270f4c5f",
+  "path": "skills/firmware-pentest",
+  "path_key": "skills/firmware-pentest",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

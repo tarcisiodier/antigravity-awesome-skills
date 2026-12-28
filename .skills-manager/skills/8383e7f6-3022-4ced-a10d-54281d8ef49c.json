@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8383e7f6-3022-4ced-a10d-54281d8ef49c",
+  "path": "skills/slideops",
+  "path_key": "skills/slideops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

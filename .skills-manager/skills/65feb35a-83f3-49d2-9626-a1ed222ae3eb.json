@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "65feb35a-83f3-49d2-9626-a1ed222ae3eb",
+  "path": "plugins/agentic-awesome-skills-claude/skills/context-degradation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/context-degradation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

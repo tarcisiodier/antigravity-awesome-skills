@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4d7df0c6-aa7f-4dca-a795-544de5786f46",
+  "path": "plugins/agentic-awesome-skills/skills/chord-market-calendar",
+  "path_key": "plugins/agentic-awesome-skills/skills/chord-market-calendar",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

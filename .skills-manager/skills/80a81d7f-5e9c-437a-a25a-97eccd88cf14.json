@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "80a81d7f-5e9c-437a-a25a-97eccd88cf14",
+  "path": "plugins/agentic-awesome-skills/skills/prototype-fast",
+  "path_key": "plugins/agentic-awesome-skills/skills/prototype-fast",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

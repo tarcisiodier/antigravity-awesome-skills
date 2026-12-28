@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ecaf8ad2-ad50-488b-9653-399cb00e0f15",
+  "path": "plugins/agentic-awesome-skills/skills/roblox-networking",
+  "path_key": "plugins/agentic-awesome-skills/skills/roblox-networking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

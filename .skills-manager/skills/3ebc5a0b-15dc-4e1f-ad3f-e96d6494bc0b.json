@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3ebc5a0b-15dc-4e1f-ad3f-e96d6494bc0b",
+  "path": "skills/make-ugc",
+  "path_key": "skills/make-ugc",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

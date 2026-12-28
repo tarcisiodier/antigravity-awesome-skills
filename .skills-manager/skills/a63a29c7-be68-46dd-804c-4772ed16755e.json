@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a63a29c7-be68-46dd-804c-4772ed16755e",
+  "path": "skills/evidence-hygiene",
+  "path_key": "skills/evidence-hygiene",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

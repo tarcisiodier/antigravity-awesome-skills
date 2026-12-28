@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "37d56d71-5f6b-4b92-9dc1-8865e4497129",
+  "path": "skills/document-management-system",
+  "path_key": "skills/document-management-system",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cecfed56-127f-4bd0-ba78-ecb29ffb999e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/prisma-expert",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/prisma-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e6ef30a6-adf6-4eef-a46a-9f50d3464420",
+  "path": "skills/skill-gap-analysis",
+  "path_key": "skills/skill-gap-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

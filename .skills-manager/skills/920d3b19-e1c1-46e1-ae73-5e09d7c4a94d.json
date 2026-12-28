@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "920d3b19-e1c1-46e1-ae73-5e09d7c4a94d",
+  "path": "plugins/agentic-awesome-skills/skills/track-management",
+  "path_key": "plugins/agentic-awesome-skills/skills/track-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

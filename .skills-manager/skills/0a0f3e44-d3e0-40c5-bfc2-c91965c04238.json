@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0a0f3e44-d3e0-40c5-bfc2-c91965c04238",
+  "path": "skills/romania-supplier-due-diligence",
+  "path_key": "skills/romania-supplier-due-diligence",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

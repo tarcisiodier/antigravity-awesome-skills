@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "772dec3d-7215-4175-9ede-2590fc14b3e2",
+  "path": "skills/react-native-skills",
+  "path_key": "skills/react-native-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

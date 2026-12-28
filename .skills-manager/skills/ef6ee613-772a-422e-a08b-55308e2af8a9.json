@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef6ee613-772a-422e-a08b-55308e2af8a9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/evolution",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/evolution",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e65cceb2-500f-4b40-9972-b864007333b1",
+  "path": "skills/agent-handoff-report",
+  "path_key": "skills/agent-handoff-report",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

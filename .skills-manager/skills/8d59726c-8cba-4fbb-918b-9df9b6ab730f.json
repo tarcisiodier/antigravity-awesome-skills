@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8d59726c-8cba-4fbb-918b-9df9b6ab730f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/agent-observability",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/agent-observability",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

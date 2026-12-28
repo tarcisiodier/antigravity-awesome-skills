@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bc3b40a2-abe9-4094-9a7a-9a9253939504",
+  "path": "plugins/agentic-awesome-skills-claude/skills/gltf-accessor-buffer-span-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/gltf-accessor-buffer-span-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1a6bfea0-a7c6-438c-b301-57a7a2a8925c",
+  "path": "plugins/agentic-awesome-skills/skills/reel-minimalistic-graphics",
+  "path_key": "plugins/agentic-awesome-skills/skills/reel-minimalistic-graphics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

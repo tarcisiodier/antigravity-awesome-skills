@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "60355030-2119-49ca-aa69-eef1f03cec66",
+  "path": "skills/blender-genre-stealth",
+  "path_key": "skills/blender-genre-stealth",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

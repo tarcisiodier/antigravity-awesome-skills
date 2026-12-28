@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3b3b5ebc-de7d-4dd1-a6ac-487e6ec38ae6",
+  "path": "plugins/aasb-aas-automation-builder/skills/workflow-automation",
+  "path_key": "plugins/aasb-aas-automation-builder/skills/workflow-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

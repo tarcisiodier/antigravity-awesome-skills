@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3aaa330e-6316-4c93-be55-9548ec657c3c",
+  "path": "skills/deja-reflect",
+  "path_key": "skills/deja-reflect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

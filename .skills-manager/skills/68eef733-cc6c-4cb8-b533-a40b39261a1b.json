@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "68eef733-cc6c-4cb8-b533-a40b39261a1b",
+  "path": "skills/review-and-simplify-changes",
+  "path_key": "skills/review-and-simplify-changes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

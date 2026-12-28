@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bdc72c45-4df9-4430-b744-5c13d989ba63",
+  "path": "plugins/agentic-awesome-skills/skills/ghost-qa",
+  "path_key": "plugins/agentic-awesome-skills/skills/ghost-qa",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c219e8c0-8427-4b05-b9ef-67f92f030a60",
+  "path": "plugins/agentic-awesome-skills-claude/skills/stripe-integration",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/stripe-integration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

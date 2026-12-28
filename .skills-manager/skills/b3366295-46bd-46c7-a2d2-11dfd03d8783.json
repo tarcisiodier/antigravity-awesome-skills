@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b3366295-46bd-46c7-a2d2-11dfd03d8783",
+  "path": "skills/time-tracking",
+  "path_key": "skills/time-tracking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

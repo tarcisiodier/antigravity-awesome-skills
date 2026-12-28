@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8215f78c-a7d0-4f12-adfa-015fa0365752",
+  "path": "skills/unity-csharp-scripting",
+  "path_key": "skills/unity-csharp-scripting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

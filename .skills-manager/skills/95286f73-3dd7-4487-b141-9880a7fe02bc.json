@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "95286f73-3dd7-4487-b141-9880a7fe02bc",
+  "path": "plugins/agentic-awesome-skills/skills/molykit",
+  "path_key": "plugins/agentic-awesome-skills/skills/molykit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ed9c05ca-79af-4a87-89c9-84328593275f",
+  "path": "plugins/aasb-aas-accessibility-inclusive-ux/skills/webapp-testing",
+  "path_key": "plugins/aasb-aas-accessibility-inclusive-ux/skills/webapp-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

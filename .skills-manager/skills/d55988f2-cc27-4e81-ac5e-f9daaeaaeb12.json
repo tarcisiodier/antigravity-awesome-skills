@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d55988f2-cc27-4e81-ac5e-f9daaeaaeb12",
+  "path": "plugins/agentic-awesome-skills/skills/sku-claim-review",
+  "path_key": "plugins/agentic-awesome-skills/skills/sku-claim-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "405858a8-381c-4c5f-91cb-22e963a25c66",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hyperexecute-skill",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hyperexecute-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

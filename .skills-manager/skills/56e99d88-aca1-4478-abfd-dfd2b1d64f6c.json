@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "56e99d88-aca1-4478-abfd-dfd2b1d64f6c",
+  "path": "skills/mdm-device-management",
+  "path_key": "skills/mdm-device-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

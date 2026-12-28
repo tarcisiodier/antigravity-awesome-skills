@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7acf70ff-bebe-4126-bfd4-a31e08ace355",
+  "path": "plugins/agentic-awesome-skills/skills/n8n-code-python",
+  "path_key": "plugins/agentic-awesome-skills/skills/n8n-code-python",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

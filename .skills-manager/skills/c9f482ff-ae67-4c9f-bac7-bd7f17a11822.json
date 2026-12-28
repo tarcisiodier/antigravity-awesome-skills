@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c9f482ff-ae67-4c9f-bac7-bd7f17a11822",
+  "path": "skills/brooks-debt",
+  "path_key": "skills/brooks-debt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

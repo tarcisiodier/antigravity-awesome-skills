@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "069b3569-4cc4-48fd-aa52-176c481aa73a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/rust-migration",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/rust-migration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

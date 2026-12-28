@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6376e4bc-275b-4b54-91f5-94cbd48249c6",
+  "path": "skills/petty-cash-management",
+  "path_key": "skills/petty-cash-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

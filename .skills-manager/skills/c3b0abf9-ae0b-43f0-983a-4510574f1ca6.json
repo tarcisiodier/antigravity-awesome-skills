@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c3b0abf9-ae0b-43f0-983a-4510574f1ca6",
+  "path": "skills/brooks-audit",
+  "path_key": "skills/brooks-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

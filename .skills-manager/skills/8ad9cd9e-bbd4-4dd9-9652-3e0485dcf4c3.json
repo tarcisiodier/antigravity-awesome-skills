@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ad9cd9e-bbd4-4dd9-9652-3e0485dcf4c3",
+  "path": "skills/prompt-library",
+  "path_key": "skills/prompt-library",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

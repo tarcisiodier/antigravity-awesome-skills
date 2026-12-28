@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5072d908-17b6-486b-9c2d-b6798d2445d2",
+  "path": "skills/openclaw-deployment-hardening",
+  "path_key": "skills/openclaw-deployment-hardening",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

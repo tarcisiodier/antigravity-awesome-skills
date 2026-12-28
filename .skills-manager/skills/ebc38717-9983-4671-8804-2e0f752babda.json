@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ebc38717-9983-4671-8804-2e0f752babda",
+  "path": "plugins/agentic-awesome-skills/skills/agentapigate-web-data-mcp",
+  "path_key": "plugins/agentic-awesome-skills/skills/agentapigate-web-data-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

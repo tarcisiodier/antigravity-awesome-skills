@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "37f6e75b-aadf-4044-a21b-137509277429",
+  "path": "plugins/agentic-awesome-skills-claude/skills/prometheus-grafana",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/prometheus-grafana",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

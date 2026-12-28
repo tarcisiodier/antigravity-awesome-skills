@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "85f77220-7ba7-4293-bc89-26b49f49a14b",
+  "path": "skills/threat-modeling",
+  "path_key": "skills/threat-modeling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

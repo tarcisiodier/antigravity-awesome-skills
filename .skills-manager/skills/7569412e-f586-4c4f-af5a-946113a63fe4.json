@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7569412e-f586-4c4f-af5a-946113a63fe4",
+  "path": "skills/agentic-actions-auditor",
+  "path_key": "skills/agentic-actions-auditor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

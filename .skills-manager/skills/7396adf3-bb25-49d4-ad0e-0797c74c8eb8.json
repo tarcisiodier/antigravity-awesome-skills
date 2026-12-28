@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7396adf3-bb25-49d4-ad0e-0797c74c8eb8",
+  "path": "skills/fact-check-x-unified",
+  "path_key": "skills/fact-check-x-unified",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

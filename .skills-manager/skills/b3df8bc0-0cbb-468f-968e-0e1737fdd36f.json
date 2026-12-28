@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b3df8bc0-0cbb-468f-968e-0e1737fdd36f",
+  "path": "skills/structmint-automation",
+  "path_key": "skills/structmint-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

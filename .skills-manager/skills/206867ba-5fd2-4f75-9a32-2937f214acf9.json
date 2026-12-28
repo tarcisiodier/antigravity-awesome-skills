@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "206867ba-5fd2-4f75-9a32-2937f214acf9",
+  "path": "skills/qurl-private-review",
+  "path_key": "skills/qurl-private-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

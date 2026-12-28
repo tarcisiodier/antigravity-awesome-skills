@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b81dfdf1-9b49-4acd-b7e5-79b381c2d976",
+  "path": "skills/fp-ts-pragmatic",
+  "path_key": "skills/fp-ts-pragmatic",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

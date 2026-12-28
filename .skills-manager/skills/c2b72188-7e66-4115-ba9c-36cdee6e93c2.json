@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c2b72188-7e66-4115-ba9c-36cdee6e93c2",
+  "path": "skills/remotion-markup",
+  "path_key": "skills/remotion-markup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

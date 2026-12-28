@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cac20249-8728-40c2-8685-89ef834571b3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/identity-access-management",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/identity-access-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

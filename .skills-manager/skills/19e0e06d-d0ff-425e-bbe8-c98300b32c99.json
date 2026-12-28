@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "19e0e06d-d0ff-425e-bbe8-c98300b32c99",
+  "path": "skills/mailtrap-setting-up-sending-domain",
+  "path_key": "skills/mailtrap-setting-up-sending-domain",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

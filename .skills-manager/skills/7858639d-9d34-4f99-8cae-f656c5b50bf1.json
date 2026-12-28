@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7858639d-9d34-4f99-8cae-f656c5b50bf1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/visibility-index-calculator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/visibility-index-calculator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

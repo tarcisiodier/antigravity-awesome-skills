@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cb69e8c4-fa07-40b6-b02f-af35b9fc63c5",
+  "path": "skills/radix-ui-design-system",
+  "path_key": "skills/radix-ui-design-system",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

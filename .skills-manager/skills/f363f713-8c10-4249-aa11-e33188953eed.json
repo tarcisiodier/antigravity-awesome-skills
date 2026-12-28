@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f363f713-8c10-4249-aa11-e33188953eed",
+  "path": "skills/ot-ics",
+  "path_key": "skills/ot-ics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

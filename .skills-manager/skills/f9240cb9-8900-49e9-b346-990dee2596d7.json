@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f9240cb9-8900-49e9-b346-990dee2596d7",
+  "path": "plugins/agentic-awesome-skills/skills/bitbucket-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/bitbucket-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

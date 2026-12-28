@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dd4746b7-c6e7-473b-82c1-4a3a54285369",
+  "path": "skills/xvary-stock-research",
+  "path_key": "skills/xvary-stock-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

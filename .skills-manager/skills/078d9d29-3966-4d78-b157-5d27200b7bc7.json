@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "078d9d29-3966-4d78-b157-5d27200b7bc7",
+  "path": "skills/contextdev-release-search",
+  "path_key": "skills/contextdev-release-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

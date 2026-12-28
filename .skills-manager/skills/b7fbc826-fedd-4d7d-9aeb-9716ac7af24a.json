@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b7fbc826-fedd-4d7d-9aeb-9716ac7af24a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/video-annotator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/video-annotator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

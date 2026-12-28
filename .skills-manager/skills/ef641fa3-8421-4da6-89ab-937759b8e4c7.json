@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef641fa3-8421-4da6-89ab-937759b8e4c7",
+  "path": "plugins/agentic-awesome-skills-claude/skills/qurl-private-review",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/qurl-private-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

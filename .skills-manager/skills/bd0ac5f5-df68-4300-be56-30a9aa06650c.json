@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bd0ac5f5-df68-4300-be56-30a9aa06650c",
+  "path": "skills/bumblebee",
+  "path_key": "skills/bumblebee",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

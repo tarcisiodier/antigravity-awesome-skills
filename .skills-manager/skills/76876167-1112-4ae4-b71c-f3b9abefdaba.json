@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "76876167-1112-4ae4-b71c-f3b9abefdaba",
+  "path": "skills/game-development/mobile-games",
+  "path_key": "skills/game-development/mobile-games",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1ff2b00d-78ea-467d-af43-051b01918843",
+  "path": "plugins/aasb-aas-data-analytics/skills/ab-test-setup",
+  "path_key": "plugins/aasb-aas-data-analytics/skills/ab-test-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

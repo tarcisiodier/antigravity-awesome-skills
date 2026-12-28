@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7f9744ee-1071-4f3d-b76e-7549dccd8c58",
+  "path": "skills/icalendar-recurrence-audit",
+  "path_key": "skills/icalendar-recurrence-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

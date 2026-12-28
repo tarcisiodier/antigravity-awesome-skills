@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "60ef23fa-a562-4025-8dc9-3413f9f8df38",
+  "path": "skills/llmops-platform-engineering",
+  "path_key": "skills/llmops-platform-engineering",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

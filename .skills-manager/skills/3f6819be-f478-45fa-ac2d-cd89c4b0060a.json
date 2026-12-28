@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3f6819be-f478-45fa-ac2d-cd89c4b0060a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/libreoffice/impress",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/libreoffice/impress",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8d4d62ba-1e31-4468-ae9d-bee0043c4931",
+  "path": "plugins/agentic-awesome-skills-claude/skills/monte-carlo-storage-cost-analysis",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/monte-carlo-storage-cost-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

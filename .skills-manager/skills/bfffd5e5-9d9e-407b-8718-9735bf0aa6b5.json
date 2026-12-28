@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bfffd5e5-9d9e-407b-8718-9735bf0aa6b5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/llm-evaluation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/llm-evaluation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

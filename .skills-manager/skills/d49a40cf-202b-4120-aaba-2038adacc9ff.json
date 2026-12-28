@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d49a40cf-202b-4120-aaba-2038adacc9ff",
+  "path": "plugins/aasb-design-studio/skills/content-creator",
+  "path_key": "plugins/aasb-design-studio/skills/content-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

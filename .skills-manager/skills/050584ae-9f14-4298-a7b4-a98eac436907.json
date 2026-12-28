@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "050584ae-9f14-4298-a7b4-a98eac436907",
+  "path": "plugins/agentic-awesome-skills/skills/scroll-film",
+  "path_key": "plugins/agentic-awesome-skills/skills/scroll-film",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d7a9c100-43d7-41fd-b8ef-3a39d6ba752f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/elon-musk",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/elon-musk",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

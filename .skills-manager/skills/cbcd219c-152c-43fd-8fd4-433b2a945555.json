@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cbcd219c-152c-43fd-8fd4-433b2a945555",
+  "path": "skills/hunt-brute-force",
+  "path_key": "skills/hunt-brute-force",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "13919e3b-32d7-44bf-9f47-491b79a97136",
+  "path": "plugins/agentic-awesome-skills/skills/keyword-extractor",
+  "path_key": "plugins/agentic-awesome-skills/skills/keyword-extractor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

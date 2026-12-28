@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "43d21a47-f3a7-4308-b485-4c5d1b3f51a3",
+  "path": "plugins/agentic-awesome-skills/skills/accounting-software-selection",
+  "path_key": "plugins/agentic-awesome-skills/skills/accounting-software-selection",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

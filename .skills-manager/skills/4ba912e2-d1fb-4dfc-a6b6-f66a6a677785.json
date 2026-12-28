@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4ba912e2-d1fb-4dfc-a6b6-f66a6a677785",
+  "path": "plugins/agentic-awesome-skills/skills/saas-authorization",
+  "path_key": "plugins/agentic-awesome-skills/skills/saas-authorization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

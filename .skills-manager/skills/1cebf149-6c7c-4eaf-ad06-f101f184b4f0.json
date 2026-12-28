@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1cebf149-6c7c-4eaf-ad06-f101f184b4f0",
+  "path": "skills/azure-ai-contentsafety-py",
+  "path_key": "skills/azure-ai-contentsafety-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

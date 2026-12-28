@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9a46f824-0f99-4c60-8517-9c9866729661",
+  "path": "plugins/agentic-awesome-skills-claude/skills/autorekt",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/autorekt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4e7aeb96-e20a-479e-a092-9d1bfca867f9",
+  "path": "skills/markdown-rendering",
+  "path_key": "skills/markdown-rendering",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4c652f77-ec67-46c9-b662-8a3d986b7e57",
+  "path": "plugins/agentic-awesome-skills-claude/skills/chord-onchain-trading",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/chord-onchain-trading",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

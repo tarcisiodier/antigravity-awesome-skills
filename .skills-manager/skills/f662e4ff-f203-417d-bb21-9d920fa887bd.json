@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f662e4ff-f203-417d-bb21-9d920fa887bd",
+  "path": "skills/ranking-progress-tracker",
+  "path_key": "skills/ranking-progress-tracker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7d215c36-0524-4102-bf7c-446a3d712b0a",
+  "path": "skills/monte-carlo-context-detection",
+  "path_key": "skills/monte-carlo-context-detection",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

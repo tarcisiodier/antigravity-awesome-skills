@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "200cacc4-7521-46bc-80b0-aa3726ba0784",
+  "path": "plugins/agentic-awesome-skills/skills/expo-tailwind-setup",
+  "path_key": "plugins/agentic-awesome-skills/skills/expo-tailwind-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

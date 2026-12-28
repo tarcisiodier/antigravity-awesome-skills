@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "117ef297-dd8e-4906-a24e-36e7d763b3e8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/effect-smol-bundle-analysis",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/effect-smol-bundle-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8877a28a-8ad9-4af9-9573-2508ca72eb9f",
+  "path": "skills/policy-library",
+  "path_key": "skills/policy-library",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

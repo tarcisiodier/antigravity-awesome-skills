@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "69ec2f11-843d-4542-8829-1fc6b1a11c27",
+  "path": "skills/debugging-toolkit-smart-debug",
+  "path_key": "skills/debugging-toolkit-smart-debug",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "647cf9b0-7f89-4f74-b193-b24490eda6dd",
+  "path": "skills/threejs-postprocessing",
+  "path_key": "skills/threejs-postprocessing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

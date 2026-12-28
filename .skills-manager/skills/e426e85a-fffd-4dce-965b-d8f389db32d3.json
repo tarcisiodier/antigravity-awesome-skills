@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e426e85a-fffd-4dce-965b-d8f389db32d3",
+  "path": "skills/seo-aeo-orchestrator",
+  "path_key": "skills/seo-aeo-orchestrator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

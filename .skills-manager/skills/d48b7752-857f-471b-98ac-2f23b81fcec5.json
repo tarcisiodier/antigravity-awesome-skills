@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d48b7752-857f-471b-98ac-2f23b81fcec5",
+  "path": "skills/sred-work-summary",
+  "path_key": "skills/sred-work-summary",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

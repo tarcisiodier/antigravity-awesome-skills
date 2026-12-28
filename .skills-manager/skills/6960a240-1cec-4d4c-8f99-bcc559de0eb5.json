@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6960a240-1cec-4d4c-8f99-bcc559de0eb5",
+  "path": "plugins/agentic-awesome-skills/skills/pyiceberg-schema-field-identity",
+  "path_key": "plugins/agentic-awesome-skills/skills/pyiceberg-schema-field-identity",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

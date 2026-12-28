@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c90a39f8-7be3-468c-b9f0-b53616eeb445",
+  "path": "skills/scala-pro",
+  "path_key": "skills/scala-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

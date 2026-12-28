@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5addc6b4-c219-487b-b143-d5354c8eade8",
+  "path": "skills/10-andruia-skill-smith",
+  "path_key": "skills/10-andruia-skill-smith",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

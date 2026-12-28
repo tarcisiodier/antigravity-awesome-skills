@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a5c5ec9a-8c54-44c1-93f0-16a8ca4b415a",
+  "path": "plugins/agentic-awesome-skills/skills/domain-migration",
+  "path_key": "plugins/agentic-awesome-skills/skills/domain-migration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

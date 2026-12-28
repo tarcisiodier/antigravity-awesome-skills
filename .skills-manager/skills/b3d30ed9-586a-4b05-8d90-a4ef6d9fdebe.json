@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b3d30ed9-586a-4b05-8d90-a4ef6d9fdebe",
+  "path": "plugins/agentic-awesome-skills/skills/soc2-compliance",
+  "path_key": "plugins/agentic-awesome-skills/skills/soc2-compliance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a18d7057-40bb-4121-bb09-beef3fd14c4e",
+  "path": "skills/web2-recon",
+  "path_key": "skills/web2-recon",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

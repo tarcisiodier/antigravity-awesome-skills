@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "df974358-b071-43e4-b617-7d80fe5be757",
+  "path": "skills/ultrafast",
+  "path_key": "skills/ultrafast",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

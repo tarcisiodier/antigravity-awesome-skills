@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e3a1e42a-037e-4ee3-9171-115bfa8f0eae",
+  "path": "plugins/agentic-awesome-skills-claude/skills/lambda-lang",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/lambda-lang",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

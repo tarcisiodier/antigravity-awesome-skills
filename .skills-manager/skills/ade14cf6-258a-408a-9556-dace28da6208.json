@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ade14cf6-258a-408a-9556-dace28da6208",
+  "path": "plugins/agentic-awesome-skills-claude/skills/desearch-mcp",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/desearch-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

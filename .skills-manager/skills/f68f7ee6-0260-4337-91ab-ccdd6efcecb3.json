@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f68f7ee6-0260-4337-91ab-ccdd6efcecb3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hf-cloud-aws-context-discovery",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hf-cloud-aws-context-discovery",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

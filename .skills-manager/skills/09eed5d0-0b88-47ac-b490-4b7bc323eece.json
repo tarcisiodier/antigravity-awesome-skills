@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "09eed5d0-0b88-47ac-b490-4b7bc323eece",
+  "path": "plugins/agentic-awesome-skills-claude/skills/fp-types-ref",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/fp-types-ref",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

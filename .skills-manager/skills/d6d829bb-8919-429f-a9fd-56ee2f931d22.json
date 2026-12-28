@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d6d829bb-8919-429f-a9fd-56ee2f931d22",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-neon-retrofuturism",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-neon-retrofuturism",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

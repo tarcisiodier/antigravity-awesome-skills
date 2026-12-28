@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "109b62c7-e7c8-4eba-ad31-604668f1b3b3",
+  "path": "skills/competitive-landscape",
+  "path_key": "skills/competitive-landscape",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

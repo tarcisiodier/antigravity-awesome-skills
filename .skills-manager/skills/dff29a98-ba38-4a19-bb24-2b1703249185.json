@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dff29a98-ba38-4a19-bb24-2b1703249185",
+  "path": "skills/blender-rendering",
+  "path_key": "skills/blender-rendering",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

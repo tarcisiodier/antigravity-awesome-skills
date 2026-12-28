@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f934dbb0-4ee3-4dd1-a4c7-efbdac5b17fa",
+  "path": "skills/calibrate-first",
+  "path_key": "skills/calibrate-first",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

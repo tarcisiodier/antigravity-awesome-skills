@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2813d5a7-1d08-48df-a217-a52475a1eeff",
+  "path": "skills/hardware-security",
+  "path_key": "skills/hardware-security",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

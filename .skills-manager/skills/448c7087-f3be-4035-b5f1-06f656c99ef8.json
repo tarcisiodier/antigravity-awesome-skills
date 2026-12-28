@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "448c7087-f3be-4035-b5f1-06f656c99ef8",
+  "path": "plugins/agentic-awesome-skills/skills/robius-event-action",
+  "path_key": "plugins/agentic-awesome-skills/skills/robius-event-action",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

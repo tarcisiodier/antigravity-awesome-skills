@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a3cfcf37-d56a-45f1-b966-d5e158180aea",
+  "path": "skills/postgresql-devsec",
+  "path_key": "skills/postgresql-devsec",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

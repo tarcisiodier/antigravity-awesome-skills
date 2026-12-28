@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "00d65a88-7703-4181-a781-bca1280499d4",
+  "path": "skills/ai-pipeline-orchestration",
+  "path_key": "skills/ai-pipeline-orchestration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

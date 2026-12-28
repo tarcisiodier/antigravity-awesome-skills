@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "84dff0fe-fef1-4bea-9b14-cf55e122be96",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hunt-idor",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hunt-idor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

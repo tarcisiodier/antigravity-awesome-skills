@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "88076c92-4883-4a8c-9a13-60eb8314c68a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/marketing-mindset",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/marketing-mindset",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

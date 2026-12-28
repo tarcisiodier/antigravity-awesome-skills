@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ddcc27dc-95b0-4d19-9518-d7fe076a6ddd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/devops-pipeline-builder",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/devops-pipeline-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

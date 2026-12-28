@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c5dcc564-502a-4d50-8767-37add8ae04ba",
+  "path": "plugins/agentic-awesome-skills-claude/skills/veille-mcp",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/veille-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

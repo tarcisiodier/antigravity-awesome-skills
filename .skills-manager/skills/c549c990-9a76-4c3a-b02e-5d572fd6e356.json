@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c549c990-9a76-4c3a-b02e-5d572fd6e356",
+  "path": "plugins/agentic-awesome-skills-claude/skills/spline-3d-integration",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/spline-3d-integration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f2edb250-ab7e-4ef9-9084-c1e4beb799ec",
+  "path": "skills/eas-simulator",
+  "path_key": "skills/eas-simulator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

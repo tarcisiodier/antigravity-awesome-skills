@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "379e57fe-831c-42e9-a0e5-81c060dd59d9",
+  "path": "skills/cirq",
+  "path_key": "skills/cirq",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a8fc0890-86fb-416b-bfd4-7173beed825f",
+  "path": "skills/junta-leiloeiros",
+  "path_key": "skills/junta-leiloeiros",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "53896e02-463f-4794-84e6-9f5c4caff47e",
+  "path": "plugins/agentic-awesome-skills/skills/email-sequence",
+  "path_key": "plugins/agentic-awesome-skills/skills/email-sequence",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

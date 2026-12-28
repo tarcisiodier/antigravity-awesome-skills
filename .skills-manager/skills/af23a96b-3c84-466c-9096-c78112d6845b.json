@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "af23a96b-3c84-466c-9096-c78112d6845b",
+  "path": "plugins/agentic-awesome-skills/skills/socialmediascraper-request-planning",
+  "path_key": "plugins/agentic-awesome-skills/skills/socialmediascraper-request-planning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

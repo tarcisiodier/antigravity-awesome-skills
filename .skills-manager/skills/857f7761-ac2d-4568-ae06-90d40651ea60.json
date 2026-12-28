@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "857f7761-ac2d-4568-ae06-90d40651ea60",
+  "path": "plugins/agentic-awesome-skills/skills/dbos-typescript",
+  "path_key": "plugins/agentic-awesome-skills/skills/dbos-typescript",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

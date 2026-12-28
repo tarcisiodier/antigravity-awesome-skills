@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ecdd342-c6f6-4030-95ff-731e034f562d",
+  "path": "skills/identity-mirror",
+  "path_key": "skills/identity-mirror",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

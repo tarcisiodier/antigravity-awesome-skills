@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ddf905b5-fbf3-49a7-b549-ce6d62373204",
+  "path": "plugins/agentic-awesome-skills-claude/skills/seo-aeo-blog-writer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/seo-aeo-blog-writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

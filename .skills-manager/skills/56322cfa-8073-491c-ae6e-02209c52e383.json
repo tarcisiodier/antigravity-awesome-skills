@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "56322cfa-8073-491c-ae6e-02209c52e383",
+  "path": "skills/arm-cortex-expert",
+  "path_key": "skills/arm-cortex-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

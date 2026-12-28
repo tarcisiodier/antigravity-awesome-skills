@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "582111a4-99b5-481f-a951-d0e1bdd89577",
+  "path": "skills/odoo-ecommerce-configurator",
+  "path_key": "skills/odoo-ecommerce-configurator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d6abbfd5-93ed-4b8e-95c0-2766a2b1ff70",
+  "path": "plugins/aasb-aas-security-engineer/skills/cloud-penetration-testing",
+  "path_key": "plugins/aasb-aas-security-engineer/skills/cloud-penetration-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

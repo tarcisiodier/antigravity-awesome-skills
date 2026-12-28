@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3c5376ae-a602-4c55-8a76-1e210542c4bd",
+  "path": "plugins/aasb-aas-agent-mcp-builder/skills/prompt-engineering",
+  "path_key": "plugins/aasb-aas-agent-mcp-builder/skills/prompt-engineering",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a51a6a2a-11be-4ee4-90d9-0e756471dd8c",
+  "path": "plugins/agentic-awesome-skills/skills/design-it/gradient-design",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-it/gradient-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

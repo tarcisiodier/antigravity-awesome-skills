@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a43fc171-6954-4c2f-9534-2e4ad196bd42",
+  "path": "plugins/agentic-awesome-skills/skills/rust-criterion-fresh-inputs",
+  "path_key": "plugins/agentic-awesome-skills/skills/rust-criterion-fresh-inputs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

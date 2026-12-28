@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "79d63179-828c-4007-b9b4-fd0d8d9f7499",
+  "path": "plugins/aasb-makepad-builder/skills/makepad-widgets",
+  "path_key": "plugins/aasb-makepad-builder/skills/makepad-widgets",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

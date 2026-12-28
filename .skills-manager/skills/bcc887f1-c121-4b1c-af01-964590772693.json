@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bcc887f1-c121-4b1c-af01-964590772693",
+  "path": "plugins/agentic-awesome-skills-claude/skills/100-looks",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/100-looks",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

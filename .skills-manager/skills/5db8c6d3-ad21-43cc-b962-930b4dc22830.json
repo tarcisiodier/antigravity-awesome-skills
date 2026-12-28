@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5db8c6d3-ad21-43cc-b962-930b4dc22830",
+  "path": "skills/git-pr-workflows-git-workflow",
+  "path_key": "skills/git-pr-workflows-git-workflow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

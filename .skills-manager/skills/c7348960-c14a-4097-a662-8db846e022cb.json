@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c7348960-c14a-4097-a662-8db846e022cb",
+  "path": "plugins/agentic-awesome-skills/skills/sybil-local-studio-test-t3-mobile",
+  "path_key": "plugins/agentic-awesome-skills/skills/sybil-local-studio-test-t3-mobile",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

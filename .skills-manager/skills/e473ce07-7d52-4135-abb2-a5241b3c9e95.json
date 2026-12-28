@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e473ce07-7d52-4135-abb2-a5241b3c9e95",
+  "path": "skills/perp-dex-costs",
+  "path_key": "skills/perp-dex-costs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2e22fc6b-0a89-4d2d-bd78-4984fc18b4c0",
+  "path": "plugins/agentic-awesome-skills/skills/robius-matrix-integration",
+  "path_key": "plugins/agentic-awesome-skills/skills/robius-matrix-integration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

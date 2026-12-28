@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dca95169-7d02-4cec-a421-6e333d2f7b6e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/boring-marketing-pitch-the-fix",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/boring-marketing-pitch-the-fix",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

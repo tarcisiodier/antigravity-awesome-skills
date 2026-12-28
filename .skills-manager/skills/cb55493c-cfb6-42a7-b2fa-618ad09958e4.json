@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cb55493c-cfb6-42a7-b2fa-618ad09958e4",
+  "path": "skills/duckdb-analytics",
+  "path_key": "skills/duckdb-analytics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

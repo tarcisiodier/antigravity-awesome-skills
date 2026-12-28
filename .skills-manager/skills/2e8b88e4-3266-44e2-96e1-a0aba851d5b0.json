@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2e8b88e4-3266-44e2-96e1-a0aba851d5b0",
+  "path": "plugins/agentic-awesome-skills/skills/roblox-physics",
+  "path_key": "plugins/agentic-awesome-skills/skills/roblox-physics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

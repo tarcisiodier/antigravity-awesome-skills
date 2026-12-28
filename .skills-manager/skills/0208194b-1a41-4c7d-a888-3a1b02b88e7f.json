@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0208194b-1a41-4c7d-a888-3a1b02b88e7f",
+  "path": "plugins/agentic-bundle-aas-data-engineering-platform/skills/database-architect",
+  "path_key": "plugins/agentic-bundle-aas-data-engineering-platform/skills/database-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

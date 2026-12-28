@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "06f56796-8af6-4fbd-92fb-98e4766b80ea",
+  "path": "plugins/agentic-awesome-skills-claude/skills/page-transition-animation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/page-transition-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "39d68fb4-f0b1-4a15-bfea-3efaea835b38",
+  "path": "skills/write-design-md",
+  "path_key": "skills/write-design-md",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

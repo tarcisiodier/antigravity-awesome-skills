@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b994bf66-3be8-4df3-8296-fe124c09149f",
+  "path": "plugins/agentic-awesome-skills/skills/godogen-engine-guide",
+  "path_key": "plugins/agentic-awesome-skills/skills/godogen-engine-guide",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

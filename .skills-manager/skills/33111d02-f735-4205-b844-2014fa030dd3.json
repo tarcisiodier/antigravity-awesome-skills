@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "33111d02-f735-4205-b844-2014fa030dd3",
+  "path": "plugins/agentic-awesome-skills/skills/beachhead-segment",
+  "path_key": "plugins/agentic-awesome-skills/skills/beachhead-segment",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

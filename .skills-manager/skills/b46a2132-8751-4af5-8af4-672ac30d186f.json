@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b46a2132-8751-4af5-8af4-672ac30d186f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/effect-smol-dependency-maintenance",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/effect-smol-dependency-maintenance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

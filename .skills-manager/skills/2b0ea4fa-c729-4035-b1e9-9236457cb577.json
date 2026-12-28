@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2b0ea4fa-c729-4035-b1e9-9236457cb577",
+  "path": "plugins/agentic-awesome-skills-claude/skills/agent-reels",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/agent-reels",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

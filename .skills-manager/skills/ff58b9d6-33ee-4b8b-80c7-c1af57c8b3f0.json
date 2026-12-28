@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ff58b9d6-33ee-4b8b-80c7-c1af57c8b3f0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/angular-ui-patterns",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/angular-ui-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

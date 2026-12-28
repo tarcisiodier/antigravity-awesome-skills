@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7e8aa962-224e-458b-96bb-c6b0f1993e20",
+  "path": "skills/gltf-glb-chunk-layout-audit",
+  "path_key": "skills/gltf-glb-chunk-layout-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

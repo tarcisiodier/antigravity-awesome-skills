@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "73c9056c-a33c-43ea-aac3-2d41ed293ff7",
+  "path": "plugins/agentic-awesome-skills/skills/iterate-pr",
+  "path_key": "plugins/agentic-awesome-skills/skills/iterate-pr",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

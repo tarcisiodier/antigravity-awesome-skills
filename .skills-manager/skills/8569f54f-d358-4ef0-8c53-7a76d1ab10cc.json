@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8569f54f-d358-4ef0-8c53-7a76d1ab10cc",
+  "path": "plugins/aasb-sybil-solutions/skills/effect-smol-changesets",
+  "path_key": "plugins/aasb-sybil-solutions/skills/effect-smol-changesets",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

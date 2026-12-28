@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "49a80183-e3c8-4275-8a26-421e866208e8",
+  "path": "skills/llm-application-dev-langchain-agent",
+  "path_key": "skills/llm-application-dev-langchain-agent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

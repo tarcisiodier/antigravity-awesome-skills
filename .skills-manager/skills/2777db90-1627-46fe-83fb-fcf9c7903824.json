@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2777db90-1627-46fe-83fb-fcf9c7903824",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-sql",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-sql",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

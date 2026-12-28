@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f6f9d159-ee7e-4e6d-8c03-3c723566da40",
+  "path": "skills/email-sequence",
+  "path_key": "skills/email-sequence",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

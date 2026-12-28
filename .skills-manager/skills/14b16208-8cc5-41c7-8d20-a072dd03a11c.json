@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "14b16208-8cc5-41c7-8d20-a072dd03a11c",
+  "path": "plugins/agentic-awesome-skills/skills/azure-communication-sms-java",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-communication-sms-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

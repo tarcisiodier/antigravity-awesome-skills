@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8a045668-268e-478b-8700-3b07c47e7333",
+  "path": "plugins/agentic-awesome-skills/skills/beatra-ai-video-studio",
+  "path_key": "plugins/agentic-awesome-skills/skills/beatra-ai-video-studio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

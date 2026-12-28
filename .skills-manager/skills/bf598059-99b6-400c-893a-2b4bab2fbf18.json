@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bf598059-99b6-400c-893a-2b4bab2fbf18",
+  "path": "skills/cal-com-automation",
+  "path_key": "skills/cal-com-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

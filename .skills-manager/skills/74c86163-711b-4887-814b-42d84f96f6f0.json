@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "74c86163-711b-4887-814b-42d84f96f6f0",
+  "path": "plugins/agentic-awesome-skills/skills/cloudformation-best-practices",
+  "path_key": "plugins/agentic-awesome-skills/skills/cloudformation-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "43590ca2-6ce3-4632-8c5b-29bd349c11f3",
+  "path": "skills/safari-extension-expert",
+  "path_key": "skills/safari-extension-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

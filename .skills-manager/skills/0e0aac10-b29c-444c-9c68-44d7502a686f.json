@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e0aac10-b29c-444c-9c68-44d7502a686f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/code-of-conduct",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/code-of-conduct",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

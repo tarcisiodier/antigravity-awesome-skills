@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5518cda2-132b-46ca-9689-e2c7bfef3d50",
+  "path": "skills/watch-igaming",
+  "path_key": "skills/watch-igaming",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

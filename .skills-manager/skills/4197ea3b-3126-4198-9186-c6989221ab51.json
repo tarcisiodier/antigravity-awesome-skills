@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4197ea3b-3126-4198-9186-c6989221ab51",
+  "path": "plugins/agentic-awesome-skills-claude/skills/talking-avatar-video",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/talking-avatar-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

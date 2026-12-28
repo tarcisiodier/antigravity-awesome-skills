@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c516878d-96b8-4501-bd6c-6568385fe97a",
+  "path": "skills/hunt-grpc",
+  "path_key": "skills/hunt-grpc",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

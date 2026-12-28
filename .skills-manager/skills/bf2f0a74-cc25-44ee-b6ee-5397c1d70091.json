@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bf2f0a74-cc25-44ee-b6ee-5397c1d70091",
+  "path": "skills/ida-reverse",
+  "path_key": "skills/ida-reverse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

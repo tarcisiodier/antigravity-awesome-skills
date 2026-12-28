@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5e2c19f6-d35c-491c-bc1f-9c79766685b4",
+  "path": "skills/docker-expert",
+  "path_key": "skills/docker-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

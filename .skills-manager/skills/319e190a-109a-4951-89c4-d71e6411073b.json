@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "319e190a-109a-4951-89c4-d71e6411073b",
+  "path": "skills/git-pr-workflows-pr-enhance",
+  "path_key": "skills/git-pr-workflows-pr-enhance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

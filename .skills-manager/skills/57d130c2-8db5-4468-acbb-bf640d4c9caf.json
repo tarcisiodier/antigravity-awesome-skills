@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "57d130c2-8db5-4468-acbb-bf640d4c9caf",
+  "path": "plugins/agentic-awesome-skills/skills/cloud-architect",
+  "path_key": "plugins/agentic-awesome-skills/skills/cloud-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

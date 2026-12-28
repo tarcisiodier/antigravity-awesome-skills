@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fcde7e9b-bf11-4369-adc3-d678bdef20fc",
+  "path": "skills/webrouter-research",
+  "path_key": "skills/webrouter-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

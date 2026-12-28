@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "10920df9-7db1-42e3-b8e6-99fdb1b9b8a0",
+  "path": "plugins/agentic-awesome-skills/skills/unslop-review",
+  "path_key": "plugins/agentic-awesome-skills/skills/unslop-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0672d811-3da3-4a1a-8897-fccb191a9d30",
+  "path": "plugins/agentic-awesome-skills/skills/red-team-tools",
+  "path_key": "plugins/agentic-awesome-skills/skills/red-team-tools",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

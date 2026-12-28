@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "deb1a8ca-c2be-4904-9394-1e5b5865d9d7",
+  "path": "plugins/agentic-awesome-skills/skills/object-storage",
+  "path_key": "plugins/agentic-awesome-skills/skills/object-storage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c48fef62-a1f1-4fb2-900f-496737bb8931",
+  "path": "plugins/agentic-awesome-skills/skills/robius-widget-patterns",
+  "path_key": "plugins/agentic-awesome-skills/skills/robius-widget-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

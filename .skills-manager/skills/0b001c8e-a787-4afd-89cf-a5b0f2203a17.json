@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0b001c8e-a787-4afd-89cf-a5b0f2203a17",
+  "path": "plugins/agentic-awesome-skills/skills/ecommerce-listing-image-set",
+  "path_key": "plugins/agentic-awesome-skills/skills/ecommerce-listing-image-set",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

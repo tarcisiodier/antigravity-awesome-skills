@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4d18e42b-bcb8-4f9c-b883-d64b032f8597",
+  "path": "plugins/agentic-awesome-skills/skills/research-dataset-discovery",
+  "path_key": "plugins/agentic-awesome-skills/skills/research-dataset-discovery",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a9cce3e7-ff63-4c7d-b0d6-d20d7f94dcd1",
+  "path": "skills/xdg-dbus-activation-identity-audit",
+  "path_key": "skills/xdg-dbus-activation-identity-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

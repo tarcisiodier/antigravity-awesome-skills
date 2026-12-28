@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "607205a7-58db-4298-9556-683ffdf2c88e",
+  "path": "skills/python-pro",
+  "path_key": "skills/python-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

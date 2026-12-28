@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e08ab372-ae08-47f3-b214-c3700ec6e6a3",
+  "path": "skills/godot-shaders",
+  "path_key": "skills/godot-shaders",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

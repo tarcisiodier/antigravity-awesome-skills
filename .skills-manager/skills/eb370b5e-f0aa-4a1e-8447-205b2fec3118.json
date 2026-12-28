@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eb370b5e-f0aa-4a1e-8447-205b2fec3118",
+  "path": "plugins/agentic-awesome-skills/skills/design-spells",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-spells",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

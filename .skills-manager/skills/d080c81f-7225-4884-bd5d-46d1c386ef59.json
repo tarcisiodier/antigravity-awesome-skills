@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d080c81f-7225-4884-bd5d-46d1c386ef59",
+  "path": "plugins/agentic-awesome-skills/skills/youtube-intro-outro",
+  "path_key": "plugins/agentic-awesome-skills/skills/youtube-intro-outro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "af64f4d0-e1c8-4fd2-9b52-07bd37310302",
+  "path": "plugins/agentic-awesome-skills/skills/hunt-captcha-bypass",
+  "path_key": "plugins/agentic-awesome-skills/skills/hunt-captcha-bypass",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

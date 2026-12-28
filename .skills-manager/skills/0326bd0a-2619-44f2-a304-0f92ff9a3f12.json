@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0326bd0a-2619-44f2-a304-0f92ff9a3f12",
+  "path": "plugins/agentic-awesome-skills-claude/skills/it-manager-hospital",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/it-manager-hospital",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

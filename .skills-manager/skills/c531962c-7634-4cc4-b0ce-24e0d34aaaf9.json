@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c531962c-7634-4cc4-b0ce-24e0d34aaaf9",
+  "path": "skills/super-code/elixir",
+  "path_key": "skills/super-code/elixir",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

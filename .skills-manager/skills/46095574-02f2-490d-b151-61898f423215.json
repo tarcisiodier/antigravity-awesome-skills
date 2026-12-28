@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "46095574-02f2-490d-b151-61898f423215",
+  "path": "skills/onboarding-playbook",
+  "path_key": "skills/onboarding-playbook",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

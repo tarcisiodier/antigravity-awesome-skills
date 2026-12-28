@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e38f1358-86f4-4c22-9c78-3df9bc66f0f8",
+  "path": "skills/expo-brownfield",
+  "path_key": "skills/expo-brownfield",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

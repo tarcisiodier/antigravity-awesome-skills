@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ca7fd07b-329d-496e-8303-025fc0c3a19e",
+  "path": "skills/gh-attach",
+  "path_key": "skills/gh-attach",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

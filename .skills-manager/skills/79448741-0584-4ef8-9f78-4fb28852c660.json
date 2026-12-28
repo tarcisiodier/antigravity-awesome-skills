@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "79448741-0584-4ef8-9f78-4fb28852c660",
+  "path": "plugins/agentic-bundle-aas-automation-builder/skills/stripe-automation",
+  "path_key": "plugins/agentic-bundle-aas-automation-builder/skills/stripe-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

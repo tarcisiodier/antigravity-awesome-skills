@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d375da55-6df9-40b4-a9fc-855e7cc3f1cc",
+  "path": "plugins/agentic-awesome-skills-claude/skills/finite-batch-job",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/finite-batch-job",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

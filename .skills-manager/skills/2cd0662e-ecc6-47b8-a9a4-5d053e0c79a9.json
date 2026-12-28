@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2cd0662e-ecc6-47b8-a9a4-5d053e0c79a9",
+  "path": "skills/guardrail-hooks",
+  "path_key": "skills/guardrail-hooks",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

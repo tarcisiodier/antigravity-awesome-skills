@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "614eb6ed-e930-4efb-98e4-691c266b2b13",
+  "path": "skills/azure-ai-contentsafety-java",
+  "path_key": "skills/azure-ai-contentsafety-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

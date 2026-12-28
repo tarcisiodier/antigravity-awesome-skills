@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "474e0f51-ff58-4d73-8feb-6dbd4bf0902e",
+  "path": "plugins/agentic-awesome-skills/skills/boring-marketing-speed-to-lead",
+  "path_key": "plugins/agentic-awesome-skills/skills/boring-marketing-speed-to-lead",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

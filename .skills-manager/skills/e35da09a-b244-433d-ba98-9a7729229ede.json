@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e35da09a-b244-433d-ba98-9a7729229ede",
+  "path": "plugins/agentic-awesome-skills-claude/skills/free-tier-strategy",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/free-tier-strategy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

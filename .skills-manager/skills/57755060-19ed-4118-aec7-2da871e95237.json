@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "57755060-19ed-4118-aec7-2da871e95237",
+  "path": "plugins/agentic-awesome-skills/skills/image-generator",
+  "path_key": "plugins/agentic-awesome-skills/skills/image-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

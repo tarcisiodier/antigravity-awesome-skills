@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2eeb6c0e-8215-48c8-b496-cb548279749c",
+  "path": "plugins/aasb-indie-game-dev/skills/game-design",
+  "path_key": "plugins/aasb-indie-game-dev/skills/game-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

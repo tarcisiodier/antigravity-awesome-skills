@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8b3e28da-1c44-4f1b-9a2d-77ad75a4a69a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ask-sonner",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ask-sonner",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

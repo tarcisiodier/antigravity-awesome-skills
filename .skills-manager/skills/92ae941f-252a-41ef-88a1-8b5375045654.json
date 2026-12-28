@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "92ae941f-252a-41ef-88a1-8b5375045654",
+  "path": "skills/firebase-app-platform",
+  "path_key": "skills/firebase-app-platform",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

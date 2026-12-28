@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "28baab0a-2ee4-4fd7-a4f7-4e29d5d43947",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-vehicle-artist",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-vehicle-artist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70b18c85-2409-42de-9728-379366f2c110",
+  "path": "plugins/agentic-awesome-skills-claude/skills/brooks-harness",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/brooks-harness",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

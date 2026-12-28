@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f5232090-36a6-404f-9b0c-4ab67146cbd2",
+  "path": "skills/unslop-review",
+  "path_key": "skills/unslop-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

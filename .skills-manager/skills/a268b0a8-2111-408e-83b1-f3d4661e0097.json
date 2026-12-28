@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a268b0a8-2111-408e-83b1-f3d4661e0097",
+  "path": "skills/seo-images",
+  "path_key": "skills/seo-images",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b6e02ba8-fbe2-40f4-bfec-3492f861ba12",
+  "path": "skills/caption-animation",
+  "path_key": "skills/caption-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

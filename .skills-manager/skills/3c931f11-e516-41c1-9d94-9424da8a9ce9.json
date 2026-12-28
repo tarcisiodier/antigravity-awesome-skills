@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3c931f11-e516-41c1-9d94-9424da8a9ce9",
+  "path": "skills/fastapi-router-py",
+  "path_key": "skills/fastapi-router-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

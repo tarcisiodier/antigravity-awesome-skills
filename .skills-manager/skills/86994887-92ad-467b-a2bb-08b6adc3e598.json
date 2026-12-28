@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "86994887-92ad-467b-a2bb-08b6adc3e598",
+  "path": "skills/fixing-metadata",
+  "path_key": "skills/fixing-metadata",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

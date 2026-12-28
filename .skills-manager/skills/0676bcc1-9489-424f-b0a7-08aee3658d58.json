@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0676bcc1-9489-424f-b0a7-08aee3658d58",
+  "path": "skills/game-ai",
+  "path_key": "skills/game-ai",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

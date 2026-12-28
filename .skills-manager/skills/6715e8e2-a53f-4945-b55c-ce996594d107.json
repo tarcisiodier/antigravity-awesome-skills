@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6715e8e2-a53f-4945-b55c-ce996594d107",
+  "path": "skills/exa-search",
+  "path_key": "skills/exa-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

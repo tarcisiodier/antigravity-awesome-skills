@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "595cd6e3-ba69-4538-90f8-b4af5082af45",
+  "path": "skills/viboscope",
+  "path_key": "skills/viboscope",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3fc959ab-cd43-4fc0-b4ad-b3a2d997c693",
+  "path": "plugins/agentic-awesome-skills-claude/skills/conductor-setup",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/conductor-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

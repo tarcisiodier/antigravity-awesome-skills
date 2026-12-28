@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "88c8c251-6bcc-4c70-80d6-c0eb13302911",
+  "path": "skills/accessibility-compliance-accessibility-audit",
+  "path_key": "skills/accessibility-compliance-accessibility-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

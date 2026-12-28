@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f0eb0433-46c5-48dc-acba-823f523da413",
+  "path": "plugins/aasb-oss-maintainer/skills/create-pr",
+  "path_key": "plugins/aasb-oss-maintainer/skills/create-pr",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

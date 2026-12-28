@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8eb08214-e0c6-4694-873c-6549eeb1c127",
+  "path": "skills/netcdf-cf-time-audit",
+  "path_key": "skills/netcdf-cf-time-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

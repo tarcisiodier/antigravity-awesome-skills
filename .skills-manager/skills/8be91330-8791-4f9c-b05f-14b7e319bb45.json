@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8be91330-8791-4f9c-b05f-14b7e319bb45",
+  "path": "skills/fda-food-safety-auditor",
+  "path_key": "skills/fda-food-safety-auditor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

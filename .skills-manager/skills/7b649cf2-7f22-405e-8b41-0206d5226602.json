@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7b649cf2-7f22-405e-8b41-0206d5226602",
+  "path": "skills/ldraw-snot-construction",
+  "path_key": "skills/ldraw-snot-construction",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

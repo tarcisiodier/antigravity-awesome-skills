@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e7f86dcb-4c56-4580-b2d5-9894912d73ad",
+  "path": "plugins/agentic-awesome-skills-claude/skills/monopoly/scale-benchmarks",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/monopoly/scale-benchmarks",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

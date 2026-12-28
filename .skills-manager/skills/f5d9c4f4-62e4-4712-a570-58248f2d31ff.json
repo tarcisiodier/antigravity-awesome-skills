@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f5d9c4f4-62e4-4712-a570-58248f2d31ff",
+  "path": "plugins/agentic-awesome-skills/skills/hugging-face-cli",
+  "path_key": "plugins/agentic-awesome-skills/skills/hugging-face-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

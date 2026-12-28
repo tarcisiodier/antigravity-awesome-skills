@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "65584b2d-df07-44d9-ba1e-7ec5900e130d",
+  "path": "skills/bdistill-knowledge-extraction",
+  "path_key": "skills/bdistill-knowledge-extraction",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

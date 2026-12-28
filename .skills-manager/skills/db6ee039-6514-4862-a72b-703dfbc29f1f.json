@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "db6ee039-6514-4862-a72b-703dfbc29f1f",
+  "path": "skills/patch-diff-exploit",
+  "path_key": "skills/patch-diff-exploit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

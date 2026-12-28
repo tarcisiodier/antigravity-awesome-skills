@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef070d3f-3b02-4bbb-b7b3-4ad652eaf5f1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/onboarding-cro",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/onboarding-cro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fde93f1d-f023-4425-96d6-4d996d26f5ce",
+  "path": "plugins/agentic-awesome-skills/skills/foragent-call",
+  "path_key": "plugins/agentic-awesome-skills/skills/foragent-call",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ac3b38f3-40c5-46e7-854d-4e705cc847a4",
+  "path": "skills/design-it/monochromatic-ui",
+  "path_key": "skills/design-it/monochromatic-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

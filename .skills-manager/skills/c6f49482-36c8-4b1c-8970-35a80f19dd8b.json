@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c6f49482-36c8-4b1c-8970-35a80f19dd8b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/pinnfeed-pinnacle-odds",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/pinnfeed-pinnacle-odds",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

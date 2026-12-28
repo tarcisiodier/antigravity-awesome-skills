@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "620e2a8d-3b68-4b1f-bfe5-4d609bfd8fb5",
+  "path": "plugins/aasb-architecture-design/skills/ddd-tactical-patterns",
+  "path_key": "plugins/aasb-architecture-design/skills/ddd-tactical-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

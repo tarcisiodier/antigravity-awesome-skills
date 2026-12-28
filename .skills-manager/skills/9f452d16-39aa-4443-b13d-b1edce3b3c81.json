@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9f452d16-39aa-4443-b13d-b1edce3b3c81",
+  "path": "skills/netapi",
+  "path_key": "skills/netapi",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

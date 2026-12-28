@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "68e09923-7e98-422e-aa1b-896aa628e313",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-materials",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-materials",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

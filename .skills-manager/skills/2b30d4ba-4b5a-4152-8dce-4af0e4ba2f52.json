@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2b30d4ba-4b5a-4152-8dce-4af0e4ba2f52",
+  "path": "skills/c4-architecture-c4-architecture",
+  "path_key": "skills/c4-architecture-c4-architecture",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

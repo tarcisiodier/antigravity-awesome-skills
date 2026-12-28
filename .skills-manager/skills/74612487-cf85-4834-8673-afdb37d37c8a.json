@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "74612487-cf85-4834-8673-afdb37d37c8a",
+  "path": "plugins/agentic-awesome-skills/skills/llm-inference-scaling",
+  "path_key": "plugins/agentic-awesome-skills/skills/llm-inference-scaling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c0791212-b887-4c9c-9228-64ff0dbab9e2",
+  "path": "skills/grafana-dashboards",
+  "path_key": "skills/grafana-dashboards",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

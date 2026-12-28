@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3bedbb0e-710f-4211-b2fc-89509a0b2e1d",
+  "path": "skills/plotly",
+  "path_key": "skills/plotly",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

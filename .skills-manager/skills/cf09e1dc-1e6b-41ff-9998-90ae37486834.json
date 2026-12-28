@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cf09e1dc-1e6b-41ff-9998-90ae37486834",
+  "path": "plugins/agentic-awesome-skills-claude/skills/audit-agent-run-evidence",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/audit-agent-run-evidence",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

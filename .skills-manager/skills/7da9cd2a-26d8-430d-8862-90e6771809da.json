@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7da9cd2a-26d8-430d-8862-90e6771809da",
+  "path": "skills/be-delusional",
+  "path_key": "skills/be-delusional",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

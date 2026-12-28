@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "95a8d81f-2d04-4ce2-9ae5-cbceba53b07a",
+  "path": "skills/mercury-mcp",
+  "path_key": "skills/mercury-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

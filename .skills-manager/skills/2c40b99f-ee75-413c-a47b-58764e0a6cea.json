@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2c40b99f-ee75-413c-a47b-58764e0a6cea",
+  "path": "plugins/agentic-awesome-skills-claude/skills/circleci",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/circleci",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2fe7e63f-2f8a-4618-9001-df55e87a4e44",
+  "path": "skills/web-review",
+  "path_key": "skills/web-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

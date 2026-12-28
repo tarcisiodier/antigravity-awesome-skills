@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "887ed06b-e610-41d8-b68a-608628415db5",
+  "path": "skills/aws-sst-development",
+  "path_key": "skills/aws-sst-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

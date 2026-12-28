@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "65795db5-f4e5-471c-826a-a26ebce9e7c6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ultrafast",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ultrafast",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

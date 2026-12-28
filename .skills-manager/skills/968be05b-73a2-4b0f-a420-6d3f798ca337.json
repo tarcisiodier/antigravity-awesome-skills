@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "968be05b-73a2-4b0f-a420-6d3f798ca337",
+  "path": "skills/skill-rails-upgrade",
+  "path_key": "skills/skill-rails-upgrade",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

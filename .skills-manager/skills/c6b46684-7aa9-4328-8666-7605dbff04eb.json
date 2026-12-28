@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c6b46684-7aa9-4328-8666-7605dbff04eb",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hls-webvtt-timestamp-mapping-testing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hls-webvtt-timestamp-mapping-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

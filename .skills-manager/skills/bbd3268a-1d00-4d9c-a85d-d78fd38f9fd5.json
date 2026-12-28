@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bbd3268a-1d00-4d9c-a85d-d78fd38f9fd5",
+  "path": "plugins/agentic-awesome-skills/skills/videodb-skills",
+  "path_key": "plugins/agentic-awesome-skills/skills/videodb-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

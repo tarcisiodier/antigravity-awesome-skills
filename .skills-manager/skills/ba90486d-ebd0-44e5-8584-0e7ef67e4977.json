@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ba90486d-ebd0-44e5-8584-0e7ef67e4977",
+  "path": "skills/co-marketing",
+  "path_key": "skills/co-marketing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

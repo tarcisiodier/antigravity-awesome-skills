@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f32f8445-d334-4559-a767-3927f8a23567",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-monitor-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-monitor-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

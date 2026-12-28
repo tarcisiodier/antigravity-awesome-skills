@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "581951fd-bc1c-42dc-93e4-1d03911da9db",
+  "path": "plugins/agentic-awesome-skills/skills/career-ops",
+  "path_key": "plugins/agentic-awesome-skills/skills/career-ops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

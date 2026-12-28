@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6a017d80-3451-4e2e-91ed-aa66279e1139",
+  "path": "skills/expo-observe",
+  "path_key": "skills/expo-observe",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

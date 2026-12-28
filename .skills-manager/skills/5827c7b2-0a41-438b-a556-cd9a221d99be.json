@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5827c7b2-0a41-438b-a556-cd9a221d99be",
+  "path": "skills/ldraw-flexible-parts",
+  "path_key": "skills/ldraw-flexible-parts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "153ddc99-24c0-4505-8e6f-78e42ed8c377",
+  "path": "plugins/agentic-awesome-skills/skills/container-hardening",
+  "path_key": "plugins/agentic-awesome-skills/skills/container-hardening",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

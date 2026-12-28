@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "13a0a496-80a6-4289-945c-7c07de2bafc8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/baseline-ui",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/baseline-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cf0b4e76-3fd9-4718-9045-1a1ea757f014",
+  "path": "skills/test-automator",
+  "path_key": "skills/test-automator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

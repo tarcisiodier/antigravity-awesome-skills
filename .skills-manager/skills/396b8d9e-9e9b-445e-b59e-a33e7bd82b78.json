@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "396b8d9e-9e9b-445e-b59e-a33e7bd82b78",
+  "path": "plugins/agentic-awesome-skills/skills/azure-communication-callingserver-java",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-communication-callingserver-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

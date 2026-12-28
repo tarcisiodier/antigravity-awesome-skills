@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bdfb0626-0d76-4291-a362-89615bdbd6d4",
+  "path": "plugins/agentic-bundle-aas-localization-international-growth/skills/apify-market-research",
+  "path_key": "plugins/agentic-bundle-aas-localization-international-growth/skills/apify-market-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

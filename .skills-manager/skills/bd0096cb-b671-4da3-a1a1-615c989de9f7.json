@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bd0096cb-b671-4da3-a1a1-615c989de9f7",
+  "path": "skills/longbridge-market-data",
+  "path_key": "skills/longbridge-market-data",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2da8ad16-2d79-4f7b-8e8c-94968f978ade",
+  "path": "plugins/agentic-awesome-skills/skills/design-it/floating-ui",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-it/floating-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ad29a31e-ef91-400d-8d74-0f281ecec3b9",
+  "path": "skills/youtube-seo",
+  "path_key": "skills/youtube-seo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

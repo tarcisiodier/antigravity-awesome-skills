@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5beb7c44-bc37-4050-a5d7-1e7e9191739e",
+  "path": "skills/inventory-demand-planning",
+  "path_key": "skills/inventory-demand-planning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

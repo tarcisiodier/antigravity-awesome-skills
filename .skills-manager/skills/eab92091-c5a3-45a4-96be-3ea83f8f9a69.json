@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eab92091-c5a3-45a4-96be-3ea83f8f9a69",
+  "path": "skills/design-it/retro-futurism",
+  "path_key": "skills/design-it/retro-futurism",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

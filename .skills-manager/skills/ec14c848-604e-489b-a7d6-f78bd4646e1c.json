@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ec14c848-604e-489b-a7d6-f78bd4646e1c",
+  "path": "skills/hunt-jwt-crypto",
+  "path_key": "skills/hunt-jwt-crypto",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

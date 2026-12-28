@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "30cc6e8d-fea1-44d9-acb3-ac0b794bd567",
+  "path": "plugins/agentic-awesome-skills/skills/plaid-fintech",
+  "path_key": "plugins/agentic-awesome-skills/skills/plaid-fintech",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6d3c6458-4cbf-4ad1-9e10-8a4c2eed9e23",
+  "path": "plugins/agentic-awesome-skills/skills/itch-publish",
+  "path_key": "plugins/agentic-awesome-skills/skills/itch-publish",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

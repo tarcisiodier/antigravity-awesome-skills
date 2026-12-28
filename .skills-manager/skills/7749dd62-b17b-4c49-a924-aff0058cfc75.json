@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7749dd62-b17b-4c49-a924-aff0058cfc75",
+  "path": "plugins/agentic-awesome-skills/skills/database-backups",
+  "path_key": "plugins/agentic-awesome-skills/skills/database-backups",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

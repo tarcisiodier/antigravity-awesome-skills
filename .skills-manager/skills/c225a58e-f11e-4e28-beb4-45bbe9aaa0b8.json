@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c225a58e-f11e-4e28-beb4-45bbe9aaa0b8",
+  "path": "plugins/agentic-awesome-skills/skills/security/aws-compliance-checker",
+  "path_key": "plugins/agentic-awesome-skills/skills/security/aws-compliance-checker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

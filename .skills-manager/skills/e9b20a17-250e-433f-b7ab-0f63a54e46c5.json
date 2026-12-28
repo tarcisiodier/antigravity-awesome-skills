@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e9b20a17-250e-433f-b7ab-0f63a54e46c5",
+  "path": "plugins/agentic-awesome-skills/skills/rust-yrs-shared-map-identity",
+  "path_key": "plugins/agentic-awesome-skills/skills/rust-yrs-shared-map-identity",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

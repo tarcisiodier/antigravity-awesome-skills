@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ac511265-e79d-464f-ae94-c343db6ed5d1",
+  "path": "plugins/agentic-awesome-skills/skills/cmake-install-relocatability-testing",
+  "path_key": "plugins/agentic-awesome-skills/skills/cmake-install-relocatability-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

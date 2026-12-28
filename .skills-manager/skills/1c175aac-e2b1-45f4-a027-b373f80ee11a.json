@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1c175aac-e2b1-45f4-a027-b373f80ee11a",
+  "path": "plugins/agentic-awesome-skills/skills/linkedin-post-writer",
+  "path_key": "plugins/agentic-awesome-skills/skills/linkedin-post-writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

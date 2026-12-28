@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2ab8bb85-3c8c-4d63-ae34-24d8e7429f2b",
+  "path": "skills/dextrading-copy-trading",
+  "path_key": "skills/dextrading-copy-trading",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c6ff4ebd-1841-422a-9541-fc0a04f3fd22",
+  "path": "skills/yield-intelligence",
+  "path_key": "skills/yield-intelligence",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

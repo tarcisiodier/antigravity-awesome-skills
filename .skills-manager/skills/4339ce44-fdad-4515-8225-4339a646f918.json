@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4339ce44-fdad-4515-8225-4339a646f918",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azd-deployment",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azd-deployment",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

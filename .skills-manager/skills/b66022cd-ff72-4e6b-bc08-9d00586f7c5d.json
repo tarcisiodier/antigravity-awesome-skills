@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b66022cd-ff72-4e6b-bc08-9d00586f7c5d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/sequenzy-email-marketing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/sequenzy-email-marketing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

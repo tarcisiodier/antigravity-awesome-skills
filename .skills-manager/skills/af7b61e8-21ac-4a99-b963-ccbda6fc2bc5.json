@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "af7b61e8-21ac-4a99-b963-ccbda6fc2bc5",
+  "path": "plugins/agentic-awesome-skills/skills/competitor-summary-report-creator",
+  "path_key": "plugins/agentic-awesome-skills/skills/competitor-summary-report-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

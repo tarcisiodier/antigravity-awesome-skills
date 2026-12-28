@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3f1dc9d7-2831-49de-bb5f-4bf728b3415e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/nextjs-seo-indexing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/nextjs-seo-indexing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

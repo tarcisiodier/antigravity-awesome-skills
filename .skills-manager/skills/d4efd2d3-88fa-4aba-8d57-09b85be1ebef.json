@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d4efd2d3-88fa-4aba-8d57-09b85be1ebef",
+  "path": "plugins/agentic-awesome-skills-claude/skills/chord-token-holders",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/chord-token-holders",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

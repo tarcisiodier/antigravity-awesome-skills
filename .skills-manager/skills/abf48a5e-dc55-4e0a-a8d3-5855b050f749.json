@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "abf48a5e-dc55-4e0a-a8d3-5855b050f749",
+  "path": "skills/data-quality-frameworks",
+  "path_key": "skills/data-quality-frameworks",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

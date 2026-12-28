@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ad5e3181-20c5-432a-a085-f4cfe741e989",
+  "path": "skills/go-concurrency-patterns",
+  "path_key": "skills/go-concurrency-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e543f7a1-81ab-42bc-b6a6-e7df2d62d9fd",
+  "path": "plugins/agentic-awesome-skills/skills/safari-extension-expert",
+  "path_key": "plugins/agentic-awesome-skills/skills/safari-extension-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

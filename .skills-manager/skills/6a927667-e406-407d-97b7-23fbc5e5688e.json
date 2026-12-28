@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6a927667-e406-407d-97b7-23fbc5e5688e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/duckdb-timestamptz-day-bounds",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/duckdb-timestamptz-day-bounds",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

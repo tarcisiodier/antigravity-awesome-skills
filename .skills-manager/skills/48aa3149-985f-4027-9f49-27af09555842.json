@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "48aa3149-985f-4027-9f49-27af09555842",
+  "path": "skills/azure-storage-blob-java",
+  "path_key": "skills/azure-storage-blob-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d23d5004-e2d6-450c-b548-78e23543d33e",
+  "path": "skills/sqlite-development",
+  "path_key": "skills/sqlite-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

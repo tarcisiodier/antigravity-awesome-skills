@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ed8e285a-6313-4c56-b2c3-231c98646f09",
+  "path": "skills/traderspy-trading-signals",
+  "path_key": "skills/traderspy-trading-signals",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

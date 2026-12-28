@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ccd4abb5-e3f4-4da4-ae7a-55950572e581",
+  "path": "plugins/agentic-awesome-skills/skills/gltf-skin-inverse-bind-alignment-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/gltf-skin-inverse-bind-alignment-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

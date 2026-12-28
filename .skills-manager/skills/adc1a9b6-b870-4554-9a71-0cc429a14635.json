@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "adc1a9b6-b870-4554-9a71-0cc429a14635",
+  "path": "skills/threejs-scene",
+  "path_key": "skills/threejs-scene",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

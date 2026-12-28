@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3ffcf92b-dc3b-4be0-a8cc-cf028bbae2c6",
+  "path": "skills/api-security",
+  "path_key": "skills/api-security",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

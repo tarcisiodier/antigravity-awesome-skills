@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "01a72694-daf6-45ce-b445-fb90dd75a207",
+  "path": "skills/ui-diff",
+  "path_key": "skills/ui-diff",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

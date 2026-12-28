@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2b076501-e618-4b56-9abe-e882662507d6",
+  "path": "skills/kickinpon",
+  "path_key": "skills/kickinpon",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ea25fdc9-7dd4-45bf-a5b5-181295fc7079",
+  "path": "plugins/aasb-aas-api-platform-builder/skills/stripe-integration",
+  "path_key": "plugins/aasb-aas-api-platform-builder/skills/stripe-integration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

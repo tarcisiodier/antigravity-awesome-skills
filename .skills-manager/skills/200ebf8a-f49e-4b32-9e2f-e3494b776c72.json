@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "200ebf8a-f49e-4b32-9e2f-e3494b776c72",
+  "path": "plugins/agentic-awesome-skills-claude/skills/semantic-versioning",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/semantic-versioning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

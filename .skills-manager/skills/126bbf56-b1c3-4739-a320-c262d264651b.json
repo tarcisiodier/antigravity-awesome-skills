@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "126bbf56-b1c3-4739-a320-c262d264651b",
+  "path": "skills/cc-skill-project-guidelines-example",
+  "path_key": "skills/cc-skill-project-guidelines-example",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

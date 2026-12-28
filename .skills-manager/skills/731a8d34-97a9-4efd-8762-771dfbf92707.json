@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "731a8d34-97a9-4efd-8762-771dfbf92707",
+  "path": "skills/motion-background",
+  "path_key": "skills/motion-background",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c826818b-44b5-414d-af00-875205751fe0",
+  "path": "plugins/agentic-awesome-skills/skills/objection-preemptor",
+  "path_key": "plugins/agentic-awesome-skills/skills/objection-preemptor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

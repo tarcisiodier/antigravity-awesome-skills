@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a3edf4e7-531f-43fd-8f9d-45fa7de370c6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/time-ledger",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/time-ledger",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

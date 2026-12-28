@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "041edeb3-8770-481b-9f77-76ec4a0e54b3",
+  "path": "skills/cloud-k8s",
+  "path_key": "skills/cloud-k8s",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

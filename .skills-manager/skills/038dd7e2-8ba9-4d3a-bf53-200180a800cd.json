@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "038dd7e2-8ba9-4d3a-bf53-200180a800cd",
+  "path": "skills/hunt-ssti",
+  "path_key": "skills/hunt-ssti",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a9259b5c-a673-454a-88de-292de18c9f94",
+  "path": "skills/expense-accounting",
+  "path_key": "skills/expense-accounting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

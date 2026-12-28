@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d8fed53d-4102-4c81-bebc-230d2120064d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/nidooffice",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/nidooffice",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

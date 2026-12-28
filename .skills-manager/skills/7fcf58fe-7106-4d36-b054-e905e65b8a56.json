@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7fcf58fe-7106-4d36-b054-e905e65b8a56",
+  "path": "plugins/agentic-awesome-skills/skills/odoo-purchase-workflow",
+  "path_key": "plugins/agentic-awesome-skills/skills/odoo-purchase-workflow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1e4bb366-d553-4805-b4e8-5fc6b2baca04",
+  "path": "skills/compile-knowledge",
+  "path_key": "skills/compile-knowledge",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

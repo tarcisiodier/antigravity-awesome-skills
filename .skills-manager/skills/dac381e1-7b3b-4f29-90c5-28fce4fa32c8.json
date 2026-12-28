@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dac381e1-7b3b-4f29-90c5-28fce4fa32c8",
+  "path": "skills/ldraw-fix-build-errors",
+  "path_key": "skills/ldraw-fix-build-errors",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

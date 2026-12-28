@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "539d698a-3902-490f-bba1-1c224e0fc36f",
+  "path": "plugins/agentic-awesome-skills/skills/jev-use",
+  "path_key": "plugins/agentic-awesome-skills/skills/jev-use",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

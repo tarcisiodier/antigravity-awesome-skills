@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b94d86dc-71e5-4e9e-ba84-e1ae1a21bbf4",
+  "path": "skills/content-creator",
+  "path_key": "skills/content-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

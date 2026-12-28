@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6188db75-f8a5-484e-b32d-b79396be59b6",
+  "path": "plugins/agentic-awesome-skills/skills/better-typography",
+  "path_key": "plugins/agentic-awesome-skills/skills/better-typography",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

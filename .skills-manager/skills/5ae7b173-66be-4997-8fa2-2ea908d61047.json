@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5ae7b173-66be-4997-8fa2-2ea908d61047",
+  "path": "plugins/agentic-awesome-skills-claude/skills/design-it",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/design-it",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

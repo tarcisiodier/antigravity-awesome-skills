@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "889ef79b-2556-4ec7-8e82-c679ca4e8d1b",
+  "path": "plugins/aasb-aas-mobile-app-builder/skills/hig-components-system",
+  "path_key": "plugins/aasb-aas-mobile-app-builder/skills/hig-components-system",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

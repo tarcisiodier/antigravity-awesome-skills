@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bac39aa6-0a3a-4185-ac4f-9061fe22c3e5",
+  "path": "skills/sast-configuration",
+  "path_key": "skills/sast-configuration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

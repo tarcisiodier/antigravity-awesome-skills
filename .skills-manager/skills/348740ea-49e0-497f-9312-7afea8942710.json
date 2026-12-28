@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "348740ea-49e0-497f-9312-7afea8942710",
+  "path": "skills/environments",
+  "path_key": "skills/environments",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b0c88c1a-93b6-4361-80ab-0eedd2670574",
+  "path": "plugins/agentic-awesome-skills/skills/faber-language",
+  "path_key": "plugins/agentic-awesome-skills/skills/faber-language",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

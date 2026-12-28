@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "667eee18-a640-4ea9-8d0e-0c2b0c84d0d2",
+  "path": "plugins/agentic-awesome-skills/skills/contextdev-release-search",
+  "path_key": "plugins/agentic-awesome-skills/skills/contextdev-release-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

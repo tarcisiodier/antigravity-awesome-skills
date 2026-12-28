@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "83919b62-ab7a-4de2-8bc2-9a53f3d4d0f5",
+  "path": "plugins/agentic-awesome-skills/skills/kubernetes-endpointslice-readiness-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/kubernetes-endpointslice-readiness-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

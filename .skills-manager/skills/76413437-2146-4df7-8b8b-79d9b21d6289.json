@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "76413437-2146-4df7-8b8b-79d9b21d6289",
+  "path": "skills/scrapingbee-cli",
+  "path_key": "skills/scrapingbee-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aa508a81-597a-4588-b4e7-75af2437372e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ignav-flight-search",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ignav-flight-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

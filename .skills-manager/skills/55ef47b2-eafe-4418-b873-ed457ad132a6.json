@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "55ef47b2-eafe-4418-b873-ed457ad132a6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/lower-thirds",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/lower-thirds",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "349e8c66-7f5a-48b1-b682-56abe37fe2d7",
+  "path": "skills/privacy-by-design",
+  "path_key": "skills/privacy-by-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

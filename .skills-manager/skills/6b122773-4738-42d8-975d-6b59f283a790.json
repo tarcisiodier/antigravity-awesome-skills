@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6b122773-4738-42d8-975d-6b59f283a790",
+  "path": "skills/design-it/sci-fi-interface",
+  "path_key": "skills/design-it/sci-fi-interface",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

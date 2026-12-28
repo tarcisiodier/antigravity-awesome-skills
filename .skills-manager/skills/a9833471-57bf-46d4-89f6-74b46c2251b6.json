@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a9833471-57bf-46d4-89f6-74b46c2251b6",
+  "path": "skills/studiorouter",
+  "path_key": "skills/studiorouter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

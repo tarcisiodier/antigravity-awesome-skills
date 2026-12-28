@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "be0a462f-0439-465d-99c9-4e4806b919c1",
+  "path": "skills/unit-testing-test-generate",
+  "path_key": "skills/unit-testing-test-generate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

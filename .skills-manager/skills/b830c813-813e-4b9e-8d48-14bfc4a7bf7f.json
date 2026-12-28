@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b830c813-813e-4b9e-8d48-14bfc4a7bf7f",
+  "path": "skills/session-handoff",
+  "path_key": "skills/session-handoff",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

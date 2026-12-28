@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "21d9aa50-42d9-460e-86f3-6f4001dbe856",
+  "path": "plugins/agentic-awesome-skills-claude/skills/fxmacrodata",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/fxmacrodata",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

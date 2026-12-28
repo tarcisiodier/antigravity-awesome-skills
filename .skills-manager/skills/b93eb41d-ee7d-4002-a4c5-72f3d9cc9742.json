@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b93eb41d-ee7d-4002-a4c5-72f3d9cc9742",
+  "path": "skills/geopackage-header-conformance-audit",
+  "path_key": "skills/geopackage-header-conformance-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

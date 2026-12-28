@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2d7fb231-2fd3-45b1-878c-8408dc7624e6",
+  "path": "plugins/agentic-awesome-skills/skills/general-review-kernel",
+  "path_key": "plugins/agentic-awesome-skills/skills/general-review-kernel",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

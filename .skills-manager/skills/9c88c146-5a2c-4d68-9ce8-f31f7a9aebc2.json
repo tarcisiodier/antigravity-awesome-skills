@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9c88c146-5a2c-4d68-9ce8-f31f7a9aebc2",
+  "path": "skills/web-security-testing",
+  "path_key": "skills/web-security-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

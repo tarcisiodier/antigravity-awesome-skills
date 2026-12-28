@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dcbedd22-fc46-4ab3-a004-1a1877c5683b",
+  "path": "skills/gltf-primitive-topology-index-audit",
+  "path_key": "skills/gltf-primitive-topology-index-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

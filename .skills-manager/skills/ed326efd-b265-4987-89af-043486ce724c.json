@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ed326efd-b265-4987-89af-043486ce724c",
+  "path": "skills/azure-ai-openai-dotnet",
+  "path_key": "skills/azure-ai-openai-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

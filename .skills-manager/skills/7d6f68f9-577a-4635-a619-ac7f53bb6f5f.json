@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7d6f68f9-577a-4635-a619-ac7f53bb6f5f",
+  "path": "skills/geo-audit",
+  "path_key": "skills/geo-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

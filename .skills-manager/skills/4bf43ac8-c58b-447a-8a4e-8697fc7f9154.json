@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4bf43ac8-c58b-447a-8a4e-8697fc7f9154",
+  "path": "skills/makepad-shaders",
+  "path_key": "skills/makepad-shaders",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

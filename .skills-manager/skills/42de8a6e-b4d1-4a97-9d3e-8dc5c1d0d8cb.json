@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "42de8a6e-b4d1-4a97-9d3e-8dc5c1d0d8cb",
+  "path": "skills/content-marketer",
+  "path_key": "skills/content-marketer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

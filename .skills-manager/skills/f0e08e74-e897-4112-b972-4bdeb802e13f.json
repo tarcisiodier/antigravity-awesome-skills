@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f0e08e74-e897-4112-b972-4bdeb802e13f",
+  "path": "plugins/agentic-awesome-skills/skills/film-crew",
+  "path_key": "plugins/agentic-awesome-skills/skills/film-crew",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

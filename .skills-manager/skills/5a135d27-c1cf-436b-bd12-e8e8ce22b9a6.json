@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5a135d27-c1cf-436b-bd12-e8e8ce22b9a6",
+  "path": "skills/lead-magnets",
+  "path_key": "skills/lead-magnets",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

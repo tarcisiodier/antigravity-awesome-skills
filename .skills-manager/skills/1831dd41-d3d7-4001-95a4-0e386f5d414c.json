@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1831dd41-d3d7-4001-95a4-0e386f5d414c",
+  "path": "plugins/agentic-bundle-sybil-solutions/skills/effect-smol-performance-analysis",
+  "path_key": "plugins/agentic-bundle-sybil-solutions/skills/effect-smol-performance-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "491ffdbe-d268-4797-9dd0-ce428702923c",
+  "path": "skills/blueprint",
+  "path_key": "skills/blueprint",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

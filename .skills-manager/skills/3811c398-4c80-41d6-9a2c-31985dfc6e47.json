@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3811c398-4c80-41d6-9a2c-31985dfc6e47",
+  "path": "plugins/agentic-awesome-skills/skills/property-based-testing",
+  "path_key": "plugins/agentic-awesome-skills/skills/property-based-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

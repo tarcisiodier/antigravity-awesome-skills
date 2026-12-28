@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "53b6118b-db11-455f-9536-362d03b3f154",
+  "path": "plugins/agentic-awesome-skills/skills/cypress-skill",
+  "path_key": "plugins/agentic-awesome-skills/skills/cypress-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

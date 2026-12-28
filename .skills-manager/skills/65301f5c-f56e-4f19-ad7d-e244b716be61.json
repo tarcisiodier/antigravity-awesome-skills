@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "65301f5c-f56e-4f19-ad7d-e244b716be61",
+  "path": "plugins/aasb-sybil-solutions/skills/effect-smol-vendored-assets",
+  "path_key": "plugins/aasb-sybil-solutions/skills/effect-smol-vendored-assets",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

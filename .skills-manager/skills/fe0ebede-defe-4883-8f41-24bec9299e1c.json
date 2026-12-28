@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fe0ebede-defe-4883-8f41-24bec9299e1c",
+  "path": "plugins/agentic-awesome-skills/skills/pilot-protocol",
+  "path_key": "plugins/agentic-awesome-skills/skills/pilot-protocol",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e856dd23-034a-4168-bd7e-1d6a210c3fff",
+  "path": "plugins/agentic-awesome-skills/skills/helpdesk-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/helpdesk-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

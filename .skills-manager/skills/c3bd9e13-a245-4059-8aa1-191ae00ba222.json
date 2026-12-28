@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c3bd9e13-a245-4059-8aa1-191ae00ba222",
+  "path": "skills/devcontainers-nix",
+  "path_key": "skills/devcontainers-nix",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

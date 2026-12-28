@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "209adbb6-9cc6-414a-9664-8646c4297643",
+  "path": "plugins/agentic-awesome-skills-claude/skills/incident-response-incident-response",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/incident-response-incident-response",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

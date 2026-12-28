@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "afa4f7e7-a0f5-4992-8ca8-5afb9ff0c38f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/backend-dev-guidelines",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/backend-dev-guidelines",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

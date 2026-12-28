@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "39d80224-18fd-42d2-a364-a3ff0917df33",
+  "path": "plugins/agentic-awesome-skills-claude/skills/make-ugc",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/make-ugc",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

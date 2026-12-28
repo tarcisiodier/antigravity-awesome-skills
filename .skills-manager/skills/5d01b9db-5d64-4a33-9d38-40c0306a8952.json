@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5d01b9db-5d64-4a33-9d38-40c0306a8952",
+  "path": "skills/blender-uv-workflow",
+  "path_key": "skills/blender-uv-workflow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

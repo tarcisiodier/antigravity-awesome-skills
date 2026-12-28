@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "89219f1a-8a44-46af-84e8-1d2c01497d0c",
+  "path": "skills/stellar-escrow-timelock",
+  "path_key": "skills/stellar-escrow-timelock",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

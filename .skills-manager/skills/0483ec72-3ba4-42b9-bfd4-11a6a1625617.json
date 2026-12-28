@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0483ec72-3ba4-42b9-bfd4-11a6a1625617",
+  "path": "skills/azure-messaging-webpubsubservice-py",
+  "path_key": "skills/azure-messaging-webpubsubservice-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

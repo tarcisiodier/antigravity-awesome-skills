@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4f97290d-24f2-4d0a-bb4e-dab0c4f55cef",
+  "path": "skills/cc-skill-continuous-learning",
+  "path_key": "skills/cc-skill-continuous-learning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

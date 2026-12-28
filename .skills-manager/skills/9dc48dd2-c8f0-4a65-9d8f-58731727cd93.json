@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9dc48dd2-c8f0-4a65-9d8f-58731727cd93",
+  "path": "skills/fact-check-x-complete",
+  "path_key": "skills/fact-check-x-complete",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

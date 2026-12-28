@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2caf34b5-65d2-4552-b7e3-da9b7b9bbf52",
+  "path": "skills/aglit",
+  "path_key": "skills/aglit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

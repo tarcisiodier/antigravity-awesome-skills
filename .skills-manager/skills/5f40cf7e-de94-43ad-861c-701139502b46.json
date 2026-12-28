@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5f40cf7e-de94-43ad-861c-701139502b46",
+  "path": "plugins/agentic-awesome-skills-claude/skills/fastapi-router-py",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/fastapi-router-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

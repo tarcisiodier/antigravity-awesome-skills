@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "74789540-509e-4839-9522-8f85a12743a6",
+  "path": "skills/isometric-technical-svg",
+  "path_key": "skills/isometric-technical-svg",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

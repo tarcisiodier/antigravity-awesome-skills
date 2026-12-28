@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eee9b298-7d97-4526-a604-c84d19091b9f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-stop-motion-craft-style",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-stop-motion-craft-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

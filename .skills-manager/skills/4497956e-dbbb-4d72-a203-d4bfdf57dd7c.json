@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4497956e-dbbb-4d72-a203-d4bfdf57dd7c",
+  "path": "plugins/agentic-awesome-skills/skills/interview-me",
+  "path_key": "plugins/agentic-awesome-skills/skills/interview-me",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

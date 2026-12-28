@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "322ca8a0-dd78-4c08-918a-f56e30e3077f",
+  "path": "skills/redis-cli",
+  "path_key": "skills/redis-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

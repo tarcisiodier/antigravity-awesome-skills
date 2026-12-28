@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "246a90e0-0c42-4791-9e86-a6f8b736abf5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/cqrs-implementation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/cqrs-implementation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

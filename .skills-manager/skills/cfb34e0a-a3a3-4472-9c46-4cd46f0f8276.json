@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cfb34e0a-a3a3-4472-9c46-4cd46f0f8276",
+  "path": "plugins/agentic-awesome-skills/skills/blender-animation",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

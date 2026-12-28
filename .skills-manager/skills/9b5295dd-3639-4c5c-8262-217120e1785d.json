@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9b5295dd-3639-4c5c-8262-217120e1785d",
+  "path": "plugins/aasb-aas-qa-test-automation/skills/test-fixing",
+  "path_key": "plugins/aasb-aas-qa-test-automation/skills/test-fixing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

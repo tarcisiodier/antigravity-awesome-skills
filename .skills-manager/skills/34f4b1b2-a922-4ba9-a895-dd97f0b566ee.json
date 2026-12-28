@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "34f4b1b2-a922-4ba9-a895-dd97f0b566ee",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hunt-springboot",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hunt-springboot",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

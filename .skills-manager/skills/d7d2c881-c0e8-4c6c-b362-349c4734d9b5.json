@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d7d2c881-c0e8-4c6c-b362-349c4734d9b5",
+  "path": "skills/agent-squad/luna",
+  "path_key": "skills/agent-squad/luna",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

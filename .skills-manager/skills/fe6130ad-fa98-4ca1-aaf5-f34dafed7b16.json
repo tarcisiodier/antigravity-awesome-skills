@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fe6130ad-fa98-4ca1-aaf5-f34dafed7b16",
+  "path": "plugins/agentic-awesome-skills-claude/skills/code-showcase-systematic-debugging",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/code-showcase-systematic-debugging",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

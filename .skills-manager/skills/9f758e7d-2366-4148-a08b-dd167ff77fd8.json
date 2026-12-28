@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9f758e7d-2366-4148-a08b-dd167ff77fd8",
+  "path": "plugins/agentic-bundle-aas-devops-cloud/skills/azure-search-documents-py",
+  "path_key": "plugins/agentic-bundle-aas-devops-cloud/skills/azure-search-documents-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e960aa6b-2a6e-4dd5-8d1a-7d87eea797ca",
+  "path": "plugins/agentic-awesome-skills/skills/competitor-ad-intelligence",
+  "path_key": "plugins/agentic-awesome-skills/skills/competitor-ad-intelligence",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a0319f70-3f4f-4eab-b48b-2535bbc0805b",
+  "path": "plugins/agentic-awesome-skills/skills/rust-c-ffi-struct-layout-testing",
+  "path_key": "plugins/agentic-awesome-skills/skills/rust-c-ffi-struct-layout-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

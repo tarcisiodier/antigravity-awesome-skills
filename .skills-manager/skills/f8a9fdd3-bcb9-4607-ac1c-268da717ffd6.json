@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f8a9fdd3-bcb9-4607-ac1c-268da717ffd6",
+  "path": "skills/hunt-session",
+  "path_key": "skills/hunt-session",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

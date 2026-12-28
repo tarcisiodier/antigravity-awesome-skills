@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f8836cfd-fa16-4a5a-9f3b-676557a5aeb5",
+  "path": "skills/kling-ai",
+  "path_key": "skills/kling-ai",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

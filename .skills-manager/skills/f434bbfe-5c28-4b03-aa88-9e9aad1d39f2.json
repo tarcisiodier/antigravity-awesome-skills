@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f434bbfe-5c28-4b03-aa88-9e9aad1d39f2",
+  "path": "skills/embedded-agents-agent-sdk",
+  "path_key": "skills/embedded-agents-agent-sdk",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

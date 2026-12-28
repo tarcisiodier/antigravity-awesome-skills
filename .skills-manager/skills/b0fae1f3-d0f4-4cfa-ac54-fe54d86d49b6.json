@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b0fae1f3-d0f4-4cfa-ac54-fe54d86d49b6",
+  "path": "skills/laravel-security-audit",
+  "path_key": "skills/laravel-security-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

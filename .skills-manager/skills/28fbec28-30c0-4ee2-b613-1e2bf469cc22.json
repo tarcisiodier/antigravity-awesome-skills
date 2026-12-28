@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "28fbec28-30c0-4ee2-b613-1e2bf469cc22",
+  "path": "plugins/aasb-aas-data-analytics/skills/startup-financial-modeling",
+  "path_key": "plugins/aasb-aas-data-analytics/skills/startup-financial-modeling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

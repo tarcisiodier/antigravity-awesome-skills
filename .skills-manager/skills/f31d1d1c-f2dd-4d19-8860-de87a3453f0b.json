@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f31d1d1c-f2dd-4d19-8860-de87a3453f0b",
+  "path": "skills/dropbox-automation",
+  "path_key": "skills/dropbox-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

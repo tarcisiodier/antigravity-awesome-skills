@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b899348a-2a00-4555-8fbe-5b1754aff86b",
+  "path": "plugins/agentic-awesome-skills/skills/directory-submissions",
+  "path_key": "plugins/agentic-awesome-skills/skills/directory-submissions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f3f1d08d-f1e7-49c4-80e3-969413c19bd3",
+  "path": "skills/soroban-liquidity-pool",
+  "path_key": "skills/soroban-liquidity-pool",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

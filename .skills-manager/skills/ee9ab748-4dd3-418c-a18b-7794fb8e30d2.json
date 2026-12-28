@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ee9ab748-4dd3-418c-a18b-7794fb8e30d2",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ui-review",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ui-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

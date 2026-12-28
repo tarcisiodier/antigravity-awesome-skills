@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eb78efb8-d2b7-41b0-92fb-a6dccaf5575c",
+  "path": "skills/e2e",
+  "path_key": "skills/e2e",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7bb4c773-9b1f-4609-852a-722475823fb1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/design-how-make-motion",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/design-how-make-motion",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

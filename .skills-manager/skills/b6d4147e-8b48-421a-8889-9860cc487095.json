@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b6d4147e-8b48-421a-8889-9860cc487095",
+  "path": "skills/progressive-web-app",
+  "path_key": "skills/progressive-web-app",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

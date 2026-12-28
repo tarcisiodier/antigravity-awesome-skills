@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ba34a198-3758-4549-8aca-813a822d249d",
+  "path": "plugins/agentic-awesome-skills/skills/ai-photo-restyler",
+  "path_key": "plugins/agentic-awesome-skills/skills/ai-photo-restyler",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

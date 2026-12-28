@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "394cf62d-8d27-4884-a3c5-27be702c6846",
+  "path": "skills/azure-data-tables-java",
+  "path_key": "skills/azure-data-tables-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

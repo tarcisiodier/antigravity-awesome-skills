@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "33fb4fd8-3437-4d78-9720-e4867db931be",
+  "path": "plugins/agentic-awesome-skills-claude/skills/voice-cloning-studio",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/voice-cloning-studio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

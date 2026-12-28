@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2d90eba8-723d-4a34-807e-d193e29d2caa",
+  "path": "plugins/agentic-awesome-skills-claude/skills/podcast-splitscreen-916-reframe",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/podcast-splitscreen-916-reframe",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

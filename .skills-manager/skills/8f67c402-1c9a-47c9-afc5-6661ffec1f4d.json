@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8f67c402-1c9a-47c9-afc5-6661ffec1f4d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ui-update",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ui-update",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

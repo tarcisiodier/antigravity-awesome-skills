@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6d771eb5-942a-4124-b319-f89bee9d64b3",
+  "path": "skills/user-management",
+  "path_key": "skills/user-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

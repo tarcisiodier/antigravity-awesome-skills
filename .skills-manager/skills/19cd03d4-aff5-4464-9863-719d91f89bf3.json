@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "19cd03d4-aff5-4464-9863-719d91f89bf3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/search-specialist",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/search-specialist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

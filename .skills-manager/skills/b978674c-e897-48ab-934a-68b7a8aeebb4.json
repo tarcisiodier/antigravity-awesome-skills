@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b978674c-e897-48ab-934a-68b7a8aeebb4",
+  "path": "skills/cqrs-implementation",
+  "path_key": "skills/cqrs-implementation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

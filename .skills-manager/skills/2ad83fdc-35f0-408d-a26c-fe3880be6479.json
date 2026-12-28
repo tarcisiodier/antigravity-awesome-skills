@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2ad83fdc-35f0-408d-a26c-fe3880be6479",
+  "path": "skills/unreal-blueprints",
+  "path_key": "skills/unreal-blueprints",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3ec74c07-ca73-4645-8054-b330d782e54a",
+  "path": "plugins/agentic-awesome-skills/skills/android-dev",
+  "path_key": "plugins/agentic-awesome-skills/skills/android-dev",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

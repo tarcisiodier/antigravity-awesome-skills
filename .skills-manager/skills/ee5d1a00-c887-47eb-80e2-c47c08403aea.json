@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ee5d1a00-c887-47eb-80e2-c47c08403aea",
+  "path": "skills/firewall-config",
+  "path_key": "skills/firewall-config",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

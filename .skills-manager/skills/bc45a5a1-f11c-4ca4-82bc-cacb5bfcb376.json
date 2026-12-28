@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bc45a5a1-f11c-4ca4-82bc-cacb5bfcb376",
+  "path": "skills/socialclaw",
+  "path_key": "skills/socialclaw",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

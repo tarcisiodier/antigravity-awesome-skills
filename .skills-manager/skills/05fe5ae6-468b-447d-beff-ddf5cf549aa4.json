@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "05fe5ae6-468b-447d-beff-ddf5cf549aa4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/php-pro",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/php-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

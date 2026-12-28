@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fd6b672a-7381-48f8-84de-36a6949474d4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/renhua",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/renhua",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

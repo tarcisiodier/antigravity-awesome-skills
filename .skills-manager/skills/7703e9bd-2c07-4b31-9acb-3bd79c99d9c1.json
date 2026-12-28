@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7703e9bd-2c07-4b31-9acb-3bd79c99d9c1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/posix-shell-pro",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/posix-shell-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

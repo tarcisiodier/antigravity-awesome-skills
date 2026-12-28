@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fed15982-6f80-42e5-9097-1cb5d6963013",
+  "path": "skills/julia-pro",
+  "path_key": "skills/julia-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

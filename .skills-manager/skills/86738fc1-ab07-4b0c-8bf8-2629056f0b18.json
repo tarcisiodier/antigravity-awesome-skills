@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "86738fc1-ab07-4b0c-8bf8-2629056f0b18",
+  "path": "plugins/agentic-awesome-skills-claude/skills/countdown-video",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/countdown-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

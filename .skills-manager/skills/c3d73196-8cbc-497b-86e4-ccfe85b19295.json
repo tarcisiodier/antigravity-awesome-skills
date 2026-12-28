@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c3d73196-8cbc-497b-86e4-ccfe85b19295",
+  "path": "plugins/agentic-awesome-skills-claude/skills/light-rsi",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/light-rsi",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

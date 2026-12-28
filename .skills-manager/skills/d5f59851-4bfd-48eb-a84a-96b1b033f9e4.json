@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d5f59851-4bfd-48eb-a84a-96b1b033f9e4",
+  "path": "skills/git-brief",
+  "path_key": "skills/git-brief",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

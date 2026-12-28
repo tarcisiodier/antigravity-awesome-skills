@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "698281a3-ac98-4a88-98fe-6d9b663fde9e",
+  "path": "skills/ai-red-teaming",
+  "path_key": "skills/ai-red-teaming",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

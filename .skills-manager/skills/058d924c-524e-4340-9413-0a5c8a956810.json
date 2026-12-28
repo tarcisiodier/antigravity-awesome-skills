@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "058d924c-524e-4340-9413-0a5c8a956810",
+  "path": "skills/optimize-react",
+  "path_key": "skills/optimize-react",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

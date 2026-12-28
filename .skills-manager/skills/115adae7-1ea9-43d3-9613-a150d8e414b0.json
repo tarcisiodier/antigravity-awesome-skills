@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "115adae7-1ea9-43d3-9613-a150d8e414b0",
+  "path": "plugins/agentic-awesome-skills/skills/text-translator",
+  "path_key": "plugins/agentic-awesome-skills/skills/text-translator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

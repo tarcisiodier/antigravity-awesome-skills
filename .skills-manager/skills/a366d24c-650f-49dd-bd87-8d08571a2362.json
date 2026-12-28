@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a366d24c-650f-49dd-bd87-8d08571a2362",
+  "path": "skills/artifact-yylo",
+  "path_key": "skills/artifact-yylo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

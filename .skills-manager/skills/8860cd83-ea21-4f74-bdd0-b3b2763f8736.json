@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8860cd83-ea21-4f74-bdd0-b3b2763f8736",
+  "path": "skills/matematico-tao",
+  "path_key": "skills/matematico-tao",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

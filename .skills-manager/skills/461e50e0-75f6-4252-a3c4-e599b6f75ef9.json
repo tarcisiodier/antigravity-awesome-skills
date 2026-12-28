@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "461e50e0-75f6-4252-a3c4-e599b6f75ef9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/frontend-api-integration-patterns",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/frontend-api-integration-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

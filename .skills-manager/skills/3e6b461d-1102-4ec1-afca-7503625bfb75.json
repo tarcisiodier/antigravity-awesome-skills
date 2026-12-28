@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3e6b461d-1102-4ec1-afca-7503625bfb75",
+  "path": "plugins/agentic-awesome-skills/skills/nodejs-best-practices",
+  "path_key": "plugins/agentic-awesome-skills/skills/nodejs-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

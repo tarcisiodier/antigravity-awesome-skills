@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4cbc8468-606f-4e08-8c5b-f8c66a07827b",
+  "path": "plugins/agentic-awesome-skills/skills/godot-nodes-scenes",
+  "path_key": "plugins/agentic-awesome-skills/skills/godot-nodes-scenes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

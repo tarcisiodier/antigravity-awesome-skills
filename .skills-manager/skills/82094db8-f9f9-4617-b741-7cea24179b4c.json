@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "82094db8-f9f9-4617-b741-7cea24179b4c",
+  "path": "skills/python-fastapi-development",
+  "path_key": "skills/python-fastapi-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d047bf05-8be3-4c4a-9318-0753c3715889",
+  "path": "skills/aws-vpc",
+  "path_key": "skills/aws-vpc",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

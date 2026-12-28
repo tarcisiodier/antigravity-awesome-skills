@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b41fb5c4-d23f-44a0-a251-8950b9418f85",
+  "path": "plugins/agentic-awesome-skills-claude/skills/smtp-penetration-testing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/smtp-penetration-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

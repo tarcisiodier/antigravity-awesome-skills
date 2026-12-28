@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "905a671e-02d2-411c-be48-4d74e66e9cb2",
+  "path": "plugins/agentic-awesome-skills-claude/skills/verify-citations",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/verify-citations",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

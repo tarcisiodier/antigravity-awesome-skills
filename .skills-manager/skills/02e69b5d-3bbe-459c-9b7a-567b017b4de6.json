@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "02e69b5d-3bbe-459c-9b7a-567b017b4de6",
+  "path": "skills/deja-handoff",
+  "path_key": "skills/deja-handoff",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

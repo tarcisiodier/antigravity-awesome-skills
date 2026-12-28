@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "481b63f8-ff47-4151-a95a-aa50f67d5913",
+  "path": "skills/design-research-check",
+  "path_key": "skills/design-research-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

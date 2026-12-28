@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ebdc23d5-5c38-47a9-9f16-441cedacd386",
+  "path": "skills/godot-gdscript",
+  "path_key": "skills/godot-gdscript",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

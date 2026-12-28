@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "93c6f21e-ebae-44b9-b66d-d89e08205827",
+  "path": "plugins/aasb-aas-saas-launch-revenue/skills/saas-mvp-launcher",
+  "path_key": "plugins/aasb-aas-saas-launch-revenue/skills/saas-mvp-launcher",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

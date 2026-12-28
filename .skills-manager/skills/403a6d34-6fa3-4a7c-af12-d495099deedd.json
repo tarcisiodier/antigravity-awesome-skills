@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "403a6d34-6fa3-4a7c-af12-d495099deedd",
+  "path": "skills/changelog-automation",
+  "path_key": "skills/changelog-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ebf2c646-0633-4999-8dee-e5782d3146c6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/web-artifacts-builder",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/web-artifacts-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "417b1b0f-cca2-4831-a237-51953afe79e3",
+  "path": "skills/us-import-supplier-research",
+  "path_key": "skills/us-import-supplier-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

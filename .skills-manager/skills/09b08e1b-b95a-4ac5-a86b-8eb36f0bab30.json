@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "09b08e1b-b95a-4ac5-a86b-8eb36f0bab30",
+  "path": "plugins/aasb-web-app/skills/form-cro",
+  "path_key": "plugins/aasb-web-app/skills/form-cro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

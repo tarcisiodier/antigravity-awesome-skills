@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f25892f0-5f49-439c-9d80-d8c346d1556c",
+  "path": "skills/eu-uk-gmp-inspection-readiness",
+  "path_key": "skills/eu-uk-gmp-inspection-readiness",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

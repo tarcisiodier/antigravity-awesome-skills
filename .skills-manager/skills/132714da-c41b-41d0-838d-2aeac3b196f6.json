@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "132714da-c41b-41d0-838d-2aeac3b196f6",
+  "path": "plugins/agentic-awesome-skills/skills/council",
+  "path_key": "plugins/agentic-awesome-skills/skills/council",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

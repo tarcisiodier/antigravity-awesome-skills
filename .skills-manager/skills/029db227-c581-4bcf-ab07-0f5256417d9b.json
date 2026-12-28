@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "029db227-c581-4bcf-ab07-0f5256417d9b",
+  "path": "skills/product-demo-video",
+  "path_key": "skills/product-demo-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

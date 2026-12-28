@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eb0cdb04-f272-4cd3-b409-8bfb4a1f5444",
+  "path": "plugins/agentic-awesome-skills/skills/input-systems",
+  "path_key": "plugins/agentic-awesome-skills/skills/input-systems",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

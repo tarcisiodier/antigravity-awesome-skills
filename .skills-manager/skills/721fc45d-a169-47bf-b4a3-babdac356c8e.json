@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "721fc45d-a169-47bf-b4a3-babdac356c8e",
+  "path": "skills/blender-chibi-style",
+  "path_key": "skills/blender-chibi-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

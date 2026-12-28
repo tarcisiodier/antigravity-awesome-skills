@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5b6a03ce-ab8b-4604-926f-94b6a0b38b45",
+  "path": "skills/three-session-setup",
+  "path_key": "skills/three-session-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

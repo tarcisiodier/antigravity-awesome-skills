@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5367c08d-74d7-41b9-8a07-ae15e4490a28",
+  "path": "skills/odoo-accounting-setup",
+  "path_key": "skills/odoo-accounting-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

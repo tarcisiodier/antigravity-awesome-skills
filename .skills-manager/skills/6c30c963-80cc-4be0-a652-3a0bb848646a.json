@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6c30c963-80cc-4be0-a652-3a0bb848646a",
+  "path": "plugins/agentic-awesome-skills/skills/luci",
+  "path_key": "plugins/agentic-awesome-skills/skills/luci",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

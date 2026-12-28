@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4ff636d1-ba14-4416-90b0-6f6fc8df7e90",
+  "path": "skills/recruit",
+  "path_key": "skills/recruit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

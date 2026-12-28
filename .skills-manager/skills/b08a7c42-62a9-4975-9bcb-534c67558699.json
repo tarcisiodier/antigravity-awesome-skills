@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b08a7c42-62a9-4975-9bcb-534c67558699",
+  "path": "skills/smartui-skill",
+  "path_key": "skills/smartui-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

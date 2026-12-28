@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "82c2ead7-c9f8-4a1b-9527-f895f292ff86",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-horror-style",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-horror-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7f0256cb-ef99-4f79-8c29-8f7890a7ba0c",
+  "path": "skills/markstream-vue",
+  "path_key": "skills/markstream-vue",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

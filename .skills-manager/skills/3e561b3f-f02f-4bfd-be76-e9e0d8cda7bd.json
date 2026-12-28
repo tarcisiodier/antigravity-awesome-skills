@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3e561b3f-f02f-4bfd-be76-e9e0d8cda7bd",
+  "path": "skills/plan-ledger-tasks-yylo",
+  "path_key": "skills/plan-ledger-tasks-yylo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

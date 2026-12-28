@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a984db16-0562-4aa2-b44c-652229b21186",
+  "path": "skills/calendly-automation",
+  "path_key": "skills/calendly-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

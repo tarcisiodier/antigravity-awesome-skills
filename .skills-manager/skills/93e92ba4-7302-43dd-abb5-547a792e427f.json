@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "93e92ba4-7302-43dd-abb5-547a792e427f",
+  "path": "plugins/aasb-odoo-erp/skills/odoo-module-developer",
+  "path_key": "plugins/aasb-odoo-erp/skills/odoo-module-developer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

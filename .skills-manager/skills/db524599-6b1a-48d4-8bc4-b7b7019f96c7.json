@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "db524599-6b1a-48d4-8bc4-b7b7019f96c7",
+  "path": "plugins/agentic-awesome-skills-claude/skills/godot-ui-control",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/godot-ui-control",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

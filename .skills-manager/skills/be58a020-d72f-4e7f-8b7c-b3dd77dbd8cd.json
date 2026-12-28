@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "be58a020-d72f-4e7f-8b7c-b3dd77dbd8cd",
+  "path": "plugins/agentic-awesome-skills/skills/design-it/color-blocking",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-it/color-blocking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

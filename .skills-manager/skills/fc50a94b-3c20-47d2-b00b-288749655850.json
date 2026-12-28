@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fc50a94b-3c20-47d2-b00b-288749655850",
+  "path": "plugins/agentic-awesome-skills/skills/responsive-table-scroll-boundaries",
+  "path_key": "plugins/agentic-awesome-skills/skills/responsive-table-scroll-boundaries",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

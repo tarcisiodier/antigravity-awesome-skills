@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a4783d7e-c4a5-4abf-af2c-06bc9d3a7217",
+  "path": "skills/varlock-claude-skill",
+  "path_key": "skills/varlock-claude-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

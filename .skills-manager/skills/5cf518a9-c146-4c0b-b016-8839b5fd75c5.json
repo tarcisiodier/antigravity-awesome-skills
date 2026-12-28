@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5cf518a9-c146-4c0b-b016-8839b5fd75c5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/aws-serverless-eda",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/aws-serverless-eda",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

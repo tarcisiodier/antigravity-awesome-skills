@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7923ddb2-ebc5-4b9c-90d0-a8bb0a77c2f0",
+  "path": "plugins/agentic-awesome-skills/skills/reel-graph",
+  "path_key": "plugins/agentic-awesome-skills/skills/reel-graph",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

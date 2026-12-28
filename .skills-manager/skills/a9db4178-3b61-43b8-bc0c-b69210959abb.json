@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a9db4178-3b61-43b8-bc0c-b69210959abb",
+  "path": "skills/apify-actor-development",
+  "path_key": "skills/apify-actor-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

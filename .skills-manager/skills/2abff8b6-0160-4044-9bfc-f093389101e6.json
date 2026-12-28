@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2abff8b6-0160-4044-9bfc-f093389101e6",
+  "path": "skills/prompt-caching",
+  "path_key": "skills/prompt-caching",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

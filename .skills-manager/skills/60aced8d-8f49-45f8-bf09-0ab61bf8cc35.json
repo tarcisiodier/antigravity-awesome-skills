@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "60aced8d-8f49-45f8-bf09-0ab61bf8cc35",
+  "path": "plugins/agentic-awesome-skills/skills/osint-methodology",
+  "path_key": "plugins/agentic-awesome-skills/skills/osint-methodology",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

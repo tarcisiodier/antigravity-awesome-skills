@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7c54e213-fb61-4029-a021-6d1814d2d2ac",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-qa-review",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-qa-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

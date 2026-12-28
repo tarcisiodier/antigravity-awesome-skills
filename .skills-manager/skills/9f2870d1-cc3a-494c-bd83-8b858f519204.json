@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9f2870d1-cc3a-494c-bd83-8b858f519204",
+  "path": "plugins/aasb-odoo-erp/skills/odoo-docker-deployment",
+  "path_key": "plugins/aasb-odoo-erp/skills/odoo-docker-deployment",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

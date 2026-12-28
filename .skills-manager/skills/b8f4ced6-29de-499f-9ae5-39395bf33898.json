@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b8f4ced6-29de-499f-9ae5-39395bf33898",
+  "path": "skills/alumni-re-hire-tracker",
+  "path_key": "skills/alumni-re-hire-tracker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

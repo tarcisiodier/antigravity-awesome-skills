@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "67d5285e-127f-442a-b3d6-e75c75977b2e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/codebase-audit-pre-push",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/codebase-audit-pre-push",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

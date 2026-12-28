@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6aeff683-154a-4cc9-8122-a00d21fe28fc",
+  "path": "skills/error-diagnostics-error-trace",
+  "path_key": "skills/error-diagnostics-error-trace",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

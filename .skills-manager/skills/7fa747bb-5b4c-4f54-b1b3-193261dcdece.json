@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7fa747bb-5b4c-4f54-b1b3-193261dcdece",
+  "path": "plugins/agentic-awesome-skills/skills/clarity-gate",
+  "path_key": "plugins/agentic-awesome-skills/skills/clarity-gate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

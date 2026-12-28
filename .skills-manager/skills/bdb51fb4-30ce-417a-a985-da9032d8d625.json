@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bdb51fb4-30ce-417a-a985-da9032d8d625",
+  "path": "skills/codebase-to-wordpress-converter",
+  "path_key": "skills/codebase-to-wordpress-converter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "760335fc-a0aa-4ec2-a1e6-892e5359cdf7",
+  "path": "skills/defend-and-log",
+  "path_key": "skills/defend-and-log",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

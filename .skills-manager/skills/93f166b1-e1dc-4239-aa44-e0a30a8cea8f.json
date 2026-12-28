@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "93f166b1-e1dc-4239-aa44-e0a30a8cea8f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/monte-carlo-monitor-creation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/monte-carlo-monitor-creation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

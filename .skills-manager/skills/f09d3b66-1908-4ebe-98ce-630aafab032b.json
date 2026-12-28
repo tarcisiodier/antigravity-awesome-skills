@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f09d3b66-1908-4ebe-98ce-630aafab032b",
+  "path": "skills/hf-mem",
+  "path_key": "skills/hf-mem",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

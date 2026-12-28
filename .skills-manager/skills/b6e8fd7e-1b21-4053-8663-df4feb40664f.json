@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b6e8fd7e-1b21-4053-8663-df4feb40664f",
+  "path": "skills/python-zip-resource-lifetimes",
+  "path_key": "skills/python-zip-resource-lifetimes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

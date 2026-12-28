@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "adea6598-eb4e-48b3-aefe-37f96c1260d9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/omnipdf",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/omnipdf",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

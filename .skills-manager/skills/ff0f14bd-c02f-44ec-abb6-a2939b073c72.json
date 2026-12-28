@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ff0f14bd-c02f-44ec-abb6-a2939b073c72",
+  "path": "skills/commit",
+  "path_key": "skills/commit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

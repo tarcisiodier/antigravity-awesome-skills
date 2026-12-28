@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "60e927c5-5401-4398-a7e5-779fe0f5f9fa",
+  "path": "skills/tools-page-seo-optimizer",
+  "path_key": "skills/tools-page-seo-optimizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

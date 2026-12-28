@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "66f1cc80-a576-4f1c-a11e-9a6cac1c00a7",
+  "path": "plugins/agentic-awesome-skills-claude/skills/use-dom",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/use-dom",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

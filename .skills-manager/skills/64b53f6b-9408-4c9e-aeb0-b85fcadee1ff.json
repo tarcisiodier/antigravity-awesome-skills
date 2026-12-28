@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "64b53f6b-9408-4c9e-aeb0-b85fcadee1ff",
+  "path": "skills/workflow-automation",
+  "path_key": "skills/workflow-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

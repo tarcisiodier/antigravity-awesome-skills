@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "69c75fd4-1a8f-4c35-910a-9a18d8d2ea45",
+  "path": "plugins/agentic-awesome-skills/skills/planning-with-files",
+  "path_key": "plugins/agentic-awesome-skills/skills/planning-with-files",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

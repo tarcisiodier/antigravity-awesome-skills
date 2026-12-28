@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "55b6d31d-5b8f-43c5-9d25-5b31428f3dc1",
+  "path": "skills/yolf",
+  "path_key": "skills/yolf",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e045c33a-6d5d-44f5-aa07-e29d391a4fd9",
+  "path": "plugins/agentic-awesome-skills/skills/protect-mcp-governance",
+  "path_key": "plugins/agentic-awesome-skills/skills/protect-mcp-governance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

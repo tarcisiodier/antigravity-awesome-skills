@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7f80b45c-07e5-4e13-8008-785cc6802d0c",
+  "path": "skills/backlinks",
+  "path_key": "skills/backlinks",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

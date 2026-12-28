@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c549869b-b9d6-4135-9d30-7b7821e80259",
+  "path": "plugins/agentic-awesome-skills/skills/rds-pg14-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/rds-pg14-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

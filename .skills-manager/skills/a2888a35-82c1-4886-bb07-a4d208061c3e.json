@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a2888a35-82c1-4886-bb07-a4d208061c3e",
+  "path": "plugins/agentic-awesome-skills/skills/full-stack-orchestration-full-stack-feature",
+  "path_key": "plugins/agentic-awesome-skills/skills/full-stack-orchestration-full-stack-feature",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

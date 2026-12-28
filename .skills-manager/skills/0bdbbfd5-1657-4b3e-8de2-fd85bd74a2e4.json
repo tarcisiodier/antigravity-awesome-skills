@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0bdbbfd5-1657-4b3e-8de2-fd85bd74a2e4",
+  "path": "plugins/aasb-aas-observability-ir/skills/distributed-tracing",
+  "path_key": "plugins/aasb-aas-observability-ir/skills/distributed-tracing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bc87a169-1354-4963-9942-9e9efac97c9f",
+  "path": "plugins/agentic-awesome-skills/skills/competitor-tracking",
+  "path_key": "plugins/agentic-awesome-skills/skills/competitor-tracking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

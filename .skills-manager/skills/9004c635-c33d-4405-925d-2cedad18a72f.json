@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9004c635-c33d-4405-925d-2cedad18a72f",
+  "path": "plugins/agentic-awesome-skills/skills/sleep-analyzer",
+  "path_key": "plugins/agentic-awesome-skills/skills/sleep-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

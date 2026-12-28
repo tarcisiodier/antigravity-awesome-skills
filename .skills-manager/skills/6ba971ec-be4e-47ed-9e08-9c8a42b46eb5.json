@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6ba971ec-be4e-47ed-9e08-9c8a42b46eb5",
+  "path": "skills/appstream-desktop-launchable-audit",
+  "path_key": "skills/appstream-desktop-launchable-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

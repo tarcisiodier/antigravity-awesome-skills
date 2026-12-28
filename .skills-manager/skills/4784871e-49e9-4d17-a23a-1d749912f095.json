@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4784871e-49e9-4d17-a23a-1d749912f095",
+  "path": "plugins/aasb-oss-maintainer/skills/pr-writer",
+  "path_key": "plugins/aasb-oss-maintainer/skills/pr-writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

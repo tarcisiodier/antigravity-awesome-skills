@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e26501e0-a1da-4be9-b2a6-32b12e764ada",
+  "path": "plugins/agentic-bundle-aas-data-analytics/skills/startup-financial-modeling",
+  "path_key": "plugins/agentic-bundle-aas-data-analytics/skills/startup-financial-modeling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

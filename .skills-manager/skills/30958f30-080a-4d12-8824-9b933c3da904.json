@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "30958f30-080a-4d12-8824-9b933c3da904",
+  "path": "plugins/agentic-awesome-skills/skills/ad-campaign-analyzer",
+  "path_key": "plugins/agentic-awesome-skills/skills/ad-campaign-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8074c415-ba47-4da0-99c9-8340d05bce91",
+  "path": "plugins/agentic-awesome-skills/skills/uniprot-database",
+  "path_key": "plugins/agentic-awesome-skills/skills/uniprot-database",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

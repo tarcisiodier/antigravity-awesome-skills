@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "99f67175-10e7-4715-a6a4-4e600716a214",
+  "path": "skills/monte-carlo-storage-cost-analysis",
+  "path_key": "skills/monte-carlo-storage-cost-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "038a138c-77c7-4ac0-a6f6-545a85ff8669",
+  "path": "plugins/agentic-awesome-skills-claude/skills/tiktok-video-lower-thirds",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/tiktok-video-lower-thirds",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

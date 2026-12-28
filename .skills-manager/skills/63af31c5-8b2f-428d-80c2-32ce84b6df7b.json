@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "63af31c5-8b2f-428d-80c2-32ce84b6df7b",
+  "path": "plugins/agentic-awesome-skills/skills/mysql",
+  "path_key": "plugins/agentic-awesome-skills/skills/mysql",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

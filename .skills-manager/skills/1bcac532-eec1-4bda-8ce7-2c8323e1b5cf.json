@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1bcac532-eec1-4bda-8ce7-2c8323e1b5cf",
+  "path": "skills/asyncapi-v3-operation-contract-testing",
+  "path_key": "skills/asyncapi-v3-operation-contract-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

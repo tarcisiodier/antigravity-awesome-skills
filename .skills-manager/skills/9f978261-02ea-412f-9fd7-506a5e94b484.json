@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9f978261-02ea-412f-9fd7-506a5e94b484",
+  "path": "skills/bagit-payload-fixity-verification",
+  "path_key": "skills/bagit-payload-fixity-verification",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

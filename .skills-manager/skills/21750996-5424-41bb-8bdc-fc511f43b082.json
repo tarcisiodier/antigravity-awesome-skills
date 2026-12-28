@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "21750996-5424-41bb-8bdc-fc511f43b082",
+  "path": "plugins/agentic-awesome-skills/skills/frontend-developer",
+  "path_key": "plugins/agentic-awesome-skills/skills/frontend-developer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

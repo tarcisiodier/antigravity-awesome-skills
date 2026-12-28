@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "68190ec3-fbd8-43cc-a8b3-383fd52bd6f5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/cloudformation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/cloudformation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

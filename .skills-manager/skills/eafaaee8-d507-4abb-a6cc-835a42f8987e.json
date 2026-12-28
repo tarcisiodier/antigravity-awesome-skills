@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eafaaee8-d507-4abb-a6cc-835a42f8987e",
+  "path": "skills/model-handoff",
+  "path_key": "skills/model-handoff",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

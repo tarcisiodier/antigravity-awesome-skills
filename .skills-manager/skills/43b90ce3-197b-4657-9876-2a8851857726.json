@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "43b90ce3-197b-4657-9876-2a8851857726",
+  "path": "skills/odoo-docker-deployment",
+  "path_key": "skills/odoo-docker-deployment",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

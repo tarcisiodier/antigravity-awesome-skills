@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8959275b-ff3c-47f8-a252-4726150e948b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/tauri-development",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/tauri-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

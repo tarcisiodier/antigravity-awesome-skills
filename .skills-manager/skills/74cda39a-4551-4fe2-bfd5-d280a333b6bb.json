@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "74cda39a-4551-4fe2-bfd5-d280a333b6bb",
+  "path": "skills/trtc-call",
+  "path_key": "skills/trtc-call",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

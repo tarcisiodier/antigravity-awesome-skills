@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dc1b6863-08f6-4ccc-86a7-e7e12e9525fa",
+  "path": "plugins/agentic-awesome-skills-claude/skills/meteora-dlmm-pool-screening",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/meteora-dlmm-pool-screening",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

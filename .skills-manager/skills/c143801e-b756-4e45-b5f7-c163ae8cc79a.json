@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c143801e-b756-4e45-b5f7-c163ae8cc79a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/no-free-work",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/no-free-work",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

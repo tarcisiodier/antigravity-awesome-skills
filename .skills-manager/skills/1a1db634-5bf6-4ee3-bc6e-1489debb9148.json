@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1a1db634-5bf6-4ee3-bc6e-1489debb9148",
+  "path": "plugins/agentic-awesome-skills/skills/saas-mvp-launcher",
+  "path_key": "plugins/agentic-awesome-skills/skills/saas-mvp-launcher",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

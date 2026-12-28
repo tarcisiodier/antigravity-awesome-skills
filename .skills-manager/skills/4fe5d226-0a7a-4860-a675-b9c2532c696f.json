@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4fe5d226-0a7a-4860-a675-b9c2532c696f",
+  "path": "skills/aomi-transact",
+  "path_key": "skills/aomi-transact",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

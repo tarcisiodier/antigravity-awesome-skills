@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c614f14f-ec73-417d-bbbd-efa0b054a065",
+  "path": "plugins/agentic-awesome-skills/skills/nitrosend-email-platform-migration",
+  "path_key": "plugins/agentic-awesome-skills/skills/nitrosend-email-platform-migration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

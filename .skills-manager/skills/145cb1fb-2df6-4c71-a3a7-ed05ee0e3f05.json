@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "145cb1fb-2df6-4c71-a3a7-ed05ee0e3f05",
+  "path": "skills/zoho-crm-automation",
+  "path_key": "skills/zoho-crm-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1d47e17a-ac8f-4d0f-9d4b-baa8868ddaf8",
+  "path": "plugins/agentic-bundle-aas-marketing-seo-growth/skills/content-creator",
+  "path_key": "plugins/agentic-bundle-aas-marketing-seo-growth/skills/content-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

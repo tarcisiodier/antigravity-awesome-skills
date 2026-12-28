@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7129f09e-9ed6-42e8-b588-277eeb19778d",
+  "path": "plugins/aasb-aas-observability-ir/skills/performance-engineer",
+  "path_key": "plugins/aasb-aas-observability-ir/skills/performance-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

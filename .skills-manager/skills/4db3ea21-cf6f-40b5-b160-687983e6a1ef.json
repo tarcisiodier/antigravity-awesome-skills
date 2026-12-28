@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4db3ea21-cf6f-40b5-b160-687983e6a1ef",
+  "path": "skills/github-presence",
+  "path_key": "skills/github-presence",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

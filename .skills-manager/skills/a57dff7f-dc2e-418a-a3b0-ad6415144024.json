@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a57dff7f-dc2e-418a-a3b0-ad6415144024",
+  "path": "plugins/agentic-awesome-skills/skills/boring-marketing-paid-ads",
+  "path_key": "plugins/agentic-awesome-skills/skills/boring-marketing-paid-ads",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "520b561c-72d9-4142-8292-697119149865",
+  "path": "skills/dx-optimizer",
+  "path_key": "skills/dx-optimizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

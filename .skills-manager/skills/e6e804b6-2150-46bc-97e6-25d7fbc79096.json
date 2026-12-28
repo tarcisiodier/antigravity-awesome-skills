@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e6e804b6-2150-46bc-97e6-25d7fbc79096",
+  "path": "skills/embedded-agents-messages-api",
+  "path_key": "skills/embedded-agents-messages-api",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

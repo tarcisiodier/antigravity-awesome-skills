@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "da613009-eaf9-49fb-abc8-e2b64912bb82",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-keyvault-py",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-keyvault-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

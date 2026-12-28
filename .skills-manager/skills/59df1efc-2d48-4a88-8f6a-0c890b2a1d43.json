@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "59df1efc-2d48-4a88-8f6a-0c890b2a1d43",
+  "path": "plugins/agentic-awesome-skills/skills/rust-rayon-par-bridge-order",
+  "path_key": "plugins/agentic-awesome-skills/skills/rust-rayon-par-bridge-order",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

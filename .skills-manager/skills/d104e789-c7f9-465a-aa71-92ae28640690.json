@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d104e789-c7f9-465a-aa71-92ae28640690",
+  "path": "plugins/agentic-awesome-skills-claude/skills/vizcom",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/vizcom",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

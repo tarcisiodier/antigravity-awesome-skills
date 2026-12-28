@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0b9e81e1-f349-4c52-ad4f-c7bcdb2eb99c",
+  "path": "plugins/aasb-aas-qa-test-automation/skills/test-driven-development",
+  "path_key": "plugins/aasb-aas-qa-test-automation/skills/test-driven-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

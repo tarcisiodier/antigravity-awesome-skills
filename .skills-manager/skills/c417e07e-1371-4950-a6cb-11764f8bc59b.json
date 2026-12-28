@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c417e07e-1371-4950-a6cb-11764f8bc59b",
+  "path": "skills/uxkin-research",
+  "path_key": "skills/uxkin-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

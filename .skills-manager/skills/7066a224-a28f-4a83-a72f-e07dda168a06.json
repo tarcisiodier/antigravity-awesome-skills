@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7066a224-a28f-4a83-a72f-e07dda168a06",
+  "path": "skills/developer-audience-context",
+  "path_key": "skills/developer-audience-context",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

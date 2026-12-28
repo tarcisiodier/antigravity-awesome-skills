@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "143bc760-e09a-4273-a4c1-571bf0952df5",
+  "path": "skills/pakistan-payments-stack",
+  "path_key": "skills/pakistan-payments-stack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

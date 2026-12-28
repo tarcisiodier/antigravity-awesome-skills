@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0d3bd9f5-14b7-45cc-a6af-80fa2b22429c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/whatsapp-cloud-api",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/whatsapp-cloud-api",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

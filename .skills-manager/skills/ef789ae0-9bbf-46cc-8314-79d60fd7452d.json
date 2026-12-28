@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef789ae0-9bbf-46cc-8314-79d60fd7452d",
+  "path": "plugins/agentic-awesome-skills/skills/youtube-full",
+  "path_key": "plugins/agentic-awesome-skills/skills/youtube-full",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

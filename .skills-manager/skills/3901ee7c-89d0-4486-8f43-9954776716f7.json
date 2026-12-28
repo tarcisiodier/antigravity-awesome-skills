@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3901ee7c-89d0-4486-8f43-9954776716f7",
+  "path": "skills/pixijs-rendering",
+  "path_key": "skills/pixijs-rendering",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

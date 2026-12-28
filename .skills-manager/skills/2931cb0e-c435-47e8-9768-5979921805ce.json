@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2931cb0e-c435-47e8-9768-5979921805ce",
+  "path": "skills/gemlatch-delegate",
+  "path_key": "skills/gemlatch-delegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

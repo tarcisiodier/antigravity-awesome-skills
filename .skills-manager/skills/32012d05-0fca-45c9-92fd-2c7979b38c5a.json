@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "32012d05-0fca-45c9-92fd-2c7979b38c5a",
+  "path": "plugins/agentic-awesome-skills/skills/using-git-worktrees",
+  "path_key": "plugins/agentic-awesome-skills/skills/using-git-worktrees",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aa268e0f-62de-4121-aef2-a4ac729ec0f4",
+  "path": "plugins/agentic-awesome-skills/skills/market-validator",
+  "path_key": "plugins/agentic-awesome-skills/skills/market-validator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

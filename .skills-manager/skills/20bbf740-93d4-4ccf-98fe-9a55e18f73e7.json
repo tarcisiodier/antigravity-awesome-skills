@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "20bbf740-93d4-4ccf-98fe-9a55e18f73e7",
+  "path": "plugins/agentic-awesome-skills/skills/cal-com-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/cal-com-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

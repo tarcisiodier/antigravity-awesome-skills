@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e650c7d7-eba6-4928-b9d0-386669fba827",
+  "path": "plugins/agentic-awesome-skills/skills/caption-animation",
+  "path_key": "plugins/agentic-awesome-skills/skills/caption-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

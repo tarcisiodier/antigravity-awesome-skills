@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cf08ad5e-5b1a-478e-94ba-c6e3d48f0ca5",
+  "path": "skills/posttab-mcp",
+  "path_key": "skills/posttab-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

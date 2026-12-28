@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0f2154b8-c0a6-408c-a9b4-b292166bbaf6",
+  "path": "skills/expo-tailwind-setup",
+  "path_key": "skills/expo-tailwind-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

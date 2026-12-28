@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "34d81187-1720-4dd3-8217-4fd66d93e3b2",
+  "path": "skills/local-schema-builder",
+  "path_key": "skills/local-schema-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

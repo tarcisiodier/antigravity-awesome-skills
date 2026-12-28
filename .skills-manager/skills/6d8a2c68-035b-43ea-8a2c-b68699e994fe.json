@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6d8a2c68-035b-43ea-8a2c-b68699e994fe",
+  "path": "skills/skill-router",
+  "path_key": "skills/skill-router",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "57e0693f-a263-4d59-a799-54fa6a89a83a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/expo-cicd-workflows",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/expo-cicd-workflows",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

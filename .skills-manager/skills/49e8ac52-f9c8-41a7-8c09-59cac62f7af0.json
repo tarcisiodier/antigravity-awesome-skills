@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "49e8ac52-f9c8-41a7-8c09-59cac62f7af0",
+  "path": "skills/angular-migration",
+  "path_key": "skills/angular-migration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

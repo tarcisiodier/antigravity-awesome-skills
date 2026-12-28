@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e91203b3-fb73-4368-88e3-4fd25336cc98",
+  "path": "plugins/agentic-awesome-skills/skills/odoo-shopify-integration",
+  "path_key": "plugins/agentic-awesome-skills/skills/odoo-shopify-integration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

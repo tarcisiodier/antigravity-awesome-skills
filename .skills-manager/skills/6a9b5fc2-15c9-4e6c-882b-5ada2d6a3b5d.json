@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6a9b5fc2-15c9-4e6c-882b-5ada2d6a3b5d",
+  "path": "plugins/agentic-awesome-skills/skills/domain-authority-simulator",
+  "path_key": "plugins/agentic-awesome-skills/skills/domain-authority-simulator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

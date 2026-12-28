@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "001bf996-a121-43ad-bfcf-81da885dbc0d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/url-slug-generator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/url-slug-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

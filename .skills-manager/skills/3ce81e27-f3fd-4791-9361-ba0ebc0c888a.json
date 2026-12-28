@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3ce81e27-f3fd-4791-9361-ba0ebc0c888a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-servicebus-py",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-servicebus-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

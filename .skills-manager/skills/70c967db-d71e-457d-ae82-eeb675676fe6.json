@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70c967db-d71e-457d-ae82-eeb675676fe6",
+  "path": "skills/hugo-to-markdown",
+  "path_key": "skills/hugo-to-markdown",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

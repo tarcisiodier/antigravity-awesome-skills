@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e5f5d241-376b-48bb-bc8b-c6744f41867b",
+  "path": "skills/prometheus-grafana",
+  "path_key": "skills/prometheus-grafana",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

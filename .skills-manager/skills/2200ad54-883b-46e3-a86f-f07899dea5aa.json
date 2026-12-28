@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2200ad54-883b-46e3-a86f-f07899dea5aa",
+  "path": "plugins/agentic-bundle-aas-mobile-app-builder/skills/multi-platform-apps-multi-platform",
+  "path_key": "plugins/agentic-bundle-aas-mobile-app-builder/skills/multi-platform-apps-multi-platform",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

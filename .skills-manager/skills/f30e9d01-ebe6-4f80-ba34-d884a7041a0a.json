@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f30e9d01-ebe6-4f80-ba34-d884a7041a0a",
+  "path": "plugins/agentic-awesome-skills/skills/azure-ai-contentunderstanding-py",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-ai-contentunderstanding-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cae974eb-213d-4cc1-8f3b-21d8cd61952d",
+  "path": "skills/setup-help",
+  "path_key": "skills/setup-help",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

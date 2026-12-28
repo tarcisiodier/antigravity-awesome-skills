@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a8e49cfb-b9c7-4ca7-bd2c-a772bf578ca5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-rigging",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-rigging",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

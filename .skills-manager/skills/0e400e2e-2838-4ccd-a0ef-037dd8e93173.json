@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e400e2e-2838-4ccd-a0ef-037dd8e93173",
+  "path": "skills/organization-design",
+  "path_key": "skills/organization-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

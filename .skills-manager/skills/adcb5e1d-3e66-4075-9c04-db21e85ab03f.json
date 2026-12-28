@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "adcb5e1d-3e66-4075-9c04-db21e85ab03f",
+  "path": "skills/zhongcao-cover-maker",
+  "path_key": "skills/zhongcao-cover-maker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d64ed4e4-bf78-4fca-8d52-50ec2df404ec",
+  "path": "plugins/agentic-awesome-skills-claude/skills/memory-systems",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/memory-systems",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

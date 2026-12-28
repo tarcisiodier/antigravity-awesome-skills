@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d9bc7c60-6ab2-4bdf-ab61-ef343221d4e4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/seo-aeo-content-cluster",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/seo-aeo-content-cluster",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

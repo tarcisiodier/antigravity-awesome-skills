@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d4b2191c-c00f-41ce-a913-12634612f0b5",
+  "path": "skills/logo-animation",
+  "path_key": "skills/logo-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

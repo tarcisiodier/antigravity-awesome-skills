@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "49bbe875-5b11-4c9f-b656-63aa7de2cf9d",
+  "path": "skills/messageformat2-variable-contract-testing",
+  "path_key": "skills/messageformat2-variable-contract-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

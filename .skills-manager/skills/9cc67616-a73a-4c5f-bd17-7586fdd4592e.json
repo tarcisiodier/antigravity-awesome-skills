@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9cc67616-a73a-4c5f-bd17-7586fdd4592e",
+  "path": "plugins/agentic-awesome-skills/skills/python-argparse-forwarded-options",
+  "path_key": "plugins/agentic-awesome-skills/skills/python-argparse-forwarded-options",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

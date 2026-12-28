@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3907e6d5-73ed-466a-8b0f-f73c6e8468f8",
+  "path": "plugins/agentic-awesome-skills/skills/threejs-materials",
+  "path_key": "plugins/agentic-awesome-skills/skills/threejs-materials",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

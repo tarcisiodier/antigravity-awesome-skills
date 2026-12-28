@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aaecf3f7-9435-4043-8be5-03a3c16a5459",
+  "path": "plugins/agentic-awesome-skills/skills/boring-marketing-positioning-angles",
+  "path_key": "plugins/agentic-awesome-skills/skills/boring-marketing-positioning-angles",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

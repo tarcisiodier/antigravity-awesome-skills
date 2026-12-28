@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "01e0b208-a41d-428d-a7aa-b9e5e2320923",
+  "path": "plugins/agentic-awesome-skills-claude/skills/gh-review-requests",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/gh-review-requests",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e6730e86-d534-4f1d-9d9d-afa924f9bec6",
+  "path": "skills/mt5-backtest-ecn-auditor",
+  "path_key": "skills/mt5-backtest-ecn-auditor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

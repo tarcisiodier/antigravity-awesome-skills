@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "422560d9-390a-48de-bafc-6d1e9c71be8b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/memory-handoff",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/memory-handoff",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

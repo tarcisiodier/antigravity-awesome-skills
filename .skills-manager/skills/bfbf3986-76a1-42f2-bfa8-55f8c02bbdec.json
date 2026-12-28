@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bfbf3986-76a1-42f2-bfa8-55f8c02bbdec",
+  "path": "plugins/agentic-awesome-skills-claude/skills/outlook-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/outlook-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

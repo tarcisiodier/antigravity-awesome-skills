@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "490256c1-b54b-4ab0-aa43-07644dd72081",
+  "path": "skills/azure-monitor-query-py",
+  "path_key": "skills/azure-monitor-query-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

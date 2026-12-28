@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c2a769ec-6e8e-4187-80bf-e59a105aa827",
+  "path": "plugins/agentic-awesome-skills/skills/dotnet-architect",
+  "path_key": "plugins/agentic-awesome-skills/skills/dotnet-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

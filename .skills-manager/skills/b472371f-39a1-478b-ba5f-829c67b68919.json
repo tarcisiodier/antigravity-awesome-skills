@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b472371f-39a1-478b-ba5f-829c67b68919",
+  "path": "plugins/agentic-awesome-skills-claude/skills/javascript-mastery",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/javascript-mastery",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

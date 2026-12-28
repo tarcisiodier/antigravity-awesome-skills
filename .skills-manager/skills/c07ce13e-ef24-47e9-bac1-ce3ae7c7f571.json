@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c07ce13e-ef24-47e9-bac1-ce3ae7c7f571",
+  "path": "plugins/agentic-awesome-skills-claude/skills/magic-ui-generator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/magic-ui-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

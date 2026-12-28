@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0b1fab11-0370-47c9-be00-ae26790783a9",
+  "path": "skills/browser-extension-reverse",
+  "path_key": "skills/browser-extension-reverse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

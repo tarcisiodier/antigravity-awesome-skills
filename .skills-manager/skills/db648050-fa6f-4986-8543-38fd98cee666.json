@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "db648050-fa6f-4986-8543-38fd98cee666",
+  "path": "plugins/agentic-bundle-aas-mobile-app-builder/skills/ios-screens",
+  "path_key": "plugins/agentic-bundle-aas-mobile-app-builder/skills/ios-screens",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

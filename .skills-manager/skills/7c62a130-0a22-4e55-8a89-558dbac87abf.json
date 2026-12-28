@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7c62a130-0a22-4e55-8a89-558dbac87abf",
+  "path": "plugins/agentic-awesome-skills-claude/skills/animejs-animation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/animejs-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

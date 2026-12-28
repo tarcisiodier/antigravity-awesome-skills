@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2b73e870-1a31-4f94-89f2-dbfc1bfeec67",
+  "path": "skills/api-testing-observability-api-mock",
+  "path_key": "skills/api-testing-observability-api-mock",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9df69798-5106-4bcd-aacc-9797bbad507a",
+  "path": "plugins/agentic-awesome-skills/skills/osterwalder-canvas-architect",
+  "path_key": "plugins/agentic-awesome-skills/skills/osterwalder-canvas-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

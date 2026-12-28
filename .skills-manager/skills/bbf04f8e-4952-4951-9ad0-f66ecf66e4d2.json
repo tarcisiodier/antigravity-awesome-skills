@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bbf04f8e-4952-4951-9ad0-f66ecf66e4d2",
+  "path": "skills/elf-runpath-dependency-resolution-testing",
+  "path_key": "skills/elf-runpath-dependency-resolution-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

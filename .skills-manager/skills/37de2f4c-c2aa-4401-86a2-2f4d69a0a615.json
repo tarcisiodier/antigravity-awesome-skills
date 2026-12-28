@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "37de2f4c-c2aa-4401-86a2-2f4d69a0a615",
+  "path": "plugins/agentic-awesome-skills/skills/lume",
+  "path_key": "plugins/agentic-awesome-skills/skills/lume",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

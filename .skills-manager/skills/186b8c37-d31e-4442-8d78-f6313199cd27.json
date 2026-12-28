@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "186b8c37-d31e-4442-8d78-f6313199cd27",
+  "path": "skills/dora-metrics",
+  "path_key": "skills/dora-metrics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

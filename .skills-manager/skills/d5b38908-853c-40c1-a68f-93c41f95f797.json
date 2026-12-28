@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d5b38908-853c-40c1-a68f-93c41f95f797",
+  "path": "skills/github-actions-templates",
+  "path_key": "skills/github-actions-templates",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

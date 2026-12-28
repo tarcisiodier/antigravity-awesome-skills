@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6f7a0565-8a95-48df-af49-d0bb84c31be4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/apify-facebook-ads-library-scraper",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/apify-facebook-ads-library-scraper",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

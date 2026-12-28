@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fabde0a1-0101-4e57-aaef-f0aac41d8d85",
+  "path": "skills/infracircle",
+  "path_key": "skills/infracircle",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

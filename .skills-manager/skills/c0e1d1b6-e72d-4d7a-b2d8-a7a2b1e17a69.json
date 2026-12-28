@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c0e1d1b6-e72d-4d7a-b2d8-a7a2b1e17a69",
+  "path": "plugins/agentic-awesome-skills/skills/ldraw-snot-construction",
+  "path_key": "plugins/agentic-awesome-skills/skills/ldraw-snot-construction",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

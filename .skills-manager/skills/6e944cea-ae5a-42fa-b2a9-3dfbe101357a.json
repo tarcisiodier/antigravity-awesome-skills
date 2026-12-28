@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6e944cea-ae5a-42fa-b2a9-3dfbe101357a",
+  "path": "skills/varlock",
+  "path_key": "skills/varlock",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

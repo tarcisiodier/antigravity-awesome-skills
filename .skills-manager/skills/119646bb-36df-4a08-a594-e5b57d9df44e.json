@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "119646bb-36df-4a08-a594-e5b57d9df44e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/shacl-core-validation-regression-testing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/shacl-core-validation-regression-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

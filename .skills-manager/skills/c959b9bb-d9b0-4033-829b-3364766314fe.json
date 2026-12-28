@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c959b9bb-d9b0-4033-829b-3364766314fe",
+  "path": "plugins/agentic-awesome-skills-claude/skills/link-toxicity-checker",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/link-toxicity-checker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

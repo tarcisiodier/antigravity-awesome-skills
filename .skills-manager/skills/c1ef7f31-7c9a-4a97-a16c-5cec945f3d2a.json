@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c1ef7f31-7c9a-4a97-a16c-5cec945f3d2a",
+  "path": "skills/blender-hd-2d-style",
+  "path_key": "skills/blender-hd-2d-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

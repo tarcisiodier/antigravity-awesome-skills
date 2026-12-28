@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e571d05b-cc11-4f73-a9ae-ab5c5cea9484",
+  "path": "skills/particle-system",
+  "path_key": "skills/particle-system",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

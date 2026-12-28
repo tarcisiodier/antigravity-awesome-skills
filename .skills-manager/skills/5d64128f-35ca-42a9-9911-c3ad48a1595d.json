@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5d64128f-35ca-42a9-9911-c3ad48a1595d",
+  "path": "plugins/aasb-commerce-payments/skills/api-integration",
+  "path_key": "plugins/aasb-commerce-payments/skills/api-integration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

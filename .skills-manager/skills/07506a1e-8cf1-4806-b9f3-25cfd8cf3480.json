@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "07506a1e-8cf1-4806-b9f3-25cfd8cf3480",
+  "path": "skills/azure-identity-java",
+  "path_key": "skills/azure-identity-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

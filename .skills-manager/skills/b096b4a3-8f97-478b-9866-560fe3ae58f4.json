@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b096b4a3-8f97-478b-9866-560fe3ae58f4",
+  "path": "skills/jev-social",
+  "path_key": "skills/jev-social",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

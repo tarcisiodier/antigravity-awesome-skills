@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1c7a14a7-2cb0-4639-adb4-b8b1fdc3550c",
+  "path": "skills/uptime-monitoring",
+  "path_key": "skills/uptime-monitoring",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

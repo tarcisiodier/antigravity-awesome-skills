@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0ad00e4f-9c30-4582-826b-516431eb52d5",
+  "path": "skills/intercom-automation",
+  "path_key": "skills/intercom-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

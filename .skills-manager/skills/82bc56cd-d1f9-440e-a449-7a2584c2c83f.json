@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "82bc56cd-d1f9-440e-a449-7a2584c2c83f",
+  "path": "plugins/aasb-web-app/skills/shadcn",
+  "path_key": "plugins/aasb-web-app/skills/shadcn",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

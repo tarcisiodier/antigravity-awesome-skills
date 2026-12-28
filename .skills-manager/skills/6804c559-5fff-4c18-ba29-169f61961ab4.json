@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6804c559-5fff-4c18-ba29-169f61961ab4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-archviz",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-archviz",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

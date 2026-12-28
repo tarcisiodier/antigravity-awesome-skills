@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0c68bfd0-ad3c-4930-a36e-e8facdb6168b",
+  "path": "skills/fal-workflow",
+  "path_key": "skills/fal-workflow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

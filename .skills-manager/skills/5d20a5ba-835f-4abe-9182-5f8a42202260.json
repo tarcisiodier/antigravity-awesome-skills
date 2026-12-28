@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5d20a5ba-835f-4abe-9182-5f8a42202260",
+  "path": "plugins/agentic-awesome-skills-claude/skills/gcp-audit-logs",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/gcp-audit-logs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

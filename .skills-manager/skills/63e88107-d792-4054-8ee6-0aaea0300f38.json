@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "63e88107-d792-4054-8ee6-0aaea0300f38",
+  "path": "plugins/agentic-awesome-skills/skills/brooks-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/brooks-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a0d37a32-c762-467b-a79b-7b96128b8b60",
+  "path": "plugins/agentic-awesome-skills/skills/transformers-js",
+  "path_key": "plugins/agentic-awesome-skills/skills/transformers-js",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

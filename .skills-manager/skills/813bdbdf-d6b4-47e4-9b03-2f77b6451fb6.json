@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "813bdbdf-d6b4-47e4-9b03-2f77b6451fb6",
+  "path": "skills/n8n-workflow-patterns",
+  "path_key": "skills/n8n-workflow-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "24744d73-0913-432c-9885-7a10d4a55cee",
+  "path": "plugins/agentic-awesome-skills-claude/skills/iceberg-snapshot-maintenance-review",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/iceberg-snapshot-maintenance-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

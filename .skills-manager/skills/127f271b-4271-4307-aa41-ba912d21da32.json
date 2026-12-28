@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "127f271b-4271-4307-aa41-ba912d21da32",
+  "path": "plugins/agentic-awesome-skills/skills/blender-cloth-sim",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-cloth-sim",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

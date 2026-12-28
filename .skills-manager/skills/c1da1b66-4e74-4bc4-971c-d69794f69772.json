@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c1da1b66-4e74-4bc4-971c-d69794f69772",
+  "path": "plugins/agentic-awesome-skills/skills/survey-generator",
+  "path_key": "plugins/agentic-awesome-skills/skills/survey-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

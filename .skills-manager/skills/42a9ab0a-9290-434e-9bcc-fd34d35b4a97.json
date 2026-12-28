@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "42a9ab0a-9290-434e-9bcc-fd34d35b4a97",
+  "path": "plugins/agentic-bundle-aas-qa-test-automation/skills/ci-cd-and-automation",
+  "path_key": "plugins/agentic-bundle-aas-qa-test-automation/skills/ci-cd-and-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

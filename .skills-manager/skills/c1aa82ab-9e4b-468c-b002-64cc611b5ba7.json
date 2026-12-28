@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c1aa82ab-9e4b-468c-b002-64cc611b5ba7",
+  "path": "plugins/agentic-awesome-skills/skills/wellally-tech",
+  "path_key": "plugins/agentic-awesome-skills/skills/wellally-tech",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

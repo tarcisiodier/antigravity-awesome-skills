@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eb3edb67-6e6d-461b-b8cd-d131da917f79",
+  "path": "skills/git-workflow",
+  "path_key": "skills/git-workflow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d8ab0738-b2d7-4da9-bc04-135baf8b629d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/helm-charts",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/helm-charts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7d19fa8f-2f80-4160-bf13-f671f235b5ab",
+  "path": "skills/azure-mgmt-arizeaiobservabilityeval-dotnet",
+  "path_key": "skills/azure-mgmt-arizeaiobservabilityeval-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

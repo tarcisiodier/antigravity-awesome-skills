@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a3b711a7-22ef-40b5-8b3e-3611f4e2e4ac",
+  "path": "skills/vizcom",
+  "path_key": "skills/vizcom",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "363c4336-b81f-4e9d-85e5-cb708b908e8e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/windows-hardening",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/windows-hardening",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

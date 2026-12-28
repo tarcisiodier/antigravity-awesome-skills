@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ce737b82-a1b9-4845-bd64-2bcc88449c43",
+  "path": "skills/marlin-bed-leveling",
+  "path_key": "skills/marlin-bed-leveling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

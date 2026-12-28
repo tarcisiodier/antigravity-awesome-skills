@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "66c84478-6e95-4ddb-a7e2-aea8da936c30",
+  "path": "plugins/aasb-web-app/skills/frontend-developer",
+  "path_key": "plugins/aasb-web-app/skills/frontend-developer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

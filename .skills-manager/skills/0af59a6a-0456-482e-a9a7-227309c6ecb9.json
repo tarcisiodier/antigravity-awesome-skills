@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0af59a6a-0456-482e-a9a7-227309c6ecb9",
+  "path": "skills/hermes-rubric-assessment-gate",
+  "path_key": "skills/hermes-rubric-assessment-gate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

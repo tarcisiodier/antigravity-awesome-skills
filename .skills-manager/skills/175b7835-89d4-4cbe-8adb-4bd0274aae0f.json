@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "175b7835-89d4-4cbe-8adb-4bd0274aae0f",
+  "path": "plugins/aasb-aas-marketing-seo-growth/skills/copywriting",
+  "path_key": "plugins/aasb-aas-marketing-seo-growth/skills/copywriting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "559f897d-c97d-4691-93bc-a51947af449d",
+  "path": "skills/technical-change-tracker",
+  "path_key": "skills/technical-change-tracker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

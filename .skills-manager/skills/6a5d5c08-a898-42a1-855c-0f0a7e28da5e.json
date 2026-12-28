@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6a5d5c08-a898-42a1-855c-0f0a7e28da5e",
+  "path": "plugins/aasb-aas-mobile-app-builder/skills/ios-screens",
+  "path_key": "plugins/aasb-aas-mobile-app-builder/skills/ios-screens",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

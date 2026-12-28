@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c197f60a-7de5-457f-82a4-fa16b0ef999f",
+  "path": "skills/gsap-web",
+  "path_key": "skills/gsap-web",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

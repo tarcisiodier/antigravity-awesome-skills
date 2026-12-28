@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b660d6e9-3765-42f0-9feb-8bea048dc4f7",
+  "path": "skills/hunt-cors",
+  "path_key": "skills/hunt-cors",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

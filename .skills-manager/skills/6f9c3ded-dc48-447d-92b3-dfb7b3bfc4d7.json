@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6f9c3ded-dc48-447d-92b3-dfb7b3bfc4d7",
+  "path": "plugins/agentic-awesome-skills-claude/skills/cloudflare-security-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/cloudflare-security-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "118fe2f8-213d-4bb2-bfcd-b823de898308",
+  "path": "plugins/agentic-awesome-skills-claude/skills/domain-comparison-report-tool",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/domain-comparison-report-tool",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

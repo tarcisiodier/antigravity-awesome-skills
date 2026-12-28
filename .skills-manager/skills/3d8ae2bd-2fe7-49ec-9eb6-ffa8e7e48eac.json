@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3d8ae2bd-2fe7-49ec-9eb6-ffa8e7e48eac",
+  "path": "plugins/agentic-awesome-skills/skills/mmx-cli",
+  "path_key": "plugins/agentic-awesome-skills/skills/mmx-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

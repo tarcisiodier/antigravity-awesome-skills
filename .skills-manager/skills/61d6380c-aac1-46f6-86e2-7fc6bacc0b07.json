@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "61d6380c-aac1-46f6-86e2-7fc6bacc0b07",
+  "path": "plugins/agentic-awesome-skills/skills/featured-tool-schema-generator",
+  "path_key": "plugins/agentic-awesome-skills/skills/featured-tool-schema-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

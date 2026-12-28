@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f6021e0d-b64a-4c1c-a40d-6f48accbd807",
+  "path": "plugins/agentic-awesome-skills/skills/ii-commons",
+  "path_key": "plugins/agentic-awesome-skills/skills/ii-commons",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9225dd7b-321c-4e96-b149-edfa10727f8d",
+  "path": "plugins/agentic-awesome-skills/skills/signup-flow-cro",
+  "path_key": "plugins/agentic-awesome-skills/skills/signup-flow-cro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b3855607-3c2f-4d60-88d5-efd3f0019bae",
+  "path": "skills/api-rate-limit-handler",
+  "path_key": "skills/api-rate-limit-handler",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5c2aec6b-9117-4e1a-9415-f1776f4a0d82",
+  "path": "skills/boring-marketing-brand-voice",
+  "path_key": "skills/boring-marketing-brand-voice",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

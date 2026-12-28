@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0c5ba0fb-b525-4d2b-97ee-a18358d0c96c",
+  "path": "plugins/agentic-bundle-aas-automation-builder/skills/notion-automation",
+  "path_key": "plugins/agentic-bundle-aas-automation-builder/skills/notion-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

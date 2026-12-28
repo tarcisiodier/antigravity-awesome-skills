@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "79f2bde6-ac79-4df8-bfca-edd73f115224",
+  "path": "plugins/agentic-awesome-skills-claude/skills/timemoat",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/timemoat",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

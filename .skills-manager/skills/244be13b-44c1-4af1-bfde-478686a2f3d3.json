@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "244be13b-44c1-4af1-bfde-478686a2f3d3",
+  "path": "skills/code-review-ai-ai-review",
+  "path_key": "skills/code-review-ai-ai-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

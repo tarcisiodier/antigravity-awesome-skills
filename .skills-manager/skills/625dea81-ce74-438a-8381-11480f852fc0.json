@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "625dea81-ce74-438a-8381-11480f852fc0",
+  "path": "plugins/agentic-awesome-skills/skills/sea-legal-citation-research",
+  "path_key": "plugins/agentic-awesome-skills/skills/sea-legal-citation-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

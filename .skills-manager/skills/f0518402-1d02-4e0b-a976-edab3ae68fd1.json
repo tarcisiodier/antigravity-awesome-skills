@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f0518402-1d02-4e0b-a976-edab3ae68fd1",
+  "path": "skills/azure-appconfiguration-java",
+  "path_key": "skills/azure-appconfiguration-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

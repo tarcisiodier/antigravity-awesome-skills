@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4ac10fce-de47-470f-b337-2f7016ee8c0b",
+  "path": "skills/mare-liberum",
+  "path_key": "skills/mare-liberum",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "62a77e6d-f100-4f7a-8e7a-a3b663a3f7a3",
+  "path": "skills/protocol-reverse",
+  "path_key": "skills/protocol-reverse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

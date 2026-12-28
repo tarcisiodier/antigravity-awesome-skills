@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c993fe7e-598e-47c7-a506-3400c830de7b",
+  "path": "skills/drawio-diagrams",
+  "path_key": "skills/drawio-diagrams",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c8d65b59-b9e2-4ef9-aaeb-05e6d2cc7236",
+  "path": "skills/nestjs-expert",
+  "path_key": "skills/nestjs-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

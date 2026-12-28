@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e38c81b4-48d7-41b9-bc7d-cca4b0b8c1fb",
+  "path": "skills/email-issue-fixer",
+  "path_key": "skills/email-issue-fixer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

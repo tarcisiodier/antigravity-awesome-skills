@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aee7b0a2-931e-4ecd-b5cb-c7e74c57a57b",
+  "path": "skills/hunt-ssrf",
+  "path_key": "skills/hunt-ssrf",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

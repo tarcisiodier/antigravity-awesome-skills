@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef1bc2b8-4b0c-4b9e-987b-7731aaa4a46e",
+  "path": "plugins/agentic-awesome-skills/skills/startup-business-analyst-financial-projections",
+  "path_key": "plugins/agentic-awesome-skills/skills/startup-business-analyst-financial-projections",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

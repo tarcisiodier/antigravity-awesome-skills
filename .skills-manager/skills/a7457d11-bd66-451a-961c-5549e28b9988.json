@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a7457d11-bd66-451a-961c-5549e28b9988",
+  "path": "skills/vidnavigator-watch",
+  "path_key": "skills/vidnavigator-watch",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

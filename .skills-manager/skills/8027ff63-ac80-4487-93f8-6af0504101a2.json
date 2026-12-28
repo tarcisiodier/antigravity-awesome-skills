@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8027ff63-ac80-4487-93f8-6af0504101a2",
+  "path": "plugins/aasb-aas-security-engineer/skills/security-auditor",
+  "path_key": "plugins/aasb-aas-security-engineer/skills/security-auditor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

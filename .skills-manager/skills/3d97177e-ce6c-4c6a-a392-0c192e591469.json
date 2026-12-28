@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3d97177e-ce6c-4c6a-a392-0c192e591469",
+  "path": "skills/variant",
+  "path_key": "skills/variant",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

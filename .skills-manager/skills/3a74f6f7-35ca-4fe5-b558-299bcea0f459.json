@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3a74f6f7-35ca-4fe5-b558-299bcea0f459",
+  "path": "plugins/agentic-awesome-skills/skills/spec-to-code-compliance",
+  "path_key": "plugins/agentic-awesome-skills/skills/spec-to-code-compliance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "39f39941-934e-4314-831c-cda164fdb9ab",
+  "path": "skills/efficient-web-research",
+  "path_key": "skills/efficient-web-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

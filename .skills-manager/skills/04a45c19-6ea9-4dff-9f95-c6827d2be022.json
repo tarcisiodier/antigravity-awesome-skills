@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "04a45c19-6ea9-4dff-9f95-c6827d2be022",
+  "path": "plugins/agentic-awesome-skills/skills/write-swift",
+  "path_key": "plugins/agentic-awesome-skills/skills/write-swift",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "841b5f15-b11c-4679-bce0-31e84cdffa7b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-genre-shooter",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-genre-shooter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

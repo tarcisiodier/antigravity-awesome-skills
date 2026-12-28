@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "01f24769-03c8-4853-ba1a-f3f7b757b02b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/n8n-code-tool",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/n8n-code-tool",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

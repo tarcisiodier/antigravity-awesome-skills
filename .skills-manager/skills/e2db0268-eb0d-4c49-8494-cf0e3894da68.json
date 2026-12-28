@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e2db0268-eb0d-4c49-8494-cf0e3894da68",
+  "path": "plugins/agentic-awesome-skills-claude/skills/stability-ai",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/stability-ai",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "39ddba82-ba20-48af-bd72-b75c4fb6c869",
+  "path": "skills/performance-tuning",
+  "path_key": "skills/performance-tuning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

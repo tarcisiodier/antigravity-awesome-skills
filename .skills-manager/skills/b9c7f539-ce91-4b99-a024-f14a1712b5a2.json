@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b9c7f539-ce91-4b99-a024-f14a1712b5a2",
+  "path": "skills/devlog-poster",
+  "path_key": "skills/devlog-poster",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

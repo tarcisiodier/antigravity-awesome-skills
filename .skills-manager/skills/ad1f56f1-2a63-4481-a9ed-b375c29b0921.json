@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ad1f56f1-2a63-4481-a9ed-b375c29b0921",
+  "path": "skills/ad-creative-video",
+  "path_key": "skills/ad-creative-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

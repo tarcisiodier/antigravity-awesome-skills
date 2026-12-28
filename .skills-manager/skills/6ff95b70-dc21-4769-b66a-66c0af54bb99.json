@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6ff95b70-dc21-4769-b66a-66c0af54bb99",
+  "path": "plugins/agentic-awesome-skills-claude/skills/langchain-architecture",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/langchain-architecture",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

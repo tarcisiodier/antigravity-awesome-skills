@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9f048123-a9ca-46bb-88f3-2b1afa7ec826",
+  "path": "skills/boring-marketing-seo-content",
+  "path_key": "skills/boring-marketing-seo-content",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

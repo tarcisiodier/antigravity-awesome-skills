@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "016791e9-1117-4b32-942c-253be6a92ba4",
+  "path": "skills/linux-administration",
+  "path_key": "skills/linux-administration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

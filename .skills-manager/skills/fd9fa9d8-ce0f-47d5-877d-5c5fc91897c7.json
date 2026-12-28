@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fd9fa9d8-ce0f-47d5-877d-5c5fc91897c7",
+  "path": "plugins/agentic-awesome-skills/skills/prompt-engineer",
+  "path_key": "plugins/agentic-awesome-skills/skills/prompt-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

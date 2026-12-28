@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "22611397-5c60-4e9e-8b0b-3941908a63f3",
+  "path": "plugins/agentic-awesome-skills/skills/looot",
+  "path_key": "plugins/agentic-awesome-skills/skills/looot",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

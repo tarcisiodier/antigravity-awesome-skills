@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "109e7aaf-f7e8-44f2-b3a9-b694ebb28667",
+  "path": "plugins/agentic-awesome-skills/skills/logo-image-design",
+  "path_key": "plugins/agentic-awesome-skills/skills/logo-image-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

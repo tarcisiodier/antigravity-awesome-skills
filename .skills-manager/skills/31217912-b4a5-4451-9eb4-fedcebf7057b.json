@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "31217912-b4a5-4451-9eb4-fedcebf7057b",
+  "path": "skills/browser-extension-launch",
+  "path_key": "skills/browser-extension-launch",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

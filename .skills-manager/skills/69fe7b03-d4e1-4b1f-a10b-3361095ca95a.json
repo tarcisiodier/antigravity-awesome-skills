@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "69fe7b03-d4e1-4b1f-a10b-3361095ca95a",
+  "path": "plugins/agentic-awesome-skills/skills/free-design-resources",
+  "path_key": "plugins/agentic-awesome-skills/skills/free-design-resources",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

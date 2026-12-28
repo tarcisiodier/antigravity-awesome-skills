@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "97d1f60d-059c-4783-82f6-1094b67a5835",
+  "path": "plugins/agentic-awesome-skills-claude/skills/cloro-mcp",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/cloro-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

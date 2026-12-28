@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3275b889-425b-4bd1-b2bd-53248f9440eb",
+  "path": "skills/sendblue/textme",
+  "path_key": "skills/sendblue/textme",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

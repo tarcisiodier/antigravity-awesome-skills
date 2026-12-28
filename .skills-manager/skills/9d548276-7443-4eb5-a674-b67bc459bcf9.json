@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9d548276-7443-4eb5-a674-b67bc459bcf9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ci-cd-and-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ci-cd-and-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

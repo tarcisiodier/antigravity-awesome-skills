@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cef64d0a-331a-4f09-b049-1f0bab8ff138",
+  "path": "plugins/agentic-awesome-skills/skills/codebase-onboarding",
+  "path_key": "plugins/agentic-awesome-skills/skills/codebase-onboarding",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

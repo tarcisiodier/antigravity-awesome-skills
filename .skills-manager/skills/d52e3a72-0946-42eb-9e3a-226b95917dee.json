@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d52e3a72-0946-42eb-9e3a-226b95917dee",
+  "path": "plugins/agentic-awesome-skills/skills/powershell-native-exit-propagation",
+  "path_key": "plugins/agentic-awesome-skills/skills/powershell-native-exit-propagation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

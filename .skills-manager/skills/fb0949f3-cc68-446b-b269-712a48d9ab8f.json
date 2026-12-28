@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fb0949f3-cc68-446b-b269-712a48d9ab8f",
+  "path": "skills/reverse-proxy",
+  "path_key": "skills/reverse-proxy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

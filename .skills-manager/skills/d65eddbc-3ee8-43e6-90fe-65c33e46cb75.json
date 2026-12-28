@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d65eddbc-3ee8-43e6-90fe-65c33e46cb75",
+  "path": "plugins/agentic-awesome-skills-claude/skills/tax-register",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/tax-register",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

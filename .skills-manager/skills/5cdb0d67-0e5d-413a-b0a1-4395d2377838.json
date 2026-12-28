@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5cdb0d67-0e5d-413a-b0a1-4395d2377838",
+  "path": "plugins/agentic-awesome-skills-claude/skills/opentofu-migration",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/opentofu-migration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

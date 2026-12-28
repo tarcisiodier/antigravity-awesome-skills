@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "178aca61-97ab-4817-8a58-b193ab5efeba",
+  "path": "plugins/agentic-awesome-skills/skills/skyvern-browser-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/skyvern-browser-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

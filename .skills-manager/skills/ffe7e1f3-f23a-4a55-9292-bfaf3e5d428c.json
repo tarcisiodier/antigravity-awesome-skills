@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ffe7e1f3-f23a-4a55-9292-bfaf3e5d428c",
+  "path": "skills/active-directory-attacks",
+  "path_key": "skills/active-directory-attacks",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

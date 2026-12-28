@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cae0f751-45c0-4a0a-8e08-af12c5c40cc6",
+  "path": "plugins/agentic-awesome-skills/skills/geo-schema",
+  "path_key": "plugins/agentic-awesome-skills/skills/geo-schema",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

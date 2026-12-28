@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2630e19c-afb6-45df-af34-16509e736a9c",
+  "path": "plugins/agentic-awesome-skills/skills/design-spatial",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-spatial",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

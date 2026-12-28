@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "969467c1-39cb-499b-804f-07cb6b978663",
+  "path": "skills/ai-film-production",
+  "path_key": "skills/ai-film-production",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

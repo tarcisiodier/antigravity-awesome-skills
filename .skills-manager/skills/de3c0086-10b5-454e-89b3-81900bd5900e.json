@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "de3c0086-10b5-454e-89b3-81900bd5900e",
+  "path": "skills/database-backups",
+  "path_key": "skills/database-backups",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

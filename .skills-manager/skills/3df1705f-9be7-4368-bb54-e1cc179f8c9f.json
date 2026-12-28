@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3df1705f-9be7-4368-bb54-e1cc179f8c9f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/break-ai-fix-loops",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/break-ai-fix-loops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

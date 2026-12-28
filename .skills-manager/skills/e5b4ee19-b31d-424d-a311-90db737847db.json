@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e5b4ee19-b31d-424d-a311-90db737847db",
+  "path": "skills/shot-composition",
+  "path_key": "skills/shot-composition",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

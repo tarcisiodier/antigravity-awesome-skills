@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "527ea292-0532-49e3-aef9-e586db14813e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/yao-meta-skill",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/yao-meta-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

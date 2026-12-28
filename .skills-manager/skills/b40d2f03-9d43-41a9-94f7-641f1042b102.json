@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b40d2f03-9d43-41a9-94f7-641f1042b102",
+  "path": "skills/lume",
+  "path_key": "skills/lume",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

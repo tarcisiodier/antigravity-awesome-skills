@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e4c9f3c1-70d8-4379-89df-288bb497f2cf",
+  "path": "plugins/agentic-awesome-skills/skills/go-concurrency-patterns",
+  "path_key": "plugins/agentic-awesome-skills/skills/go-concurrency-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

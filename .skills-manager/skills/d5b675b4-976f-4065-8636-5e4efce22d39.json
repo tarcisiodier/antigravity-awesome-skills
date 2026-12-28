@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d5b675b4-976f-4065-8636-5e4efce22d39",
+  "path": "plugins/aasb-aas-devops-cloud/skills/incident-responder",
+  "path_key": "plugins/aasb-aas-devops-cloud/skills/incident-responder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "46047bed-4f75-4bc5-a0c5-08e5d2c0ec73",
+  "path": "skills/general-review-kernel",
+  "path_key": "skills/general-review-kernel",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

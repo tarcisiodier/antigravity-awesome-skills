@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2b70a087-5d38-40ec-92db-9484985c41b8",
+  "path": "plugins/agentic-awesome-skills/skills/emergency-card",
+  "path_key": "plugins/agentic-awesome-skills/skills/emergency-card",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

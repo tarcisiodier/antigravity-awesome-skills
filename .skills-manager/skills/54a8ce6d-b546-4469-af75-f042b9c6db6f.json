@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "54a8ce6d-b546-4469-af75-f042b9c6db6f",
+  "path": "skills/content-length-comparator",
+  "path_key": "skills/content-length-comparator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

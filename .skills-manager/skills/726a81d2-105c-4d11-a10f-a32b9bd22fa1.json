@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "726a81d2-105c-4d11-a10f-a32b9bd22fa1",
+  "path": "plugins/agentic-bundle-aas-security-engineer/skills/cloud-penetration-testing",
+  "path_key": "plugins/agentic-bundle-aas-security-engineer/skills/cloud-penetration-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

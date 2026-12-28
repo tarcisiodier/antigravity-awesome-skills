@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2f6349e5-a48a-494f-a63b-9d1ecfb3641e",
+  "path": "skills/systems-programming-rust-project",
+  "path_key": "skills/systems-programming-rust-project",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

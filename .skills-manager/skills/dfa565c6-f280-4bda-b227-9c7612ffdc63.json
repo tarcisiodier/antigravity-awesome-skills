@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dfa565c6-f280-4bda-b227-9c7612ffdc63",
+  "path": "skills/developer-sandbox",
+  "path_key": "skills/developer-sandbox",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3e947d48-d338-459e-8b98-ee80a7b64267",
+  "path": "skills/iskillz",
+  "path_key": "skills/iskillz",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

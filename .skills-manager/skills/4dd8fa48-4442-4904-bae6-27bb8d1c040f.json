@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4dd8fa48-4442-4904-bae6-27bb8d1c040f",
+  "path": "plugins/agentic-awesome-skills/skills/pdf-conversion-router",
+  "path_key": "plugins/agentic-awesome-skills/skills/pdf-conversion-router",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

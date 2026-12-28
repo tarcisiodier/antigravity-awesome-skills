@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3d70ae35-6969-43eb-85cd-b3ab96919ba5",
+  "path": "skills/dei-dashboard",
+  "path_key": "skills/dei-dashboard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

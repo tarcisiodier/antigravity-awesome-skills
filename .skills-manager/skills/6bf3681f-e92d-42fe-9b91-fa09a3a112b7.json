@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6bf3681f-e92d-42fe-9b91-fa09a3a112b7",
+  "path": "skills/review-multi-agent-orchestration",
+  "path_key": "skills/review-multi-agent-orchestration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

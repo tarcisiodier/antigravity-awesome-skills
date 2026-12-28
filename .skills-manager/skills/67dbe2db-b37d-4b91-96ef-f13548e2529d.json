@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "67dbe2db-b37d-4b91-96ef-f13548e2529d",
+  "path": "skills/threat-hunting",
+  "path_key": "skills/threat-hunting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

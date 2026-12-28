@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6909490e-4045-46f1-a818-919bbf57c891",
+  "path": "plugins/agentic-awesome-skills-claude/skills/parallel-search-mcp",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/parallel-search-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

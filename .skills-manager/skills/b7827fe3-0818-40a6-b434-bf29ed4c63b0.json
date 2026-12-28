@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b7827fe3-0818-40a6-b434-bf29ed4c63b0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/skill-installer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/skill-installer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

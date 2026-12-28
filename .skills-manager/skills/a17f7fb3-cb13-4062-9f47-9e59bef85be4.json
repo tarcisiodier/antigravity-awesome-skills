@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a17f7fb3-cb13-4062-9f47-9e59bef85be4",
+  "path": "skills/keyword-roi-calculator",
+  "path_key": "skills/keyword-roi-calculator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

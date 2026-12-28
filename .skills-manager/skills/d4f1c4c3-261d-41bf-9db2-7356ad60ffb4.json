@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d4f1c4c3-261d-41bf-9db2-7356ad60ffb4",
+  "path": "skills/itwalks",
+  "path_key": "skills/itwalks",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

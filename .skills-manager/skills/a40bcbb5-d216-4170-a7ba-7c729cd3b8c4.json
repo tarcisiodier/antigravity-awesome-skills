@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a40bcbb5-d216-4170-a7ba-7c729cd3b8c4",
+  "path": "skills/hubspot-automation",
+  "path_key": "skills/hubspot-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

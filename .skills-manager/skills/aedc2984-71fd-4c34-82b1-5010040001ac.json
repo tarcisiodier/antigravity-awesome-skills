@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aedc2984-71fd-4c34-82b1-5010040001ac",
+  "path": "plugins/agentic-awesome-skills-claude/skills/cyber-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/cyber-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

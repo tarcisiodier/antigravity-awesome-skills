@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c85c9154-0d50-442b-af96-ceccac184d75",
+  "path": "skills/tabretake",
+  "path_key": "skills/tabretake",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

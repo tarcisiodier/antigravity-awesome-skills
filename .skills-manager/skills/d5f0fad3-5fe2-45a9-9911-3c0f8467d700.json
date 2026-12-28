@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d5f0fad3-5fe2-45a9-9911-3c0f8467d700",
+  "path": "skills/tool-design",
+  "path_key": "skills/tool-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

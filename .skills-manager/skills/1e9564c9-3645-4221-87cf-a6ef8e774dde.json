@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1e9564c9-3645-4221-87cf-a6ef8e774dde",
+  "path": "skills/incident-responder",
+  "path_key": "skills/incident-responder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

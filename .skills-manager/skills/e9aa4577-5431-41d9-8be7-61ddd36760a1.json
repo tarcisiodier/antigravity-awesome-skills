@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e9aa4577-5431-41d9-8be7-61ddd36760a1",
+  "path": "plugins/agentic-awesome-skills/skills/godot-animation",
+  "path_key": "plugins/agentic-awesome-skills/skills/godot-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

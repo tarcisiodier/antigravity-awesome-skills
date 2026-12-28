@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "be37b3e1-4dc2-4761-b420-88fb57b381dc",
+  "path": "skills/gemini-api-cli",
+  "path_key": "skills/gemini-api-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

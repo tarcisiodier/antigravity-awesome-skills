@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3bdd8ec7-74fc-4536-8f9d-501cfa5f353b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/sendgrid-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/sendgrid-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

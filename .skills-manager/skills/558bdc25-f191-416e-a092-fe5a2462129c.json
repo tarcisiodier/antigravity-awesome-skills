@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "558bdc25-f191-416e-a092-fe5a2462129c",
+  "path": "skills/advanced-evaluation",
+  "path_key": "skills/advanced-evaluation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

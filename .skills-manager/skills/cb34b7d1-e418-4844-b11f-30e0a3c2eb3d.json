@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cb34b7d1-e418-4844-b11f-30e0a3c2eb3d",
+  "path": "plugins/agentic-awesome-skills/skills/clearprose-editorial",
+  "path_key": "plugins/agentic-awesome-skills/skills/clearprose-editorial",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

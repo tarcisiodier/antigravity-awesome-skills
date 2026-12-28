@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "463b9928-13cc-46ab-b363-188e0470c90d",
+  "path": "skills/leiloeiro-edital",
+  "path_key": "skills/leiloeiro-edital",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

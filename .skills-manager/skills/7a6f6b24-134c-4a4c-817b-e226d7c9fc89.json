@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7a6f6b24-134c-4a4c-817b-e226d7c9fc89",
+  "path": "plugins/agentic-awesome-skills-claude/skills/statsmodels",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/statsmodels",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

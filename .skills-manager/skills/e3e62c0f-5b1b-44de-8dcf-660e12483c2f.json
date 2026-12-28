@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e3e62c0f-5b1b-44de-8dcf-660e12483c2f",
+  "path": "plugins/agentic-bundle-oss-maintainer/skills/create-branch",
+  "path_key": "plugins/agentic-bundle-oss-maintainer/skills/create-branch",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

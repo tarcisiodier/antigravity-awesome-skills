@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "56ba6cc4-d774-4833-8ced-1e581b70f59e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ldraw-animals-and-objects",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ldraw-animals-and-objects",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

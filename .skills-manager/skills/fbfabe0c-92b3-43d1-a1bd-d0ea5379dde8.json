@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fbfabe0c-92b3-43d1-a1bd-d0ea5379dde8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-unity-export",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-unity-export",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

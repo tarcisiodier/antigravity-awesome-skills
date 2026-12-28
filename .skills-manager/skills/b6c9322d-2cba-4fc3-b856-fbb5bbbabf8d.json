@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b6c9322d-2cba-4fc3-b856-fbb5bbbabf8d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hunt-grpc",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hunt-grpc",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

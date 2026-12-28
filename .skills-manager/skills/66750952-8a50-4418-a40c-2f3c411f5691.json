@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "66750952-8a50-4418-a40c-2f3c411f5691",
+  "path": "skills/seo-drift",
+  "path_key": "skills/seo-drift",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

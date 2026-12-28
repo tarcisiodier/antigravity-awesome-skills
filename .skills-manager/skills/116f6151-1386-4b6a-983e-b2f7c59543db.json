@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "116f6151-1386-4b6a-983e-b2f7c59543db",
+  "path": "skills/comfyui-gateway",
+  "path_key": "skills/comfyui-gateway",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "92bae625-710a-4db1-96d7-f88a4a56a617",
+  "path": "skills/vitest-skill",
+  "path_key": "skills/vitest-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

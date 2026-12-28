@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5d923ecf-ca4c-4c7c-b978-d41ff5e42206",
+  "path": "skills/data-engineering-data-driven-feature",
+  "path_key": "skills/data-engineering-data-driven-feature",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c1fdda74-050b-4b92-ac4f-3bd4f957ba8c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/team-composition-analysis",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/team-composition-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

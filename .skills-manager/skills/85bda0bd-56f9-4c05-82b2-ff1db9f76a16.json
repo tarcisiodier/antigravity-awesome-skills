@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "85bda0bd-56f9-4c05-82b2-ff1db9f76a16",
+  "path": "skills/roblox-ui",
+  "path_key": "skills/roblox-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

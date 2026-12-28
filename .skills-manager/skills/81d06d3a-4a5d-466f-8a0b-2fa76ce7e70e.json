@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "81d06d3a-4a5d-466f-8a0b-2fa76ce7e70e",
+  "path": "plugins/agentic-bundle-systems-programming/skills/rust-pro",
+  "path_key": "plugins/agentic-bundle-systems-programming/skills/rust-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

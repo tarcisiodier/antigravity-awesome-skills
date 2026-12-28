@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "33f4f2fe-650f-46ef-810b-ee64a00d437e",
+  "path": "skills/n8n-validation-expert",
+  "path_key": "skills/n8n-validation-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

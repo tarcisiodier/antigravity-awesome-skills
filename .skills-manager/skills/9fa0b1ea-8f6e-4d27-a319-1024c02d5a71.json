@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9fa0b1ea-8f6e-4d27-a319-1024c02d5a71",
+  "path": "skills/copilot-delegate",
+  "path_key": "skills/copilot-delegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

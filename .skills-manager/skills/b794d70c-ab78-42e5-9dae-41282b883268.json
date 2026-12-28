@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b794d70c-ab78-42e5-9dae-41282b883268",
+  "path": "plugins/agentic-awesome-skills/skills/ldraw-design-models",
+  "path_key": "plugins/agentic-awesome-skills/skills/ldraw-design-models",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

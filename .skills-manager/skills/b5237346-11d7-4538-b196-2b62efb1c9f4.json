@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b5237346-11d7-4538-b196-2b62efb1c9f4",
+  "path": "skills/beatra-ai-video-studio",
+  "path_key": "skills/beatra-ai-video-studio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

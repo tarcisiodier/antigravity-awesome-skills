@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d3c86ea7-0e32-4e2f-8d43-84b5c924e162",
+  "path": "plugins/agentic-awesome-skills/skills/odoo-edi-connector",
+  "path_key": "plugins/agentic-awesome-skills/skills/odoo-edi-connector",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

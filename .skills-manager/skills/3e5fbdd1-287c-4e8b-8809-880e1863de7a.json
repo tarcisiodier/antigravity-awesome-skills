@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3e5fbdd1-287c-4e8b-8809-880e1863de7a",
+  "path": "skills/invariant-guard",
+  "path_key": "skills/invariant-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

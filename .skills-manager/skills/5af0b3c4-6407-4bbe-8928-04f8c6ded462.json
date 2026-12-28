@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5af0b3c4-6407-4bbe-8928-04f8c6ded462",
+  "path": "plugins/agentic-bundle-aas-api-platform-builder/skills/api-contract-testing",
+  "path_key": "plugins/agentic-bundle-aas-api-platform-builder/skills/api-contract-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

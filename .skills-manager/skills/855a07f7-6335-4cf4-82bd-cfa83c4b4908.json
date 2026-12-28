@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "855a07f7-6335-4cf4-82bd-cfa83c4b4908",
+  "path": "plugins/agentic-awesome-skills/skills/muapi-media",
+  "path_key": "plugins/agentic-awesome-skills/skills/muapi-media",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

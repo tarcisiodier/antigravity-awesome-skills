@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70edbcbe-7d1e-43fa-8031-351f450c8557",
+  "path": "plugins/agentic-bundle-aas-localization-international-growth/skills/seo-content-planner",
+  "path_key": "plugins/agentic-bundle-aas-localization-international-growth/skills/seo-content-planner",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

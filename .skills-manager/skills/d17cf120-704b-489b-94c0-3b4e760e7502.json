@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d17cf120-704b-489b-94c0-3b4e760e7502",
+  "path": "plugins/agentic-awesome-skills-claude/skills/claimable-postgres",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/claimable-postgres",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

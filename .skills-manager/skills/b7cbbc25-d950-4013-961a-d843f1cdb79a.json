@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b7cbbc25-d950-4013-961a-d843f1cdb79a",
+  "path": "plugins/agentic-awesome-skills/skills/plan-session",
+  "path_key": "plugins/agentic-awesome-skills/skills/plan-session",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2d585bd5-cb9e-40fb-8dba-81669fb5a77a",
+  "path": "plugins/agentic-awesome-skills/skills/fontsona-brand-fonts",
+  "path_key": "plugins/agentic-awesome-skills/skills/fontsona-brand-fonts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

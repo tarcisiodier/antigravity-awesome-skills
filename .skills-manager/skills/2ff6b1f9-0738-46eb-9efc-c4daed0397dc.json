@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2ff6b1f9-0738-46eb-9efc-c4daed0397dc",
+  "path": "skills/reddit-serp",
+  "path_key": "skills/reddit-serp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

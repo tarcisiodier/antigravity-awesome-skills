@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f2d3bd68-db7f-4223-9f4f-b718306bd194",
+  "path": "skills/saas-billing-ui-edge-cases",
+  "path_key": "skills/saas-billing-ui-edge-cases",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

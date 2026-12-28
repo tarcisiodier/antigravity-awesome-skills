@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6e35c87c-28b1-4ca6-a7e9-cd95aff1c2cf",
+  "path": "skills/competitor-ad-intelligence",
+  "path_key": "skills/competitor-ad-intelligence",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

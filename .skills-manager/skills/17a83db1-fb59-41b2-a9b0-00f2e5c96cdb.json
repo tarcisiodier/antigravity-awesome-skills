@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "17a83db1-fb59-41b2-a9b0-00f2e5c96cdb",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hunt-nextjs",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hunt-nextjs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

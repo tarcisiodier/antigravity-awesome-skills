@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f823de8c-c9f9-4a0b-b84e-a12f51b7b323",
+  "path": "plugins/agentic-awesome-skills/skills/ai-search-visibility-check",
+  "path_key": "plugins/agentic-awesome-skills/skills/ai-search-visibility-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "50d29cc4-c952-4728-941d-2194213d5e3e",
+  "path": "skills/file-write-crash-testing",
+  "path_key": "skills/file-write-crash-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

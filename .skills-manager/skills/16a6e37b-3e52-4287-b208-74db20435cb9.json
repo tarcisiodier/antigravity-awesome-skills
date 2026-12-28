@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "16a6e37b-3e52-4287-b208-74db20435cb9",
+  "path": "skills/geo-llmstxt",
+  "path_key": "skills/geo-llmstxt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

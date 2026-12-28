@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "11220cde-33d7-4d50-b462-126e9dbd9782",
+  "path": "plugins/agentic-awesome-skills-claude/skills/love2d-core",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/love2d-core",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

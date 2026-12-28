@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d94df935-5b9b-41ec-b997-b364049fd122",
+  "path": "skills/gltf-morph-target-order-compatibility",
+  "path_key": "skills/gltf-morph-target-order-compatibility",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

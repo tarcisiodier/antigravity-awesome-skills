@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "899edc27-ff8f-43a1-b180-936647b5d0dc",
+  "path": "skills/keyword-difficulty-estimator",
+  "path_key": "skills/keyword-difficulty-estimator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

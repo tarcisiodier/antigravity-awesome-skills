@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "757b612b-dcf0-4648-adaf-7a99c34aff66",
+  "path": "skills/omnipdf",
+  "path_key": "skills/omnipdf",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "41a8fada-3477-4cb4-8cd2-22607b9f302d",
+  "path": "plugins/agentic-bundle-aas-localization-international-growth/skills/analytics-tracking",
+  "path_key": "plugins/agentic-bundle-aas-localization-international-growth/skills/analytics-tracking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

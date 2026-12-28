@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "17d09e45-36e4-4f04-8d82-a0d5d9b29769",
+  "path": "plugins/agentic-awesome-skills-claude/skills/error-diagnostics-smart-debug",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/error-diagnostics-smart-debug",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

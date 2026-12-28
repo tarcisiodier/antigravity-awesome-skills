@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ca37c995-fb85-424f-838c-17ff64f68d76",
+  "path": "skills/n8n-code-tool",
+  "path_key": "skills/n8n-code-tool",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

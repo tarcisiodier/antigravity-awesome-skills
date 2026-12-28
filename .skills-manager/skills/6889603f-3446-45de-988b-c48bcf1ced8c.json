@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6889603f-3446-45de-988b-c48bcf1ced8c",
+  "path": "plugins/agentic-awesome-skills/skills/paid-ads",
+  "path_key": "plugins/agentic-awesome-skills/skills/paid-ads",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

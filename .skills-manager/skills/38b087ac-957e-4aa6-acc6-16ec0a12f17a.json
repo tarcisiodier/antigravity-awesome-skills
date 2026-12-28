@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "38b087ac-957e-4aa6-acc6-16ec0a12f17a",
+  "path": "skills/url-to-markdown",
+  "path_key": "skills/url-to-markdown",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

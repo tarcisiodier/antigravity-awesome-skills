@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7b892a10-f9d6-4ba7-aaed-d69e0f6051a2",
+  "path": "skills/azure-storage-queue-py",
+  "path_key": "skills/azure-storage-queue-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

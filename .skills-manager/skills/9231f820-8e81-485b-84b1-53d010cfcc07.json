@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9231f820-8e81-485b-84b1-53d010cfcc07",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-mgmt-apicenter-dotnet",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-mgmt-apicenter-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

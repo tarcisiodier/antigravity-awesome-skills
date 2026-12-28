@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9347126d-8b39-48a2-a725-a833589f21ab",
+  "path": "plugins/agentic-awesome-skills/skills/local-video-multilang-dub-sync",
+  "path_key": "plugins/agentic-awesome-skills/skills/local-video-multilang-dub-sync",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

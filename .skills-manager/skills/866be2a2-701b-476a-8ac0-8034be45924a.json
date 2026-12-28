@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "866be2a2-701b-476a-8ac0-8034be45924a",
+  "path": "skills/prisma-expert",
+  "path_key": "skills/prisma-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

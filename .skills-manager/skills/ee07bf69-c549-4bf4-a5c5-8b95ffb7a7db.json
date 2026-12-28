@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ee07bf69-c549-4bf4-a5c5-8b95ffb7a7db",
+  "path": "plugins/agentic-bundle-aas-saas-launch-revenue/skills/micro-saas-launcher",
+  "path_key": "plugins/agentic-bundle-aas-saas-launch-revenue/skills/micro-saas-launcher",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

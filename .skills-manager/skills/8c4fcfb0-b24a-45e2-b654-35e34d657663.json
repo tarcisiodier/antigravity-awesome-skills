@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8c4fcfb0-b24a-45e2-b654-35e34d657663",
+  "path": "skills/blender-meshy-3d",
+  "path_key": "skills/blender-meshy-3d",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

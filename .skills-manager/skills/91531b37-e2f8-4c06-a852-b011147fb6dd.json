@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "91531b37-e2f8-4c06-a852-b011147fb6dd",
+  "path": "skills/monetization",
+  "path_key": "skills/monetization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

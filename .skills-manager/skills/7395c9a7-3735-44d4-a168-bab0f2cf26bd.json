@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7395c9a7-3735-44d4-a168-bab0f2cf26bd",
+  "path": "skills/wrapped-video",
+  "path_key": "skills/wrapped-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

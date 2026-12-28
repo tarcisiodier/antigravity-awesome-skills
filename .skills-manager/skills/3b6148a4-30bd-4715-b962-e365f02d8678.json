@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3b6148a4-30bd-4715-b962-e365f02d8678",
+  "path": "plugins/agentic-awesome-skills/skills/makepad-font",
+  "path_key": "plugins/agentic-awesome-skills/skills/makepad-font",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

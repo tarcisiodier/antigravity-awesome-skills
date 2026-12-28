@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "32a54a7e-4ff4-47ec-9ca8-0da891ba9b95",
+  "path": "plugins/agentic-awesome-skills/skills/startup-business-analyst-business-case",
+  "path_key": "plugins/agentic-awesome-skills/skills/startup-business-analyst-business-case",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5ebc01ee-0146-4265-9df7-50cc221760e4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/aws-cost-optimizer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/aws-cost-optimizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

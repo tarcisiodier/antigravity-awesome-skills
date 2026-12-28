@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "073f7350-a7a2-4cc8-afc1-297389a04037",
+  "path": "skills/qiskit",
+  "path_key": "skills/qiskit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

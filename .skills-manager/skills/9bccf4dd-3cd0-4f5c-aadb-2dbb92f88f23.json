@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9bccf4dd-3cd0-4f5c-aadb-2dbb92f88f23",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-lookdev",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-lookdev",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

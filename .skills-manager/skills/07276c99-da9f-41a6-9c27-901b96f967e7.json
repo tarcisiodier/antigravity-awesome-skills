@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "07276c99-da9f-41a6-9c27-901b96f967e7",
+  "path": "skills/ai-snippet-generator",
+  "path_key": "skills/ai-snippet-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

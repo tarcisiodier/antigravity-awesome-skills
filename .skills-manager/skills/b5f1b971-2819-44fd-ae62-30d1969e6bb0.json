@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b5f1b971-2819-44fd-ae62-30d1969e6bb0",
+  "path": "skills/react-flow-node-ts",
+  "path_key": "skills/react-flow-node-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

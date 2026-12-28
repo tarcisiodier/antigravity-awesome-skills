@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "94bb7cef-9959-4746-a555-aa64312762a5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-communication-common-java",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-communication-common-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

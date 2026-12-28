@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "93b744e6-6091-44c2-9937-19b6d9cb9d71",
+  "path": "skills/nerdzao-elite-gemini-high",
+  "path_key": "skills/nerdzao-elite-gemini-high",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

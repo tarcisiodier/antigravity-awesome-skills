@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7fa67567-86c0-4cb6-83fd-b1723230dcfe",
+  "path": "skills/anyapp-to-personalagents",
+  "path_key": "skills/anyapp-to-personalagents",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "98154ca3-a1d6-4fe3-b7c4-8eb47991952f",
+  "path": "skills/remotion-captions",
+  "path_key": "skills/remotion-captions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

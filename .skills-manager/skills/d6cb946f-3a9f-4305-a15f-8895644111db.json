@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d6cb946f-3a9f-4305-a15f-8895644111db",
+  "path": "skills/amazon-alexa",
+  "path_key": "skills/amazon-alexa",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

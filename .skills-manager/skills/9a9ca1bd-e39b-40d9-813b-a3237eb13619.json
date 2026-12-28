@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9a9ca1bd-e39b-40d9-813b-a3237eb13619",
+  "path": "skills/monte-carlo-asset-health",
+  "path_key": "skills/monte-carlo-asset-health",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

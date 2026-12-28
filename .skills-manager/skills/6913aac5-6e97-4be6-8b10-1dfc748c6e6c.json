@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6913aac5-6e97-4be6-8b10-1dfc748c6e6c",
+  "path": "skills/bb-methodology",
+  "path_key": "skills/bb-methodology",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

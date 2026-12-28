@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c53cd48b-0446-4a6b-bf70-11ecbb5f10b4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/feraterra-arena-trading",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/feraterra-arena-trading",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

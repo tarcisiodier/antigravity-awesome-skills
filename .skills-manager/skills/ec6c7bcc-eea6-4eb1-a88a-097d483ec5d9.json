@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ec6c7bcc-eea6-4eb1-a88a-097d483ec5d9",
+  "path": "plugins/agentic-awesome-skills/skills/fp-refactor",
+  "path_key": "plugins/agentic-awesome-skills/skills/fp-refactor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "357819a7-dbae-4ce0-811d-fa6b7fe141d3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/cloud-devops",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/cloud-devops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

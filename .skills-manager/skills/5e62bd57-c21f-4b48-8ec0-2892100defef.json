@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5e62bd57-c21f-4b48-8ec0-2892100defef",
+  "path": "skills/selenium-skill",
+  "path_key": "skills/selenium-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

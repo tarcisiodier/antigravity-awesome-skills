@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a144e6b1-e4fd-4b53-bef8-1e051340b5c3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/test-driven-development",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/test-driven-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "623d757d-3577-41d1-9f75-67048d6a92ae",
+  "path": "skills/seek-and-analyze-video",
+  "path_key": "skills/seek-and-analyze-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

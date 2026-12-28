@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d426aaa2-a5cb-41ae-b253-b5bc8661a907",
+  "path": "skills/competitor-alternatives",
+  "path_key": "skills/competitor-alternatives",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

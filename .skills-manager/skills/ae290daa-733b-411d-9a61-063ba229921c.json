@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ae290daa-733b-411d-9a61-063ba229921c",
+  "path": "skills/short",
+  "path_key": "skills/short",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

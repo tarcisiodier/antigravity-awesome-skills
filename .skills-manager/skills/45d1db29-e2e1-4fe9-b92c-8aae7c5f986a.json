@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "45d1db29-e2e1-4fe9-b92c-8aae7c5f986a",
+  "path": "skills/motion-pricing",
+  "path_key": "skills/motion-pricing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

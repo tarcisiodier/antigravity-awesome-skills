@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d555a9b7-032b-4ccb-90c7-aa972ef49c6d",
+  "path": "plugins/agentic-awesome-skills/skills/rust-cargo-feature-unification",
+  "path_key": "plugins/agentic-awesome-skills/skills/rust-cargo-feature-unification",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

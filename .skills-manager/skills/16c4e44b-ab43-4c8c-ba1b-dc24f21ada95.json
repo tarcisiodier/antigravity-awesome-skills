@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "16c4e44b-ab43-4c8c-ba1b-dc24f21ada95",
+  "path": "skills/agentmail",
+  "path_key": "skills/agentmail",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

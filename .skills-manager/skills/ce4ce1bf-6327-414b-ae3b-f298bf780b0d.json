@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ce4ce1bf-6327-414b-ae3b-f298bf780b0d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/eas-simulator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/eas-simulator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

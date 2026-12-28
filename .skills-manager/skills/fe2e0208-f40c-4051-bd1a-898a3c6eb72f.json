@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fe2e0208-f40c-4051-bd1a-898a3c6eb72f",
+  "path": "plugins/aasb-odoo-erp/skills/odoo-performance-tuner",
+  "path_key": "plugins/aasb-odoo-erp/skills/odoo-performance-tuner",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

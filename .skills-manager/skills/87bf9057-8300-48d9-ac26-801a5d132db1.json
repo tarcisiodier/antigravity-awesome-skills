@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "87bf9057-8300-48d9-ac26-801a5d132db1",
+  "path": "plugins/aasb-aas-qa-test-automation/skills/screen-reader-testing",
+  "path_key": "plugins/aasb-aas-qa-test-automation/skills/screen-reader-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

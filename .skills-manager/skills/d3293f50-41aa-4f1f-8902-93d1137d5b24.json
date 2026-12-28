@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d3293f50-41aa-4f1f-8902-93d1137d5b24",
+  "path": "skills/codebase-audit-pre-push",
+  "path_key": "skills/codebase-audit-pre-push",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

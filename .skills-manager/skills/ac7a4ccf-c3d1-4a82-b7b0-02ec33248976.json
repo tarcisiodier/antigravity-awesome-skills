@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ac7a4ccf-c3d1-4a82-b7b0-02ec33248976",
+  "path": "skills/astra-edl-to-resolve-premiere",
+  "path_key": "skills/astra-edl-to-resolve-premiere",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

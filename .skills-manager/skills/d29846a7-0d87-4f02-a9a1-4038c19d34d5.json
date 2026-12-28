@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d29846a7-0d87-4f02-a9a1-4038c19d34d5",
+  "path": "plugins/agentic-awesome-skills/skills/blender-cartoon-style",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-cartoon-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

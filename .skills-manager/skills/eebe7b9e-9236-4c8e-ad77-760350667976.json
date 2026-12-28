@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eebe7b9e-9236-4c8e-ad77-760350667976",
+  "path": "plugins/agentic-awesome-skills/skills/overleaf-collaboration",
+  "path_key": "plugins/agentic-awesome-skills/skills/overleaf-collaboration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d7a84f6b-005b-4cb3-b845-0fabec3d91e2",
+  "path": "plugins/agentic-awesome-skills/skills/http-304-cache-freshening-testing",
+  "path_key": "plugins/agentic-awesome-skills/skills/http-304-cache-freshening-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a0014858-8dbf-4aed-96cf-4a9dd739734f",
+  "path": "plugins/agentic-awesome-skills/skills/read-all-adrs",
+  "path_key": "plugins/agentic-awesome-skills/skills/read-all-adrs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

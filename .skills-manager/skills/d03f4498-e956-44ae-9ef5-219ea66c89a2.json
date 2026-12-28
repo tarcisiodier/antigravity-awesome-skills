@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d03f4498-e956-44ae-9ef5-219ea66c89a2",
+  "path": "plugins/agentic-awesome-skills/skills/tivrin-job-search",
+  "path_key": "plugins/agentic-awesome-skills/skills/tivrin-job-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

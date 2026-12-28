@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "25389266-163d-4c42-a38f-33932a2afd73",
+  "path": "plugins/agentic-awesome-skills/skills/hunt-api-misconfig",
+  "path_key": "plugins/agentic-awesome-skills/skills/hunt-api-misconfig",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

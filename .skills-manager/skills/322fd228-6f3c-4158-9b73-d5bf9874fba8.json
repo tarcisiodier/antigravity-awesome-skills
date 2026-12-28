@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "322fd228-6f3c-4158-9b73-d5bf9874fba8",
+  "path": "skills/superpowers-lab",
+  "path_key": "skills/superpowers-lab",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

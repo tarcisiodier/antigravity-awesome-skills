@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "28066a80-7edd-4ffa-8046-072449831ccc",
+  "path": "plugins/agentic-awesome-skills/skills/cc-skill-strategic-compact",
+  "path_key": "plugins/agentic-awesome-skills/skills/cc-skill-strategic-compact",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70d31dbd-2956-4706-b6f0-c0a71a8c20a0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/wordpress-penetration-testing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/wordpress-penetration-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

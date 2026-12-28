@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1c7e5dbf-0c54-4d0a-98ad-2a269e224155",
+  "path": "skills/brand-motion-guidelines",
+  "path_key": "skills/brand-motion-guidelines",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

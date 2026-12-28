@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e56f7e91-1808-43e5-8bc7-5bff549a16aa",
+  "path": "plugins/agentic-awesome-skills-claude/skills/newman-cicd-integration",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/newman-cicd-integration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e297cc13-2bda-4c33-90c9-7ec6073a131a",
+  "path": "skills/bluebook-writing",
+  "path_key": "skills/bluebook-writing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

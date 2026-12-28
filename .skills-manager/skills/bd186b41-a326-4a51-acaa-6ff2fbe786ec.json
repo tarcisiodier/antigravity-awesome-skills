@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bd186b41-a326-4a51-acaa-6ff2fbe786ec",
+  "path": "skills/dsh-deepread",
+  "path_key": "skills/dsh-deepread",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9c47f020-901e-40ed-a252-9ed78f206227",
+  "path": "plugins/agentic-awesome-skills/skills/epistemic-claim-hygiene",
+  "path_key": "plugins/agentic-awesome-skills/skills/epistemic-claim-hygiene",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6a4d9b6e-ecdb-49be-9cb8-93e8e2b6caec",
+  "path": "skills/loss-aversion-designer",
+  "path_key": "skills/loss-aversion-designer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

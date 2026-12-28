@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c48b5945-ce7e-4487-83b5-15f267876fc4",
+  "path": "skills/hunt-race-condition",
+  "path_key": "skills/hunt-race-condition",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

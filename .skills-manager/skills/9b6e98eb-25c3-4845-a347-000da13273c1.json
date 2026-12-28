@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9b6e98eb-25c3-4845-a347-000da13273c1",
+  "path": "plugins/aasb-aas-data-analytics/skills/market-sizing-analysis",
+  "path_key": "plugins/aasb-aas-data-analytics/skills/market-sizing-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

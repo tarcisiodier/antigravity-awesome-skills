@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1c8e7e78-4473-4514-8610-0f85e4959637",
+  "path": "skills/stripe-supabase-billing-guard",
+  "path_key": "skills/stripe-supabase-billing-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

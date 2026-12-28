@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "da5bf824-47d9-4c57-9ebf-5fb026be175f",
+  "path": "skills/design-it/dashboard-design",
+  "path_key": "skills/design-it/dashboard-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

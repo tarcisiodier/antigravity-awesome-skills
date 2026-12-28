@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9761b9ef-af88-42cc-adf8-4a82f1112fcb",
+  "path": "plugins/agentic-awesome-skills/skills/value-curve",
+  "path_key": "plugins/agentic-awesome-skills/skills/value-curve",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

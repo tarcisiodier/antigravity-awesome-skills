@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2535e140-a323-4b01-a4a5-71713b6dea54",
+  "path": "plugins/aasb-web-app/skills/react-best-practices",
+  "path_key": "plugins/aasb-web-app/skills/react-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

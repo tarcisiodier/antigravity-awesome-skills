@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "97174601-2229-48ac-80a6-f2c380126344",
+  "path": "skills/carbonmark-carbon-retirement",
+  "path_key": "skills/carbonmark-carbon-retirement",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

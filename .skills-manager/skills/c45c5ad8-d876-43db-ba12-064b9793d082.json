@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c45c5ad8-d876-43db-ba12-064b9793d082",
+  "path": "plugins/agentic-awesome-skills-claude/skills/m365-agents-ts",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/m365-agents-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

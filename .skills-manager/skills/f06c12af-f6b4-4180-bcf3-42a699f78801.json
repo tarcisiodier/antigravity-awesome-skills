@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f06c12af-f6b4-4180-bcf3-42a699f78801",
+  "path": "plugins/agentic-awesome-skills/skills/nexrad-mosaic-construction",
+  "path_key": "plugins/agentic-awesome-skills/skills/nexrad-mosaic-construction",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

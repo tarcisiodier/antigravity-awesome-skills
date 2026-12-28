@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c0432bce-5add-4b35-85ce-5d9421aaf745",
+  "path": "skills/mirrord",
+  "path_key": "skills/mirrord",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

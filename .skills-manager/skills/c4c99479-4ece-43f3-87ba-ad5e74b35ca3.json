@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c4c99479-4ece-43f3-87ba-ad5e74b35ca3",
+  "path": "skills/viral-generator-builder",
+  "path_key": "skills/viral-generator-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

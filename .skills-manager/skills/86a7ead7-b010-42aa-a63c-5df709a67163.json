@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "86a7ead7-b010-42aa-a63c-5df709a67163",
+  "path": "skills/code-showcase-systematic-debugging",
+  "path_key": "skills/code-showcase-systematic-debugging",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

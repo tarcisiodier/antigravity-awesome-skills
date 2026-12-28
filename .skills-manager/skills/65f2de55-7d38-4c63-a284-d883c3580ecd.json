@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "65f2de55-7d38-4c63-a284-d883c3580ecd",
+  "path": "plugins/agentic-awesome-skills/skills/animated-github-profile",
+  "path_key": "plugins/agentic-awesome-skills/skills/animated-github-profile",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

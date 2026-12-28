@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e9ea6846-5bfb-47e5-9eb7-3d52b87fc6c3",
+  "path": "skills/trading-overfitting-dsr-validator",
+  "path_key": "skills/trading-overfitting-dsr-validator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

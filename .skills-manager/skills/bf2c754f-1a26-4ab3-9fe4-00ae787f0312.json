@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bf2c754f-1a26-4ab3-9fe4-00ae787f0312",
+  "path": "plugins/agentic-awesome-skills/skills/azure-storage-blob-ts",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-storage-blob-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

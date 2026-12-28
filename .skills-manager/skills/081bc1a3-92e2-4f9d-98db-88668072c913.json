@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "081bc1a3-92e2-4f9d-98db-88668072c913",
+  "path": "plugins/agentic-awesome-skills/skills/swiftui-performance-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/swiftui-performance-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "232bead4-1d47-4316-ae88-7c5d53bb6f15",
+  "path": "skills/film-crew",
+  "path_key": "skills/film-crew",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

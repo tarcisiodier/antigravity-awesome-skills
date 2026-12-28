@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "714f9194-8912-4149-8cba-ab949aa6409a",
+  "path": "skills/lesson-generator",
+  "path_key": "skills/lesson-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

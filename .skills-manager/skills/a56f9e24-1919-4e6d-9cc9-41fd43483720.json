@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a56f9e24-1919-4e6d-9cc9-41fd43483720",
+  "path": "plugins/agentic-awesome-skills/skills/nx-workspace-patterns",
+  "path_key": "plugins/agentic-awesome-skills/skills/nx-workspace-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

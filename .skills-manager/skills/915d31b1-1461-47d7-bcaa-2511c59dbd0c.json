@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "915d31b1-1461-47d7-bcaa-2511c59dbd0c",
+  "path": "plugins/agentic-awesome-skills/skills/spec-driven-development",
+  "path_key": "plugins/agentic-awesome-skills/skills/spec-driven-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eedbb512-7d9c-4cb3-8ec9-1b88d45f9c30",
+  "path": "skills/opentype-gvar-axis-coverage-audit",
+  "path_key": "skills/opentype-gvar-axis-coverage-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

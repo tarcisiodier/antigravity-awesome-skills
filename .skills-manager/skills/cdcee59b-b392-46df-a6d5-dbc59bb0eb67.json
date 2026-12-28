@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cdcee59b-b392-46df-a6d5-dbc59bb0eb67",
+  "path": "plugins/agentic-awesome-skills/skills/azure-resource-manager-durabletask-dotnet",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-resource-manager-durabletask-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ecabe657-1697-467d-a5a0-8f986ec3aff7",
+  "path": "plugins/agentic-awesome-skills/skills/doc-coauthoring",
+  "path_key": "plugins/agentic-awesome-skills/skills/doc-coauthoring",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d28331f7-2c7f-4ee8-9e75-9a491c6068ba",
+  "path": "skills/ai-content-outline-generator",
+  "path_key": "skills/ai-content-outline-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

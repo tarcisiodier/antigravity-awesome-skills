@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7d0ac8c3-3957-4b6c-85e4-5b2b2c98296c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/python-csv-newline-preservation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/python-csv-newline-preservation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

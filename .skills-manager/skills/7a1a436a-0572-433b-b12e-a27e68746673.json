@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7a1a436a-0572-433b-b12e-a27e68746673",
+  "path": "skills/memory-safety-patterns",
+  "path_key": "skills/memory-safety-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e040b3fe-de15-4295-905d-a468b877bcdd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/anyapp-to-personalagents",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/anyapp-to-personalagents",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

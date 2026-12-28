@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "59139b8c-7b9e-401b-ada5-88add17d19c7",
+  "path": "skills/monte-carlo-monitoring-advisor",
+  "path_key": "skills/monte-carlo-monitoring-advisor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "72017050-a9fd-4e91-9f79-f98ae38192a2",
+  "path": "plugins/agentic-awesome-skills/skills/blender-director",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-director",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

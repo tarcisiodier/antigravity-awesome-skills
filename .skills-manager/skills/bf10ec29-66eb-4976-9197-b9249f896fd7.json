@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bf10ec29-66eb-4976-9197-b9249f896fd7",
+  "path": "skills/huggingface-tool-builder",
+  "path_key": "skills/huggingface-tool-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

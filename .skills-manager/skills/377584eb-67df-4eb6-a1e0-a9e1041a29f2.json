@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "377584eb-67df-4eb6-a1e0-a9e1041a29f2",
+  "path": "skills/lint-and-validate",
+  "path_key": "skills/lint-and-validate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

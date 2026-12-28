@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b2ac72b8-863b-4edc-8250-8f244fa1ccca",
+  "path": "plugins/agentic-awesome-skills/skills/tailwind-design-system",
+  "path_key": "plugins/agentic-awesome-skills/skills/tailwind-design-system",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

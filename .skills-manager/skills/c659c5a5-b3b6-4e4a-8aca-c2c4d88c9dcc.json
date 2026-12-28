@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c659c5a5-b3b6-4e4a-8aca-c2c4d88c9dcc",
+  "path": "plugins/agentic-awesome-skills/skills/lognorm",
+  "path_key": "plugins/agentic-awesome-skills/skills/lognorm",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

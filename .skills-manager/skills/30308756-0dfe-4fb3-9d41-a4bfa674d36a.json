@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "30308756-0dfe-4fb3-9d41-a4bfa674d36a",
+  "path": "skills/readability-score-calculator",
+  "path_key": "skills/readability-score-calculator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

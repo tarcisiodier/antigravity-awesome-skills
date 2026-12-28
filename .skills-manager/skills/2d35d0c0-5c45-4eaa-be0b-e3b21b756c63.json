@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2d35d0c0-5c45-4eaa-be0b-e3b21b756c63",
+  "path": "plugins/aasb-aas-localization-international-growth/skills/copywriting",
+  "path_key": "plugins/aasb-aas-localization-international-growth/skills/copywriting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

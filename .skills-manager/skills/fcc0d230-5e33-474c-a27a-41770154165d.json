@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fcc0d230-5e33-474c-a27a-41770154165d",
+  "path": "skills/startup-metrics-framework",
+  "path_key": "skills/startup-metrics-framework",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

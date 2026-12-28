@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "73b75f20-70ba-40d7-aad9-6922765940c4",
+  "path": "skills/powershell-whatif-child-process",
+  "path_key": "skills/powershell-whatif-child-process",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

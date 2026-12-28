@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e7c2729e-61d8-407d-ba1c-de5e243cd4a3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/swiftui-expert-skill",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/swiftui-expert-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

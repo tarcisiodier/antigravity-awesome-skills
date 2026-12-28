@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1705543a-8054-4abf-8c43-0e059b1ef2bb",
+  "path": "plugins/agentic-awesome-skills/skills/screenshots",
+  "path_key": "plugins/agentic-awesome-skills/skills/screenshots",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

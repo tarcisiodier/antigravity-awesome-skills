@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "395db5e4-6c51-43ce-95a1-8d648bdc4dc3",
+  "path": "plugins/agentic-awesome-skills/skills/wiki-researcher",
+  "path_key": "plugins/agentic-awesome-skills/skills/wiki-researcher",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

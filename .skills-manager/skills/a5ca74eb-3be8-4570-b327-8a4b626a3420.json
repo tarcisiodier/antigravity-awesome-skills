@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a5ca74eb-3be8-4570-b327-8a4b626a3420",
+  "path": "plugins/agentic-awesome-skills-claude/skills/n8n-workflow-patterns",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/n8n-workflow-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

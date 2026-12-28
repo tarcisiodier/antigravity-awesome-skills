@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b59a7769-62b8-4cc4-990a-18a2c58d630c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/change-management",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/change-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

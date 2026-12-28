@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bf9c0902-c57e-42b2-96a5-048d67859946",
+  "path": "skills/nexrad-product-access",
+  "path_key": "skills/nexrad-product-access",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

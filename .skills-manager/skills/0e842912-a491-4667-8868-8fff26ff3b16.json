@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e842912-a491-4667-8868-8fff26ff3b16",
+  "path": "skills/clean-code-guard",
+  "path_key": "skills/clean-code-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

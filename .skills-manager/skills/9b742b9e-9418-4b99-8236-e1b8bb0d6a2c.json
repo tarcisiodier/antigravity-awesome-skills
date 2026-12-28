@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9b742b9e-9418-4b99-8236-e1b8bb0d6a2c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/local-legal-seo-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/local-legal-seo-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

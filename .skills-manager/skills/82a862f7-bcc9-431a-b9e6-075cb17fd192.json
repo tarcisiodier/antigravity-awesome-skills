@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "82a862f7-bcc9-431a-b9e6-075cb17fd192",
+  "path": "skills/compare-ai-chats",
+  "path_key": "skills/compare-ai-chats",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

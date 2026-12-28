@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "46bebdae-afd4-4dd4-b911-42753ad9cf56",
+  "path": "skills/anti-sycophancy",
+  "path_key": "skills/anti-sycophancy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

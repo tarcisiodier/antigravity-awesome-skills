@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d1e41818-4e18-4126-a66c-309f242375a3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-security-keyvault-keys-java",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-security-keyvault-keys-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

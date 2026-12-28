@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eda3793e-b33a-48a8-8626-1294821515f7",
+  "path": "skills/partspec",
+  "path_key": "skills/partspec",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

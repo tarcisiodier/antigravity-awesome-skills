@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4e5687f8-2d32-490d-bca2-347bb14846e4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/pennylane",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/pennylane",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

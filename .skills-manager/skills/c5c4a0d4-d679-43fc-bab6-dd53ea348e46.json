@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c5c4a0d4-d679-43fc-bab6-dd53ea348e46",
+  "path": "plugins/agentic-awesome-skills/skills/azure-messaging-webpubsub-java",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-messaging-webpubsub-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

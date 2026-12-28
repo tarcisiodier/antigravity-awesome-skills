@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c995e009-7063-4925-9f2a-e7587dc89bf6",
+  "path": "plugins/agentic-awesome-skills/skills/publora-social-posting",
+  "path_key": "plugins/agentic-awesome-skills/skills/publora-social-posting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fff9b0ec-cf4c-4310-82e6-f88b6e0e5302",
+  "path": "skills/onnx-opset-compatibility-audit",
+  "path_key": "skills/onnx-opset-compatibility-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

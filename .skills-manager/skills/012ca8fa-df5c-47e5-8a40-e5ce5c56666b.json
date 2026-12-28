@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "012ca8fa-df5c-47e5-8a40-e5ce5c56666b",
+  "path": "plugins/agentic-awesome-skills/skills/super-code/rust",
+  "path_key": "plugins/agentic-awesome-skills/skills/super-code/rust",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

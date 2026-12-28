@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cb18189f-4b80-44df-982e-d3e566741ebd",
+  "path": "skills/threejs-shaders",
+  "path_key": "skills/threejs-shaders",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

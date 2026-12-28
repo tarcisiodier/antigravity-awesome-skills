@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7a3b8379-ffdb-49ed-bc40-74a81a621855",
+  "path": "plugins/agentic-awesome-skills-claude/skills/xss-html-injection",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/xss-html-injection",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

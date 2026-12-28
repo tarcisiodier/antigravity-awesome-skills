@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9d0881db-2afe-4b52-9955-b62e1d22fe4b",
+  "path": "skills/boring-marketing-newsletter",
+  "path_key": "skills/boring-marketing-newsletter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

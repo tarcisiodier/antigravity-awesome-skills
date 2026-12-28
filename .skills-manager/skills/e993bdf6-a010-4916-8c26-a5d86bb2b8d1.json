@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e993bdf6-a010-4916-8c26-a5d86bb2b8d1",
+  "path": "plugins/agentic-awesome-skills/skills/light-rsi",
+  "path_key": "plugins/agentic-awesome-skills/skills/light-rsi",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

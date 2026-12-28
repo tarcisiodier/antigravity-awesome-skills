@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f72dfef4-67c8-489d-8f14-8e26fd369e97",
+  "path": "plugins/agentic-awesome-skills/skills/ui-score",
+  "path_key": "plugins/agentic-awesome-skills/skills/ui-score",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

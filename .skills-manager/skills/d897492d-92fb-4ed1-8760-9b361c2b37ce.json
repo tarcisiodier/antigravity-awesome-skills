@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d897492d-92fb-4ed1-8760-9b361c2b37ce",
+  "path": "skills/explorable-labs",
+  "path_key": "skills/explorable-labs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

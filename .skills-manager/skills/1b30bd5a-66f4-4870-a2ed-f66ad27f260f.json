@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1b30bd5a-66f4-4870-a2ed-f66ad27f260f",
+  "path": "skills/photographing-software",
+  "path_key": "skills/photographing-software",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "38022249-8344-4760-bf2d-a11252bc71eb",
+  "path": "plugins/agentic-awesome-skills-claude/skills/odoo-manufacturing-advisor",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/odoo-manufacturing-advisor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

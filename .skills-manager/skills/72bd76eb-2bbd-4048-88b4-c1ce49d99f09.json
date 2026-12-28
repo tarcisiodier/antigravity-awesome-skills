@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "72bd76eb-2bbd-4048-88b4-c1ce49d99f09",
+  "path": "skills/notification-reminder-hub",
+  "path_key": "skills/notification-reminder-hub",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

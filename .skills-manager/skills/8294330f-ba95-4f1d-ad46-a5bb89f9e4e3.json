@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8294330f-ba95-4f1d-ad46-a5bb89f9e4e3",
+  "path": "skills/apple-notes-search",
+  "path_key": "skills/apple-notes-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

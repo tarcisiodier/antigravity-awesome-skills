@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "66252ceb-328f-4987-9f4c-627a5d50293e",
+  "path": "plugins/agentic-awesome-skills/skills/didyouread",
+  "path_key": "plugins/agentic-awesome-skills/skills/didyouread",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "485fb7f2-dd1c-4c28-9e71-a94936a88973",
+  "path": "skills/startup-it-troubleshooting",
+  "path_key": "skills/startup-it-troubleshooting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

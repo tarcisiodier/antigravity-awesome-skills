@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b4c0df31-84fa-40b1-9ed0-ecf21c82dd64",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-mgmt-apimanagement-py",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-mgmt-apimanagement-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

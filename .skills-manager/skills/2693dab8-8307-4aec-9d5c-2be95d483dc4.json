@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2693dab8-8307-4aec-9d5c-2be95d483dc4",
+  "path": "skills/local-video-multilang-dub-sync",
+  "path_key": "skills/local-video-multilang-dub-sync",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

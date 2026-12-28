@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4887ba84-c244-461d-a4b8-f0549c05a922",
+  "path": "skills/tapline-search-api",
+  "path_key": "skills/tapline-search-api",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

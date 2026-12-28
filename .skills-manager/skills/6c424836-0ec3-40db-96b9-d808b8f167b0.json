@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6c424836-0ec3-40db-96b9-d808b8f167b0",
+  "path": "plugins/agentic-awesome-skills/skills/marketing-ideas",
+  "path_key": "plugins/agentic-awesome-skills/skills/marketing-ideas",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

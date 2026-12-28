@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "500e3462-d813-427e-a204-5193b1629a15",
+  "path": "skills/variant-analysis",
+  "path_key": "skills/variant-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

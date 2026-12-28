@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aa822852-9bee-4776-8ae4-9033a83b3164",
+  "path": "skills/azure-mgmt-fabric-dotnet",
+  "path_key": "skills/azure-mgmt-fabric-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

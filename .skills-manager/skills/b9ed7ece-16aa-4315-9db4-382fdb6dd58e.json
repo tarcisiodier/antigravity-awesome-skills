@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b9ed7ece-16aa-4315-9db4-382fdb6dd58e",
+  "path": "plugins/agentic-awesome-skills/skills/design-it/claymorphism",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-it/claymorphism",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

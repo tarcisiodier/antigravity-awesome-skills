@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "006e9e71-c71e-4d8f-940c-27b3d510212b",
+  "path": "skills/observability-cloud-planning",
+  "path_key": "skills/observability-cloud-planning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

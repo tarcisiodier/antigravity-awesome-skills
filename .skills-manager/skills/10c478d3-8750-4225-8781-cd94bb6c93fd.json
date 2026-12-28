@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "10c478d3-8750-4225-8781-cd94bb6c93fd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/suno-lyrics-to-song",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/suno-lyrics-to-song",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

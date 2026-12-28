@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e3be177b-5c10-4220-8aa6-4b7f4cf6606d",
+  "path": "skills/motion-assets",
+  "path_key": "skills/motion-assets",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

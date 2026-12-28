@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a384a874-1873-446a-8f7a-75fd337d4b3b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/supply-chain-attack-recon",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/supply-chain-attack-recon",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e4bbfd55-603e-4e68-8fb6-2f31d96141f1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/threejs-textures",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/threejs-textures",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

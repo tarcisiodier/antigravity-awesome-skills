@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1c0099a7-a679-451a-a274-7e5cd0ec0ffb",
+  "path": "plugins/agentic-awesome-skills/skills/webflow-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/webflow-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

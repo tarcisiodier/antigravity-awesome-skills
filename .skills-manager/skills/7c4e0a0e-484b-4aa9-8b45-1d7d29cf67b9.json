@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7c4e0a0e-484b-4aa9-8b45-1d7d29cf67b9",
+  "path": "skills/error-debugging-error-trace",
+  "path_key": "skills/error-debugging-error-trace",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

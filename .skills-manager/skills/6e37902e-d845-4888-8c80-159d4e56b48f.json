@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6e37902e-d845-4888-8c80-159d4e56b48f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/conductor-revert",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/conductor-revert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

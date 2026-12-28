@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "540d3308-4fce-47ca-b3ba-7016d1a5bbfd",
+  "path": "skills/leiloeiro-juridico",
+  "path_key": "skills/leiloeiro-juridico",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

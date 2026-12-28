@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "672b694e-baef-41d1-b8e8-77ae94547570",
+  "path": "skills/ldraw-recipes-and-python",
+  "path_key": "skills/ldraw-recipes-and-python",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

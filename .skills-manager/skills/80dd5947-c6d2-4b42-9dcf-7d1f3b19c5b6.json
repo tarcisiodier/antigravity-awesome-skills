@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "80dd5947-c6d2-4b42-9dcf-7d1f3b19c5b6",
+  "path": "skills/eol-resistor-calculator",
+  "path_key": "skills/eol-resistor-calculator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

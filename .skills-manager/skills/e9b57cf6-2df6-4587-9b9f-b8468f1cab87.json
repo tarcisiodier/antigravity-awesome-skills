@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e9b57cf6-2df6-4587-9b9f-b8468f1cab87",
+  "path": "plugins/agentic-awesome-skills-claude/skills/slideops",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/slideops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

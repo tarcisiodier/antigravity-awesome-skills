@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "96ca85f7-bdef-482f-8005-c44c51206c2c",
+  "path": "plugins/agentic-awesome-skills/skills/weather-model-data-fetching",
+  "path_key": "plugins/agentic-awesome-skills/skills/weather-model-data-fetching",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

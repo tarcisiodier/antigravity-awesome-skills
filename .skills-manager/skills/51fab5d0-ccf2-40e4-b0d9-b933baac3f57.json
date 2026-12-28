@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "51fab5d0-ccf2-40e4-b0d9-b933baac3f57",
+  "path": "skills/reel-zach-3d-films",
+  "path_key": "skills/reel-zach-3d-films",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

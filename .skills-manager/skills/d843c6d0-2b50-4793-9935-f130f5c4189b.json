@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d843c6d0-2b50-4793-9935-f130f5c4189b",
+  "path": "skills/wiki-changelog",
+  "path_key": "skills/wiki-changelog",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

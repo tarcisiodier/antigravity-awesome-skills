@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "333fbea3-bc50-439c-9894-0791ee1227d6",
+  "path": "skills/fitness-analyzer",
+  "path_key": "skills/fitness-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

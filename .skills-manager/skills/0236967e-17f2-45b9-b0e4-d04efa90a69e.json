@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0236967e-17f2-45b9-b0e4-d04efa90a69e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/lightning-architecture-review",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/lightning-architecture-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

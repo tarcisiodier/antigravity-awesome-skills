@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6f6122a7-7301-49aa-b37f-4b0cecf6a9c4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/unified-ai-gateway",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/unified-ai-gateway",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

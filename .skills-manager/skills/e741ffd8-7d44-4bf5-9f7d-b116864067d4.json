@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e741ffd8-7d44-4bf5-9f7d-b116864067d4",
+  "path": "skills/kdp-latex-book-typesetting",
+  "path_key": "skills/kdp-latex-book-typesetting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "daba06d8-afad-4938-beb5-b0999aa17632",
+  "path": "plugins/aasb-design-studio/skills/write-design-md",
+  "path_key": "plugins/aasb-design-studio/skills/write-design-md",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

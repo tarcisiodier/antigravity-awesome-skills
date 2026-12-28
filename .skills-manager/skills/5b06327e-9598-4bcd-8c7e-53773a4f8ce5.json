@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5b06327e-9598-4bcd-8c7e-53773a4f8ce5",
+  "path": "skills/zero-trust",
+  "path_key": "skills/zero-trust",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

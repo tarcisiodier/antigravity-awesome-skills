@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1d7fb2b3-cdaf-4194-8212-f83294536f65",
+  "path": "skills/mapshroom",
+  "path_key": "skills/mapshroom",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

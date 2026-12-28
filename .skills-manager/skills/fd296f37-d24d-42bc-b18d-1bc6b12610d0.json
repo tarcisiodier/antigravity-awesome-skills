@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fd296f37-d24d-42bc-b18d-1bc6b12610d0",
+  "path": "skills/claimable-postgres",
+  "path_key": "skills/claimable-postgres",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

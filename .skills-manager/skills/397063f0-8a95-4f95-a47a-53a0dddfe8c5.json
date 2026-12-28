@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "397063f0-8a95-4f95-a47a-53a0dddfe8c5",
+  "path": "skills/ai-schema-generator",
+  "path_key": "skills/ai-schema-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

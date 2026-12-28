@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "afad5f6e-89c9-4fc9-aa95-ec16cc7b0b7b",
+  "path": "plugins/agentic-awesome-skills/skills/rust-tokio-mpsc-send-cancellation",
+  "path_key": "plugins/agentic-awesome-skills/skills/rust-tokio-mpsc-send-cancellation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

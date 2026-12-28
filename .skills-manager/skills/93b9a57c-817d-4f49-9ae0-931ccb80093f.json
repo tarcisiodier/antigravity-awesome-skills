@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "93b9a57c-817d-4f49-9ae0-931ccb80093f",
+  "path": "skills/hunt-exceptional-conditions",
+  "path_key": "skills/hunt-exceptional-conditions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

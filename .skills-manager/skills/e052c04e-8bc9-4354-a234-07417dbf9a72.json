@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e052c04e-8bc9-4354-a234-07417dbf9a72",
+  "path": "skills/blender-environment-artist",
+  "path_key": "skills/blender-environment-artist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "918b78cf-de7b-41b4-a1a8-fa73dfb6af34",
+  "path": "skills/terraform-aws-modules",
+  "path_key": "skills/terraform-aws-modules",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6a4b86e9-cc7f-4906-888c-0a1777048569",
+  "path": "skills/seo-hreflang",
+  "path_key": "skills/seo-hreflang",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

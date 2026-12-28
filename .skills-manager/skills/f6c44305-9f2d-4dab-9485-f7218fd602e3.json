@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f6c44305-9f2d-4dab-9485-f7218fd602e3",
+  "path": "plugins/agentic-awesome-skills/skills/vibe-code-auditor",
+  "path_key": "plugins/agentic-awesome-skills/skills/vibe-code-auditor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

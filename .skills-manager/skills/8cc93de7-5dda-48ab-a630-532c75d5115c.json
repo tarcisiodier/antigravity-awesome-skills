@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8cc93de7-5dda-48ab-a630-532c75d5115c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/onboarding-psychologist",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/onboarding-psychologist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "111ffaea-01a5-4074-a3e0-5e3b0a769867",
+  "path": "skills/launch-strategy",
+  "path_key": "skills/launch-strategy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

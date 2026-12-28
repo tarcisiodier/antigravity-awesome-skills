@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f37fc6c8-cf76-4b41-8c23-18350e411fa8",
+  "path": "plugins/agentic-awesome-skills/skills/firmware-pentest",
+  "path_key": "plugins/agentic-awesome-skills/skills/firmware-pentest",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

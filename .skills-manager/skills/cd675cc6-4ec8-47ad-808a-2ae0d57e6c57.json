@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cd675cc6-4ec8-47ad-808a-2ae0d57e6c57",
+  "path": "plugins/agentic-awesome-skills/skills/stir-check",
+  "path_key": "plugins/agentic-awesome-skills/skills/stir-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

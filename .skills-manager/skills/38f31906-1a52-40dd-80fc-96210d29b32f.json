@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "38f31906-1a52-40dd-80fc-96210d29b32f",
+  "path": "plugins/agentic-awesome-skills/skills/bash-defensive-patterns",
+  "path_key": "plugins/agentic-awesome-skills/skills/bash-defensive-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

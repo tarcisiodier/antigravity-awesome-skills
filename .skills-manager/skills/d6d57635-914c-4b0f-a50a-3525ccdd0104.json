@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d6d57635-914c-4b0f-a50a-3525ccdd0104",
+  "path": "skills/local-keyword-generator",
+  "path_key": "skills/local-keyword-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

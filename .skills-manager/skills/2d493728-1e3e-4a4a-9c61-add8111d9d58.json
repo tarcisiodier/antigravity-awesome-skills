@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2d493728-1e3e-4a4a-9c61-add8111d9d58",
+  "path": "plugins/agentic-awesome-skills/skills/c-pro",
+  "path_key": "plugins/agentic-awesome-skills/skills/c-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

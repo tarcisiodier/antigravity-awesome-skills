@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6c1441dc-3de8-4922-bd19-f7933e1fb242",
+  "path": "plugins/agentic-awesome-skills-claude/skills/geo-proposal",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/geo-proposal",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

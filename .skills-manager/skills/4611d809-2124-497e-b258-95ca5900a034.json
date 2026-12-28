@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4611d809-2124-497e-b258-95ca5900a034",
+  "path": "skills/ponder",
+  "path_key": "skills/ponder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

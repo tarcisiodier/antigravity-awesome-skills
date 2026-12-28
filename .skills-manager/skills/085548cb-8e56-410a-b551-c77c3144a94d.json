@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "085548cb-8e56-410a-b551-c77c3144a94d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ai-blog-intro-writer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ai-blog-intro-writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a3dc0b76-f255-404a-8340-fa48c8250a83",
+  "path": "plugins/agentic-awesome-skills/skills/matematico-tao",
+  "path_key": "plugins/agentic-awesome-skills/skills/matematico-tao",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6895e295-301b-4bf7-a7b3-b24c762ab358",
+  "path": "plugins/agentic-bundle-aas-automation-builder/skills/shopify-automation",
+  "path_key": "plugins/agentic-bundle-aas-automation-builder/skills/shopify-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

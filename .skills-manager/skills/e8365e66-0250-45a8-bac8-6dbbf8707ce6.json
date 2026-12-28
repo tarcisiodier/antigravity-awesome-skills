@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e8365e66-0250-45a8-bac8-6dbbf8707ce6",
+  "path": "skills/api-design-principles",
+  "path_key": "skills/api-design-principles",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

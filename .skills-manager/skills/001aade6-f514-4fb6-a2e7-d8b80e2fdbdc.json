@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "001aade6-f514-4fb6-a2e7-d8b80e2fdbdc",
+  "path": "plugins/agentic-awesome-skills/skills/monte-carlo-performance-diagnosis",
+  "path_key": "plugins/agentic-awesome-skills/skills/monte-carlo-performance-diagnosis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

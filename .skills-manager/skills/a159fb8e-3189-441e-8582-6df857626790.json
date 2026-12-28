@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a159fb8e-3189-441e-8582-6df857626790",
+  "path": "plugins/agentic-awesome-skills/skills/backup-recovery",
+  "path_key": "plugins/agentic-awesome-skills/skills/backup-recovery",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

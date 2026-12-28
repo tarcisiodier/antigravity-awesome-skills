@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e8c8d093-a332-412b-8101-607a5acd834e",
+  "path": "skills/online-community-research",
+  "path_key": "skills/online-community-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

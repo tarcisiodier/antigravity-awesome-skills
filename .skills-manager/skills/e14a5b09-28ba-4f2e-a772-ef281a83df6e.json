@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e14a5b09-28ba-4f2e-a772-ef281a83df6e",
+  "path": "skills/service-mesh",
+  "path_key": "skills/service-mesh",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

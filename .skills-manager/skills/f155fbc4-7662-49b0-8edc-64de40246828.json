@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f155fbc4-7662-49b0-8edc-64de40246828",
+  "path": "plugins/agentic-awesome-skills/skills/grok-delegate",
+  "path_key": "plugins/agentic-awesome-skills/skills/grok-delegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ba50616f-ea36-49ea-a21f-7fb1c8ee4838",
+  "path": "plugins/aasb-oss-maintainer/skills/documentation-templates",
+  "path_key": "plugins/aasb-oss-maintainer/skills/documentation-templates",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a159992b-76b5-4650-a490-4db194d5f305",
+  "path": "plugins/agentic-awesome-skills-claude/skills/leiloeiro-mercado",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/leiloeiro-mercado",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

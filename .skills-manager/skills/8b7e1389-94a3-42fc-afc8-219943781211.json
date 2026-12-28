@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8b7e1389-94a3-42fc-afc8-219943781211",
+  "path": "skills/events-activities",
+  "path_key": "skills/events-activities",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

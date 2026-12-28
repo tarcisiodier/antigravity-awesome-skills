@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c0efd1f5-8775-4ce1-81d5-40c2d5b54255",
+  "path": "skills/ddd-context-mapping",
+  "path_key": "skills/ddd-context-mapping",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

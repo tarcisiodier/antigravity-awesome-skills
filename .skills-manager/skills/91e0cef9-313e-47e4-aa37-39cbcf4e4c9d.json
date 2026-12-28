@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "91e0cef9-313e-47e4-aa37-39cbcf4e4c9d",
+  "path": "skills/neon-object-storage",
+  "path_key": "skills/neon-object-storage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

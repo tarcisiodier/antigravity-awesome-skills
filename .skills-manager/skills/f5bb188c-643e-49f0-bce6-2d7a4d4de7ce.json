@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f5bb188c-643e-49f0-bce6-2d7a4d4de7ce",
+  "path": "skills/mqtt5-session-recovery-testing",
+  "path_key": "skills/mqtt5-session-recovery-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

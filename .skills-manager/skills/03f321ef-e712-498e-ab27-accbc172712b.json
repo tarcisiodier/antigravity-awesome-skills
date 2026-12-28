@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "03f321ef-e712-498e-ab27-accbc172712b",
+  "path": "plugins/aasb-aas-mobile-app-builder/skills/expo-deployment",
+  "path_key": "plugins/aasb-aas-mobile-app-builder/skills/expo-deployment",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

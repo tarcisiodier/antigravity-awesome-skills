@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "346f49ec-6a46-4f3d-a9dd-f284f295de19",
+  "path": "skills/ffuf-web-fuzzing",
+  "path_key": "skills/ffuf-web-fuzzing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

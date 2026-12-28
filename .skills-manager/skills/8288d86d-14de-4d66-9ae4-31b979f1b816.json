@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8288d86d-14de-4d66-9ae4-31b979f1b816",
+  "path": "skills/programmatic-seo",
+  "path_key": "skills/programmatic-seo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

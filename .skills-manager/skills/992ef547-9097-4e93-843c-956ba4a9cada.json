@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "992ef547-9097-4e93-843c-956ba4a9cada",
+  "path": "plugins/agentic-awesome-skills/skills/plc-program-design",
+  "path_key": "plugins/agentic-awesome-skills/skills/plc-program-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

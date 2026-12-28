@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8fe214c6-6712-4733-9665-12e392c9edf7",
+  "path": "skills/new-relic",
+  "path_key": "skills/new-relic",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

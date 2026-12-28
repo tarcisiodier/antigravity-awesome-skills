@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c7f53109-beff-4b28-8194-804741924558",
+  "path": "skills/sparkray",
+  "path_key": "skills/sparkray",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

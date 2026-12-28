@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c9c92534-8294-445d-8469-b4e04dab3469",
+  "path": "skills/opentype-composite-glyph-reference-audit",
+  "path_key": "skills/opentype-composite-glyph-reference-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

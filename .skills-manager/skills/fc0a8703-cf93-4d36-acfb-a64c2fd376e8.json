@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fc0a8703-cf93-4d36-acfb-a64c2fd376e8",
+  "path": "skills/objection-preemptor",
+  "path_key": "skills/objection-preemptor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

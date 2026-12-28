@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "530d0209-019b-4ac4-9e41-7e761390b919",
+  "path": "plugins/agentic-awesome-skills/skills/ui-tokens",
+  "path_key": "plugins/agentic-awesome-skills/skills/ui-tokens",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

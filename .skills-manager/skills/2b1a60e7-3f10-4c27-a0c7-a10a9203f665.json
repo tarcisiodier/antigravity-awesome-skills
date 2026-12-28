@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2b1a60e7-3f10-4c27-a0c7-a10a9203f665",
+  "path": "skills/memory-forensics",
+  "path_key": "skills/memory-forensics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

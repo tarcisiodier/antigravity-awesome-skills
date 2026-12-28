@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3673eb2d-8ea5-4590-8aa4-39f221f44999",
+  "path": "plugins/agentic-awesome-skills/skills/blender-dark-gritty-mood",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-dark-gritty-mood",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

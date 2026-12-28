@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2f1c4c75-9e30-4da4-a3f1-6e49c5eea086",
+  "path": "skills/go-playwright",
+  "path_key": "skills/go-playwright",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

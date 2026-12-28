@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6a202e59-f30d-47eb-96f1-41121faf47fe",
+  "path": "plugins/agentic-awesome-skills-claude/skills/seo-authority-builder",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/seo-authority-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

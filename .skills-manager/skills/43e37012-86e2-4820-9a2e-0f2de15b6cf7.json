@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "43e37012-86e2-4820-9a2e-0f2de15b6cf7",
+  "path": "skills/apify-influencer-discovery",
+  "path_key": "skills/apify-influencer-discovery",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

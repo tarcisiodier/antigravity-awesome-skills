@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ec5dbdfd-5f0c-4ea0-ab2e-70b0562acac0",
+  "path": "skills/vercel-vgpu",
+  "path_key": "skills/vercel-vgpu",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

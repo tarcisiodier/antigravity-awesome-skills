@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "84471a14-bdcb-4d07-b89d-48c390537c14",
+  "path": "plugins/agentic-awesome-skills-claude/skills/context-kit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/context-kit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

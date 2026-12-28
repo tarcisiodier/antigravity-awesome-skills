@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c456a717-5ca3-4a8b-bbca-8492a85958f3",
+  "path": "skills/signup-flow-cro",
+  "path_key": "skills/signup-flow-cro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

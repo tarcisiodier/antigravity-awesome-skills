@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e0b8e318-187d-4018-87ab-b1f4b53dc0c2",
+  "path": "plugins/agentic-awesome-skills/skills/magic-hour-image-to-video",
+  "path_key": "plugins/agentic-awesome-skills/skills/magic-hour-image-to-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

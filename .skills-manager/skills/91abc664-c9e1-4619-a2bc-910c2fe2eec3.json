@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "91abc664-c9e1-4619-a2bc-910c2fe2eec3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/antigravity-workflows",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/antigravity-workflows",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

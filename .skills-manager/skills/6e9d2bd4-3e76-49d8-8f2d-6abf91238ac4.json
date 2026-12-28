@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6e9d2bd4-3e76-49d8-8f2d-6abf91238ac4",
+  "path": "skills/blender-folk-horror-style",
+  "path_key": "skills/blender-folk-horror-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

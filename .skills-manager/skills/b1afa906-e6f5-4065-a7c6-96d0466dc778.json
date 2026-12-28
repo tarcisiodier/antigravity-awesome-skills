@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b1afa906-e6f5-4065-a7c6-96d0466dc778",
+  "path": "plugins/agentic-awesome-skills/skills/rust-roxmltree-expanded-names",
+  "path_key": "plugins/agentic-awesome-skills/skills/rust-roxmltree-expanded-names",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

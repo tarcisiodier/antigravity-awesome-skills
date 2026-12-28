@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "05158dc7-762d-4074-9057-313aff16c0a5",
+  "path": "skills/seo-aeo-content-cluster",
+  "path_key": "skills/seo-aeo-content-cluster",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

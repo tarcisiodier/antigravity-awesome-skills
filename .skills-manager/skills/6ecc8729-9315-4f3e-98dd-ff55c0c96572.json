@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6ecc8729-9315-4f3e-98dd-ff55c0c96572",
+  "path": "plugins/agentic-bundle-aas-agent-mcp-builder/skills/llm-app-patterns",
+  "path_key": "plugins/agentic-bundle-aas-agent-mcp-builder/skills/llm-app-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

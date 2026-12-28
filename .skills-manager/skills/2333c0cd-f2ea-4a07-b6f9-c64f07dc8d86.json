@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2333c0cd-f2ea-4a07-b6f9-c64f07dc8d86",
+  "path": "skills/accessible-list-reordering",
+  "path_key": "skills/accessible-list-reordering",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

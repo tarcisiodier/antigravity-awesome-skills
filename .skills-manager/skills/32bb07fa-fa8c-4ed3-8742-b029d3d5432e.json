@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "32bb07fa-fa8c-4ed3-8742-b029d3d5432e",
+  "path": "skills/effect-smol-effect-development",
+  "path_key": "skills/effect-smol-effect-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

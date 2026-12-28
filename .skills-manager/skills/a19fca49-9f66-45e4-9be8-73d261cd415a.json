@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a19fca49-9f66-45e4-9be8-73d261cd415a",
+  "path": "skills/web3-testing",
+  "path_key": "skills/web3-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

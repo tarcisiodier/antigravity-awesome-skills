@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5b25877a-668b-4171-9fc5-49f84fc3d35e",
+  "path": "skills/async-python-patterns",
+  "path_key": "skills/async-python-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

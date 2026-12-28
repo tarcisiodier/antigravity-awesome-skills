@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2c55b1a4-804a-45bc-a653-6753b89774e2",
+  "path": "plugins/agentic-bundle-design-studio/skills/accessibility-compliance-accessibility-audit",
+  "path_key": "plugins/agentic-bundle-design-studio/skills/accessibility-compliance-accessibility-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

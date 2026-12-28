@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6656e819-666d-4df8-9e3f-30057bef8c05",
+  "path": "plugins/agentic-awesome-skills/skills/krexa",
+  "path_key": "plugins/agentic-awesome-skills/skills/krexa",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

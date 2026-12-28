@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "27913c57-6c3b-4039-8318-005f211bbd28",
+  "path": "skills/postmortem-writing",
+  "path_key": "skills/postmortem-writing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

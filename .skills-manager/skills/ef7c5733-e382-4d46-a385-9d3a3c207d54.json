@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef7c5733-e382-4d46-a385-9d3a3c207d54",
+  "path": "plugins/agentic-awesome-skills-claude/skills/conductor-manage",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/conductor-manage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

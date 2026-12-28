@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "44a224d4-cc06-46ae-bb80-8e210752a326",
+  "path": "plugins/agentic-awesome-skills/skills/leiloeiro-risco",
+  "path_key": "plugins/agentic-awesome-skills/skills/leiloeiro-risco",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

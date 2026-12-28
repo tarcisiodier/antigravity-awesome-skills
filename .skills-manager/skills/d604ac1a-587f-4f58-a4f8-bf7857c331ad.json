@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d604ac1a-587f-4f58-a4f8-bf7857c331ad",
+  "path": "skills/ai-engineering-toolkit",
+  "path_key": "skills/ai-engineering-toolkit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

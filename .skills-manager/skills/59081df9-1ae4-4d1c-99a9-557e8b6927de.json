@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "59081df9-1ae4-4d1c-99a9-557e8b6927de",
+  "path": "skills/context7-auto-research",
+  "path_key": "skills/context7-auto-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

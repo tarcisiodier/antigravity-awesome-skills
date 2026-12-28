@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "efc8a94f-c0a9-45ae-8e35-d07996a40580",
+  "path": "skills/lightweight-charts-react-components",
+  "path_key": "skills/lightweight-charts-react-components",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

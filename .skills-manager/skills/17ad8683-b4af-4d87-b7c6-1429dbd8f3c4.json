@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "17ad8683-b4af-4d87-b7c6-1429dbd8f3c4",
+  "path": "skills/okta-attack",
+  "path_key": "skills/okta-attack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

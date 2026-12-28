@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "65eab8e7-7786-4b35-9b6b-70a93cf008e5",
+  "path": "plugins/agentic-awesome-skills/skills/trtc-push",
+  "path_key": "plugins/agentic-awesome-skills/skills/trtc-push",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

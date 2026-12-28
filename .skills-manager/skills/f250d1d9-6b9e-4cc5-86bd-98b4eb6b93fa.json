@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f250d1d9-6b9e-4cc5-86bd-98b4eb6b93fa",
+  "path": "skills/monthly-closing-statements",
+  "path_key": "skills/monthly-closing-statements",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

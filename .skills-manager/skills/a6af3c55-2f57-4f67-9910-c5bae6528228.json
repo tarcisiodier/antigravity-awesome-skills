@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a6af3c55-2f57-4f67-9910-c5bae6528228",
+  "path": "skills/django-perf-review",
+  "path_key": "skills/django-perf-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

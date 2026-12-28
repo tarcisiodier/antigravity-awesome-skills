@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f0274abc-70b5-4725-9106-dad2fb03e842",
+  "path": "plugins/agentic-awesome-skills-claude/skills/api-onboarding",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/api-onboarding",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

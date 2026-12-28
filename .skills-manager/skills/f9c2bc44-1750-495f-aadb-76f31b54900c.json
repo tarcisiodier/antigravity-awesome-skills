@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f9c2bc44-1750-495f-aadb-76f31b54900c",
+  "path": "skills/godot-export",
+  "path_key": "skills/godot-export",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

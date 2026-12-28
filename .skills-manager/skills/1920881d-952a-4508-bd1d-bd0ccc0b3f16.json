@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1920881d-952a-4508-bd1d-bd0ccc0b3f16",
+  "path": "plugins/agentic-bundle-commerce-payments/skills/plaid-fintech",
+  "path_key": "plugins/agentic-bundle-commerce-payments/skills/plaid-fintech",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

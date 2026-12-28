@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "217036d4-cef9-4d18-baeb-c03c4d1e9d8b",
+  "path": "skills/chord-token-holders",
+  "path_key": "skills/chord-token-holders",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

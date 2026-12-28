@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8e2896a0-463b-4733-a07a-9b3dc0c93694",
+  "path": "plugins/agentic-awesome-skills/skills/wikivectors",
+  "path_key": "plugins/agentic-awesome-skills/skills/wikivectors",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

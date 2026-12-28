@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fbb4edb6-23af-4550-a40f-46f82f6e6c83",
+  "path": "plugins/agentic-awesome-skills/skills/expo-examples",
+  "path_key": "plugins/agentic-awesome-skills/skills/expo-examples",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

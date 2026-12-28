@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6754b7ef-231e-4e70-b98b-ad7f05156adf",
+  "path": "skills/blender-visual-console-eras",
+  "path_key": "skills/blender-visual-console-eras",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

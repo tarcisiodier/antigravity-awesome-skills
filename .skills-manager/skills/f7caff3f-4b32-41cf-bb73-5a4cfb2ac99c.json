@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f7caff3f-4b32-41cf-bb73-5a4cfb2ac99c",
+  "path": "plugins/agentic-bundle-aas-data-analytics/skills/ab-test-setup",
+  "path_key": "plugins/agentic-bundle-aas-data-analytics/skills/ab-test-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

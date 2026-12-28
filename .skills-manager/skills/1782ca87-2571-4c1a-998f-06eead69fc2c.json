@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1782ca87-2571-4c1a-998f-06eead69fc2c",
+  "path": "skills/dos-verify-done-claims",
+  "path_key": "skills/dos-verify-done-claims",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8857e6e7-3c01-4fad-9a2e-3d53c2f38ae8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/mathguard",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/mathguard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

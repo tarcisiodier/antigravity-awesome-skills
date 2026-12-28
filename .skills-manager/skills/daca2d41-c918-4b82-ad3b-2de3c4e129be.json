@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "daca2d41-c918-4b82-ad3b-2de3c4e129be",
+  "path": "plugins/agentic-awesome-skills/skills/closed-loop-delivery",
+  "path_key": "plugins/agentic-awesome-skills/skills/closed-loop-delivery",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

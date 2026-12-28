@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "59563f8d-5bba-4885-8bfb-22943be68fe7",
+  "path": "plugins/agentic-awesome-skills/skills/go-rod-master",
+  "path_key": "plugins/agentic-awesome-skills/skills/go-rod-master",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

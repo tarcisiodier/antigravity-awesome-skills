@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9da14257-ac3d-4cd8-8fab-e59ac9668331",
+  "path": "plugins/agentic-bundle-systems-programming/skills/golang-pro",
+  "path_key": "plugins/agentic-bundle-systems-programming/skills/golang-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

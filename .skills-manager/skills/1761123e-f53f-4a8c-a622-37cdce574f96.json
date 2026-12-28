@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1761123e-f53f-4a8c-a622-37cdce574f96",
+  "path": "skills/test-guard",
+  "path_key": "skills/test-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

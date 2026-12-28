@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d9f0c7f7-30ea-4dc8-9e00-bec33e17c2ac",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hf-mem",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hf-mem",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

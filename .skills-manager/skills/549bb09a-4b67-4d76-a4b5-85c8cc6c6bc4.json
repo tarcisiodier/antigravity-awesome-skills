@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "549bb09a-4b67-4d76-a4b5-85c8cc6c6bc4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/mqtt5-session-recovery-testing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/mqtt5-session-recovery-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

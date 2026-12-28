@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d733fee2-26be-4986-92ba-a166c75d58ba",
+  "path": "plugins/agentic-awesome-skills-claude/skills/game-feel",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/game-feel",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

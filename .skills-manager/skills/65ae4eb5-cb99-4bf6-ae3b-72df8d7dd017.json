@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "65ae4eb5-cb99-4bf6-ae3b-72df8d7dd017",
+  "path": "skills/improve-ui",
+  "path_key": "skills/improve-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

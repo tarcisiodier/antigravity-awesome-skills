@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e3a05d8d-9b18-4ab9-9715-7e7a67171916",
+  "path": "skills/pagespeed-enhancer",
+  "path_key": "skills/pagespeed-enhancer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

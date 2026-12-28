@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4b81d4fb-7a9d-4592-8b86-d92a8475fb89",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-texture-workflow",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-texture-workflow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "77f22c14-1d29-4732-8793-9d8c95c591a6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/outreachagent",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/outreachagent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

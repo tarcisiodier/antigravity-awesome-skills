@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6f222af3-1121-4e9a-82a3-5d68c5144afe",
+  "path": "plugins/agentic-awesome-skills-claude/skills/skill-suggester",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/skill-suggester",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

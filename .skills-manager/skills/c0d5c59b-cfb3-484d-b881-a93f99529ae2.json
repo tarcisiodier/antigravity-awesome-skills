@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c0d5c59b-cfb3-484d-b881-a93f99529ae2",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hunt-spa-api",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hunt-spa-api",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

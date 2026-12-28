@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c683146e-74b7-4d7d-9f25-0d94392c99ff",
+  "path": "skills/ai-agent-evaluation-benchmarking",
+  "path_key": "skills/ai-agent-evaluation-benchmarking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

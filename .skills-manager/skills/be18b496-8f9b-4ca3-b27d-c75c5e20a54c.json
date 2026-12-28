@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "be18b496-8f9b-4ca3-b27d-c75c5e20a54c",
+  "path": "plugins/agentic-awesome-skills/skills/mimikflow-hot-leads-rundown",
+  "path_key": "plugins/agentic-awesome-skills/skills/mimikflow-hot-leads-rundown",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

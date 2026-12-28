@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "11e3f127-1c79-4eeb-be7f-3cd17e01f8e2",
+  "path": "skills/evolution-concept",
+  "path_key": "skills/evolution-concept",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2d7b4e3c-3d55-43e9-af6c-2198a5a26d3c",
+  "path": "plugins/agentic-awesome-skills/skills/geopackage-rtree-id-envelope-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/geopackage-rtree-id-envelope-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

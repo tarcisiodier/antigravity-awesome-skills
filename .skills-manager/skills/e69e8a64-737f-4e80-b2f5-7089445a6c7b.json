@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e69e8a64-737f-4e80-b2f5-7089445a6c7b",
+  "path": "skills/jobs-to-be-done-analyst",
+  "path_key": "skills/jobs-to-be-done-analyst",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

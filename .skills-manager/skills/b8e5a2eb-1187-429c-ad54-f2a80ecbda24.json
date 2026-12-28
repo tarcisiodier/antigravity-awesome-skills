@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b8e5a2eb-1187-429c-ad54-f2a80ecbda24",
+  "path": "skills/hugging-face-gradio",
+  "path_key": "skills/hugging-face-gradio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

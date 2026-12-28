@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8f1657c2-3168-47c6-a75b-50a99ecd4bb1",
+  "path": "skills/tailwind-design-system",
+  "path_key": "skills/tailwind-design-system",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

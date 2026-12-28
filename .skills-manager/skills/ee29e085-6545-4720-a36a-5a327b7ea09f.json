@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ee29e085-6545-4720-a36a-5a327b7ea09f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/libreoffice/base",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/libreoffice/base",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

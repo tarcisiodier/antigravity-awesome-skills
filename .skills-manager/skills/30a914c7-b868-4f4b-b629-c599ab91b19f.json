@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "30a914c7-b868-4f4b-b629-c599ab91b19f",
+  "path": "skills/timemoat",
+  "path_key": "skills/timemoat",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

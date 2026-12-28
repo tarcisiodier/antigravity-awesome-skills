@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c4195bc9-0f52-466d-9cb7-3d3f89d5f04d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/git-workflow",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/git-workflow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

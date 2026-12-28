@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f158e4a5-0ad5-4530-9b65-4ab9c6ac8e14",
+  "path": "skills/vexor",
+  "path_key": "skills/vexor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

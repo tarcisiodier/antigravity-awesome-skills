@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2389866b-fcbf-446f-b0c1-3c4181b3e587",
+  "path": "skills/hunt-nodejs",
+  "path_key": "skills/hunt-nodejs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

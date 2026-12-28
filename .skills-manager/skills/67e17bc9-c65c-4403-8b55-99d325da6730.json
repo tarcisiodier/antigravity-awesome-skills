@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "67e17bc9-c65c-4403-8b55-99d325da6730",
+  "path": "skills/trtc-chat-ohos",
+  "path_key": "skills/trtc-chat-ohos",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

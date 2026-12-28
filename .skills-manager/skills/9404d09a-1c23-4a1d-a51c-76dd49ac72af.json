@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9404d09a-1c23-4a1d-a51c-76dd49ac72af",
+  "path": "plugins/agentic-awesome-skills/skills/writing-great-skills",
+  "path_key": "plugins/agentic-awesome-skills/skills/writing-great-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

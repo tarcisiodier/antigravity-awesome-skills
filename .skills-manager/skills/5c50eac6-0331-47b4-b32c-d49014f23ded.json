@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5c50eac6-0331-47b4-b32c-d49014f23ded",
+  "path": "skills/verifeed-skillguard",
+  "path_key": "skills/verifeed-skillguard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

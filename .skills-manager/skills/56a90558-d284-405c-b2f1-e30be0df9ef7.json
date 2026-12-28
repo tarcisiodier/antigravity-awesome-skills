@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "56a90558-d284-405c-b2f1-e30be0df9ef7",
+  "path": "skills/brand-guidelines-anthropic",
+  "path_key": "skills/brand-guidelines-anthropic",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

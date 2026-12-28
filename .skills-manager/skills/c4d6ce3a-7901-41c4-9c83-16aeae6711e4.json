@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c4d6ce3a-7901-41c4-9c83-16aeae6711e4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ab-testing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ab-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

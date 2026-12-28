@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "47222870-4c72-4589-be45-8009cd18664f",
+  "path": "skills/app-lifecycle",
+  "path_key": "skills/app-lifecycle",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

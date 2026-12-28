@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b4c60cbd-a01d-4459-b5fc-9d6b7ddd4454",
+  "path": "skills/http-vary-variant-selection-testing",
+  "path_key": "skills/http-vary-variant-selection-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

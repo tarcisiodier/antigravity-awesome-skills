@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "29591d7a-a189-46d9-9068-967c1e026148",
+  "path": "plugins/agentic-awesome-skills/skills/local-schema-builder",
+  "path_key": "plugins/agentic-awesome-skills/skills/local-schema-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "da04d056-1f9c-4b02-8834-03342aecdf12",
+  "path": "plugins/agentic-awesome-skills-claude/skills/seo-roast",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/seo-roast",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

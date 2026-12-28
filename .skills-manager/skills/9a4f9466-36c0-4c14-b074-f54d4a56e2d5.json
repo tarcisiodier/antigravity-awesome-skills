@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9a4f9466-36c0-4c14-b074-f54d4a56e2d5",
+  "path": "skills/webgl-animation-threejs-animation",
+  "path_key": "skills/webgl-animation-threejs-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

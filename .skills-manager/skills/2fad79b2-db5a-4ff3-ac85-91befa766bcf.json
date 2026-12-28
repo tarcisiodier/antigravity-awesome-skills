@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2fad79b2-db5a-4ff3-ac85-91befa766bcf",
+  "path": "skills/gcp-cloud-run",
+  "path_key": "skills/gcp-cloud-run",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

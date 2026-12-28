@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "77b524b8-b11e-490d-9180-73d079bc9a5b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/boring-marketing-lead-magnet",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/boring-marketing-lead-magnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

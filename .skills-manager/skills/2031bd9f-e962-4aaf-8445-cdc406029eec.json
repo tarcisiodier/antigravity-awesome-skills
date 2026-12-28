@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2031bd9f-e962-4aaf-8445-cdc406029eec",
+  "path": "plugins/agentic-awesome-skills-claude/skills/yann-lecun-tecnico",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/yann-lecun-tecnico",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4cf691aa-e023-4374-b1a2-6b328ae7b87f",
+  "path": "skills/post-quantum-crypto-research",
+  "path_key": "skills/post-quantum-crypto-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

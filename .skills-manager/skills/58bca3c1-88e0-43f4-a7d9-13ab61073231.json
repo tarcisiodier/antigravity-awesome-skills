@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "58bca3c1-88e0-43f4-a7d9-13ab61073231",
+  "path": "skills/hls-subtitle-rendition-group-audit",
+  "path_key": "skills/hls-subtitle-rendition-group-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

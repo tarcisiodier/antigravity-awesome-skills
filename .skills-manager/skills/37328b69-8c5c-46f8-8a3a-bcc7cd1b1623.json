@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "37328b69-8c5c-46f8-8a3a-bcc7cd1b1623",
+  "path": "plugins/agentic-bundle-odoo-erp/skills/odoo-security-rules",
+  "path_key": "plugins/agentic-bundle-odoo-erp/skills/odoo-security-rules",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

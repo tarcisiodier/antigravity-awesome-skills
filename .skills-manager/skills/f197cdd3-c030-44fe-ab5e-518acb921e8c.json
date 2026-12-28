@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f197cdd3-c030-44fe-ab5e-518acb921e8c",
+  "path": "plugins/agentic-awesome-skills/skills/x402-bazaar-check",
+  "path_key": "plugins/agentic-awesome-skills/skills/x402-bazaar-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7f27ef3a-2e7c-41f7-bead-55284438d9b2",
+  "path": "plugins/agentic-awesome-skills/skills/block-storage",
+  "path_key": "plugins/agentic-awesome-skills/skills/block-storage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef72b702-7760-4299-ab60-1da05f12364d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/web-design-system",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/web-design-system",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef52eb19-9c38-4bac-a1a8-738f5a65310e",
+  "path": "plugins/agentic-awesome-skills/skills/calibrate-first",
+  "path_key": "plugins/agentic-awesome-skills/skills/calibrate-first",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8fd6bccc-0acf-4606-8ba3-b3a435e691ce",
+  "path": "skills/ux-feedback",
+  "path_key": "skills/ux-feedback",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

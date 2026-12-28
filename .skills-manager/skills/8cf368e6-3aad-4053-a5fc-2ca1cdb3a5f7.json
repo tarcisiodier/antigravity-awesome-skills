@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8cf368e6-3aad-4053-a5fc-2ca1cdb3a5f7",
+  "path": "skills/agent-memory-discipline",
+  "path_key": "skills/agent-memory-discipline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

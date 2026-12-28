@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "658e8967-49a6-4aee-b20f-444de4d2e992",
+  "path": "skills/code-documentation-code-explain",
+  "path_key": "skills/code-documentation-code-explain",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

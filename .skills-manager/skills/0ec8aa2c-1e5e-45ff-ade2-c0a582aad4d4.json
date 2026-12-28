@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0ec8aa2c-1e5e-45ff-ade2-c0a582aad4d4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/meme-coin-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/meme-coin-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

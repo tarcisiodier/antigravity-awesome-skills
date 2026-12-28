@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cfb748ad-3483-4e84-b7cb-e8e9e463f28f",
+  "path": "skills/magic-hour-image-to-video",
+  "path_key": "skills/magic-hour-image-to-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

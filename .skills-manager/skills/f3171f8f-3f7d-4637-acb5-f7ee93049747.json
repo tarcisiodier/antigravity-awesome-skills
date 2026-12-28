@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f3171f8f-3f7d-4637-acb5-f7ee93049747",
+  "path": "skills/blockrun",
+  "path_key": "skills/blockrun",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

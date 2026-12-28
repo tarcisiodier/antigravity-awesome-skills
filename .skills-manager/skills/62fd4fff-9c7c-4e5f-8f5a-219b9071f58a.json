@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "62fd4fff-9c7c-4e5f-8f5a-219b9071f58a",
+  "path": "skills/docs-as-marketing",
+  "path_key": "skills/docs-as-marketing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

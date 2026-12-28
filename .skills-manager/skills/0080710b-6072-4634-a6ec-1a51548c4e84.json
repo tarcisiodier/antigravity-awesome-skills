@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0080710b-6072-4634-a6ec-1a51548c4e84",
+  "path": "plugins/agentic-awesome-skills/skills/calendly-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/calendly-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

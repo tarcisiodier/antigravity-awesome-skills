@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3bdfa675-5ff0-4409-831d-1aee484d4e0b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/bridge-asset-identity",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/bridge-asset-identity",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

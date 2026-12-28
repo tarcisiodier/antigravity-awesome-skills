@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f4727609-d9da-4a36-ad19-0b777cf20810",
+  "path": "plugins/agentic-awesome-skills/skills/presentation-video",
+  "path_key": "plugins/agentic-awesome-skills/skills/presentation-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

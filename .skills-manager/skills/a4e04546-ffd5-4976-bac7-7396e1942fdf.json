@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a4e04546-ffd5-4976-bac7-7396e1942fdf",
+  "path": "skills/network-101",
+  "path_key": "skills/network-101",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

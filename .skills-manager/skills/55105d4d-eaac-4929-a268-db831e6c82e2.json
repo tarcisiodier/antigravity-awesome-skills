@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "55105d4d-eaac-4929-a268-db831e6c82e2",
+  "path": "plugins/agentic-awesome-skills/skills/figma-designer",
+  "path_key": "plugins/agentic-awesome-skills/skills/figma-designer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

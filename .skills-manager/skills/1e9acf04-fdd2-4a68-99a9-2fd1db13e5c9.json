@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1e9acf04-fdd2-4a68-99a9-2fd1db13e5c9",
+  "path": "skills/expo-deployment",
+  "path_key": "skills/expo-deployment",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

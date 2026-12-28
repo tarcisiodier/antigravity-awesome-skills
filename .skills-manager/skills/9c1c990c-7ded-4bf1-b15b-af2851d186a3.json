@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9c1c990c-7ded-4bf1-b15b-af2851d186a3",
+  "path": "skills/hunt-rag-vector",
+  "path_key": "skills/hunt-rag-vector",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

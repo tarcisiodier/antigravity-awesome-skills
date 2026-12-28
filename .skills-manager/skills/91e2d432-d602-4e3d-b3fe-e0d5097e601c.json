@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "91e2d432-d602-4e3d-b3fe-e0d5097e601c",
+  "path": "plugins/agentic-bundle-aas-data-analytics/skills/business-analyst",
+  "path_key": "plugins/agentic-bundle-aas-data-analytics/skills/business-analyst",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

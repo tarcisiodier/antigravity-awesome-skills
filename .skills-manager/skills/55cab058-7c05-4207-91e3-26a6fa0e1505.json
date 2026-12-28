@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "55cab058-7c05-4207-91e3-26a6fa0e1505",
+  "path": "skills/recruitment-pipeline",
+  "path_key": "skills/recruitment-pipeline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

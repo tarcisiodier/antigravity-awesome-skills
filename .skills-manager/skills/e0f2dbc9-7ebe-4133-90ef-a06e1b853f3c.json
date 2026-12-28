@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e0f2dbc9-7ebe-4133-90ef-a06e1b853f3c",
+  "path": "plugins/agentic-bundle-aas-saas-launch-revenue/skills/pricing-strategy",
+  "path_key": "plugins/agentic-bundle-aas-saas-launch-revenue/skills/pricing-strategy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

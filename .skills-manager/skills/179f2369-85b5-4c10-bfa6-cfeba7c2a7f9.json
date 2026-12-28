@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "179f2369-85b5-4c10-bfa6-cfeba7c2a7f9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/health-trend-analyzer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/health-trend-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "28c57d6a-d787-4415-8c70-4c91e09fba8e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/render-reel",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/render-reel",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

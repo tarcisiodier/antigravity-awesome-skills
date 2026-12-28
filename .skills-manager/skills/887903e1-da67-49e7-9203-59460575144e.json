@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "887903e1-da67-49e7-9203-59460575144e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/dox-init",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/dox-init",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

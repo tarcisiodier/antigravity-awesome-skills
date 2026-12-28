@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "07d12607-27a7-4921-9910-a70082fbb329",
+  "path": "skills/animejs-animation",
+  "path_key": "skills/animejs-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

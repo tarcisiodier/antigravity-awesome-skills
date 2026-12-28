@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "efb35204-a310-48a9-be75-3dea2867366b",
+  "path": "skills/terraform-provider-lock-platform-audit",
+  "path_key": "skills/terraform-provider-lock-platform-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

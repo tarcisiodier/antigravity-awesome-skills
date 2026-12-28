@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b02232e7-035c-4a07-89d3-1cce8c239226",
+  "path": "plugins/agentic-awesome-skills-claude/skills/crossframe-debate",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/crossframe-debate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

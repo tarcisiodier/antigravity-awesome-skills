@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2eb50667-cc20-4b1e-a379-b0b5c935f51f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ethical-hacking-methodology",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ethical-hacking-methodology",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

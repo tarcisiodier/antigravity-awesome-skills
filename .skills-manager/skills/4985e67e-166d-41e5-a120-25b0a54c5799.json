@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4985e67e-166d-41e5-a120-25b0a54c5799",
+  "path": "plugins/agentic-awesome-skills/skills/feature-flags",
+  "path_key": "plugins/agentic-awesome-skills/skills/feature-flags",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

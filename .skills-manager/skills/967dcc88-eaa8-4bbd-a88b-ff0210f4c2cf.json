@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "967dcc88-eaa8-4bbd-a88b-ff0210f4c2cf",
+  "path": "skills/aws-serverless",
+  "path_key": "skills/aws-serverless",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

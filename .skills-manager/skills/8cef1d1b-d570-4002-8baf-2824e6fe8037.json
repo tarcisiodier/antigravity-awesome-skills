@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8cef1d1b-d570-4002-8baf-2824e6fe8037",
+  "path": "plugins/agentic-awesome-skills-claude/skills/create-issue-gate",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/create-issue-gate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bd80abc2-dd51-49bd-b267-56b270ecf863",
+  "path": "plugins/agentic-bundle-aas-saas-launch-revenue/skills/referral-program",
+  "path_key": "plugins/agentic-bundle-aas-saas-launch-revenue/skills/referral-program",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

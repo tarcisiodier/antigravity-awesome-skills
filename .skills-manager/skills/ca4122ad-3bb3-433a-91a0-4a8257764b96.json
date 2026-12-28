@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ca4122ad-3bb3-433a-91a0-4a8257764b96",
+  "path": "plugins/agentic-awesome-skills/skills/convertkit-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/convertkit-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

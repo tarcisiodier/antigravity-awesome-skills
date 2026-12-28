@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7ba8f88c-c21f-4b3a-a14e-70d322d7f335",
+  "path": "skills/ypipe-open-medical-reasoning",
+  "path_key": "skills/ypipe-open-medical-reasoning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

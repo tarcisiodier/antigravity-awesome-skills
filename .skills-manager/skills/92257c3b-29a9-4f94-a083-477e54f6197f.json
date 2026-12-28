@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "92257c3b-29a9-4f94-a083-477e54f6197f",
+  "path": "plugins/agentic-awesome-skills/skills/flatpak-sandbox-permission-delta-review",
+  "path_key": "plugins/agentic-awesome-skills/skills/flatpak-sandbox-permission-delta-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

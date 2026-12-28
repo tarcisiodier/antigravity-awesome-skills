@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6aedfc4f-2e0b-4a3b-8fcc-009fe0275f00",
+  "path": "skills/threejs-geometry",
+  "path_key": "skills/threejs-geometry",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

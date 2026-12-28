@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eb9eb1a7-0b85-4ae0-9e8d-05fd1142ddf4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/handoff",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/handoff",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

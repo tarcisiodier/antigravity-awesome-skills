@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "da6b61c9-da7f-4311-ab3e-6bd12e33f4a8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/devcontainer-setup",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/devcontainer-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

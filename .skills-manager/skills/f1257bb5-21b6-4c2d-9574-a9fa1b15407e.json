@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f1257bb5-21b6-4c2d-9574-a9fa1b15407e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/warp-delegate",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/warp-delegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "81c73e1d-370a-4de4-a848-a7ee1ed15642",
+  "path": "plugins/agentic-awesome-skills/skills/animation-principles",
+  "path_key": "plugins/agentic-awesome-skills/skills/animation-principles",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

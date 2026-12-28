@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "758167e6-af0c-4f32-a7b5-1aa948f5f984",
+  "path": "skills/compose-migration-preflight",
+  "path_key": "skills/compose-migration-preflight",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

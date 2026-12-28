@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "071c07b3-9a3e-4635-8407-c667798d7556",
+  "path": "skills/context-management-context-save",
+  "path_key": "skills/context-management-context-save",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

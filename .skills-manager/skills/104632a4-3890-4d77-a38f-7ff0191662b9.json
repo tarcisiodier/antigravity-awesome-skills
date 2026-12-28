@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "104632a4-3890-4d77-a38f-7ff0191662b9",
+  "path": "skills/xdg-desktop-id-precedence-testing",
+  "path_key": "skills/xdg-desktop-id-precedence-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

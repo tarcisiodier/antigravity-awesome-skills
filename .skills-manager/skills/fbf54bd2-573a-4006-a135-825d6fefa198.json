@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fbf54bd2-573a-4006-a135-825d6fefa198",
+  "path": "plugins/agentic-awesome-skills-claude/skills/sequence-psychologist",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/sequence-psychologist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

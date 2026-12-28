@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "11edc41c-8e6a-4e8a-9872-dd9bfea370ab",
+  "path": "plugins/agentic-awesome-skills-claude/skills/remote-work-tracker",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/remote-work-tracker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

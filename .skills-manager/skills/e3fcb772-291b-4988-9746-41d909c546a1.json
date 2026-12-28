@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e3fcb772-291b-4988-9746-41d909c546a1",
+  "path": "plugins/aasb-commerce-payments/skills/algolia-search",
+  "path_key": "plugins/aasb-commerce-payments/skills/algolia-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

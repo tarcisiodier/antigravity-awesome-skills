@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "03e4399d-3110-47be-9436-cd3188a5d0de",
+  "path": "skills/api-patterns",
+  "path_key": "skills/api-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

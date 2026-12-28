@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e7a037a-c7b0-43cc-ac2d-0c8dcc282b66",
+  "path": "skills/piloterr-mcp",
+  "path_key": "skills/piloterr-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

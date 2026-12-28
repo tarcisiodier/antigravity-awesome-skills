@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d486b33d-6bb7-441a-acdd-e2c0e5f83094",
+  "path": "plugins/agentic-awesome-skills/skills/tdd-orchestrator",
+  "path_key": "plugins/agentic-awesome-skills/skills/tdd-orchestrator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

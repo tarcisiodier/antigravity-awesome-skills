@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "394ec681-25f2-4a1f-8ff4-44b4b95a9ac0",
+  "path": "skills/antigravity-design-expert",
+  "path_key": "skills/antigravity-design-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

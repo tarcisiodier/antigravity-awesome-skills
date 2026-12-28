@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6e7af36e-83aa-40df-9ef9-7d208e3009b0",
+  "path": "skills/compilative-thesis-supreme",
+  "path_key": "skills/compilative-thesis-supreme",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

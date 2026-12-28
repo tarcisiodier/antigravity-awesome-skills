@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fb15943d-8e7b-4d81-8e01-7e9a2cb4910c",
+  "path": "plugins/agentic-awesome-skills/skills/data-structure-protocol",
+  "path_key": "plugins/agentic-awesome-skills/skills/data-structure-protocol",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

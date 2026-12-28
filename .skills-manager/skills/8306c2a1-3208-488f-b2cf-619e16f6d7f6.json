@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8306c2a1-3208-488f-b2cf-619e16f6d7f6",
+  "path": "skills/accesslint-scan",
+  "path_key": "skills/accesslint-scan",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

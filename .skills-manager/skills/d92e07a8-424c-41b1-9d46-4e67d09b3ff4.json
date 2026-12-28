@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d92e07a8-424c-41b1-9d46-4e67d09b3ff4",
+  "path": "skills/blender-hair-groom",
+  "path_key": "skills/blender-hair-groom",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

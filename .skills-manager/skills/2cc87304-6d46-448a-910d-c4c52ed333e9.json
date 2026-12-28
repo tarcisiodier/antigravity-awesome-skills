@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2cc87304-6d46-448a-910d-c4c52ed333e9",
+  "path": "skills/agentphone",
+  "path_key": "skills/agentphone",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

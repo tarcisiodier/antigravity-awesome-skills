@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f303a716-1a36-4f99-98f9-6d2f6c267c07",
+  "path": "plugins/agentic-bundle-aas-data-analytics/skills/data-storytelling",
+  "path_key": "plugins/agentic-bundle-aas-data-analytics/skills/data-storytelling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5e6ac252-eae1-4fc9-a126-ec725e1f3af2",
+  "path": "plugins/agentic-awesome-skills/skills/firewall-config",
+  "path_key": "plugins/agentic-awesome-skills/skills/firewall-config",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

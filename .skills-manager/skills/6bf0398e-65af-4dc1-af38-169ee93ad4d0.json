@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6bf0398e-65af-4dc1-af38-169ee93ad4d0",
+  "path": "skills/tauri-development",
+  "path_key": "skills/tauri-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

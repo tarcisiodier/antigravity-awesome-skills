@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7af8cd5d-8312-4dcc-b2fc-c4c186e0b094",
+  "path": "skills/salesforce-development",
+  "path_key": "skills/salesforce-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

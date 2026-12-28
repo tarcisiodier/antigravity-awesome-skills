@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6f972fd9-6079-420c-8715-ee5da0c36c83",
+  "path": "skills/date-input-calendar-values",
+  "path_key": "skills/date-input-calendar-values",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

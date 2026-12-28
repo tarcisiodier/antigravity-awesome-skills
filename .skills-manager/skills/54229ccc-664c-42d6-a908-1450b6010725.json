@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "54229ccc-664c-42d6-a908-1450b6010725",
+  "path": "plugins/agentic-bundle-aas-saas-launch-revenue/skills/competitive-landscape",
+  "path_key": "plugins/agentic-bundle-aas-saas-launch-revenue/skills/competitive-landscape",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

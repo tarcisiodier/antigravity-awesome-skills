@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "729d494f-4754-418d-8e7d-d8a88479e662",
+  "path": "skills/react-best-practices",
+  "path_key": "skills/react-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

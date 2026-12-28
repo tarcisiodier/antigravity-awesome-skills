@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "88989f2d-4027-4932-a97c-197b165c4322",
+  "path": "skills/sybil-inference-optimisation",
+  "path_key": "skills/sybil-inference-optimisation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fc204700-2c7c-4e84-8512-1e2270e95c11",
+  "path": "skills/vercel-cli-with-tokens",
+  "path_key": "skills/vercel-cli-with-tokens",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

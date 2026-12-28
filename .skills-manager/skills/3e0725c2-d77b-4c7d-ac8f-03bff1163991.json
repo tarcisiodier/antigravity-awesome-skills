@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3e0725c2-d77b-4c7d-ac8f-03bff1163991",
+  "path": "plugins/agentic-awesome-skills/skills/code-review-checklist",
+  "path_key": "plugins/agentic-awesome-skills/skills/code-review-checklist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

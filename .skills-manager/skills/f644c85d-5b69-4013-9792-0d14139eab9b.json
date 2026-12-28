@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f644c85d-5b69-4013-9792-0d14139eab9b",
+  "path": "plugins/agentic-bundle-oss-maintainer/skills/git-advanced-workflows",
+  "path_key": "plugins/agentic-bundle-oss-maintainer/skills/git-advanced-workflows",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

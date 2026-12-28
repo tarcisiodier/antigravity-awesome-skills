@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "af235bc9-772b-4031-a4cb-aee51a98977b",
+  "path": "skills/conductor-new-track",
+  "path_key": "skills/conductor-new-track",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

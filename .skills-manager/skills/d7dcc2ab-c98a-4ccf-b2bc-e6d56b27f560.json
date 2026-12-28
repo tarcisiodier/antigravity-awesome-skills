@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d7dcc2ab-c98a-4ccf-b2bc-e6d56b27f560",
+  "path": "skills/developer-signup-flow",
+  "path_key": "skills/developer-signup-flow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3db4d4ef-ceb4-4c6f-8a87-05eed86fbc22",
+  "path": "plugins/agentic-awesome-skills-claude/skills/court",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/court",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

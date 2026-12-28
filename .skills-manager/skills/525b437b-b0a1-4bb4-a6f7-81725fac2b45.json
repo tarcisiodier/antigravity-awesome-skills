@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "525b437b-b0a1-4bb4-a6f7-81725fac2b45",
+  "path": "plugins/agentic-awesome-skills-claude/skills/rust-sqlx-nullable-scalar-lookups",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/rust-sqlx-nullable-scalar-lookups",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

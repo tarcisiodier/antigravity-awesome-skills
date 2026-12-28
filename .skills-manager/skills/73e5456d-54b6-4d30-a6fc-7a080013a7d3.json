@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "73e5456d-54b6-4d30-a6fc-7a080013a7d3",
+  "path": "skills/secrets-management",
+  "path_key": "skills/secrets-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

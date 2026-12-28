@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e66bc905-0ee0-4c45-a0f7-ea1dc20dbb1b",
+  "path": "skills/using-superpowers",
+  "path_key": "skills/using-superpowers",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

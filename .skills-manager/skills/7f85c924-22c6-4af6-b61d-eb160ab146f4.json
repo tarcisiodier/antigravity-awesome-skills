@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7f85c924-22c6-4af6-b61d-eb160ab146f4",
+  "path": "plugins/agentic-awesome-skills/skills/employment-contract-templates",
+  "path_key": "plugins/agentic-awesome-skills/skills/employment-contract-templates",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

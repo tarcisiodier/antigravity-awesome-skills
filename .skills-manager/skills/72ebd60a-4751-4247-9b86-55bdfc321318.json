@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "72ebd60a-4751-4247-9b86-55bdfc321318",
+  "path": "skills/k8s-manifest-generator",
+  "path_key": "skills/k8s-manifest-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

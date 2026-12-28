@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "69f745e7-347a-4220-930c-4cc468bf4ecf",
+  "path": "plugins/agentic-awesome-skills/skills/expense-accounting",
+  "path_key": "plugins/agentic-awesome-skills/skills/expense-accounting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

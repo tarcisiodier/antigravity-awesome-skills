@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b9a2da20-6b23-47b5-b403-2cf08010ff9a",
+  "path": "plugins/agentic-awesome-skills/skills/wp-acf-to-blocks",
+  "path_key": "plugins/agentic-awesome-skills/skills/wp-acf-to-blocks",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

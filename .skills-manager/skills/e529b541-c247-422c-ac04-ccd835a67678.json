@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e529b541-c247-422c-ac04-ccd835a67678",
+  "path": "skills/genmagic-media",
+  "path_key": "skills/genmagic-media",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

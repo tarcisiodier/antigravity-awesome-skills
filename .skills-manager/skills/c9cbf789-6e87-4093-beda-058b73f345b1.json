@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c9cbf789-6e87-4093-beda-058b73f345b1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/rust-tokio-broadcast-lag",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/rust-tokio-broadcast-lag",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

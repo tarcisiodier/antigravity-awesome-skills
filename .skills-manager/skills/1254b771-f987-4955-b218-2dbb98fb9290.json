@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1254b771-f987-4955-b218-2dbb98fb9290",
+  "path": "plugins/aasb-aas-observability-ir/skills/ai-sre-incident-response",
+  "path_key": "plugins/aasb-aas-observability-ir/skills/ai-sre-incident-response",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3a035bff-4471-4576-9468-44dcdaced88d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/code-reviewer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/code-reviewer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

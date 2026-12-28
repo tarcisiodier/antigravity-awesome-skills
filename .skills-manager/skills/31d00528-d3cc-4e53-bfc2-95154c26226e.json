@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "31d00528-d3cc-4e53-bfc2-95154c26226e",
+  "path": "skills/oneroster-csv-validator",
+  "path_key": "skills/oneroster-csv-validator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

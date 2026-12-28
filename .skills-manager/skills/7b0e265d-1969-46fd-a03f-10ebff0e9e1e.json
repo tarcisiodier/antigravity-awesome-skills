@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7b0e265d-1969-46fd-a03f-10ebff0e9e1e",
+  "path": "plugins/agentic-awesome-skills/skills/hunt-rce",
+  "path_key": "plugins/agentic-awesome-skills/skills/hunt-rce",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

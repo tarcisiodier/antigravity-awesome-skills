@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "56622786-56a9-43bd-87c7-a1dfc0877e9c",
+  "path": "skills/moodle-external-api-development",
+  "path_key": "skills/moodle-external-api-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

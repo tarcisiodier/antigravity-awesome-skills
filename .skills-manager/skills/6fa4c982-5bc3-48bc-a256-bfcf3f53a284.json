@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6fa4c982-5bc3-48bc-a256-bfcf3f53a284",
+  "path": "plugins/agentic-awesome-skills/skills/pagerduty-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/pagerduty-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

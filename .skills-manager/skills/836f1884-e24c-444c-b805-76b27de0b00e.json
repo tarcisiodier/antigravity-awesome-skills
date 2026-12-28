@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "836f1884-e24c-444c-b805-76b27de0b00e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/monthly-closing-statements",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/monthly-closing-statements",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

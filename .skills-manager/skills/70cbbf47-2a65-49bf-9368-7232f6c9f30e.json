@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70cbbf47-2a65-49bf-9368-7232f6c9f30e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/upgrading-expo",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/upgrading-expo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

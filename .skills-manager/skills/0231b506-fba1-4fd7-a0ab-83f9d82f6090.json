@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0231b506-fba1-4fd7-a0ab-83f9d82f6090",
+  "path": "skills/derive-tests",
+  "path_key": "skills/derive-tests",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

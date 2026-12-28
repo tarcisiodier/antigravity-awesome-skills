@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cc2eac0b-2985-49f0-9662-c753f35260e4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/watch-igaming",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/watch-igaming",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

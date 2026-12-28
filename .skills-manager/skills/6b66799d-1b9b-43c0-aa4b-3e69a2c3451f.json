@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6b66799d-1b9b-43c0-aa4b-3e69a2c3451f",
+  "path": "skills/packopt",
+  "path_key": "skills/packopt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

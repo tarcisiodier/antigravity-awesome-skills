@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b6d8f264-635e-4ab4-ac97-72b3e9246076",
+  "path": "skills/scrapely-scrape",
+  "path_key": "skills/scrapely-scrape",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

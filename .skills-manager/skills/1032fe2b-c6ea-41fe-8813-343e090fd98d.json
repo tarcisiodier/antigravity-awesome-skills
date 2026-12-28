@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1032fe2b-c6ea-41fe-8813-343e090fd98d",
+  "path": "plugins/agentic-awesome-skills/skills/powershell-windows",
+  "path_key": "plugins/agentic-awesome-skills/skills/powershell-windows",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

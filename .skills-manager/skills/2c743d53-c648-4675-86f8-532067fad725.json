@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2c743d53-c648-4675-86f8-532067fad725",
+  "path": "plugins/agentic-awesome-skills/skills/godot-4-migration",
+  "path_key": "plugins/agentic-awesome-skills/skills/godot-4-migration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

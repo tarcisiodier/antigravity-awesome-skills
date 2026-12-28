@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "de7bf882-c66a-4b58-b5a1-02c2d3e5ce23",
+  "path": "plugins/agentic-awesome-skills/skills/saas-security-posture",
+  "path_key": "plugins/agentic-awesome-skills/skills/saas-security-posture",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

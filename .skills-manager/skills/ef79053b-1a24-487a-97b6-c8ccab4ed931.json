@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef79053b-1a24-487a-97b6-c8ccab4ed931",
+  "path": "plugins/agentic-awesome-skills/skills/x-article-publisher-skill",
+  "path_key": "plugins/agentic-awesome-skills/skills/x-article-publisher-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

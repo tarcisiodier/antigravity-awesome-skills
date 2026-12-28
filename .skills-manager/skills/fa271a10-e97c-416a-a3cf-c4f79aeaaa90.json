@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fa271a10-e97c-416a-a3cf-c4f79aeaaa90",
+  "path": "plugins/agentic-awesome-skills/skills/semgrep-rule-creator",
+  "path_key": "plugins/agentic-awesome-skills/skills/semgrep-rule-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

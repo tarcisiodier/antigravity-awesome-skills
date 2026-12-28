@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c4052660-ce26-436d-97b0-16281d6e1f8e",
+  "path": "plugins/agentic-awesome-skills/skills/shuffle-social-calendar",
+  "path_key": "plugins/agentic-awesome-skills/skills/shuffle-social-calendar",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ad5a56dc-dccb-48de-885b-c940297cd881",
+  "path": "skills/hyperframes",
+  "path_key": "skills/hyperframes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

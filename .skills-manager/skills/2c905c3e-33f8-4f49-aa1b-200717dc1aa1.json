@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2c905c3e-33f8-4f49-aa1b-200717dc1aa1",
+  "path": "skills/suprsonic-web-data",
+  "path_key": "skills/suprsonic-web-data",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

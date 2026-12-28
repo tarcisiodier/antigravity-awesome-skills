@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8d3e47ae-e189-401f-ba01-629b4379ead9",
+  "path": "plugins/agentic-awesome-skills/skills/dns-management",
+  "path_key": "plugins/agentic-awesome-skills/skills/dns-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

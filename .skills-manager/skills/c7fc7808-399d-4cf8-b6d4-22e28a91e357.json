@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c7fc7808-399d-4cf8-b6d4-22e28a91e357",
+  "path": "skills/blender-dream-surreal-mood",
+  "path_key": "skills/blender-dream-surreal-mood",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

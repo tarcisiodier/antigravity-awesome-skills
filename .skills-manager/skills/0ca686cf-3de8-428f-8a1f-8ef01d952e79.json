@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0ca686cf-3de8-428f-8a1f-8ef01d952e79",
+  "path": "skills/videodb-skills",
+  "path_key": "skills/videodb-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8707f4bd-2930-4898-b38e-06641262ba8b",
+  "path": "skills/animation-performance",
+  "path_key": "skills/animation-performance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

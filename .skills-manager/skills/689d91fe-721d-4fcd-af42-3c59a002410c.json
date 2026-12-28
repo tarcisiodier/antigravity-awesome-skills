@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "689d91fe-721d-4fcd-af42-3c59a002410c",
+  "path": "skills/blender-hand-painted-style",
+  "path_key": "skills/blender-hand-painted-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e03253da-374b-441d-b0f7-1e8e9752600a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/boring-marketing-audience-research",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/boring-marketing-audience-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

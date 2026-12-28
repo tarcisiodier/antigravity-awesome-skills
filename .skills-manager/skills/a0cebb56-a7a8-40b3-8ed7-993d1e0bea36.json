@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a0cebb56-a7a8-40b3-8ed7-993d1e0bea36",
+  "path": "plugins/agentic-awesome-skills-claude/skills/rust-async-patterns",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/rust-async-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

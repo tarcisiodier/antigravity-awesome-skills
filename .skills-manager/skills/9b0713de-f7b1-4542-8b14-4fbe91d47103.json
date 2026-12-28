@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9b0713de-f7b1-4542-8b14-4fbe91d47103",
+  "path": "skills/firmware-analyst",
+  "path_key": "skills/firmware-analyst",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

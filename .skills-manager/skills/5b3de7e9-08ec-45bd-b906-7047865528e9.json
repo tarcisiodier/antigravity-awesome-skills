@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5b3de7e9-08ec-45bd-b906-7047865528e9",
+  "path": "skills/purchase-accounting",
+  "path_key": "skills/purchase-accounting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

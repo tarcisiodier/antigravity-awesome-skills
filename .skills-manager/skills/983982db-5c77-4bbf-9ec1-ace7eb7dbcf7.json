@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "983982db-5c77-4bbf-9ec1-ace7eb7dbcf7",
+  "path": "skills/telegram-mini-app",
+  "path_key": "skills/telegram-mini-app",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

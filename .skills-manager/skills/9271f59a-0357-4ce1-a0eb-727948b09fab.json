@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9271f59a-0357-4ce1-a0eb-727948b09fab",
+  "path": "plugins/agentic-awesome-skills/skills/code-review-sensei",
+  "path_key": "plugins/agentic-awesome-skills/skills/code-review-sensei",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

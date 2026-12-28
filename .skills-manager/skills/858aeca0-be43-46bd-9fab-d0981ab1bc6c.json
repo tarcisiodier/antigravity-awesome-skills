@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "858aeca0-be43-46bd-9fab-d0981ab1bc6c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/disciplinary-pip-tracker",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/disciplinary-pip-tracker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

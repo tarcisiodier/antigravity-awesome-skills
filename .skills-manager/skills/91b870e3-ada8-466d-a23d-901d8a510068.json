@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "91b870e3-ada8-466d-a23d-901d8a510068",
+  "path": "skills/seo-geo",
+  "path_key": "skills/seo-geo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

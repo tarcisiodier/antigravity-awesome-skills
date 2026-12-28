@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "22f94b67-02d1-4452-854e-dcf781a889f3",
+  "path": "skills/llm-caching",
+  "path_key": "skills/llm-caching",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "859e0f71-d701-4a1e-a6f6-1a51dbee4bd1",
+  "path": "skills/knowledge-base",
+  "path_key": "skills/knowledge-base",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e014c136-36ac-4fda-98f2-97d28409a795",
+  "path": "plugins/agentic-awesome-skills-claude/skills/odoo-orm-expert",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/odoo-orm-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

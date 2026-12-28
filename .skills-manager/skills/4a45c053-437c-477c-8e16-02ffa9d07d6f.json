@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4a45c053-437c-477c-8e16-02ffa9d07d6f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/entropy-box",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/entropy-box",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

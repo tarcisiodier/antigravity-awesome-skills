@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5b604346-b5a3-4a31-ad6f-204022c7204f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/solidity-security",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/solidity-security",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

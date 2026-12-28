@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f12969e1-c654-47b0-8d1b-70e1cb14bd78",
+  "path": "plugins/agentic-awesome-skills-claude/skills/orca-replay",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/orca-replay",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

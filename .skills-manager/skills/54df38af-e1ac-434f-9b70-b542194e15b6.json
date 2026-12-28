@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "54df38af-e1ac-434f-9b70-b542194e15b6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/pkg-config-static-link-closure-testing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/pkg-config-static-link-closure-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

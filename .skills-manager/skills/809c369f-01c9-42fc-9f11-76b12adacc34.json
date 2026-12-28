@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "809c369f-01c9-42fc-9f11-76b12adacc34",
+  "path": "skills/blockchain-developer",
+  "path_key": "skills/blockchain-developer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

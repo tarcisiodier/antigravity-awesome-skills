@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5ffac1f7-17f2-4dc6-86e1-93b4026002bd",
+  "path": "skills/polars",
+  "path_key": "skills/polars",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

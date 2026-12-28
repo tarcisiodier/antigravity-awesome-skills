@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a9e546c4-caf0-4619-af4b-448084147688",
+  "path": "skills/capturekit-mcp",
+  "path_key": "skills/capturekit-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "67af4fea-ac69-4983-9cc9-b5dc7cf3f15b",
+  "path": "skills/ldraw-animals-and-objects",
+  "path_key": "skills/ldraw-animals-and-objects",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

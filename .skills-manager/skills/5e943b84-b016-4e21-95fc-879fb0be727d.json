@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5e943b84-b016-4e21-95fc-879fb0be727d",
+  "path": "skills/scrapingrabbit",
+  "path_key": "skills/scrapingrabbit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

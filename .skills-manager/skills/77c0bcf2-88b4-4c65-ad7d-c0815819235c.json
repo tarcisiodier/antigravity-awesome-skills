@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "77c0bcf2-88b4-4c65-ad7d-c0815819235c",
+  "path": "plugins/agentic-awesome-skills/skills/satori",
+  "path_key": "plugins/agentic-awesome-skills/skills/satori",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

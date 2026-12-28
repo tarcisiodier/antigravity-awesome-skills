@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "32261fb8-e229-4ac8-81f6-67f1b114ee81",
+  "path": "skills/wiki-onboarding",
+  "path_key": "skills/wiki-onboarding",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

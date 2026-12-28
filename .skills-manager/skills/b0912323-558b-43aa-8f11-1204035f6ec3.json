@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b0912323-558b-43aa-8f11-1204035f6ec3",
+  "path": "plugins/aasb-skill-author/skills/documentation-generation-doc-generate",
+  "path_key": "plugins/aasb-skill-author/skills/documentation-generation-doc-generate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

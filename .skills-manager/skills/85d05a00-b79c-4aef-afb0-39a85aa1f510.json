@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "85d05a00-b79c-4aef-afb0-39a85aa1f510",
+  "path": "plugins/agentic-awesome-skills/skills/time-machine-recovery",
+  "path_key": "plugins/agentic-awesome-skills/skills/time-machine-recovery",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

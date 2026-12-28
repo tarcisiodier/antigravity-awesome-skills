@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5e022bf7-7f8e-4ce0-a043-eac0ebbf54af",
+  "path": "skills/admin-access-register",
+  "path_key": "skills/admin-access-register",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

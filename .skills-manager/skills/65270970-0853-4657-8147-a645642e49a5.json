@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "65270970-0853-4657-8147-a645642e49a5",
+  "path": "skills/pro-launch",
+  "path_key": "skills/pro-launch",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

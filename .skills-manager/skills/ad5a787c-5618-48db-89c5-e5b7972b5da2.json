@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ad5a787c-5618-48db-89c5-e5b7972b5da2",
+  "path": "skills/famulor-skill",
+  "path_key": "skills/famulor-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

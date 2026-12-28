@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "513456ee-2b3d-498c-abb8-bd188e0e0e3c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/error-debugging-error-analysis",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/error-debugging-error-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

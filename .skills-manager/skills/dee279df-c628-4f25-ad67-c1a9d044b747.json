@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dee279df-c628-4f25-ad67-c1a9d044b747",
+  "path": "skills/beachhead-segment",
+  "path_key": "skills/beachhead-segment",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

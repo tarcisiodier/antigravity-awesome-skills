@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e368badb-c419-4924-8f9f-234375a76e28",
+  "path": "skills/sitemap-generator",
+  "path_key": "skills/sitemap-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

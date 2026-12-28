@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "27b32b3e-4c49-4243-88da-f2a1e57f31bd",
+  "path": "skills/hugging-face-trackio",
+  "path_key": "skills/hugging-face-trackio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dd2e6db5-12f3-4efb-9dcf-3dde40957bc2",
+  "path": "skills/unreal-enhanced-input",
+  "path_key": "skills/unreal-enhanced-input",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

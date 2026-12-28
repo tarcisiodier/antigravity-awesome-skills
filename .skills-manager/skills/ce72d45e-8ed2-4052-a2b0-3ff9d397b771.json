@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ce72d45e-8ed2-4052-a2b0-3ff9d397b771",
+  "path": "skills/shader-programming",
+  "path_key": "skills/shader-programming",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

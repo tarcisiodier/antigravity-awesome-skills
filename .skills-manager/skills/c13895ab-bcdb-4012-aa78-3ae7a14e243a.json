@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c13895ab-bcdb-4012-aa78-3ae7a14e243a",
+  "path": "plugins/agentic-awesome-skills/skills/repurpose-into-a-post",
+  "path_key": "plugins/agentic-awesome-skills/skills/repurpose-into-a-post",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

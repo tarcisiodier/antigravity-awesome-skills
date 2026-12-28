@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b3071b20-21d2-464f-9537-77288ac01e17",
+  "path": "skills/liuguang-banlan-ui",
+  "path_key": "skills/liuguang-banlan-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

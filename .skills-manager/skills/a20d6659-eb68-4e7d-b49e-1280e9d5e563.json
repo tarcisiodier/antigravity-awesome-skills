@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a20d6659-eb68-4e7d-b49e-1280e9d5e563",
+  "path": "skills/sqlx-sqlite-transactions",
+  "path_key": "skills/sqlx-sqlite-transactions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

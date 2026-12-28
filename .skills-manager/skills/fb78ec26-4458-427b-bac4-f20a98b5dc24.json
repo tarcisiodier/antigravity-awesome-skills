@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fb78ec26-4458-427b-bac4-f20a98b5dc24",
+  "path": "plugins/agentic-awesome-skills/skills/godot-csharp",
+  "path_key": "plugins/agentic-awesome-skills/skills/godot-csharp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

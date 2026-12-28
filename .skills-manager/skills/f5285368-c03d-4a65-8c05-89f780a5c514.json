@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f5285368-c03d-4a65-8c05-89f780a5c514",
+  "path": "plugins/agentic-awesome-skills/skills/visibility-index-calculator",
+  "path_key": "plugins/agentic-awesome-skills/skills/visibility-index-calculator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

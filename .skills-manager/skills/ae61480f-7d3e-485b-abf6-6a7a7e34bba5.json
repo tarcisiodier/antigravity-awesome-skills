@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ae61480f-7d3e-485b-abf6-6a7a7e34bba5",
+  "path": "plugins/agentic-awesome-skills/skills/fp-ts-react",
+  "path_key": "plugins/agentic-awesome-skills/skills/fp-ts-react",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

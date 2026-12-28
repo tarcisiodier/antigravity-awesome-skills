@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5da6952a-86c3-4b12-a442-41dfa5d9a0a3",
+  "path": "plugins/agentic-awesome-skills/skills/ahrefs-research",
+  "path_key": "plugins/agentic-awesome-skills/skills/ahrefs-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b93072e5-3fe2-4604-a1d3-bbee5544e493",
+  "path": "skills/leiloeiro-avaliacao",
+  "path_key": "skills/leiloeiro-avaliacao",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

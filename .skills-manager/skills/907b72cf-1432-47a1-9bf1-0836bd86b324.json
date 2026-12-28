@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "907b72cf-1432-47a1-9bf1-0836bd86b324",
+  "path": "skills/slack-bot-builder",
+  "path_key": "skills/slack-bot-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "96337c97-5dad-47d3-be7e-c41de37a83b6",
+  "path": "plugins/aasb-design-studio/skills/accessibility-compliance-accessibility-audit",
+  "path_key": "plugins/aasb-design-studio/skills/accessibility-compliance-accessibility-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

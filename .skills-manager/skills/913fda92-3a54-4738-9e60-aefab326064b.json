@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "913fda92-3a54-4738-9e60-aefab326064b",
+  "path": "skills/blender-apocalypse-worlds",
+  "path_key": "skills/blender-apocalypse-worlds",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

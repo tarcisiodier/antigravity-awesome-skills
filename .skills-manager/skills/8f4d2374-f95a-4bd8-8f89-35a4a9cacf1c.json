@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8f4d2374-f95a-4bd8-8f89-35a4a9cacf1c",
+  "path": "plugins/agentic-awesome-skills/skills/be-delusional",
+  "path_key": "plugins/agentic-awesome-skills/skills/be-delusional",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

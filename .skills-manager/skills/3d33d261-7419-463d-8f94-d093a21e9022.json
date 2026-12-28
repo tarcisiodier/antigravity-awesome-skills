@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3d33d261-7419-463d-8f94-d093a21e9022",
+  "path": "skills/create-pr",
+  "path_key": "skills/create-pr",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

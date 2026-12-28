@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "763f8d58-8307-496d-a7ac-3ed3989b363e",
+  "path": "skills/antigravity-skill-orchestrator",
+  "path_key": "skills/antigravity-skill-orchestrator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

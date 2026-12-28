@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5e1574a0-194d-4183-bfb7-22c5b27038a9",
+  "path": "skills/scarf-single-cell",
+  "path_key": "skills/scarf-single-cell",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

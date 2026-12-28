@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b3d92123-2290-4ecb-be47-0fdc60bff5ae",
+  "path": "plugins/agentic-awesome-skills/skills/security-scanning-security-dependencies",
+  "path_key": "plugins/agentic-awesome-skills/skills/security-scanning-security-dependencies",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

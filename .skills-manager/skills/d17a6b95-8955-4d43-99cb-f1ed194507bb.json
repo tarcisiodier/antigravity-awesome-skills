@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d17a6b95-8955-4d43-99cb-f1ed194507bb",
+  "path": "skills/reddit-automation",
+  "path_key": "skills/reddit-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

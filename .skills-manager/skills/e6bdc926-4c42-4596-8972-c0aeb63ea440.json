@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e6bdc926-4c42-4596-8972-c0aeb63ea440",
+  "path": "plugins/agentic-awesome-skills-claude/skills/logic-fix-all",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/logic-fix-all",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

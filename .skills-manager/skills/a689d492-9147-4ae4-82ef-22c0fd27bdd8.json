@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a689d492-9147-4ae4-82ef-22c0fd27bdd8",
+  "path": "skills/telegram-channel-ads",
+  "path_key": "skills/telegram-channel-ads",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

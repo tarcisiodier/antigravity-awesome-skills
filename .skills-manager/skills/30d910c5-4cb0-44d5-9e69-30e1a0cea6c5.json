@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "30d910c5-4cb0-44d5-9e69-30e1a0cea6c5",
+  "path": "skills/csharp-pro",
+  "path_key": "skills/csharp-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

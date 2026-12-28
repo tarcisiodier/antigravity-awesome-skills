@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0383c47b-7a30-4868-a37f-1dc9f47ddbc5",
+  "path": "plugins/agentic-awesome-skills/skills/startup-financial-modeling",
+  "path_key": "plugins/agentic-awesome-skills/skills/startup-financial-modeling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

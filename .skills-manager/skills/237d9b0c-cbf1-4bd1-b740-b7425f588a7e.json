@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "237d9b0c-cbf1-4bd1-b740-b7425f588a7e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/free-tool-strategy",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/free-tool-strategy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

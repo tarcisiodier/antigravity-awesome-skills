@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "798df507-8dd8-461d-a0b3-f57fe946784e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/setup-matt-pocock-skills",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/setup-matt-pocock-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f33351a3-6b5a-4de2-8009-7819d01ce9e2",
+  "path": "skills/iterate-pr",
+  "path_key": "skills/iterate-pr",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

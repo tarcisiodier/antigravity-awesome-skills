@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fd6762a0-e792-41dc-99a8-8bb2ca29a89e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/n8n-validation-expert",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/n8n-validation-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e38b55d3-8209-4ce5-8e0b-5ee257d82908",
+  "path": "plugins/agentic-awesome-skills/skills/local-citation-finder",
+  "path_key": "plugins/agentic-awesome-skills/skills/local-citation-finder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

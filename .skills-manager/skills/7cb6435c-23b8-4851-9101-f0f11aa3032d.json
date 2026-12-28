@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7cb6435c-23b8-4851-9101-f0f11aa3032d",
+  "path": "plugins/agentic-bundle-architecture-design/skills/senior-architect",
+  "path_key": "plugins/agentic-bundle-architecture-design/skills/senior-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

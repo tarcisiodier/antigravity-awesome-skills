@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4617f689-f8c0-4bc1-bea4-fc2906bcdfe7",
+  "path": "plugins/agentic-bundle-aas-devops-cloud/skills/aws-serverless",
+  "path_key": "plugins/agentic-bundle-aas-devops-cloud/skills/aws-serverless",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

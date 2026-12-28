@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cc823ae8-ef7d-41c6-9f1f-9613212cc727",
+  "path": "plugins/agentic-awesome-skills/skills/babysit-pr",
+  "path_key": "plugins/agentic-awesome-skills/skills/babysit-pr",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

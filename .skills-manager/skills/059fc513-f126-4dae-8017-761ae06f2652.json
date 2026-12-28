@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "059fc513-f126-4dae-8017-761ae06f2652",
+  "path": "plugins/agentic-awesome-skills/skills/copywriting",
+  "path_key": "plugins/agentic-awesome-skills/skills/copywriting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

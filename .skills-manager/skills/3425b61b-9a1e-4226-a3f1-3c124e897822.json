@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3425b61b-9a1e-4226-a3f1-3c124e897822",
+  "path": "plugins/agentic-awesome-skills/skills/effect-smol-ai-docs",
+  "path_key": "plugins/agentic-awesome-skills/skills/effect-smol-ai-docs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

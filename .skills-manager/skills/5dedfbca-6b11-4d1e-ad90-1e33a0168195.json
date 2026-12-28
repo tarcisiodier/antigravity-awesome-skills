@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5dedfbca-6b11-4d1e-ad90-1e33a0168195",
+  "path": "plugins/agentic-awesome-skills-claude/skills/context-management-context-restore",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/context-management-context-restore",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

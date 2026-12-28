@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dd8930f8-2218-480e-953b-173ee66db6dd",
+  "path": "skills/mongodb",
+  "path_key": "skills/mongodb",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

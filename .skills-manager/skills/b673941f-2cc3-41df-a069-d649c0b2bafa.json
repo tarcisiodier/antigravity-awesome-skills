@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b673941f-2cc3-41df-a069-d649c0b2bafa",
+  "path": "skills/awt-e2e-testing",
+  "path_key": "skills/awt-e2e-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

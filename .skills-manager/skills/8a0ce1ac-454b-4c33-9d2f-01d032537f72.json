@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8a0ce1ac-454b-4c33-9d2f-01d032537f72",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ai-agent-security",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ai-agent-security",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

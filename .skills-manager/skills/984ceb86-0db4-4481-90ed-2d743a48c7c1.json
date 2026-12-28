@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "984ceb86-0db4-4481-90ed-2d743a48c7c1",
+  "path": "plugins/agentic-awesome-skills/skills/scientific-writing",
+  "path_key": "plugins/agentic-awesome-skills/skills/scientific-writing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

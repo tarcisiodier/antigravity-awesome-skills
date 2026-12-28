@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ccb022e6-99ef-47c4-8855-848006aed396",
+  "path": "skills/wordpress-penetration-testing",
+  "path_key": "skills/wordpress-penetration-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

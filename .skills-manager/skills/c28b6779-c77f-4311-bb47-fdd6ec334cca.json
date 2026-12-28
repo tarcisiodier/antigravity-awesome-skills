@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c28b6779-c77f-4311-bb47-fdd6ec334cca",
+  "path": "plugins/agentic-awesome-skills-claude/skills/duckdb-analytics",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/duckdb-analytics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

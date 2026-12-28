@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6769a04b-ca23-496b-a4c2-e3ceb2aac940",
+  "path": "plugins/agentic-awesome-skills/skills/unity-ecs-patterns",
+  "path_key": "plugins/agentic-awesome-skills/skills/unity-ecs-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

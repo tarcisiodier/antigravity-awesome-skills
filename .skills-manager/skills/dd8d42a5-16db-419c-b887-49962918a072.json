@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dd8d42a5-16db-419c-b887-49962918a072",
+  "path": "skills/game-development/game-art",
+  "path_key": "skills/game-development/game-art",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

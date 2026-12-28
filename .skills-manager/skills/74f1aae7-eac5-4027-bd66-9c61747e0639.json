@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "74f1aae7-eac5-4027-bd66-9c61747e0639",
+  "path": "plugins/aasb-aas-privacy-compliance-engineering/skills/pci-compliance",
+  "path_key": "plugins/aasb-aas-privacy-compliance-engineering/skills/pci-compliance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

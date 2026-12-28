@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2ce36ce6-16b1-4425-aa61-49ae1283a343",
+  "path": "plugins/agentic-awesome-skills-claude/skills/jev-memory",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/jev-memory",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5b20dc24-83ac-4987-be86-5ab7559d42d3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/illyism-intro",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/illyism-intro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

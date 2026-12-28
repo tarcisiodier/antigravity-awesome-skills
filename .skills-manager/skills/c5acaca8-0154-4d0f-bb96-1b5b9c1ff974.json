@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c5acaca8-0154-4d0f-bb96-1b5b9c1ff974",
+  "path": "skills/open-source-marketing",
+  "path_key": "skills/open-source-marketing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

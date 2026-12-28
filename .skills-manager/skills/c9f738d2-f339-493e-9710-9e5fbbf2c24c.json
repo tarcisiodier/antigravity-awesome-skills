@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c9f738d2-f339-493e-9710-9e5fbbf2c24c",
+  "path": "plugins/agentic-awesome-skills/skills/google-slides-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/google-slides-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

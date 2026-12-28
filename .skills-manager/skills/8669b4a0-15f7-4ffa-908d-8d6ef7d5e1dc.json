@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8669b4a0-15f7-4ffa-908d-8d6ef7d5e1dc",
+  "path": "plugins/agentic-awesome-skills/skills/hermes-blind",
+  "path_key": "plugins/agentic-awesome-skills/skills/hermes-blind",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e8c35755-a26e-48a6-aaf3-d15f23d6502d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/industrial-brutalist-ui",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/industrial-brutalist-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "de189b75-6c65-4478-ac51-c2ddc3b4de25",
+  "path": "plugins/agentic-awesome-skills/skills/context7-auto-research",
+  "path_key": "plugins/agentic-awesome-skills/skills/context7-auto-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

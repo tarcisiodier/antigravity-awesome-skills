@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2c2b4183-08c2-4abf-89f8-141814504d13",
+  "path": "skills/apify-ultimate-scraper",
+  "path_key": "skills/apify-ultimate-scraper",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

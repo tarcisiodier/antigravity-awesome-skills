@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "603c0f1d-688a-4ebc-a40d-157c00298a22",
+  "path": "plugins/agentic-awesome-skills/skills/fp-async",
+  "path_key": "plugins/agentic-awesome-skills/skills/fp-async",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

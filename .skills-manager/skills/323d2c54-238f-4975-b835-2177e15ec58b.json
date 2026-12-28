@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "323d2c54-238f-4975-b835-2177e15ec58b",
+  "path": "skills/context-compression",
+  "path_key": "skills/context-compression",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "07ba6d02-fa76-4033-aea7-3b0541bc043f",
+  "path": "skills/audio-design",
+  "path_key": "skills/audio-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

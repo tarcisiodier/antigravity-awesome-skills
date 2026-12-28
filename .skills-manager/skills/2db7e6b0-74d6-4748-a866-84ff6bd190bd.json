@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2db7e6b0-74d6-4748-a866-84ff6bd190bd",
+  "path": "plugins/agentic-awesome-skills/skills/http-status-code-tester",
+  "path_key": "plugins/agentic-awesome-skills/skills/http-status-code-tester",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

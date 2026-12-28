@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "517f127e-86f4-4105-9132-fb021fe710cd",
+  "path": "skills/blender-archviz",
+  "path_key": "skills/blender-archviz",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

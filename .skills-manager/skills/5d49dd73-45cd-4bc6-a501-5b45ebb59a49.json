@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5d49dd73-45cd-4bc6-a501-5b45ebb59a49",
+  "path": "plugins/agentic-awesome-skills/skills/clerk-auth",
+  "path_key": "plugins/agentic-awesome-skills/skills/clerk-auth",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

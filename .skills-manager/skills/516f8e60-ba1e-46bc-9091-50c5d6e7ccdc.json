@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "516f8e60-ba1e-46bc-9091-50c5d6e7ccdc",
+  "path": "skills/youtube-notetaker",
+  "path_key": "skills/youtube-notetaker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

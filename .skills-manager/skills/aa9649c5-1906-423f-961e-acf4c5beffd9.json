@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aa9649c5-1906-423f-961e-acf4c5beffd9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/warehouse",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/warehouse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

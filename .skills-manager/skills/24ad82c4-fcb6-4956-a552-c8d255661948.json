@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "24ad82c4-fcb6-4956-a552-c8d255661948",
+  "path": "plugins/agentic-awesome-skills-claude/skills/edr-bypass-re",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/edr-bypass-re",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

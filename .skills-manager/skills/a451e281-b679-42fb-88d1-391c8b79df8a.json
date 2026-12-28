@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a451e281-b679-42fb-88d1-391c8b79df8a",
+  "path": "plugins/agentic-awesome-skills/skills/mobile-friendly-test",
+  "path_key": "plugins/agentic-awesome-skills/skills/mobile-friendly-test",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

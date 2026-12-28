@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "336d9148-fa2f-41e5-a94d-7f46199592c0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/git-pr-review",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/git-pr-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

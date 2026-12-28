@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6fb52fdf-f419-4f1a-8687-cf5735f555fd",
+  "path": "skills/swiftui-performance-audit",
+  "path_key": "skills/swiftui-performance-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

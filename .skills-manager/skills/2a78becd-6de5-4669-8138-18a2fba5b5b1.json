@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2a78becd-6de5-4669-8138-18a2fba5b5b1",
+  "path": "skills/ldraw-connectors-and-snapping",
+  "path_key": "skills/ldraw-connectors-and-snapping",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

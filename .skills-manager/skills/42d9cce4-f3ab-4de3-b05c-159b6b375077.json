@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "42d9cce4-f3ab-4de3-b05c-159b6b375077",
+  "path": "plugins/agentic-awesome-skills-claude/skills/github-issue-creator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/github-issue-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

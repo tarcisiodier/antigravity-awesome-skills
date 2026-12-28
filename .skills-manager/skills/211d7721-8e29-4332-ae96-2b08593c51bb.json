@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "211d7721-8e29-4332-ae96-2b08593c51bb",
+  "path": "skills/nika",
+  "path_key": "skills/nika",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4c9978c6-2832-4132-977a-c6f2f17a9c9c",
+  "path": "skills/http-304-cache-freshening-testing",
+  "path_key": "skills/http-304-cache-freshening-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

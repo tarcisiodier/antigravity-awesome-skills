@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b069df66-9a71-4cb5-95e0-5d09629effb0",
+  "path": "plugins/agentic-awesome-skills/skills/paywall-upgrade-cro",
+  "path_key": "plugins/agentic-awesome-skills/skills/paywall-upgrade-cro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

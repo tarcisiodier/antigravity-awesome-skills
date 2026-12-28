@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "90cd1265-98e7-41d5-a385-b0da178b9786",
+  "path": "plugins/aasb-aas-secure-app-builder/skills/dependency-management-deps-audit",
+  "path_key": "plugins/aasb-aas-secure-app-builder/skills/dependency-management-deps-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

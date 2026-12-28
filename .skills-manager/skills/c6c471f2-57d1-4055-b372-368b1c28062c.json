@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c6c471f2-57d1-4055-b372-368b1c28062c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/meta-description-optimizer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/meta-description-optimizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ab652ea3-d2ba-4b1b-b7e2-6881744cd3ec",
+  "path": "plugins/aasb-design-how/skills/design-how-migrate-design-system",
+  "path_key": "plugins/aasb-design-how/skills/design-how-migrate-design-system",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

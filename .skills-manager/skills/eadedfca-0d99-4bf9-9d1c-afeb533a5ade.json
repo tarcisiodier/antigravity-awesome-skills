@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eadedfca-0d99-4bf9-9d1c-afeb533a5ade",
+  "path": "plugins/agentic-awesome-skills/skills/deed-page",
+  "path_key": "plugins/agentic-awesome-skills/skills/deed-page",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

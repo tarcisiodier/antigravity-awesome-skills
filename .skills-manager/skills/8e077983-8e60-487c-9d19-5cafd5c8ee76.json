@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8e077983-8e60-487c-9d19-5cafd5c8ee76",
+  "path": "plugins/agentic-awesome-skills/skills/gpt-taste",
+  "path_key": "plugins/agentic-awesome-skills/skills/gpt-taste",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

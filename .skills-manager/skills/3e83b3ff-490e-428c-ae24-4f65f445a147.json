@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3e83b3ff-490e-428c-ae24-4f65f445a147",
+  "path": "plugins/aasb-aas-marketing-seo-growth/skills/product-marketing-context",
+  "path_key": "plugins/aasb-aas-marketing-seo-growth/skills/product-marketing-context",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

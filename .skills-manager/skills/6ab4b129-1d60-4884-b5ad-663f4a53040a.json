@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6ab4b129-1d60-4884-b5ad-663f4a53040a",
+  "path": "plugins/agentic-awesome-skills/skills/freshservice-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/freshservice-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

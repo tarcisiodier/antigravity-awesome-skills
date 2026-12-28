@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ecb956ea-62e3-4849-9421-6783d9025f0e",
+  "path": "skills/cc-skill-strategic-compact",
+  "path_key": "skills/cc-skill-strategic-compact",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2856085f-5968-4598-abc3-f6ada0d1774b",
+  "path": "skills/angular-state-management",
+  "path_key": "skills/angular-state-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

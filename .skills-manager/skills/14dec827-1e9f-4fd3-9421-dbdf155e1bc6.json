@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "14dec827-1e9f-4fd3-9421-dbdf155e1bc6",
+  "path": "plugins/agentic-awesome-skills/skills/mcd-secret-menu-lab",
+  "path_key": "plugins/agentic-awesome-skills/skills/mcd-secret-menu-lab",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

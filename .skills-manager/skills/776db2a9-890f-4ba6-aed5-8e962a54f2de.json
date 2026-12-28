@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "776db2a9-890f-4ba6-aed5-8e962a54f2de",
+  "path": "plugins/aasb-aas-marketing-seo-growth/skills/seo-cannibalization-detector",
+  "path_key": "plugins/aasb-aas-marketing-seo-growth/skills/seo-cannibalization-detector",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

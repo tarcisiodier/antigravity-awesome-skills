@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "536c1330-ec71-40ae-a6f8-18685b3e0e66",
+  "path": "skills/coupler-marketing-analytics",
+  "path_key": "skills/coupler-marketing-analytics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

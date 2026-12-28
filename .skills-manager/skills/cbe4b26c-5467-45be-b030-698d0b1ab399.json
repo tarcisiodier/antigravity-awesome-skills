@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cbe4b26c-5467-45be-b030-698d0b1ab399",
+  "path": "plugins/agentic-awesome-skills-claude/skills/npm-package-exports-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/npm-package-exports-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

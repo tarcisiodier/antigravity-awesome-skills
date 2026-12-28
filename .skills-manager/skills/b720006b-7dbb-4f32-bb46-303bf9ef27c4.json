@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b720006b-7dbb-4f32-bb46-303bf9ef27c4",
+  "path": "skills/rehabilitation-analyzer",
+  "path_key": "skills/rehabilitation-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

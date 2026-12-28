@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6281cfc1-d0ba-45e9-8844-9a289a8c08c8",
+  "path": "skills/agent-orchestration-multi-agent-optimize",
+  "path_key": "skills/agent-orchestration-multi-agent-optimize",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9a0e4b22-c7df-4209-b7e7-4d77c5337a27",
+  "path": "skills/i18n-localization",
+  "path_key": "skills/i18n-localization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

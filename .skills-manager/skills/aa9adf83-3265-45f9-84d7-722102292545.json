@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aa9adf83-3265-45f9-84d7-722102292545",
+  "path": "skills/launch-video",
+  "path_key": "skills/launch-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

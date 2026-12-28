@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "efe4fa6c-c54c-4b95-a202-bc60e07a3920",
+  "path": "plugins/agentic-awesome-skills/skills/kubernetes-architect",
+  "path_key": "plugins/agentic-awesome-skills/skills/kubernetes-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

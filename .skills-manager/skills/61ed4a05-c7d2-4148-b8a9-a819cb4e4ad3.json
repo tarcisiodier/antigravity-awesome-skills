@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "61ed4a05-c7d2-4148-b8a9-a819cb4e4ad3",
+  "path": "plugins/agentic-awesome-skills/skills/game-development/3d-games",
+  "path_key": "plugins/agentic-awesome-skills/skills/game-development/3d-games",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

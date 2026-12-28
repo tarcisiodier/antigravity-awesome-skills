@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "108b3e3b-ff76-4488-aea0-b9584f7cddd6",
+  "path": "plugins/agentic-awesome-skills/skills/python-patterns",
+  "path_key": "plugins/agentic-awesome-skills/skills/python-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

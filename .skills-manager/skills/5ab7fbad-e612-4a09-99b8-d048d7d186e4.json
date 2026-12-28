@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5ab7fbad-e612-4a09-99b8-d048d7d186e4",
+  "path": "skills/design-it/widget-based-design",
+  "path_key": "skills/design-it/widget-based-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

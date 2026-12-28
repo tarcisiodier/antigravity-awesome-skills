@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e49ed290-b764-4287-9cf7-a6e69062340f",
+  "path": "plugins/agentic-awesome-skills/skills/junit-5-skill",
+  "path_key": "plugins/agentic-awesome-skills/skills/junit-5-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

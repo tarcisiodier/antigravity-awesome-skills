@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "afc6192f-a4e8-410b-a821-67d93a26f98f",
+  "path": "skills/convex",
+  "path_key": "skills/convex",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

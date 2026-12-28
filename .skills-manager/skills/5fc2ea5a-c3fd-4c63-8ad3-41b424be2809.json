@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5fc2ea5a-c3fd-4c63-8ad3-41b424be2809",
+  "path": "skills/azure-resource-manager-sql-dotnet",
+  "path_key": "skills/azure-resource-manager-sql-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

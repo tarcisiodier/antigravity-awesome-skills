@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3d84c2e9-ecd6-4e85-8741-53b3db7de69a",
+  "path": "plugins/agentic-awesome-skills/skills/blender-retro-8bit-style",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-retro-8bit-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

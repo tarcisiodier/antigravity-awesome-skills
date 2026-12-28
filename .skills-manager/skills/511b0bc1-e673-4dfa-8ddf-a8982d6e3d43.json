@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "511b0bc1-e673-4dfa-8ddf-a8982d6e3d43",
+  "path": "skills/competitor-gap-analyzer",
+  "path_key": "skills/competitor-gap-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

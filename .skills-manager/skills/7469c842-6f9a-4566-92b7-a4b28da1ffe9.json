@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7469c842-6f9a-4566-92b7-a4b28da1ffe9",
+  "path": "plugins/aasb-aas-saas-launch-revenue/skills/usage-based-pricing",
+  "path_key": "plugins/aasb-aas-saas-launch-revenue/skills/usage-based-pricing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

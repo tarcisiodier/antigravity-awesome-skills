@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "be589a9d-1ae8-4b2c-bb90-3c4fdadc9749",
+  "path": "skills/frame-capture",
+  "path_key": "skills/frame-capture",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

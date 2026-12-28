@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ba66d93-dc65-4de8-a3ba-34c14583f41b",
+  "path": "skills/agent-manager-skill",
+  "path_key": "skills/agent-manager-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "46900746-631f-4820-8544-3d6986d4c2f9",
+  "path": "plugins/agentic-bundle-aas-ai-product-evaluation-ops/skills/ai-wrapper-product",
+  "path_key": "plugins/agentic-bundle-aas-ai-product-evaluation-ops/skills/ai-wrapper-product",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4aaedda2-7df8-407d-9168-45bc806a1bf8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/bump-tools-mcp",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/bump-tools-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

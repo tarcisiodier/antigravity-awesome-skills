@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0a4c2cc4-68cb-4d51-ac9b-9bd14b0eec52",
+  "path": "plugins/agentic-awesome-skills/skills/create-design-md",
+  "path_key": "plugins/agentic-awesome-skills/skills/create-design-md",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

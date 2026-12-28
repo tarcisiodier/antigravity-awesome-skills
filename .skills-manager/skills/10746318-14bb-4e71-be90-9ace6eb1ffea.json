@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "10746318-14bb-4e71-be90-9ace6eb1ffea",
+  "path": "skills/launch-check",
+  "path_key": "skills/launch-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

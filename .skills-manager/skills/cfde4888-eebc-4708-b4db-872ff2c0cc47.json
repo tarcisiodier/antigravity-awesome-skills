@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cfde4888-eebc-4708-b4db-872ff2c0cc47",
+  "path": "skills/zhongcao-note-copywriter",
+  "path_key": "skills/zhongcao-note-copywriter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d6900b16-11e2-4552-a460-4fc254746e64",
+  "path": "plugins/agentic-awesome-skills-claude/skills/geo-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/geo-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "150d5944-3b83-4875-835a-8cd983b92711",
+  "path": "skills/dwarf-expert",
+  "path_key": "skills/dwarf-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

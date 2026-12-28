@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "22f8251a-e3ea-4d97-a4c4-2e2b717673b9",
+  "path": "skills/logbrew-debug-production",
+  "path_key": "skills/logbrew-debug-production",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

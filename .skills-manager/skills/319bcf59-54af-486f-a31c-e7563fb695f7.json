@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "319bcf59-54af-486f-a31c-e7563fb695f7",
+  "path": "skills/threat-modeling-expert",
+  "path_key": "skills/threat-modeling-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

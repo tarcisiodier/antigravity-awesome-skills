@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ccee58f7-4cb1-4bcb-b4ec-231d2ebad122",
+  "path": "plugins/agentic-awesome-skills/skills/train-sentence-transformers",
+  "path_key": "plugins/agentic-awesome-skills/skills/train-sentence-transformers",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

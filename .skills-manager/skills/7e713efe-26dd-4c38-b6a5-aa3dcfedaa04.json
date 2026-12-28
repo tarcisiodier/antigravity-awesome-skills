@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7e713efe-26dd-4c38-b6a5-aa3dcfedaa04",
+  "path": "skills/unreal-behavior-trees",
+  "path_key": "skills/unreal-behavior-trees",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

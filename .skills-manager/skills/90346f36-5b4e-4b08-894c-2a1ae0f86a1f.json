@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "90346f36-5b4e-4b08-894c-2a1ae0f86a1f",
+  "path": "plugins/agentic-awesome-skills/skills/compile-knowledge",
+  "path_key": "plugins/agentic-awesome-skills/skills/compile-knowledge",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

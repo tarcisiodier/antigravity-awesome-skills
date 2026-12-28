@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "befff23d-2d27-409e-90fa-45517e926187",
+  "path": "skills/rust-binary-record-byte-order",
+  "path_key": "skills/rust-binary-record-byte-order",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

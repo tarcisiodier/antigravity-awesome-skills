@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3ff00280-4358-4c17-88c4-8623914a0290",
+  "path": "plugins/agentic-awesome-skills-claude/skills/trigger-dev",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/trigger-dev",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

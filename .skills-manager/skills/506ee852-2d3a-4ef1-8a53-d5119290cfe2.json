@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "506ee852-2d3a-4ef1-8a53-d5119290cfe2",
+  "path": "plugins/agentic-awesome-skills-claude/skills/odoo-sales-crm-expert",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/odoo-sales-crm-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "80f1a1fd-9252-46b3-8336-a20ace057639",
+  "path": "plugins/aasb-aas-marketing-seo-growth/skills/seo-content-writer",
+  "path_key": "plugins/aasb-aas-marketing-seo-growth/skills/seo-content-writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

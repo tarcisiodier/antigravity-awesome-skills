@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4fda45f9-2f22-4e5a-a52f-658dd9116e38",
+  "path": "plugins/agentic-awesome-skills-claude/skills/boring-marketing-direct-response-copy",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/boring-marketing-direct-response-copy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

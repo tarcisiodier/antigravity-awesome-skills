@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0b17b83b-a011-43c0-8d13-7a8e1278c220",
+  "path": "skills/mock-hunter",
+  "path_key": "skills/mock-hunter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

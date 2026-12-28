@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c109fbaa-4233-424a-9b03-53868eb71e82",
+  "path": "plugins/agentic-awesome-skills-claude/skills/monte-carlo-push-ingestion",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/monte-carlo-push-ingestion",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "516e213c-34f0-4192-8289-c4c717a9996b",
+  "path": "plugins/agentic-awesome-skills/skills/traderspy-trading-signals",
+  "path_key": "plugins/agentic-awesome-skills/skills/traderspy-trading-signals",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

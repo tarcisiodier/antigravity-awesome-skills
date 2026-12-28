@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "693e8171-082a-4be4-b9a1-278891896aa4",
+  "path": "skills/pentest-tools/src-hunter",
+  "path_key": "skills/pentest-tools/src-hunter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

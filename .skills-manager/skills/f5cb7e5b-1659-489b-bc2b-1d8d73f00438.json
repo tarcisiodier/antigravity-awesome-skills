@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f5cb7e5b-1659-489b-bc2b-1d8d73f00438",
+  "path": "plugins/agentic-awesome-skills/skills/wechat-cover-maker",
+  "path_key": "plugins/agentic-awesome-skills/skills/wechat-cover-maker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

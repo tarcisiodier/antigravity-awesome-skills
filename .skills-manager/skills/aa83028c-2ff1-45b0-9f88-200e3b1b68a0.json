@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aa83028c-2ff1-45b0-9f88-200e3b1b68a0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/remotion-elements",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/remotion-elements",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

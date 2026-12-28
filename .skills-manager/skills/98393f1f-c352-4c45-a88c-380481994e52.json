@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "98393f1f-c352-4c45-a88c-380481994e52",
+  "path": "plugins/agentic-awesome-skills-claude/skills/remotion-captions",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/remotion-captions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

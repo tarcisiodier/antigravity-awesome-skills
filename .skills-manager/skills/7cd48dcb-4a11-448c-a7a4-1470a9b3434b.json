@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7cd48dcb-4a11-448c-a7a4-1470a9b3434b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/similarity-search-patterns",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/similarity-search-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

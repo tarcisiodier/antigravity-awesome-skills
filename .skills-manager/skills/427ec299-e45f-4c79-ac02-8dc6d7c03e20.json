@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "427ec299-e45f-4c79-ac02-8dc6d7c03e20",
+  "path": "skills/rust-utf8-incremental-decoding",
+  "path_key": "skills/rust-utf8-incremental-decoding",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

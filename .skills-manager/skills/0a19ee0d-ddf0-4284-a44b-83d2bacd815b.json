@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0a19ee0d-ddf0-4284-a44b-83d2bacd815b",
+  "path": "skills/azure-mgmt-fabric-py",
+  "path_key": "skills/azure-mgmt-fabric-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

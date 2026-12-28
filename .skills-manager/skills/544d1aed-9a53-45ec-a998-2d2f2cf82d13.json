@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "544d1aed-9a53-45ec-a998-2d2f2cf82d13",
+  "path": "plugins/agentic-awesome-skills/skills/thick-client",
+  "path_key": "plugins/agentic-awesome-skills/skills/thick-client",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

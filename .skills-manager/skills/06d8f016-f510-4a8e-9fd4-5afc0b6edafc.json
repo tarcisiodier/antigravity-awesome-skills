@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "06d8f016-f510-4a8e-9fd4-5afc0b6edafc",
+  "path": "plugins/agentic-awesome-skills-claude/skills/angular",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/angular",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

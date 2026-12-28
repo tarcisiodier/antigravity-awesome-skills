@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f3b675b4-3214-41ba-b1bb-c2cb5edf93fc",
+  "path": "plugins/aasb-aas-marketing-seo-growth/skills/copy-editing",
+  "path_key": "plugins/aasb-aas-marketing-seo-growth/skills/copy-editing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

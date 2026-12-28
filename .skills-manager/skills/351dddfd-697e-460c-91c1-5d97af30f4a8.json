@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "351dddfd-697e-460c-91c1-5d97af30f4a8",
+  "path": "skills/lead-signals",
+  "path_key": "skills/lead-signals",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

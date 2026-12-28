@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fba45c69-63bd-473d-a754-79168ba93d57",
+  "path": "plugins/agentic-awesome-skills/skills/browser-harness",
+  "path_key": "plugins/agentic-awesome-skills/skills/browser-harness",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

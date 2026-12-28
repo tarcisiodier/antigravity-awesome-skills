@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6782aeb8-4429-494c-9152-469f61c5d076",
+  "path": "plugins/agentic-awesome-skills/skills/rust-file-lock-lifetime",
+  "path_key": "plugins/agentic-awesome-skills/skills/rust-file-lock-lifetime",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

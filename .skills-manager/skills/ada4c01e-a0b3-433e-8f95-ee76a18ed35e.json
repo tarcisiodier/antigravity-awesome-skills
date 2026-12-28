@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ada4c01e-a0b3-433e-8f95-ee76a18ed35e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/design-it/vaporwave",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/design-it/vaporwave",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

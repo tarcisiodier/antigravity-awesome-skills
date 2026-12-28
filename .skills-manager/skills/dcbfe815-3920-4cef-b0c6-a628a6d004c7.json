@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dcbfe815-3920-4cef-b0c6-a628a6d004c7",
+  "path": "plugins/aasb-skill-author/skills/effective-agent-skills",
+  "path_key": "plugins/aasb-skill-author/skills/effective-agent-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

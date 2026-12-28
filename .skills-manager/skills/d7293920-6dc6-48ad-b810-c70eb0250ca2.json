@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d7293920-6dc6-48ad-b810-c70eb0250ca2",
+  "path": "skills/diagram-generator",
+  "path_key": "skills/diagram-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

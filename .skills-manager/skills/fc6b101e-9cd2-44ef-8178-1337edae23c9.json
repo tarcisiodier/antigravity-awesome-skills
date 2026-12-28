@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fc6b101e-9cd2-44ef-8178-1337edae23c9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/dependency-analysis",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/dependency-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

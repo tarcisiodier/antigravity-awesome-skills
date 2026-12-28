@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "94290e5b-48a2-4635-aaf3-489dda522b53",
+  "path": "skills/cc-skill-frontend-patterns",
+  "path_key": "skills/cc-skill-frontend-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

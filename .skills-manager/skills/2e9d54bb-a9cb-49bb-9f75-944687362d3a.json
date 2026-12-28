@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2e9d54bb-a9cb-49bb-9f75-944687362d3a",
+  "path": "skills/antigravity-agent-manager",
+  "path_key": "skills/antigravity-agent-manager",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

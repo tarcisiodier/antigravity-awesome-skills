@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "314cd2a6-d714-416d-b4f4-82251b330d2e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hig-components-layout",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hig-components-layout",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

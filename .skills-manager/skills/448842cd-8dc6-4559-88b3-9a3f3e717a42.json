@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "448842cd-8dc6-4559-88b3-9a3f3e717a42",
+  "path": "plugins/agentic-awesome-skills-claude/skills/mailtrap-testing-with-sandbox",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/mailtrap-testing-with-sandbox",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

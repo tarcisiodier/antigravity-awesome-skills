@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "89f0864c-d306-4f02-bd29-09a4c21562c4",
+  "path": "skills/geo-technical",
+  "path_key": "skills/geo-technical",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

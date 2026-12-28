@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e4c08042-02a8-44fc-9f6c-98ffa8dddff6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/remotion-saas",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/remotion-saas",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

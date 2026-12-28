@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "178a65ac-c4e8-4a64-bbab-7d834d8263a7",
+  "path": "plugins/agentic-awesome-skills-claude/skills/brand-motion-guidelines",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/brand-motion-guidelines",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

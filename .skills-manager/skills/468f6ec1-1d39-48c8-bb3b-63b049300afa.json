@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "468f6ec1-1d39-48c8-bb3b-63b049300afa",
+  "path": "plugins/agentic-awesome-skills-claude/skills/telegram",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/telegram",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

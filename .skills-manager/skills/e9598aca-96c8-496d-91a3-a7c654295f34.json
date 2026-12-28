@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e9598aca-96c8-496d-91a3-a7c654295f34",
+  "path": "skills/figma",
+  "path_key": "skills/figma",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "69622cea-1483-424b-b11f-1ff9d2f2b889",
+  "path": "skills/lintlang-audit",
+  "path_key": "skills/lintlang-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

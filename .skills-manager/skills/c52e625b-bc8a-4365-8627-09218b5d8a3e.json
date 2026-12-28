@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c52e625b-bc8a-4365-8627-09218b5d8a3e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/csv-manual-export",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/csv-manual-export",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

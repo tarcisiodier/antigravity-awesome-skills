@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6128bde0-5eb0-4799-a4fe-587dbdc5e1fe",
+  "path": "plugins/agentic-bundle-aas-privacy-compliance-engineering/skills/gdpr-data-handling",
+  "path_key": "plugins/agentic-bundle-aas-privacy-compliance-engineering/skills/gdpr-data-handling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

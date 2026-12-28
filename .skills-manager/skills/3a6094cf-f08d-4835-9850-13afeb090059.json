@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3a6094cf-f08d-4835-9850-13afeb090059",
+  "path": "plugins/agentic-bundle-aas-devops-cloud/skills/docker-expert",
+  "path_key": "plugins/agentic-bundle-aas-devops-cloud/skills/docker-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

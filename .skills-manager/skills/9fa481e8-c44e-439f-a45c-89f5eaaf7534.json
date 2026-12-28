@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9fa481e8-c44e-439f-a45c-89f5eaaf7534",
+  "path": "plugins/agentic-awesome-skills/skills/kubernetes-crd-storage-version-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/kubernetes-crd-storage-version-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

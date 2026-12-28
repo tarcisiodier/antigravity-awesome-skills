@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "47e445a5-4d7b-4565-94cd-35fe8f085f9a",
+  "path": "skills/api-security-best-practices",
+  "path_key": "skills/api-security-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

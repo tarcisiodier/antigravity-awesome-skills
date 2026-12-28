@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "361b49c9-5943-4f25-ae8f-92f0c0f5aeea",
+  "path": "plugins/agentic-awesome-skills/skills/azure-resource-manager-mysql-dotnet",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-resource-manager-mysql-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

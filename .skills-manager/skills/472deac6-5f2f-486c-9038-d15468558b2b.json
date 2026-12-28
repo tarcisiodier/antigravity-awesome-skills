@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "472deac6-5f2f-486c-9038-d15468558b2b",
+  "path": "skills/hf-mcp",
+  "path_key": "skills/hf-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

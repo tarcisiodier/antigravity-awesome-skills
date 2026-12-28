@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0b95cfe4-d855-4a67-91fc-85d9d29d82bd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/beatra",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/beatra",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8d747978-e262-49ec-a267-46bd256f5710",
+  "path": "plugins/agentic-awesome-skills/skills/teardown",
+  "path_key": "plugins/agentic-awesome-skills/skills/teardown",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

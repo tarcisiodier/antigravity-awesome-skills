@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2f0ea342-6dcb-4904-bda6-cafa379ca2cf",
+  "path": "skills/macos-spm-app-packaging",
+  "path_key": "skills/macos-spm-app-packaging",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

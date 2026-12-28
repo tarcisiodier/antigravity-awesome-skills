@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "942bbc1f-7fe7-4626-9778-d335c191ff68",
+  "path": "plugins/aasb-architecture-design/skills/ddd-strategic-design",
+  "path_key": "plugins/aasb-architecture-design/skills/ddd-strategic-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b1e9a975-b913-430c-9a9f-3bf06949c52e",
+  "path": "skills/ux-audit",
+  "path_key": "skills/ux-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

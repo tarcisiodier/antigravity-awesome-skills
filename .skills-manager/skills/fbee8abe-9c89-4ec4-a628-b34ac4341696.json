@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fbee8abe-9c89-4ec4-a628-b34ac4341696",
+  "path": "skills/candidate-talent-pool",
+  "path_key": "skills/candidate-talent-pool",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "af239dfd-ebe2-41d6-9349-ec81e0d5e679",
+  "path": "plugins/agentic-awesome-skills-claude/skills/threat-mitigation-mapping",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/threat-mitigation-mapping",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

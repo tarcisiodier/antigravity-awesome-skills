@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ee4c581c-1af1-426a-b1a8-b9c5f517e862",
+  "path": "skills/paragraph-keyword-optimizer",
+  "path_key": "skills/paragraph-keyword-optimizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

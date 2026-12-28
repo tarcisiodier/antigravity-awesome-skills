@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5eedba9a-ba7f-4196-a36a-dc0f49084292",
+  "path": "plugins/agentic-awesome-skills-claude/skills/lanshu-create-ai-presenter-video",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/lanshu-create-ai-presenter-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

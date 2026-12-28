@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "16e527e8-337b-45d3-ae1b-1c9a23ef1b06",
+  "path": "skills/blender-painterly-style",
+  "path_key": "skills/blender-painterly-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

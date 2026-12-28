@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "96287372-4d98-4708-a4b4-8e80ca9d5a80",
+  "path": "plugins/agentic-awesome-skills/skills/browser-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/browser-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f76a8ff2-dea4-4986-aa0b-b83d2743c718",
+  "path": "skills/kubernetes-deployment",
+  "path_key": "skills/kubernetes-deployment",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

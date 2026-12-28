@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ce1eb77c-54e2-4f35-92ed-bd8c61da1e99",
+  "path": "skills/agent-creator",
+  "path_key": "skills/agent-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

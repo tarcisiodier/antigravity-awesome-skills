@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2b9407ee-bef2-4384-bb57-76931cef67a5",
+  "path": "plugins/agentic-awesome-skills/skills/astra-rendered-draft-av-review",
+  "path_key": "plugins/agentic-awesome-skills/skills/astra-rendered-draft-av-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

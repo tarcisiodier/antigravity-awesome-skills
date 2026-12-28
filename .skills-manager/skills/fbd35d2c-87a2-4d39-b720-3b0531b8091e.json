@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fbd35d2c-87a2-4d39-b720-3b0531b8091e",
+  "path": "plugins/agentic-awesome-skills/skills/ldraw-motion-studies",
+  "path_key": "plugins/agentic-awesome-skills/skills/ldraw-motion-studies",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

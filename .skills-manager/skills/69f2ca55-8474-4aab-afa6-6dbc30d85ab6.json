@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "69f2ca55-8474-4aab-afa6-6dbc30d85ab6",
+  "path": "plugins/agentic-awesome-skills/skills/lurkapi-ad-research",
+  "path_key": "plugins/agentic-awesome-skills/skills/lurkapi-ad-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

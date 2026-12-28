@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "94bfd0d3-4841-4ecf-a127-0d06b9070638",
+  "path": "plugins/agentic-awesome-skills/skills/unicode-grapheme-limit-testing",
+  "path_key": "plugins/agentic-awesome-skills/skills/unicode-grapheme-limit-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

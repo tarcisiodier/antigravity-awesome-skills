@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ae261d9b-eaaa-47b4-ba71-ff1947c91db6",
+  "path": "skills/hasdata",
+  "path_key": "skills/hasdata",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

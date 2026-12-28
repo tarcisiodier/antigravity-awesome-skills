@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e2ca1f33-3239-49ae-b7a6-c66163340d4f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hunt-oauth",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hunt-oauth",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

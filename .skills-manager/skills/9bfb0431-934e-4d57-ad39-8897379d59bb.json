@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9bfb0431-934e-4d57-ad39-8897379d59bb",
+  "path": "plugins/agentic-awesome-skills-claude/skills/disaster-recovery",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/disaster-recovery",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

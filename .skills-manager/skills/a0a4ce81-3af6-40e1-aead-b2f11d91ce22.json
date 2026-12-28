@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a0a4ce81-3af6-40e1-aead-b2f11d91ce22",
+  "path": "skills/appium-skill",
+  "path_key": "skills/appium-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

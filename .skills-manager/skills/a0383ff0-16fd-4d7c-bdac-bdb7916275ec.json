@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a0383ff0-16fd-4d7c-bdac-bdb7916275ec",
+  "path": "skills/boring-marketing-audience-research",
+  "path_key": "skills/boring-marketing-audience-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

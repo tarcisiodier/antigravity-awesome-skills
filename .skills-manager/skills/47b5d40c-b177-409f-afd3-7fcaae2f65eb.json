@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "47b5d40c-b177-409f-afd3-7fcaae2f65eb",
+  "path": "skills/approved-job-receipt",
+  "path_key": "skills/approved-job-receipt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

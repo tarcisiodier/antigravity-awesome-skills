@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d4da3b9b-7b4c-4349-9d4d-ecb53b7650a3",
+  "path": "skills/understand-project-yylo",
+  "path_key": "skills/understand-project-yylo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

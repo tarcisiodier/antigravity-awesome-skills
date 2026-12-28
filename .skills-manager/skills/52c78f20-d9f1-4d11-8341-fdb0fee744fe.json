@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "52c78f20-d9f1-4d11-8341-fdb0fee744fe",
+  "path": "skills/sre-dashboards",
+  "path_key": "skills/sre-dashboards",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

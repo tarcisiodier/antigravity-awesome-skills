@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "871729fd-1dfc-446c-a4ab-d7ac5e6ab39b",
+  "path": "skills/azure-keyvault-certificates-rust",
+  "path_key": "skills/azure-keyvault-certificates-rust",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

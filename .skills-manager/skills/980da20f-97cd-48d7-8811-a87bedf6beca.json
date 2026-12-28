@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "980da20f-97cd-48d7-8811-a87bedf6beca",
+  "path": "skills/otc-fund-holding-period-check",
+  "path_key": "skills/otc-fund-holding-period-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

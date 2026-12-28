@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "60b60406-89f2-4704-b204-73f70d79c2f8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/last30days",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/last30days",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

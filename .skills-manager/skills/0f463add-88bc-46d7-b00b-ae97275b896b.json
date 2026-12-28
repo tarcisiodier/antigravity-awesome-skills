@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0f463add-88bc-46d7-b00b-ae97275b896b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/receipt-accounting",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/receipt-accounting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

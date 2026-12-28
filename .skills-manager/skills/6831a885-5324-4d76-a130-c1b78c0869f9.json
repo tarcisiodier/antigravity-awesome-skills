@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6831a885-5324-4d76-a130-c1b78c0869f9",
+  "path": "skills/unity-input-system",
+  "path_key": "skills/unity-input-system",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

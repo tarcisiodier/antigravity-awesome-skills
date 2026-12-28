@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7cde7dd7-9a3f-4555-91bd-54f9eace4b1d",
+  "path": "skills/threejs-scene-setup",
+  "path_key": "skills/threejs-scene-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

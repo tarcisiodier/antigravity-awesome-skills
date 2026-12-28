@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9740deff-c1c8-42e8-81df-c5076a7e5457",
+  "path": "skills/design-it/gradient-design",
+  "path_key": "skills/design-it/gradient-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

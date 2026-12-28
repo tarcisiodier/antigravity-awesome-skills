@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4d9017de-5550-4419-8101-dabbfaeb0d67",
+  "path": "skills/airtable-automation",
+  "path_key": "skills/airtable-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

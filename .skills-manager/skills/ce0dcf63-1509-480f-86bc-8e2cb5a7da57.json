@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ce0dcf63-1509-480f-86bc-8e2cb5a7da57",
+  "path": "plugins/agentic-awesome-skills/skills/blenderapi-cycles-render",
+  "path_key": "plugins/agentic-awesome-skills/skills/blenderapi-cycles-render",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

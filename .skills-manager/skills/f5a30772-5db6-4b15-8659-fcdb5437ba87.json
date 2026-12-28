@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f5a30772-5db6-4b15-8659-fcdb5437ba87",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ai-coding-agent-guardrails",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ai-coding-agent-guardrails",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

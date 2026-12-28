@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b78d57ae-24bd-4ad9-8a3f-f18e5bd8efe9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/claude-speed-reader",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/claude-speed-reader",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

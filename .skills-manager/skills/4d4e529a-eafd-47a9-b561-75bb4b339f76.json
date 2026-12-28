@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4d4e529a-eafd-47a9-b561-75bb4b339f76",
+  "path": "plugins/agentic-awesome-skills-claude/skills/huggingface-local-models",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/huggingface-local-models",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

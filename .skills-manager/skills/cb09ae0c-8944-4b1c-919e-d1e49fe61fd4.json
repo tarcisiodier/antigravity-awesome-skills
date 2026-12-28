@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cb09ae0c-8944-4b1c-919e-d1e49fe61fd4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/outlier-research",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/outlier-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

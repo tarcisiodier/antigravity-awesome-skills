@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b6395d89-6ee1-42f2-86da-57ee1b204031",
+  "path": "skills/codex-profiles",
+  "path_key": "skills/codex-profiles",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

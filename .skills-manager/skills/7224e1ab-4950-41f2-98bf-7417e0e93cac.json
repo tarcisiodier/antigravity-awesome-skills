@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7224e1ab-4950-41f2-98bf-7417e0e93cac",
+  "path": "skills/reel-minecraft",
+  "path_key": "skills/reel-minecraft",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

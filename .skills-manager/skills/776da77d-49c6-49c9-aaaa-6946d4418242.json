@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "776da77d-49c6-49c9-aaaa-6946d4418242",
+  "path": "skills/fal-platform",
+  "path_key": "skills/fal-platform",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

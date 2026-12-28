@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "62ffa307-baa6-44af-95ad-5ca9ecad61df",
+  "path": "plugins/agentic-awesome-skills-claude/skills/kernel-prompt",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/kernel-prompt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

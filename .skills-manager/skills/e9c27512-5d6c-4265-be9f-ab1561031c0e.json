@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e9c27512-5d6c-4265-be9f-ab1561031c0e",
+  "path": "skills/business-continuity",
+  "path_key": "skills/business-continuity",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

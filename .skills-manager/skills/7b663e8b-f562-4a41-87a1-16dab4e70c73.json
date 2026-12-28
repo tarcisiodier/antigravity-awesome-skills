@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7b663e8b-f562-4a41-87a1-16dab4e70c73",
+  "path": "plugins/agentic-awesome-skills/skills/aws-sst-development",
+  "path_key": "plugins/agentic-awesome-skills/skills/aws-sst-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "965272a9-f45e-478b-811b-a53d4ae8f857",
+  "path": "skills/dotnet-architect",
+  "path_key": "skills/dotnet-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

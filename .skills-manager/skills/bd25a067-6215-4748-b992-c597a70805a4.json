@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bd25a067-6215-4748-b992-c597a70805a4",
+  "path": "plugins/agentic-awesome-skills/skills/isometric-animation",
+  "path_key": "plugins/agentic-awesome-skills/skills/isometric-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

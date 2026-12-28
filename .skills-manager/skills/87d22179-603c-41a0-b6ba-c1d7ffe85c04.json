@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "87d22179-603c-41a0-b6ba-c1d7ffe85c04",
+  "path": "plugins/agentic-bundle-aas-automation-builder/skills/github-automation",
+  "path_key": "plugins/agentic-bundle-aas-automation-builder/skills/github-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

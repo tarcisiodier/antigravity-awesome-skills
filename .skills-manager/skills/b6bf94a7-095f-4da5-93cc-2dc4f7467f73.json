@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b6bf94a7-095f-4da5-93cc-2dc4f7467f73",
+  "path": "plugins/agentic-bundle-architecture-design/skills/ddd-context-mapping",
+  "path_key": "plugins/agentic-bundle-architecture-design/skills/ddd-context-mapping",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

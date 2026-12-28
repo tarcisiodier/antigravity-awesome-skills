@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bbb193fd-4ae2-477a-bcd6-6d7d99297e01",
+  "path": "plugins/agentic-awesome-skills/skills/jobs-to-be-done-analyst",
+  "path_key": "plugins/agentic-awesome-skills/skills/jobs-to-be-done-analyst",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

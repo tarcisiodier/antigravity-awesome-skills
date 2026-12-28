@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "260f3f65-2208-436c-9d73-6f67846e709b",
+  "path": "skills/apify-generate-output-schema",
+  "path_key": "skills/apify-generate-output-schema",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

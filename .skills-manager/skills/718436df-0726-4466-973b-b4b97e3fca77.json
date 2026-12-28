@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "718436df-0726-4466-973b-b4b97e3fca77",
+  "path": "plugins/agentic-awesome-skills/skills/ddd-strategic-design",
+  "path_key": "plugins/agentic-awesome-skills/skills/ddd-strategic-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

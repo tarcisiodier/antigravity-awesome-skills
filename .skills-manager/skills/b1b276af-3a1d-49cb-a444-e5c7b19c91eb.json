@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b1b276af-3a1d-49cb-a444-e5c7b19c91eb",
+  "path": "skills/geo-keyword-expansion-tool",
+  "path_key": "skills/geo-keyword-expansion-tool",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

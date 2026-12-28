@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2afacae8-1a1b-46a5-8157-2b81e510942e",
+  "path": "plugins/agentic-bundle-aas-python-api-builder/skills/openapi-spec-generation",
+  "path_key": "plugins/agentic-bundle-aas-python-api-builder/skills/openapi-spec-generation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

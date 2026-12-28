@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2e253a12-4682-478e-9ba4-6b83e56378db",
+  "path": "plugins/aasb-systems-programming/skills/golang-pro",
+  "path_key": "plugins/aasb-systems-programming/skills/golang-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b9c9c1c1-e7a1-4c7e-80a3-50baa21c2f16",
+  "path": "plugins/agentic-awesome-skills/skills/react-patterns",
+  "path_key": "plugins/agentic-awesome-skills/skills/react-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

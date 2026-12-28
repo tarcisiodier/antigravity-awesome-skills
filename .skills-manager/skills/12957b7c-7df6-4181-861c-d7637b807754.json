@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "12957b7c-7df6-4181-861c-d7637b807754",
+  "path": "plugins/aasb-design-studio/skills/ui-from-screenshot",
+  "path_key": "plugins/aasb-design-studio/skills/ui-from-screenshot",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

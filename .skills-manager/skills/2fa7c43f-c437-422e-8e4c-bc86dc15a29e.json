@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2fa7c43f-c437-422e-8e4c-bc86dc15a29e",
+  "path": "plugins/agentic-awesome-skills/skills/curlshot",
+  "path_key": "plugins/agentic-awesome-skills/skills/curlshot",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

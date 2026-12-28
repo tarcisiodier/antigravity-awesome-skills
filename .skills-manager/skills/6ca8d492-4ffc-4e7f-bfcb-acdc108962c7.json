@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6ca8d492-4ffc-4e7f-bfcb-acdc108962c7",
+  "path": "skills/design-it/typography-first",
+  "path_key": "skills/design-it/typography-first",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

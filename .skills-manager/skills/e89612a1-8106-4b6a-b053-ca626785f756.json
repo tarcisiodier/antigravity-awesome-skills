@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e89612a1-8106-4b6a-b053-ca626785f756",
+  "path": "skills/redesign-existing-projects",
+  "path_key": "skills/redesign-existing-projects",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

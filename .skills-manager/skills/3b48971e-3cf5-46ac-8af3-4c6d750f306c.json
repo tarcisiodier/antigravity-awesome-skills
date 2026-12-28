@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3b48971e-3cf5-46ac-8af3-4c6d750f306c",
+  "path": "skills/occupational-health-analyzer",
+  "path_key": "skills/occupational-health-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

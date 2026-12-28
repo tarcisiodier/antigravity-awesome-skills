@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e2da1f0c-bb60-4d32-8082-c666f2084992",
+  "path": "skills/squirrel",
+  "path_key": "skills/squirrel",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

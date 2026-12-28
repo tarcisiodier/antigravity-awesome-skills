@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d1731b8f-3939-4732-830f-3bb5a132a9a6",
+  "path": "skills/code-review-gate",
+  "path_key": "skills/code-review-gate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

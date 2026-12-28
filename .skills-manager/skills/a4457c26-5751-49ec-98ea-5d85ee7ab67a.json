@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a4457c26-5751-49ec-98ea-5d85ee7ab67a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/seek-and-analyze-video",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/seek-and-analyze-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

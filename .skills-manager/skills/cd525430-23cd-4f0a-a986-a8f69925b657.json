@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cd525430-23cd-4f0a-a986-a8f69925b657",
+  "path": "skills/readanydoc-document-parsing",
+  "path_key": "skills/readanydoc-document-parsing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

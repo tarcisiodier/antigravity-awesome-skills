@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "94c8e319-5312-4930-92d7-090c6aac921e",
+  "path": "skills/kimi-delegate",
+  "path_key": "skills/kimi-delegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

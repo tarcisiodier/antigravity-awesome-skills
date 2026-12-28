@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2610d1d5-0797-461c-8293-f9b5f6d82e53",
+  "path": "plugins/agentic-awesome-skills-claude/skills/seo-health-score-calculator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/seo-health-score-calculator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

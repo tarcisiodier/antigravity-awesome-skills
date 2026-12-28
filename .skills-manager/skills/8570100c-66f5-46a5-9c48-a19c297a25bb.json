@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8570100c-66f5-46a5-9c48-a19c297a25bb",
+  "path": "plugins/agentic-awesome-skills-claude/skills/codebase-cleanup-tech-debt",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/codebase-cleanup-tech-debt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a221bea7-9cca-4078-bf5b-b2150eda8c9e",
+  "path": "plugins/agentic-awesome-skills/skills/c4-code",
+  "path_key": "plugins/agentic-awesome-skills/skills/c4-code",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

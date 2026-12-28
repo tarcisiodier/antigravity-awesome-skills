@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e6bc05b-c056-43f3-a9b4-802607a6f86a",
+  "path": "skills/upstash-qstash",
+  "path_key": "skills/upstash-qstash",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

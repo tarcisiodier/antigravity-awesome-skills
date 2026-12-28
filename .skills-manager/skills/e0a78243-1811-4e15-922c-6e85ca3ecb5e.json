@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e0a78243-1811-4e15-922c-6e85ca3ecb5e",
+  "path": "plugins/agentic-awesome-skills/skills/blender-genre-survival",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-genre-survival",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

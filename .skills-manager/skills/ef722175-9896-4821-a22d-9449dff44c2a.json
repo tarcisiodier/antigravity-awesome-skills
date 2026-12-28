@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef722175-9896-4821-a22d-9449dff44c2a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/geopackage-feature-geometry-registration-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/geopackage-feature-geometry-registration-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

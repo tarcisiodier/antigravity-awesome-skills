@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4e91052a-e674-44ce-b5fd-84ced4144378",
+  "path": "plugins/agentic-awesome-skills/skills/memory-forensics",
+  "path_key": "plugins/agentic-awesome-skills/skills/memory-forensics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

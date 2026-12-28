@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1bf265df-eef4-4fa1-9ee3-fa0c1b06684f",
+  "path": "skills/startup-business-analyst-business-case",
+  "path_key": "skills/startup-business-analyst-business-case",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

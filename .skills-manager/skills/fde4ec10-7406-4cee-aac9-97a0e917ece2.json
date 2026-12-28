@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fde4ec10-7406-4cee-aac9-97a0e917ece2",
+  "path": "skills/arcmira-find-quotes",
+  "path_key": "skills/arcmira-find-quotes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

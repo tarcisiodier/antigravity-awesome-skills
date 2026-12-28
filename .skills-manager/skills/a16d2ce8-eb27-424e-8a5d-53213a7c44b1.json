@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a16d2ce8-eb27-424e-8a5d-53213a7c44b1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/people-data",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/people-data",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

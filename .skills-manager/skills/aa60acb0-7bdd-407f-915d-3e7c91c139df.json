@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aa60acb0-7bdd-407f-915d-3e7c91c139df",
+  "path": "skills/busybox-on-windows",
+  "path_key": "skills/busybox-on-windows",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

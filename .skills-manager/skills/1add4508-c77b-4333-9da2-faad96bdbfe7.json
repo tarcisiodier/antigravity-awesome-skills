@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1add4508-c77b-4333-9da2-faad96bdbfe7",
+  "path": "plugins/aasb-aas-privacy-compliance-engineering/skills/gdpr-data-handling",
+  "path_key": "plugins/aasb-aas-privacy-compliance-engineering/skills/gdpr-data-handling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

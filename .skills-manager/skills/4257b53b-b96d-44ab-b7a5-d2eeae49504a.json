@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4257b53b-b96d-44ab-b7a5-d2eeae49504a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/zustand-store-ts",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/zustand-store-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

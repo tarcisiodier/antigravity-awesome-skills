@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "48729e5a-50dc-4a41-be85-d054ebd6e359",
+  "path": "skills/seo-snippet-hunter",
+  "path_key": "skills/seo-snippet-hunter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "315da83d-0857-4bd4-8298-8eadc4c48912",
+  "path": "skills/earllm-build",
+  "path_key": "skills/earllm-build",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

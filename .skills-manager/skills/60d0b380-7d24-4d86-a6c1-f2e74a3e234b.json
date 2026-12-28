@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "60d0b380-7d24-4d86-a6c1-f2e74a3e234b",
+  "path": "skills/hig-platforms",
+  "path_key": "skills/hig-platforms",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

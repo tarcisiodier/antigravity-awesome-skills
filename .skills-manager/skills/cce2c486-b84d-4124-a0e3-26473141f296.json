@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cce2c486-b84d-4124-a0e3-26473141f296",
+  "path": "plugins/agentic-awesome-skills/skills/soundtrack",
+  "path_key": "plugins/agentic-awesome-skills/skills/soundtrack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cea5cc9e-2c4b-41e7-8e92-f9250ecf2405",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-ai-anomalydetector-java",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-ai-anomalydetector-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

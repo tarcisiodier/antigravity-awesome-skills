@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "63d5ff10-9f6a-4295-9ceb-6d6dc343a29f",
+  "path": "skills/podcast-splitscreen-916-reframe",
+  "path_key": "skills/podcast-splitscreen-916-reframe",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

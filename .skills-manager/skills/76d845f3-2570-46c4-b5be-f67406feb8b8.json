@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "76d845f3-2570-46c4-b5be-f67406feb8b8",
+  "path": "skills/loopy",
+  "path_key": "skills/loopy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

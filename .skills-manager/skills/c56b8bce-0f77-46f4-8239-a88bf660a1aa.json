@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c56b8bce-0f77-46f4-8239-a88bf660a1aa",
+  "path": "skills/canonical-tag-checker",
+  "path_key": "skills/canonical-tag-checker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

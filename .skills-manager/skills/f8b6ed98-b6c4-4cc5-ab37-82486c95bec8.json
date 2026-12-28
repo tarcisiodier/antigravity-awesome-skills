@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f8b6ed98-b6c4-4cc5-ab37-82486c95bec8",
+  "path": "skills/supabase-edge-function-caller-auth",
+  "path_key": "skills/supabase-edge-function-caller-auth",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

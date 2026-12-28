@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8e412e76-25e9-45a8-a511-e4ef867427c8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/x-phoenix-native-video-packager",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/x-phoenix-native-video-packager",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8cb5839b-3748-440a-a6f3-1de2f3d209d8",
+  "path": "plugins/agentic-bundle-aas-mobile-app-builder/skills/expo-cicd-workflows",
+  "path_key": "plugins/agentic-bundle-aas-mobile-app-builder/skills/expo-cicd-workflows",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

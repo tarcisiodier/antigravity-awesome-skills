@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6e9626a2-f1de-46e2-ad6e-6b93369700f6",
+  "path": "plugins/agentic-awesome-skills/skills/comprehensive-review-full-review",
+  "path_key": "plugins/agentic-awesome-skills/skills/comprehensive-review-full-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

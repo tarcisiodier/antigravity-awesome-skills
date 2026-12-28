@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "35eb06d6-b103-4bff-a5f2-8b216541603a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/party-ledger-reconciliation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/party-ledger-reconciliation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

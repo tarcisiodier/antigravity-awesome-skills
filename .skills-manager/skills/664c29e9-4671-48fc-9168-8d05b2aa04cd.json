@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "664c29e9-4671-48fc-9168-8d05b2aa04cd",
+  "path": "plugins/agentic-awesome-skills/skills/advogado-criminal",
+  "path_key": "plugins/agentic-awesome-skills/skills/advogado-criminal",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

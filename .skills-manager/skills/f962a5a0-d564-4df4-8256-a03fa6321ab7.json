@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f962a5a0-d564-4df4-8256-a03fa6321ab7",
+  "path": "plugins/agentic-awesome-skills/skills/push-skill-to-github",
+  "path_key": "plugins/agentic-awesome-skills/skills/push-skill-to-github",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

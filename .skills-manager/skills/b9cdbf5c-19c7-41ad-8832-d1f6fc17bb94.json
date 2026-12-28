@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b9cdbf5c-19c7-41ad-8832-d1f6fc17bb94",
+  "path": "plugins/agentic-awesome-skills/skills/flatpak-exported-desktop-artifact-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/flatpak-exported-desktop-artifact-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

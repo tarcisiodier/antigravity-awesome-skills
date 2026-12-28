@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a7024255-3d5d-4ce0-9ff9-b4655127d309",
+  "path": "plugins/agentic-awesome-skills/skills/azure-security-keyvault-keys-dotnet",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-security-keyvault-keys-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "14403ef3-6900-43fa-9497-744260f8f4e9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-ai-document-intelligence-dotnet",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-ai-document-intelligence-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2c264b0c-ddf7-4292-9677-3719c48330a6",
+  "path": "skills/blender-lookdev",
+  "path_key": "skills/blender-lookdev",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

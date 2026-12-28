@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "507184f9-10ee-4071-8b3c-aceffd683153",
+  "path": "plugins/agentic-awesome-skills/skills/instagram",
+  "path_key": "plugins/agentic-awesome-skills/skills/instagram",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

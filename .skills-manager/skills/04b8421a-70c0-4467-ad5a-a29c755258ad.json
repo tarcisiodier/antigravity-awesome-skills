@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "04b8421a-70c0-4467-ad5a-a29c755258ad",
+  "path": "plugins/agentic-awesome-skills/skills/blockchain-developer",
+  "path_key": "plugins/agentic-awesome-skills/skills/blockchain-developer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

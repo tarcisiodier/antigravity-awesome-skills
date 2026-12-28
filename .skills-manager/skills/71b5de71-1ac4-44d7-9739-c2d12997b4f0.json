@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "71b5de71-1ac4-44d7-9739-c2d12997b4f0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/context-compression",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/context-compression",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

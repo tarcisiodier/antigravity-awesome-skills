@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "df297197-ce50-4f9e-8d7c-b347dc987375",
+  "path": "plugins/agentic-awesome-skills-claude/skills/party-planning",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/party-planning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

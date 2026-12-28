@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d73fbcc0-e4c4-46a1-b6ad-8b41467fad52",
+  "path": "plugins/agentic-awesome-skills/skills/skill-creator",
+  "path_key": "plugins/agentic-awesome-skills/skills/skill-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

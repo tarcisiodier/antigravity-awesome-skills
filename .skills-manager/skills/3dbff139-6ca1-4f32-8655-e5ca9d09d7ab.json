@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3dbff139-6ca1-4f32-8655-e5ca9d09d7ab",
+  "path": "skills/dotlottie-bundle-validation",
+  "path_key": "skills/dotlottie-bundle-validation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

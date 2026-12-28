@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "de8978cc-6c3c-4f5c-a7ae-2b1bd6722890",
+  "path": "skills/ab-test-setup",
+  "path_key": "skills/ab-test-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

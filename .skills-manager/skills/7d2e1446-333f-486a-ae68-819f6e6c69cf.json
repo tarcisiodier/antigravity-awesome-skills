@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7d2e1446-333f-486a-ae68-819f6e6c69cf",
+  "path": "skills/debug-buttercup",
+  "path_key": "skills/debug-buttercup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

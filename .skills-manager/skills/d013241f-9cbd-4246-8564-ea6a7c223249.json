@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d013241f-9cbd-4246-8564-ea6a7c223249",
+  "path": "skills/azure-servicebus-ts",
+  "path_key": "skills/azure-servicebus-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

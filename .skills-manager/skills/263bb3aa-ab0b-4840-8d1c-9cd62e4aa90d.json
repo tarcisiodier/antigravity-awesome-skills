@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "263bb3aa-ab0b-4840-8d1c-9cd62e4aa90d",
+  "path": "skills/blender-compositing",
+  "path_key": "skills/blender-compositing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

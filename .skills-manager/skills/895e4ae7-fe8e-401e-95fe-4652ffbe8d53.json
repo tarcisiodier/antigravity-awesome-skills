@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "895e4ae7-fe8e-401e-95fe-4652ffbe8d53",
+  "path": "skills/airflow-dag-patterns",
+  "path_key": "skills/airflow-dag-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ad71925-126e-4a5c-82e1-17b502abb400",
+  "path": "skills/rust-serde-field-alias-conflicts",
+  "path_key": "skills/rust-serde-field-alias-conflicts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

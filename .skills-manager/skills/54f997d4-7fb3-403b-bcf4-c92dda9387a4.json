@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "54f997d4-7fb3-403b-bcf4-c92dda9387a4",
+  "path": "plugins/aasb-aas-automation-builder/skills/stripe-automation",
+  "path_key": "plugins/aasb-aas-automation-builder/skills/stripe-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

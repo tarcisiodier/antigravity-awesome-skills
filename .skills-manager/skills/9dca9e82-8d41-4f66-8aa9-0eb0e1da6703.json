@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9dca9e82-8d41-4f66-8aa9-0eb0e1da6703",
+  "path": "plugins/aasb-aas-secure-app-builder/skills/cc-skill-security-review",
+  "path_key": "plugins/aasb-aas-secure-app-builder/skills/cc-skill-security-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2cc109b6-3fa2-45af-aa42-adffbb79fd6e",
+  "path": "skills/team-collaboration-standup-notes",
+  "path_key": "skills/team-collaboration-standup-notes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

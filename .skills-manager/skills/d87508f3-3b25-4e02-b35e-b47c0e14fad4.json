@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d87508f3-3b25-4e02-b35e-b47c0e14fad4",
+  "path": "plugins/agentic-awesome-skills/skills/learn",
+  "path_key": "plugins/agentic-awesome-skills/skills/learn",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

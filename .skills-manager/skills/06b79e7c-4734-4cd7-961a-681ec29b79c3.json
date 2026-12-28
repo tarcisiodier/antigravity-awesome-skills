@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "06b79e7c-4734-4cd7-961a-681ec29b79c3",
+  "path": "skills/cc-skill-clickhouse-io",
+  "path_key": "skills/cc-skill-clickhouse-io",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

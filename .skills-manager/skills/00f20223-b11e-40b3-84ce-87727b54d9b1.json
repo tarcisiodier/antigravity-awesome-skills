@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "00f20223-b11e-40b3-84ce-87727b54d9b1",
+  "path": "skills/sop-company-wiki",
+  "path_key": "skills/sop-company-wiki",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

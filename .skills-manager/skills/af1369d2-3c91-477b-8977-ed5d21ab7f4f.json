@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "af1369d2-3c91-477b-8977-ed5d21ab7f4f",
+  "path": "plugins/agentic-awesome-skills/skills/geo-llmstxt",
+  "path_key": "plugins/agentic-awesome-skills/skills/geo-llmstxt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

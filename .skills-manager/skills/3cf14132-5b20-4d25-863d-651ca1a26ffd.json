@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3cf14132-5b20-4d25-863d-651ca1a26ffd",
+  "path": "skills/makepad-font",
+  "path_key": "skills/makepad-font",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

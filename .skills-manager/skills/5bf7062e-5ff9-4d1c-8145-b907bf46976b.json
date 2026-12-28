@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5bf7062e-5ff9-4d1c-8145-b907bf46976b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/handover",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/handover",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

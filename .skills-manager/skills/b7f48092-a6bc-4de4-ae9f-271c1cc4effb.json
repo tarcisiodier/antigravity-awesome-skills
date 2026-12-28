@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b7f48092-a6bc-4de4-ae9f-271c1cc4effb",
+  "path": "plugins/agentic-awesome-skills/skills/vibe-shield",
+  "path_key": "plugins/agentic-awesome-skills/skills/vibe-shield",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

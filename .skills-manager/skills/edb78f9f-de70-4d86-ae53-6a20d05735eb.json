@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "edb78f9f-de70-4d86-ae53-6a20d05735eb",
+  "path": "skills/boring-marketing-long-form-article",
+  "path_key": "skills/boring-marketing-long-form-article",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

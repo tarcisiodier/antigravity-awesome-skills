@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bbd22f52-e22c-4acd-a473-67d2a004e1c5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/spec-driven-loop",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/spec-driven-loop",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

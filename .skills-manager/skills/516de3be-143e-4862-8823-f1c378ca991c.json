@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "516de3be-143e-4862-8823-f1c378ca991c",
+  "path": "plugins/agentic-awesome-skills/skills/pronounce-word",
+  "path_key": "plugins/agentic-awesome-skills/skills/pronounce-word",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

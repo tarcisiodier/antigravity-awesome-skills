@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eac27b8b-4139-4239-b09e-95048adf7f06",
+  "path": "skills/weather-data-lifecycle-management",
+  "path_key": "skills/weather-data-lifecycle-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

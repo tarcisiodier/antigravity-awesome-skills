@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f53d7c26-ebb8-4b46-b7bc-2896ef9842d2",
+  "path": "skills/github-issue-creator",
+  "path_key": "skills/github-issue-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

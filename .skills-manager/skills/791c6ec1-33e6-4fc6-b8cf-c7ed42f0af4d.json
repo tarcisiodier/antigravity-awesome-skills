@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "791c6ec1-33e6-4fc6-b8cf-c7ed42f0af4d",
+  "path": "skills/conversation-memory",
+  "path_key": "skills/conversation-memory",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

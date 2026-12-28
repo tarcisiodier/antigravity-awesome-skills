@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e838c8f7-3561-4974-a04d-1bb369221584",
+  "path": "skills/customer-support",
+  "path_key": "skills/customer-support",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e8007ea3-6b87-4c92-b073-ce314f0b04b7",
+  "path": "skills/ldraw-inspection-boards",
+  "path_key": "skills/ldraw-inspection-boards",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

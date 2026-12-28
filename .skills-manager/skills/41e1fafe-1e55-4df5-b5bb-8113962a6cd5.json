@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "41e1fafe-1e55-4df5-b5bb-8113962a6cd5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/cc-skill-clickhouse-io",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/cc-skill-clickhouse-io",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

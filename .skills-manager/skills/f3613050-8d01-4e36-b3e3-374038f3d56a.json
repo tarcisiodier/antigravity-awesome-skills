@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f3613050-8d01-4e36-b3e3-374038f3d56a",
+  "path": "skills/searchapi-search-mcp",
+  "path_key": "skills/searchapi-search-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

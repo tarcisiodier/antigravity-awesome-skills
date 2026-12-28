@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c3926981-828c-4ead-bb47-0e6a23ed6c17",
+  "path": "plugins/agentic-awesome-skills/skills/lore",
+  "path_key": "plugins/agentic-awesome-skills/skills/lore",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

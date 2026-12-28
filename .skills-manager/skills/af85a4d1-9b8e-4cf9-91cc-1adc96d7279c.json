@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "af85a4d1-9b8e-4cf9-91cc-1adc96d7279c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/effect-smol-migration-guidance",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/effect-smol-migration-guidance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

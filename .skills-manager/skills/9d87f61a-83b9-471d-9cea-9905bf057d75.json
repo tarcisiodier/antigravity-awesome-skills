@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9d87f61a-83b9-471d-9cea-9905bf057d75",
+  "path": "skills/devops-deploy",
+  "path_key": "skills/devops-deploy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

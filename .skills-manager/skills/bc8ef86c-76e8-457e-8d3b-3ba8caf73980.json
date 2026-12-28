@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bc8ef86c-76e8-457e-8d3b-3ba8caf73980",
+  "path": "skills/vibe-security-guard",
+  "path_key": "skills/vibe-security-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

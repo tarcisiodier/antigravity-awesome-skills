@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "84b39170-25b9-47f1-944a-c681bc7eb0e2",
+  "path": "skills/llm-fine-tuning",
+  "path_key": "skills/llm-fine-tuning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

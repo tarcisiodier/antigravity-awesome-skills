@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7c5044fe-5599-4575-85b1-03d4583e618a",
+  "path": "plugins/agentic-awesome-skills/skills/anti-ui-slop",
+  "path_key": "plugins/agentic-awesome-skills/skills/anti-ui-slop",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

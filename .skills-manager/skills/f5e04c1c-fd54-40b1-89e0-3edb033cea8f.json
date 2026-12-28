@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f5e04c1c-fd54-40b1-89e0-3edb033cea8f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/c4-container",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/c4-container",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

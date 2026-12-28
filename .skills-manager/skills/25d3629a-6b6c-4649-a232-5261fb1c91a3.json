@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "25d3629a-6b6c-4649-a232-5261fb1c91a3",
+  "path": "skills/ecl-harness-engineer",
+  "path_key": "skills/ecl-harness-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

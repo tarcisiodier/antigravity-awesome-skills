@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "92f5300c-2279-4ecc-a0b0-946a5ec9b3f8",
+  "path": "plugins/agentic-awesome-skills/skills/ldraw-transmissions",
+  "path_key": "plugins/agentic-awesome-skills/skills/ldraw-transmissions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

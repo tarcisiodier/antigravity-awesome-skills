@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "645b7e70-c1c2-49d7-b9d9-89352d35ed21",
+  "path": "skills/3dstudio-ai-render",
+  "path_key": "skills/3dstudio-ai-render",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

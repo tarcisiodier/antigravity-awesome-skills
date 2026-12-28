@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "490848f9-2183-4bf2-97e3-d677a0633851",
+  "path": "plugins/agentic-awesome-skills/skills/zhongcao-cover-maker",
+  "path_key": "plugins/agentic-awesome-skills/skills/zhongcao-cover-maker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

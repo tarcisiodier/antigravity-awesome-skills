@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9a556d76-6849-4689-8d56-781bfc328469",
+  "path": "plugins/agentic-bundle-aas-marketing-seo-growth/skills/ab-test-setup",
+  "path_key": "plugins/agentic-bundle-aas-marketing-seo-growth/skills/ab-test-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

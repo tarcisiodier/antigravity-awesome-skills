@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2a07ca58-048c-4328-9146-b65f7e2e2362",
+  "path": "plugins/agentic-awesome-skills-claude/skills/expo-module",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/expo-module",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

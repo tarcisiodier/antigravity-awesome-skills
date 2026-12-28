@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "754d2309-92b8-4686-9278-4e50b49d6009",
+  "path": "plugins/agentic-awesome-skills-claude/skills/indexing-issue-auditor",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/indexing-issue-auditor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a8c0a0aa-7d80-4f3a-aa86-d1900e01ffb9",
+  "path": "skills/osterwalder-canvas-architect",
+  "path_key": "skills/osterwalder-canvas-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

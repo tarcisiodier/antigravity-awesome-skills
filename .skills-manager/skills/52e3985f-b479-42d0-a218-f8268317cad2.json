@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "52e3985f-b479-42d0-a218-f8268317cad2",
+  "path": "skills/wp-guard",
+  "path_key": "skills/wp-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

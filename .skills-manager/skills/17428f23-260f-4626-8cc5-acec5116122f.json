@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "17428f23-260f-4626-8cc5-acec5116122f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/message-link-rendering",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/message-link-rendering",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8aeeba43-7085-4f43-8fd9-ac27418630ae",
+  "path": "plugins/agentic-awesome-skills/skills/systems-programming-rust-project",
+  "path_key": "plugins/agentic-awesome-skills/skills/systems-programming-rust-project",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

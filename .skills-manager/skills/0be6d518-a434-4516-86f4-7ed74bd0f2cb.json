@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0be6d518-a434-4516-86f4-7ed74bd0f2cb",
+  "path": "skills/etsy-shop-sales-history",
+  "path_key": "skills/etsy-shop-sales-history",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

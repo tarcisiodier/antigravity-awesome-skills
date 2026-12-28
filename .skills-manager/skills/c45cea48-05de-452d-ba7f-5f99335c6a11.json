@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c45cea48-05de-452d-ba7f-5f99335c6a11",
+  "path": "plugins/agentic-awesome-skills/skills/boost-asio-pro",
+  "path_key": "plugins/agentic-awesome-skills/skills/boost-asio-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

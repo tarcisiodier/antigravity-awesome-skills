@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "72f988fa-9245-4ef2-90a5-62623b2305a7",
+  "path": "skills/design-it/brutalism",
+  "path_key": "skills/design-it/brutalism",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

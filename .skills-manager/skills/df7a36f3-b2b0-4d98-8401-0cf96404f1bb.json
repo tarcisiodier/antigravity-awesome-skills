@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "df7a36f3-b2b0-4d98-8401-0cf96404f1bb",
+  "path": "skills/skill-improver",
+  "path_key": "skills/skill-improver",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

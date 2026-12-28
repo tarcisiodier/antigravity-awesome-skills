@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "38ba4680-e8f8-4d16-b8b1-6ea5fa7a1853",
+  "path": "plugins/agentic-awesome-skills-claude/skills/okta-attack",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/okta-attack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

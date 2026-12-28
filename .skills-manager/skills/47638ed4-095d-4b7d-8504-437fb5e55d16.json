@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "47638ed4-095d-4b7d-8504-437fb5e55d16",
+  "path": "plugins/agentic-awesome-skills-claude/skills/iskillz",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/iskillz",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "79dd2ad7-7415-4a07-9ad5-b3c59e6591a0",
+  "path": "plugins/agentic-awesome-skills/skills/git-advanced-workflows",
+  "path_key": "plugins/agentic-awesome-skills/skills/git-advanced-workflows",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

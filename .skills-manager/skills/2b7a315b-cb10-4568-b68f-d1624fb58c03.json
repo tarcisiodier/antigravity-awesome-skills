@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2b7a315b-cb10-4568-b68f-d1624fb58c03",
+  "path": "plugins/agentic-awesome-skills-claude/skills/explain-interface",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/explain-interface",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

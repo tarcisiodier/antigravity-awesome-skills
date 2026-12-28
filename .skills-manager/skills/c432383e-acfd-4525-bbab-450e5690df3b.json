@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c432383e-acfd-4525-bbab-450e5690df3b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/gcp-gke",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/gcp-gke",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

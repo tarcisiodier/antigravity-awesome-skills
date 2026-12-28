@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3900830c-710a-4f49-a112-d5412c25f327",
+  "path": "plugins/aasb-aas-devops-cloud/skills/azure-ai-openai-dotnet",
+  "path_key": "plugins/aasb-aas-devops-cloud/skills/azure-ai-openai-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

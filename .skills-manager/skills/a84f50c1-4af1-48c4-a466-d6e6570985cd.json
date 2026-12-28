@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a84f50c1-4af1-48c4-a466-d6e6570985cd",
+  "path": "skills/youtube-intro-outro",
+  "path_key": "skills/youtube-intro-outro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ce6940ee-4c64-41b6-9f27-e187bf6cec2c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/promotion-upgrade-requests",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/promotion-upgrade-requests",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

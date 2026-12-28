@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eed82b82-8ad1-4904-901c-5c9e305f6904",
+  "path": "plugins/agentic-awesome-skills-claude/skills/bowmark",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/bowmark",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

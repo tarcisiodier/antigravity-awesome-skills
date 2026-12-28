@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ab115bba-c727-40ab-a290-73cb6af6dda9",
+  "path": "skills/bitbucket-automation",
+  "path_key": "skills/bitbucket-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

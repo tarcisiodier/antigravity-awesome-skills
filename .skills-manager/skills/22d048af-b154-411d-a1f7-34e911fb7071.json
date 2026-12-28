@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "22d048af-b154-411d-a1f7-34e911fb7071",
+  "path": "skills/postgres-best-practices",
+  "path_key": "skills/postgres-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

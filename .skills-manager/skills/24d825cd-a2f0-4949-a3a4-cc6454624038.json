@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "24d825cd-a2f0-4949-a3a4-cc6454624038",
+  "path": "skills/ddd-tactical-patterns",
+  "path_key": "skills/ddd-tactical-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

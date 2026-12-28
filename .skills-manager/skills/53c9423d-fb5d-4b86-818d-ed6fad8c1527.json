@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "53c9423d-fb5d-4b86-818d-ed6fad8c1527",
+  "path": "plugins/agentic-awesome-skills-claude/skills/routerbase-model-gateway",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/routerbase-model-gateway",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

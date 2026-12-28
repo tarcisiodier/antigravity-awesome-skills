@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8257b3cb-eabd-45c1-bcd3-427f7b1ae9c2",
+  "path": "plugins/agentic-awesome-skills/skills/context-management-context-save",
+  "path_key": "plugins/agentic-awesome-skills/skills/context-management-context-save",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f76d040d-84f2-4ed6-9833-b4226651cda2",
+  "path": "plugins/agentic-awesome-skills/skills/bdi-mental-states",
+  "path_key": "plugins/agentic-awesome-skills/skills/bdi-mental-states",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

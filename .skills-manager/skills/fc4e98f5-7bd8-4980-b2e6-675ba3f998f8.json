@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fc4e98f5-7bd8-4980-b2e6-675ba3f998f8",
+  "path": "skills/product-photo-studio",
+  "path_key": "skills/product-photo-studio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

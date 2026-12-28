@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4de4ae2b-ccdc-4787-ae9a-b37bd74d6a8a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/perp-dex-costs",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/perp-dex-costs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

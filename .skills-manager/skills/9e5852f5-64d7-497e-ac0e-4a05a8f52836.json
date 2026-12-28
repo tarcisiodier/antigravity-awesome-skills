@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9e5852f5-64d7-497e-ac0e-4a05a8f52836",
+  "path": "skills/azure-aks",
+  "path_key": "skills/azure-aks",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c4cca528-c448-4183-bdd5-338f230dbf95",
+  "path": "plugins/agentic-awesome-skills/skills/nextjs-best-practices",
+  "path_key": "plugins/agentic-awesome-skills/skills/nextjs-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

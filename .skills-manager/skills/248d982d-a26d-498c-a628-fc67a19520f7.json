@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "248d982d-a26d-498c-a628-fc67a19520f7",
+  "path": "plugins/agentic-awesome-skills/skills/autom-mcp",
+  "path_key": "plugins/agentic-awesome-skills/skills/autom-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

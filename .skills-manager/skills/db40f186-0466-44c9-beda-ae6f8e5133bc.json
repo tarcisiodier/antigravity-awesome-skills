@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "db40f186-0466-44c9-beda-ae6f8e5133bc",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blog-title-generator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blog-title-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

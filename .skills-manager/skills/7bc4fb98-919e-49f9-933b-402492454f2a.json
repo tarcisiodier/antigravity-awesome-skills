@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7bc4fb98-919e-49f9-933b-402492454f2a",
+  "path": "skills/godot-3d-essentials",
+  "path_key": "skills/godot-3d-essentials",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

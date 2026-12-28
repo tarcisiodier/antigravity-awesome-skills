@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f26afb21-d5b7-424d-b309-fa35e6deb0a8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/untangle-codebase",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/untangle-codebase",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

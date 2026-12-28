@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "43325be4-327a-4c4c-a0c5-2ccf1104fc75",
+  "path": "skills/planetscale",
+  "path_key": "skills/planetscale",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

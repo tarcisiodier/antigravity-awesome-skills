@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9325a520-e017-4bb4-a2f8-5e2b0d939f88",
+  "path": "skills/postgresql-optimization",
+  "path_key": "skills/postgresql-optimization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

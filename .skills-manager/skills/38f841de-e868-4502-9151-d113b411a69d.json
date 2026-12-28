@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "38f841de-e868-4502-9151-d113b411a69d",
+  "path": "skills/sales-accounting",
+  "path_key": "skills/sales-accounting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "63735734-a6dd-4ee8-a8eb-e5e57f0774f6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/sql-injection-testing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/sql-injection-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

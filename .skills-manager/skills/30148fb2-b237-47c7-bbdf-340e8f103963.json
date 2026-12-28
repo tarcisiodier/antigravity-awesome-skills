@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "30148fb2-b237-47c7-bbdf-340e8f103963",
+  "path": "skills/motion-animation",
+  "path_key": "skills/motion-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

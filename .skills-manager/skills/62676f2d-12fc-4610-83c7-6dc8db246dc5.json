@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "62676f2d-12fc-4610-83c7-6dc8db246dc5",
+  "path": "skills/fps-shooter",
+  "path_key": "skills/fps-shooter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

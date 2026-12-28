@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "529a7251-82ef-4228-bead-2682ee04be83",
+  "path": "skills/git-tree-path-portability-audit",
+  "path_key": "skills/git-tree-path-portability-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

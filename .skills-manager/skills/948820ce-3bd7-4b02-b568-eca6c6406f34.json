@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "948820ce-3bd7-4b02-b568-eca6c6406f34",
+  "path": "plugins/agentic-awesome-skills-claude/skills/zeroize-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/zeroize-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

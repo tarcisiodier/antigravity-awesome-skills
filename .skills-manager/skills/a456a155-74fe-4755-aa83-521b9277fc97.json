@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a456a155-74fe-4755-aa83-521b9277fc97",
+  "path": "plugins/agentic-awesome-skills/skills/user-management",
+  "path_key": "plugins/agentic-awesome-skills/skills/user-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

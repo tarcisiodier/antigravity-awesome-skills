@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d8a79a9d-02d8-4dd6-b385-e2bd18a98dce",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ldraw-engines",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ldraw-engines",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

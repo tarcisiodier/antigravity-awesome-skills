@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "11c01c95-22d9-4421-bf47-2d24292517fd",
+  "path": "skills/libreoffice/draw",
+  "path_key": "skills/libreoffice/draw",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

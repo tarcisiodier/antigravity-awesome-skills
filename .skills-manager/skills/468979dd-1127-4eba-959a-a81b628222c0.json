@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "468979dd-1127-4eba-959a-a81b628222c0",
+  "path": "plugins/agentic-awesome-skills/skills/paper-research",
+  "path_key": "plugins/agentic-awesome-skills/skills/paper-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

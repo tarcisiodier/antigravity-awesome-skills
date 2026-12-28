@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "936cd4aa-79a3-4d82-9820-3a8646f3bdcd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/mirrord",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/mirrord",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

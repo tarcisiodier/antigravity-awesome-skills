@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "21817a09-9c9c-46e7-9d21-0633bcce4a62",
+  "path": "skills/linkedin-content-generator",
+  "path_key": "skills/linkedin-content-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b744972c-e907-4437-ae62-9ed6830e2530",
+  "path": "plugins/agentic-awesome-skills-claude/skills/trending-keyword-visualizer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/trending-keyword-visualizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

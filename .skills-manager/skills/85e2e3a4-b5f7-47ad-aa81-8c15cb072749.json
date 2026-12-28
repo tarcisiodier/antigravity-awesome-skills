@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "85e2e3a4-b5f7-47ad-aa81-8c15cb072749",
+  "path": "plugins/agentic-awesome-skills-claude/skills/cli-for-agents",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/cli-for-agents",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

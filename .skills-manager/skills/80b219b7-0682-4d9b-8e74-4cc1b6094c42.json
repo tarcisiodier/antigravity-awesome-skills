@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "80b219b7-0682-4d9b-8e74-4cc1b6094c42",
+  "path": "skills/seo-roast",
+  "path_key": "skills/seo-roast",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

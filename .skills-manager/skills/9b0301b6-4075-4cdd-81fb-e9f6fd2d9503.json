@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9b0301b6-4075-4cdd-81fb-e9f6fd2d9503",
+  "path": "skills/apk-reverse",
+  "path_key": "skills/apk-reverse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

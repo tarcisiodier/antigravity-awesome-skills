@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4c0f3d16-7baa-41bc-88bb-695c45905735",
+  "path": "skills/rea-growth",
+  "path_key": "skills/rea-growth",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

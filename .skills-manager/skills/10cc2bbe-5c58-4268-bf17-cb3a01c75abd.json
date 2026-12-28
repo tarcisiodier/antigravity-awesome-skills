@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "10cc2bbe-5c58-4268-bf17-cb3a01c75abd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/opentelemetry",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/opentelemetry",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

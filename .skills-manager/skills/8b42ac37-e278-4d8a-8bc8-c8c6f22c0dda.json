@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8b42ac37-e278-4d8a-8bc8-c8c6f22c0dda",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ai-wrapper-product",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ai-wrapper-product",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0080a9f3-dfe1-4902-86e5-5b0fe56bdd46",
+  "path": "skills/unicode-grapheme-limit-testing",
+  "path_key": "skills/unicode-grapheme-limit-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

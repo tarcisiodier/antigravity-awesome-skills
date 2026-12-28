@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ea95244d-cfa8-426b-9c9b-556c22d2a981",
+  "path": "skills/screenshots",
+  "path_key": "skills/screenshots",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

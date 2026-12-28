@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "550fbf2d-8e32-4327-943e-1f3ec86d1872",
+  "path": "plugins/agentic-awesome-skills/skills/azure-mgmt-apicenter-py",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-mgmt-apicenter-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

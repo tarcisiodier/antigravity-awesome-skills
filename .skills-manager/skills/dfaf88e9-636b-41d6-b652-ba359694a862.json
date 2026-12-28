@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dfaf88e9-636b-41d6-b652-ba359694a862",
+  "path": "plugins/aasb-aas-automation-builder/skills/n8n-workflow-patterns",
+  "path_key": "plugins/aasb-aas-automation-builder/skills/n8n-workflow-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5029efae-fe7c-4e76-8402-2c02d3832bc0",
+  "path": "skills/deja-history",
+  "path_key": "skills/deja-history",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

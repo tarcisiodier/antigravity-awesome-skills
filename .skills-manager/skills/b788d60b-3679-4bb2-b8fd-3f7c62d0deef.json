@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b788d60b-3679-4bb2-b8fd-3f7c62d0deef",
+  "path": "skills/atlas-cloud-media",
+  "path_key": "skills/atlas-cloud-media",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

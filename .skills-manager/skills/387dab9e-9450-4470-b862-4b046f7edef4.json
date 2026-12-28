@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "387dab9e-9450-4470-b862-4b046f7edef4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/threejs-scene-setup",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/threejs-scene-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

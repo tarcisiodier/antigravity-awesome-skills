@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1ef13c17-9550-4406-bd83-503c9a9c78d2",
+  "path": "skills/gcp-compute",
+  "path_key": "skills/gcp-compute",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

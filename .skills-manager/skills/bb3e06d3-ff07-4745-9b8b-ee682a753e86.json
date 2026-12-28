@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bb3e06d3-ff07-4745-9b8b-ee682a753e86",
+  "path": "skills/android-jetpack-compose-expert",
+  "path_key": "skills/android-jetpack-compose-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3d658a5f-4419-4515-bd7f-23c9ba74c321",
+  "path": "skills/ldraw-find-constructions-and-parts",
+  "path_key": "skills/ldraw-find-constructions-and-parts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

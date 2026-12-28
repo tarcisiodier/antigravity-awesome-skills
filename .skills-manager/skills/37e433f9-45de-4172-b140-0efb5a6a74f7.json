@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "37e433f9-45de-4172-b140-0efb5a6a74f7",
+  "path": "plugins/agentic-awesome-skills/skills/ldraw-aircraft",
+  "path_key": "plugins/agentic-awesome-skills/skills/ldraw-aircraft",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

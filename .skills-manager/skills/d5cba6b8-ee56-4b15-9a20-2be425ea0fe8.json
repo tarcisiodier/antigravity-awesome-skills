@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d5cba6b8-ee56-4b15-9a20-2be425ea0fe8",
+  "path": "skills/pdf-conversion-router",
+  "path_key": "skills/pdf-conversion-router",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

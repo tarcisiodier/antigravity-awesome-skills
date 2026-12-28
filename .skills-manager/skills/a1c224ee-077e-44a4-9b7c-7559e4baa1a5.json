@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a1c224ee-077e-44a4-9b7c-7559e4baa1a5",
+  "path": "skills/vercel-react-view-transitions",
+  "path_key": "skills/vercel-react-view-transitions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

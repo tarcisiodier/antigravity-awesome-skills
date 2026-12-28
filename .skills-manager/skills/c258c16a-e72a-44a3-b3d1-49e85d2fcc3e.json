@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c258c16a-e72a-44a3-b3d1-49e85d2fcc3e",
+  "path": "plugins/agentic-awesome-skills/skills/azure-eventhub-dotnet",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-eventhub-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

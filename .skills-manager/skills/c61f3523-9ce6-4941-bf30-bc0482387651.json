@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c61f3523-9ce6-4941-bf30-bc0482387651",
+  "path": "skills/azure-communication-common-java",
+  "path_key": "skills/azure-communication-common-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

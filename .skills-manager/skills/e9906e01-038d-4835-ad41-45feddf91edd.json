@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e9906e01-038d-4835-ad41-45feddf91edd",
+  "path": "skills/hybrid-search-implementation",
+  "path_key": "skills/hybrid-search-implementation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

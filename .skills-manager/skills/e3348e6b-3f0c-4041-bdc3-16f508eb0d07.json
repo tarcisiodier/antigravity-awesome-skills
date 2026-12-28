@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e3348e6b-3f0c-4041-bdc3-16f508eb0d07",
+  "path": "skills/geo-fundamentals",
+  "path_key": "skills/geo-fundamentals",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

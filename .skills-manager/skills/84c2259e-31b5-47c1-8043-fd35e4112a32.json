@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "84c2259e-31b5-47c1-8043-fd35e4112a32",
+  "path": "skills/agent-skill-guard",
+  "path_key": "skills/agent-skill-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

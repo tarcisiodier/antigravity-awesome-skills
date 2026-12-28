@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b853d753-d6e3-4190-8c83-7aa46e793a38",
+  "path": "plugins/agentic-awesome-skills/skills/gltf-material-uv-binding-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/gltf-material-uv-binding-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

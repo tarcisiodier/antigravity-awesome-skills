@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0de8a903-0301-49fb-a578-7151b61f4931",
+  "path": "plugins/agentic-awesome-skills-claude/skills/sparkray",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/sparkray",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

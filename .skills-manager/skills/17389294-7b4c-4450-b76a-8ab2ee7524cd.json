@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "17389294-7b4c-4450-b76a-8ab2ee7524cd",
+  "path": "plugins/agentic-awesome-skills/skills/seo-content-writer",
+  "path_key": "plugins/agentic-awesome-skills/skills/seo-content-writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

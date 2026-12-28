@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f85a7490-1bfc-40fe-a756-f7c2e3589b12",
+  "path": "plugins/agentic-awesome-skills/skills/azure-ai-vision-imageanalysis-py",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-ai-vision-imageanalysis-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

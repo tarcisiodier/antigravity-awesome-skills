@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bcc73f35-ddb0-47dc-b5cf-ca688a9b019d",
+  "path": "plugins/agentic-awesome-skills/skills/ldraw-pivots-and-connections",
+  "path_key": "plugins/agentic-awesome-skills/skills/ldraw-pivots-and-connections",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

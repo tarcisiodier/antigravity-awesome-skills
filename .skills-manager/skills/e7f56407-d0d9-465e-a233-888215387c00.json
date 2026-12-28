@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e7f56407-d0d9-465e-a233-888215387c00",
+  "path": "plugins/agentic-awesome-skills/skills/biome-toolchain",
+  "path_key": "plugins/agentic-awesome-skills/skills/biome-toolchain",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

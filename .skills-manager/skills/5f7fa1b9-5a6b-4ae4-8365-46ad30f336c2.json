@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5f7fa1b9-5a6b-4ae4-8365-46ad30f336c2",
+  "path": "plugins/agentic-awesome-skills-claude/skills/gifenc",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/gifenc",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

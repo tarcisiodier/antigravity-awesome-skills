@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "466f56f1-a140-476c-b034-f0cb4503fbd9",
+  "path": "skills/cloro-mcp",
+  "path_key": "skills/cloro-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2dc18a7a-a4bf-4125-a511-21f0e548fb9d",
+  "path": "plugins/agentic-bundle-aas-accessibility-inclusive-ux/skills/ui-states",
+  "path_key": "plugins/agentic-bundle-aas-accessibility-inclusive-ux/skills/ui-states",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

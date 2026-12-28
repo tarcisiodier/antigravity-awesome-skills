@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "da81b8a5-7e3a-47de-9241-b6d091a0daa0",
+  "path": "skills/wiki-page-writer",
+  "path_key": "skills/wiki-page-writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5ac6faab-ab67-4686-9313-80914677a8b7",
+  "path": "skills/observability-monitoring-slo-implement",
+  "path_key": "skills/observability-monitoring-slo-implement",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

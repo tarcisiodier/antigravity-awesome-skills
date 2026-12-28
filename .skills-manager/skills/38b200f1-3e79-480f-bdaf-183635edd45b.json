@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "38b200f1-3e79-480f-bdaf-183635edd45b",
+  "path": "skills/design-it/aurora-ui",
+  "path_key": "skills/design-it/aurora-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3ec7c54a-f0ba-47e8-bbe5-75668469571d",
+  "path": "plugins/agentic-awesome-skills/skills/git-brief",
+  "path_key": "plugins/agentic-awesome-skills/skills/git-brief",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

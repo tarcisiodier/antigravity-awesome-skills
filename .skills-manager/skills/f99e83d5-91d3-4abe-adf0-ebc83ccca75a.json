@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f99e83d5-91d3-4abe-adf0-ebc83ccca75a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/meta-tag-comparison-tool",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/meta-tag-comparison-tool",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

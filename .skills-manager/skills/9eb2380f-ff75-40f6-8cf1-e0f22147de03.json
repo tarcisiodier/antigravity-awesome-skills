@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9eb2380f-ff75-40f6-8cf1-e0f22147de03",
+  "path": "plugins/agentic-awesome-skills-claude/skills/doom-pay",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/doom-pay",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

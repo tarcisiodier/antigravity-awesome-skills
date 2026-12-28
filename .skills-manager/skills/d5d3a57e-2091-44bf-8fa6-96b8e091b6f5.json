@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d5d3a57e-2091-44bf-8fa6-96b8e091b6f5",
+  "path": "skills/blenderapi-cycles-render",
+  "path_key": "skills/blenderapi-cycles-render",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

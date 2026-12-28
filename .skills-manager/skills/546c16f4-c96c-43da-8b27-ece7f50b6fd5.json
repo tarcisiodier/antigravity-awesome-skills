@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "546c16f4-c96c-43da-8b27-ece7f50b6fd5",
+  "path": "plugins/aasb-design-how/skills/design-how-token-mapping",
+  "path_key": "plugins/aasb-design-how/skills/design-how-token-mapping",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

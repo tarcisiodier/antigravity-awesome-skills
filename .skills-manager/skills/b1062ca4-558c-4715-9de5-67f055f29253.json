@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b1062ca4-558c-4715-9de5-67f055f29253",
+  "path": "plugins/agentic-awesome-skills/skills/honest-link-outreach",
+  "path_key": "plugins/agentic-awesome-skills/skills/honest-link-outreach",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

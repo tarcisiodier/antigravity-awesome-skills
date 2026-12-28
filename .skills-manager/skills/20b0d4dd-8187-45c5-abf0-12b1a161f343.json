@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "20b0d4dd-8187-45c5-abf0-12b1a161f343",
+  "path": "skills/interview-coach",
+  "path_key": "skills/interview-coach",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

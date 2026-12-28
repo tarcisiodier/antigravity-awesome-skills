@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "62792e38-08fd-4a38-8c90-40dfa24f9cdf",
+  "path": "plugins/agentic-awesome-skills/skills/drawio-diagrams",
+  "path_key": "plugins/agentic-awesome-skills/skills/drawio-diagrams",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

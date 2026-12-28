@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c68cebcb-81d3-4b00-8c99-b6fc1d82c39b",
+  "path": "plugins/aasb-aas-privacy-compliance-engineering/skills/fsi-compliance-checker",
+  "path_key": "plugins/aasb-aas-privacy-compliance-engineering/skills/fsi-compliance-checker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

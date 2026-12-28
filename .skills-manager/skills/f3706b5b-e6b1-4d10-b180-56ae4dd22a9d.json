@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f3706b5b-e6b1-4d10-b180-56ae4dd22a9d",
+  "path": "skills/algorithmic-art",
+  "path_key": "skills/algorithmic-art",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

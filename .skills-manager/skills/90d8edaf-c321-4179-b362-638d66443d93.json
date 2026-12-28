@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "90d8edaf-c321-4179-b362-638d66443d93",
+  "path": "plugins/agentic-awesome-skills/skills/image-alt-tag-generator",
+  "path_key": "plugins/agentic-awesome-skills/skills/image-alt-tag-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

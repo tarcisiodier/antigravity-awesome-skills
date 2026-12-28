@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "31991db9-856b-4444-b917-11149c7928bf",
+  "path": "plugins/agentic-awesome-skills-claude/skills/session-handoff",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/session-handoff",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

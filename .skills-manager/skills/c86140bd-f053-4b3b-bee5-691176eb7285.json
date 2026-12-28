@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c86140bd-f053-4b3b-bee5-691176eb7285",
+  "path": "plugins/agentic-awesome-skills-claude/skills/mcp-security-check",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/mcp-security-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

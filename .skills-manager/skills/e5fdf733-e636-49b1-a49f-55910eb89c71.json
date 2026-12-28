@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e5fdf733-e636-49b1-a49f-55910eb89c71",
+  "path": "skills/skin-health-analyzer",
+  "path_key": "skills/skin-health-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

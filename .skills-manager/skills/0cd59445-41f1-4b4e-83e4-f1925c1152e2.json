@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0cd59445-41f1-4b4e-83e4-f1925c1152e2",
+  "path": "skills/odw",
+  "path_key": "skills/odw",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

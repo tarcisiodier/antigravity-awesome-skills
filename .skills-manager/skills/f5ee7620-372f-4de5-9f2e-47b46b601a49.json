@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f5ee7620-372f-4de5-9f2e-47b46b601a49",
+  "path": "plugins/agentic-awesome-skills-claude/skills/viboscope",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/viboscope",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

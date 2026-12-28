@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "219edeea-7d78-4847-81b2-d94ad31ddd30",
+  "path": "plugins/agentic-awesome-skills/skills/android_ui_verification",
+  "path_key": "plugins/agentic-awesome-skills/skills/android_ui_verification",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

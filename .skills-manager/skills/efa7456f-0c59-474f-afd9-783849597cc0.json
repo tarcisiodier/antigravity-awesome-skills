@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "efa7456f-0c59-474f-afd9-783849597cc0",
+  "path": "plugins/agentic-bundle-aas-agent-mcp-builder/skills/agent-evaluation-reporting",
+  "path_key": "plugins/agentic-bundle-aas-agent-mcp-builder/skills/agent-evaluation-reporting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

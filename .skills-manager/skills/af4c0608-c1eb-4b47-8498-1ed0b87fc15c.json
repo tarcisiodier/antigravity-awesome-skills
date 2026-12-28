@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "af4c0608-c1eb-4b47-8498-1ed0b87fc15c",
+  "path": "skills/devrel-content",
+  "path_key": "skills/devrel-content",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

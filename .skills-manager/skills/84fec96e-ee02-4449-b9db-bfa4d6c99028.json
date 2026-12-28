@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "84fec96e-ee02-4449-b9db-bfa4d6c99028",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ai-keyword-explainer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ai-keyword-explainer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

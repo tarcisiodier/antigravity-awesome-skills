@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "364c651f-61e8-4881-9381-3e639354c540",
+  "path": "skills/computer-use-agents",
+  "path_key": "skills/computer-use-agents",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "95b798c0-a064-4df0-9000-38adf6822a07",
+  "path": "plugins/agentic-awesome-skills-claude/skills/usage-engineer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/usage-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

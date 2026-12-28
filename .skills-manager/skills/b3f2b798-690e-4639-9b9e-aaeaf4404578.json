@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b3f2b798-690e-4639-9b9e-aaeaf4404578",
+  "path": "skills/add-app-clip",
+  "path_key": "skills/add-app-clip",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

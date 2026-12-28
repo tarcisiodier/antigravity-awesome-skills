@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "960b33fc-bbbc-4d0d-9b96-eb012c9b484e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/movie-coupon",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/movie-coupon",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

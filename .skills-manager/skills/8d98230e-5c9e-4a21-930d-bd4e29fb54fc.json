@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8d98230e-5c9e-4a21-930d-bd4e29fb54fc",
+  "path": "skills/aws-cost-cleanup",
+  "path_key": "skills/aws-cost-cleanup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3e527ecf-9250-4381-9811-b14be60fa668",
+  "path": "plugins/agentic-awesome-skills-claude/skills/design-how-make-logo",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/design-how-make-logo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1d6b458b-cbc3-472f-b3b3-34afad94b5ef",
+  "path": "plugins/agentic-awesome-skills/skills/blender-character-artist",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-character-artist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

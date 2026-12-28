@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7c936ba4-60e8-4fba-ade4-9845e966143f",
+  "path": "plugins/agentic-awesome-skills/skills/dextrading-copy-trading",
+  "path_key": "plugins/agentic-awesome-skills/skills/dextrading-copy-trading",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

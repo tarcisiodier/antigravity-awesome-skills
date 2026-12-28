@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1a7ef6ce-3dd4-430d-8480-581d3e4f760b",
+  "path": "skills/webflow-automation",
+  "path_key": "skills/webflow-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

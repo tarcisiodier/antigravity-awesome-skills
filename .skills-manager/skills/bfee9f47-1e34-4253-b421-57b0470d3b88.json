@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bfee9f47-1e34-4253-b421-57b0470d3b88",
+  "path": "plugins/agentic-awesome-skills-claude/skills/vibecode-production-qa-validator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/vibecode-production-qa-validator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

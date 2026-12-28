@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d2ed150f-00da-4933-a62a-27490359ea02",
+  "path": "skills/antigravity-transcript-audit",
+  "path_key": "skills/antigravity-transcript-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

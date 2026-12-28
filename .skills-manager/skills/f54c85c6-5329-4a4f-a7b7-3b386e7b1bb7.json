@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f54c85c6-5329-4a4f-a7b7-3b386e7b1bb7",
+  "path": "skills/llm-inference-scaling",
+  "path_key": "skills/llm-inference-scaling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

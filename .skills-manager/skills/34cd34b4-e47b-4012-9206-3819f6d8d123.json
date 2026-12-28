@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "34cd34b4-e47b-4012-9206-3819f6d8d123",
+  "path": "plugins/agentic-awesome-skills/skills/ai-meta-tag-writer",
+  "path_key": "plugins/agentic-awesome-skills/skills/ai-meta-tag-writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

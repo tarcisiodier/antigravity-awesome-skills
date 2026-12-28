@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c8f76bcd-280b-41f1-b826-6ec24c084514",
+  "path": "skills/brand-guidelines",
+  "path_key": "skills/brand-guidelines",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

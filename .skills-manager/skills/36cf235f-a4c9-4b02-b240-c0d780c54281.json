@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "36cf235f-a4c9-4b02-b240-c0d780c54281",
+  "path": "plugins/agentic-awesome-skills/skills/pixijs-rendering",
+  "path_key": "plugins/agentic-awesome-skills/skills/pixijs-rendering",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

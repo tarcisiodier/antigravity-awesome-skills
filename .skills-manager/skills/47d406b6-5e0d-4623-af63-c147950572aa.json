@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "47d406b6-5e0d-4623-af63-c147950572aa",
+  "path": "skills/pdf-redaction-audit",
+  "path_key": "skills/pdf-redaction-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

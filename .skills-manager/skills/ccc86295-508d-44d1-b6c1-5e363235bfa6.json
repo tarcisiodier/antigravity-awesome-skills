@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ccc86295-508d-44d1-b6c1-5e363235bfa6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ghidra-reverse",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ghidra-reverse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

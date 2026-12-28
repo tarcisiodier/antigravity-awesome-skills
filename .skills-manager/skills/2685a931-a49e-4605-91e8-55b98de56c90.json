@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2685a931-a49e-4605-91e8-55b98de56c90",
+  "path": "plugins/agentic-awesome-skills/skills/seo-hreflang",
+  "path_key": "plugins/agentic-awesome-skills/skills/seo-hreflang",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

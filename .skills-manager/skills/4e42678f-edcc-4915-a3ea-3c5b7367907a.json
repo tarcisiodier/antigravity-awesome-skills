@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4e42678f-edcc-4915-a3ea-3c5b7367907a",
+  "path": "skills/diagnose-android-overheating",
+  "path_key": "skills/diagnose-android-overheating",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

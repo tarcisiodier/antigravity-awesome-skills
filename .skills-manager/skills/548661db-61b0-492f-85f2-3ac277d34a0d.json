@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "548661db-61b0-492f-85f2-3ac277d34a0d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/agent-squad/max",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/agent-squad/max",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3b329b91-72a2-44dd-8342-066b33a9eff7",
+  "path": "skills/blender-genre-card-party-idle",
+  "path_key": "skills/blender-genre-card-party-idle",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

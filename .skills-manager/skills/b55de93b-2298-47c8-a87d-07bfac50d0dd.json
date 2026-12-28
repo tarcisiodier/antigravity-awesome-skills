@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b55de93b-2298-47c8-a87d-07bfac50d0dd",
+  "path": "skills/testng-skill",
+  "path_key": "skills/testng-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

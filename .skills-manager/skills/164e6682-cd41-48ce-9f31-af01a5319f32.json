@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "164e6682-cd41-48ce-9f31-af01a5319f32",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ai-engineer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ai-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "76d5b9a7-b1a1-44f7-ab54-83e5a2490258",
+  "path": "plugins/agentic-awesome-skills-claude/skills/btai",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/btai",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e0abef08-afef-4910-93d3-6da755fb1218",
+  "path": "skills/specstream-browser-sessions",
+  "path_key": "skills/specstream-browser-sessions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

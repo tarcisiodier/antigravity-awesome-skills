@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fcdfcfcd-2893-4e13-83c1-83b56b60d140",
+  "path": "plugins/agentic-awesome-skills/skills/behavioral-modes",
+  "path_key": "plugins/agentic-awesome-skills/skills/behavioral-modes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4a3a8ec3-9ed0-44e8-afe0-801f166951d5",
+  "path": "plugins/agentic-awesome-skills/skills/pyarrow-parquet-datasets",
+  "path_key": "plugins/agentic-awesome-skills/skills/pyarrow-parquet-datasets",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

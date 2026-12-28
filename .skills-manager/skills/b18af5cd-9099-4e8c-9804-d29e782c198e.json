@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b18af5cd-9099-4e8c-9804-d29e782c198e",
+  "path": "skills/vibe-shield",
+  "path_key": "skills/vibe-shield",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "13cf48e3-3624-47a9-b4f8-06832bdf173e",
+  "path": "plugins/agentic-awesome-skills/skills/using-superpowers",
+  "path_key": "plugins/agentic-awesome-skills/skills/using-superpowers",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

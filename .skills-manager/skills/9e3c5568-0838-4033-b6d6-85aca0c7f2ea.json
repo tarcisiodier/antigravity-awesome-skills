@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9e3c5568-0838-4033-b6d6-85aca0c7f2ea",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ctr-predictor",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ctr-predictor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

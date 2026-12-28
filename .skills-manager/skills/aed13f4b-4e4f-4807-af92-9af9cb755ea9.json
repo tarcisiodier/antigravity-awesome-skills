@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aed13f4b-4e4f-4807-af92-9af9cb755ea9",
+  "path": "skills/seaborn",
+  "path_key": "skills/seaborn",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8271f1bd-ecc3-4433-8cb2-1cf9d33542ad",
+  "path": "plugins/agentic-awesome-skills-claude/skills/diff-marketing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/diff-marketing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

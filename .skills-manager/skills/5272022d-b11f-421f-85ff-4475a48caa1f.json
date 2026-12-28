@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5272022d-b11f-421f-85ff-4475a48caa1f",
+  "path": "skills/disaster-recovery",
+  "path_key": "skills/disaster-recovery",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

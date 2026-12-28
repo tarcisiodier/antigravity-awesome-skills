@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "870ec568-1107-46b9-9571-c8e30fe878ee",
+  "path": "plugins/agentic-awesome-skills/skills/postmark-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/postmark-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

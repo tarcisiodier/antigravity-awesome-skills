@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7b7443f0-10f8-4c57-b184-b1450aca5f8e",
+  "path": "skills/super-code/bash",
+  "path_key": "skills/super-code/bash",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

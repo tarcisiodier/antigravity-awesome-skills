@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9170b246-3a7e-419d-92b8-aadb0defe515",
+  "path": "plugins/agentic-awesome-skills/skills/azure-eventhub-py",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-eventhub-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

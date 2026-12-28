@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "79e677b7-15da-4443-a545-95dd2454d749",
+  "path": "skills/brain-to-docs",
+  "path_key": "skills/brain-to-docs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "83bf9f5e-9c11-4de7-bee1-95cfcce7e96f",
+  "path": "plugins/agentic-awesome-skills/skills/code-review-and-quality",
+  "path_key": "plugins/agentic-awesome-skills/skills/code-review-and-quality",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

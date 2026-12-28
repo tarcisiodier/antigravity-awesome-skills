@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "311d0e92-8164-41e1-a523-2a8ceb0f9739",
+  "path": "plugins/agentic-awesome-skills-claude/skills/linux-shell-scripting",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/linux-shell-scripting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

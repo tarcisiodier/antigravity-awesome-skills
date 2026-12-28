@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a7f974f2-aee8-4794-9ed2-6c3603446f2e",
+  "path": "plugins/agentic-awesome-skills/skills/seo-checklist-generator",
+  "path_key": "plugins/agentic-awesome-skills/skills/seo-checklist-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

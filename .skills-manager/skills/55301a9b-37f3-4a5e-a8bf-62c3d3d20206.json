@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "55301a9b-37f3-4a5e-a8bf-62c3d3d20206",
+  "path": "skills/prometheus-alert-rule-testing",
+  "path_key": "skills/prometheus-alert-rule-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

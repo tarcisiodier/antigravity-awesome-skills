@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "24b52ef9-e009-472e-b4d7-6e2ff66ac29f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/error-handling-patterns",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/error-handling-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

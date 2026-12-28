@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "df7b141b-1ae4-4d4a-a4b3-dc6b3fec1e7b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/obsidian-cli",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/obsidian-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

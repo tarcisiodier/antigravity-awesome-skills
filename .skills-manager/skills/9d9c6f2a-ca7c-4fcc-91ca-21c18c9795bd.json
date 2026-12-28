@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9d9c6f2a-ca7c-4fcc-91ca-21c18c9795bd",
+  "path": "skills/carrier-relationship-management",
+  "path_key": "skills/carrier-relationship-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

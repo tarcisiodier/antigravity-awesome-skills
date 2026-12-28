@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6c01da9f-4837-48b8-a6d1-6d9acb2d7337",
+  "path": "skills/meta-tag-comparison-tool",
+  "path_key": "skills/meta-tag-comparison-tool",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

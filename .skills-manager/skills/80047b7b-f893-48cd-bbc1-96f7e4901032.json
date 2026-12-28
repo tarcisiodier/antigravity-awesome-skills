@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "80047b7b-f893-48cd-bbc1-96f7e4901032",
+  "path": "plugins/agentic-awesome-skills/skills/go-playwright",
+  "path_key": "plugins/agentic-awesome-skills/skills/go-playwright",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

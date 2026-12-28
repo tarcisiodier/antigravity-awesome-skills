@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "762db14f-f5bf-4782-a387-4dddf742dfe5",
+  "path": "plugins/agentic-awesome-skills/skills/unity-navmesh",
+  "path_key": "plugins/agentic-awesome-skills/skills/unity-navmesh",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

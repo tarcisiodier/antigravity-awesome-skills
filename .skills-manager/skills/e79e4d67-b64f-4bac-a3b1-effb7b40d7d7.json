@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e79e4d67-b64f-4bac-a3b1-effb7b40d7d7",
+  "path": "skills/ethalys-payment-guard",
+  "path_key": "skills/ethalys-payment-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

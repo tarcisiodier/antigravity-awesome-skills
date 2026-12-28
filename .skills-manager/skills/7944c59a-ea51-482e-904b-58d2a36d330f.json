@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7944c59a-ea51-482e-904b-58d2a36d330f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/keyword-clustering-tool",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/keyword-clustering-tool",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

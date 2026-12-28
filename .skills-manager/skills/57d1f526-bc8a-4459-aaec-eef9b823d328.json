@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "57d1f526-bc8a-4459-aaec-eef9b823d328",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-messaging-webpubsubservice-py",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-messaging-webpubsubservice-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

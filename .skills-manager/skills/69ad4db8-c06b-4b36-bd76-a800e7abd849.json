@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "69ad4db8-c06b-4b36-bd76-a800e7abd849",
+  "path": "skills/smtp-penetration-testing",
+  "path_key": "skills/smtp-penetration-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

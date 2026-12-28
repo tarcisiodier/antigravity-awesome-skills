@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "48531c42-1b7f-46d3-826a-5bcfd2700263",
+  "path": "skills/geopackage-tile-coordinate-range-audit",
+  "path_key": "skills/geopackage-tile-coordinate-range-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

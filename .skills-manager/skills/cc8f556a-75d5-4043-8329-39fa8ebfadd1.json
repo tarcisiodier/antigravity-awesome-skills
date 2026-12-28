@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cc8f556a-75d5-4043-8329-39fa8ebfadd1",
+  "path": "skills/kling-ai-generate-image",
+  "path_key": "skills/kling-ai-generate-image",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

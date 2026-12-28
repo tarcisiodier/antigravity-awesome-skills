@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d58b9ed1-6968-45a6-b533-e6b9f3cb67b4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/location-based-content-idea-generator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/location-based-content-idea-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8c4a6ac1-23e7-464e-97f9-449d5f3d430f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/active-directory-attacks",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/active-directory-attacks",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

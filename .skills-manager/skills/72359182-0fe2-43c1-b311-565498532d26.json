@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "72359182-0fe2-43c1-b311-565498532d26",
+  "path": "plugins/agentic-awesome-skills-claude/skills/roblox-simulator-economy",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/roblox-simulator-economy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

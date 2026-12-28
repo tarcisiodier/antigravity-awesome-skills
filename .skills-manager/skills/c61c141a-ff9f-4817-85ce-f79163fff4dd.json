@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c61c141a-ff9f-4817-85ce-f79163fff4dd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ai-chat-export-to-obsidian",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ai-chat-export-to-obsidian",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

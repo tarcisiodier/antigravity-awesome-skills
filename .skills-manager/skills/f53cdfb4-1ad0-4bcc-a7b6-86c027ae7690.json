@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f53cdfb4-1ad0-4bcc-a7b6-86c027ae7690",
+  "path": "plugins/agentic-bundle-aas-accessibility-inclusive-ux/skills/fixing-accessibility",
+  "path_key": "plugins/agentic-bundle-aas-accessibility-inclusive-ux/skills/fixing-accessibility",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

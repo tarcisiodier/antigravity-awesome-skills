@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2ef45926-7765-475e-bb7f-5997a54dad49",
+  "path": "skills/open-dynamic-workflows",
+  "path_key": "skills/open-dynamic-workflows",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "831e0fa0-c28f-447b-9c64-d4bfbac9588a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/developer-newsletter",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/developer-newsletter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

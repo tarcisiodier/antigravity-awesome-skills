@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8a916984-c6fd-4c3d-be1f-a9709a185824",
+  "path": "skills/m365-agents-ts",
+  "path_key": "skills/m365-agents-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

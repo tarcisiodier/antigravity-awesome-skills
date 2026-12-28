@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cab03c3d-7230-4548-be6a-acf91a2c6602",
+  "path": "skills/grok-delegate",
+  "path_key": "skills/grok-delegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

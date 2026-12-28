@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eeac5f8a-8701-4aa7-905a-f5b1632ca91b",
+  "path": "plugins/agentic-awesome-skills/skills/exploded-view",
+  "path_key": "plugins/agentic-awesome-skills/skills/exploded-view",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "89c2fd3c-c9af-466a-b2e0-6b0ed66b4ad5",
+  "path": "plugins/agentic-awesome-skills/skills/context-engineering",
+  "path_key": "plugins/agentic-awesome-skills/skills/context-engineering",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

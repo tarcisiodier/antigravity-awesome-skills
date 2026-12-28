@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0cfe39d5-48fc-4b31-8c58-db5ea7e68f97",
+  "path": "skills/neon-postgres",
+  "path_key": "skills/neon-postgres",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

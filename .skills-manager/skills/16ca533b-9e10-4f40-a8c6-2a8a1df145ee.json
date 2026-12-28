@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "16ca533b-9e10-4f40-a8c6-2a8a1df145ee",
+  "path": "plugins/agentic-bundle-aas-agent-mcp-builder/skills/langfuse",
+  "path_key": "plugins/agentic-bundle-aas-agent-mcp-builder/skills/langfuse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

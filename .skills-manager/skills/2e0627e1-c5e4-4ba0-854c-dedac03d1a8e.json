@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2e0627e1-c5e4-4ba0-854c-dedac03d1a8e",
+  "path": "plugins/agentic-awesome-skills/skills/visual-diff-gate-lite",
+  "path_key": "plugins/agentic-awesome-skills/skills/visual-diff-gate-lite",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

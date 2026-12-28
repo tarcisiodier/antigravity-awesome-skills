@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "456ba97b-b6ec-4dba-aeb3-52efe3325e80",
+  "path": "skills/fda-medtech-compliance-auditor",
+  "path_key": "skills/fda-medtech-compliance-auditor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

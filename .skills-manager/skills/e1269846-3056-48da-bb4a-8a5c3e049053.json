@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e1269846-3056-48da-bb4a-8a5c3e049053",
+  "path": "plugins/agentic-awesome-skills-claude/skills/suprsonic-watch-video",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/suprsonic-watch-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

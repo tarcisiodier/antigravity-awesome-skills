@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "61ea1585-cf9d-4b64-b11e-11e448533353",
+  "path": "plugins/agentic-awesome-skills/skills/audit-context-building",
+  "path_key": "plugins/agentic-awesome-skills/skills/audit-context-building",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

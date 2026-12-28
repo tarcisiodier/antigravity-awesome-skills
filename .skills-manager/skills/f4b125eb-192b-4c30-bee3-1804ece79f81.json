@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f4b125eb-192b-4c30-bee3-1804ece79f81",
+  "path": "skills/ai-coding-agent-guardrails",
+  "path_key": "skills/ai-coding-agent-guardrails",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c7d29410-824e-48a7-85de-6d4083506054",
+  "path": "plugins/agentic-awesome-skills-claude/skills/threat-intelligence",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/threat-intelligence",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

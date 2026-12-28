@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "71202089-5f53-4ea6-96e3-0d9c4ce88bf2",
+  "path": "plugins/aasb-aas-saas-launch-revenue/skills/referral-program",
+  "path_key": "plugins/aasb-aas-saas-launch-revenue/skills/referral-program",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

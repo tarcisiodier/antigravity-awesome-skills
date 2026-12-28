@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7671b055-cf37-4b98-a0f8-279a6644a784",
+  "path": "plugins/agentic-awesome-skills-claude/skills/systemd-services",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/systemd-services",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

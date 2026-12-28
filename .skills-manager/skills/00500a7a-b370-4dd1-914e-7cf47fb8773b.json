@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "00500a7a-b370-4dd1-914e-7cf47fb8773b",
+  "path": "skills/md2video-audio",
+  "path_key": "skills/md2video-audio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

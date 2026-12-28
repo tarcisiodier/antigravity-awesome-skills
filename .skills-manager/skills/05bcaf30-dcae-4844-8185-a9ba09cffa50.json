@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "05bcaf30-dcae-4844-8185-a9ba09cffa50",
+  "path": "skills/save-systems",
+  "path_key": "skills/save-systems",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

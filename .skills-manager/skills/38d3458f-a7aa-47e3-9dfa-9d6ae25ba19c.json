@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "38d3458f-a7aa-47e3-9dfa-9d6ae25ba19c",
+  "path": "skills/polis-protocol-a-self-optimizing-city-of-agents",
+  "path_key": "skills/polis-protocol-a-self-optimizing-city-of-agents",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

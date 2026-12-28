@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7b588080-15f1-4ed4-84d5-5d6e8efcdc62",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ai-agent-tool-routing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ai-agent-tool-routing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

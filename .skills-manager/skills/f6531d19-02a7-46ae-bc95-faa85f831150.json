@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f6531d19-02a7-46ae-bc95-faa85f831150",
+  "path": "skills/semgrep-rule-variant-creator",
+  "path_key": "skills/semgrep-rule-variant-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

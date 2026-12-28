@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3f3fbe1b-0fd5-4b97-88fd-2c0b60209545",
+  "path": "skills/blue-green-deploy",
+  "path_key": "skills/blue-green-deploy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

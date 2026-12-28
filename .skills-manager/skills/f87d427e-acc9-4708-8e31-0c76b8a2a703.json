@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f87d427e-acc9-4708-8e31-0c76b8a2a703",
+  "path": "plugins/agentic-awesome-skills/skills/passkey-webauthn-implementation",
+  "path_key": "plugins/agentic-awesome-skills/skills/passkey-webauthn-implementation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

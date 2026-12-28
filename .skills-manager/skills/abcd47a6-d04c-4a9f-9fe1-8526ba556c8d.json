@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "abcd47a6-d04c-4a9f-9fe1-8526ba556c8d",
+  "path": "skills/brooks-harness",
+  "path_key": "skills/brooks-harness",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

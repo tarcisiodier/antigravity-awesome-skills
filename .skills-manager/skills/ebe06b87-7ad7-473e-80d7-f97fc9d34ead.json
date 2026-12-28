@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ebe06b87-7ad7-473e-80d7-f97fc9d34ead",
+  "path": "plugins/agentic-awesome-skills-claude/skills/akf-trust-metadata",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/akf-trust-metadata",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6cbfaec1-9973-4155-bb62-0e898125278e",
+  "path": "skills/deployment-engineer",
+  "path_key": "skills/deployment-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

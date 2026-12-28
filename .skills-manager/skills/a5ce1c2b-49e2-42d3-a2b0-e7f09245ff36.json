@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a5ce1c2b-49e2-42d3-a2b0-e7f09245ff36",
+  "path": "skills/hugging-face-paper-publisher",
+  "path_key": "skills/hugging-face-paper-publisher",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fc4d078e-76d2-453d-b050-241727f3c353",
+  "path": "skills/global-chat-agent-discovery",
+  "path_key": "skills/global-chat-agent-discovery",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

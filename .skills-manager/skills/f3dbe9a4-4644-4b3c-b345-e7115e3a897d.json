@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f3dbe9a4-4644-4b3c-b345-e7115e3a897d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-pixel-art-style",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-pixel-art-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

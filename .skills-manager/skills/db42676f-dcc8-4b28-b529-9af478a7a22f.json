@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "db42676f-dcc8-4b28-b529-9af478a7a22f",
+  "path": "skills/faf-go",
+  "path_key": "skills/faf-go",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

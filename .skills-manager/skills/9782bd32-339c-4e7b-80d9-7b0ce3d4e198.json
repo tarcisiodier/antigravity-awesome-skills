@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9782bd32-339c-4e7b-80d9-7b0ce3d4e198",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-eventgrid-java",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-eventgrid-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

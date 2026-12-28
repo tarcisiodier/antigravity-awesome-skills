@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70894895-efab-4376-bf4a-f5eaf6438e43",
+  "path": "skills/conductor-validator",
+  "path_key": "skills/conductor-validator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

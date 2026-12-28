@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c1800eff-ffb5-43d8-b091-5c090a357b16",
+  "path": "skills/git-archive-attribute-verification",
+  "path_key": "skills/git-archive-attribute-verification",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

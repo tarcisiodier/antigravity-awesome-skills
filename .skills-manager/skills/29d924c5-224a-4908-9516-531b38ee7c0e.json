@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "29d924c5-224a-4908-9516-531b38ee7c0e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/carbonmark-carbon-retirement",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/carbonmark-carbon-retirement",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

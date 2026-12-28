@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5916ae63-c0da-44a6-a401-822648e25d2c",
+  "path": "plugins/agentic-awesome-skills/skills/load-balancing",
+  "path_key": "plugins/agentic-awesome-skills/skills/load-balancing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

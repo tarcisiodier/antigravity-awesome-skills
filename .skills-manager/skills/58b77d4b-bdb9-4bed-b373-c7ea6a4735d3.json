@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "58b77d4b-bdb9-4bed-b373-c7ea6a4735d3",
+  "path": "plugins/agentic-awesome-skills/skills/ask-matt",
+  "path_key": "plugins/agentic-awesome-skills/skills/ask-matt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

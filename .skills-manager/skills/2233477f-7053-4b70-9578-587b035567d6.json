@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2233477f-7053-4b70-9578-587b035567d6",
+  "path": "skills/ranking-opportunity-finder",
+  "path_key": "skills/ranking-opportunity-finder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

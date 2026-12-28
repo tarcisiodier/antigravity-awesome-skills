@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "807691b2-55c7-43f4-8812-0c1a2d2b6f6e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/design-it/tile-design",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/design-it/tile-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "82baf7de-c62d-42cc-ab07-a7dee7868276",
+  "path": "skills/ctr-predictor",
+  "path_key": "skills/ctr-predictor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

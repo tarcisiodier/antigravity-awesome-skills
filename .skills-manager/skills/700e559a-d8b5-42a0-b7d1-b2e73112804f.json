@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "700e559a-d8b5-42a0-b7d1-b2e73112804f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/agent-squad/rex",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/agent-squad/rex",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8f6ba983-129a-4066-af0c-45c0efb0a307",
+  "path": "skills/local-legal-seo-audit",
+  "path_key": "skills/local-legal-seo-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

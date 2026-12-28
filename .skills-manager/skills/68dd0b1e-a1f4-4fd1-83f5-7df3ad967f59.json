@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "68dd0b1e-a1f4-4fd1-83f5-7df3ad967f59",
+  "path": "plugins/agentic-awesome-skills/skills/wiki-builder",
+  "path_key": "plugins/agentic-awesome-skills/skills/wiki-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

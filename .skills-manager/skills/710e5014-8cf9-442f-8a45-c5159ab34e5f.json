@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "710e5014-8cf9-442f-8a45-c5159ab34e5f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/video-delivery-specs",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/video-delivery-specs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

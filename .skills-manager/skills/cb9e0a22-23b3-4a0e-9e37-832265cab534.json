@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cb9e0a22-23b3-4a0e-9e37-832265cab534",
+  "path": "plugins/agentic-awesome-skills/skills/blog-refresher",
+  "path_key": "plugins/agentic-awesome-skills/skills/blog-refresher",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

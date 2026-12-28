@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2383cccf-6519-4c18-aa57-43bb1de90106",
+  "path": "skills/python-argparse-forwarded-options",
+  "path_key": "skills/python-argparse-forwarded-options",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

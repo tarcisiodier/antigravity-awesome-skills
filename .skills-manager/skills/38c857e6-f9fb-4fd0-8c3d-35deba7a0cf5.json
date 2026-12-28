@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "38c857e6-f9fb-4fd0-8c3d-35deba7a0cf5",
+  "path": "plugins/agentic-awesome-skills/skills/product-photo-studio",
+  "path_key": "plugins/agentic-awesome-skills/skills/product-photo-studio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

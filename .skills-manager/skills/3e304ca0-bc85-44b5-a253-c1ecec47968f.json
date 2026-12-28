@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3e304ca0-bc85-44b5-a253-c1ecec47968f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/wjttc-builder",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/wjttc-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

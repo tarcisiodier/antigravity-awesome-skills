@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e02690bd-f5b0-4f84-a6f5-5df5f2ce6990",
+  "path": "plugins/agentic-awesome-skills/skills/design-it/ai-native-ui",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-it/ai-native-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

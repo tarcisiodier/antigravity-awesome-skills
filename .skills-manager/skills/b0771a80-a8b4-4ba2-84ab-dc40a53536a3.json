@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b0771a80-a8b4-4ba2-84ab-dc40a53536a3",
+  "path": "plugins/agentic-awesome-skills/skills/particle-system",
+  "path_key": "plugins/agentic-awesome-skills/skills/particle-system",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

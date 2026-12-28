@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "077752e9-5220-4fed-9d10-f495629b3dff",
+  "path": "skills/cc-skill-coding-standards",
+  "path_key": "skills/cc-skill-coding-standards",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

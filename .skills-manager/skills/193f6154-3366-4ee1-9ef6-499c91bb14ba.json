@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "193f6154-3366-4ee1-9ef6-499c91bb14ba",
+  "path": "plugins/agentic-awesome-skills-claude/skills/document-management-system",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/document-management-system",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

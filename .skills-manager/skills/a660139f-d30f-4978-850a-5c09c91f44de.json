@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a660139f-d30f-4978-850a-5c09c91f44de",
+  "path": "skills/makepad-platform",
+  "path_key": "skills/makepad-platform",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

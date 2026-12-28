@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "42a214c9-8696-4eb7-a0a7-0f055d1fc5b5",
+  "path": "plugins/agentic-awesome-skills/skills/boxfor-deploy",
+  "path_key": "plugins/agentic-awesome-skills/skills/boxfor-deploy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

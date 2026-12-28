@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70a783ab-e8e6-4933-a80c-66b0bef4b5b7",
+  "path": "plugins/agentic-awesome-skills-claude/skills/footval-scout-and-rank-players",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/footval-scout-and-rank-players",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a7ef1341-9874-421e-8096-84419e387f6f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/add-app-clip",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/add-app-clip",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

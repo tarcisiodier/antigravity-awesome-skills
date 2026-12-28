@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f730806f-e2f3-470d-a20d-d5f3f687a431",
+  "path": "plugins/agentic-awesome-skills/skills/react-component-performance",
+  "path_key": "plugins/agentic-awesome-skills/skills/react-component-performance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "521805df-8e73-445e-b00a-a589fd2440bd",
+  "path": "skills/aas-discover",
+  "path_key": "skills/aas-discover",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

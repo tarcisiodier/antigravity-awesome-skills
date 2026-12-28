@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ae3429d4-3484-4b80-9aa0-031290ecf5cf",
+  "path": "skills/yann-lecun-debate",
+  "path_key": "skills/yann-lecun-debate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

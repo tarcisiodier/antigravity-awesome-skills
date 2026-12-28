@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d8ebe55e-21e3-4eee-a2d5-aefb55513e42",
+  "path": "plugins/agentic-awesome-skills/skills/agent-observability",
+  "path_key": "plugins/agentic-awesome-skills/skills/agent-observability",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

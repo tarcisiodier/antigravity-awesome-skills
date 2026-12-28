@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fb54933f-1a12-4b35-9d88-c5c4b099e6a5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-historical-worlds",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-historical-worlds",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

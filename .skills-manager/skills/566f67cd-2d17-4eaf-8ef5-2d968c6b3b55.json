@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "566f67cd-2d17-4eaf-8ef5-2d968c6b3b55",
+  "path": "plugins/agentic-awesome-skills-claude/skills/executing-plans",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/executing-plans",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

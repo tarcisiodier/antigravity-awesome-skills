@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "21a4ba16-ee9d-49dc-b229-04c694cd3e04",
+  "path": "skills/gh-prloop",
+  "path_key": "skills/gh-prloop",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

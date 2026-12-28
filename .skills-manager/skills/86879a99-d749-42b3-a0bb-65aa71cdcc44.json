@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "86879a99-d749-42b3-a0bb-65aa71cdcc44",
+  "path": "plugins/agentic-bundle-oss-maintainer/skills/finishing-a-development-branch",
+  "path_key": "plugins/agentic-bundle-oss-maintainer/skills/finishing-a-development-branch",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

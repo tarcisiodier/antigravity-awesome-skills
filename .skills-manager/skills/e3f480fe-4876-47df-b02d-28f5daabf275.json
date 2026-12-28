@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e3f480fe-4876-47df-b02d-28f5daabf275",
+  "path": "skills/notion-automation",
+  "path_key": "skills/notion-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

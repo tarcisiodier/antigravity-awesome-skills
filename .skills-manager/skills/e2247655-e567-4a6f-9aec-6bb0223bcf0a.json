@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e2247655-e567-4a6f-9aec-6bb0223bcf0a",
+  "path": "plugins/agentic-awesome-skills/skills/kling-ai",
+  "path_key": "plugins/agentic-awesome-skills/skills/kling-ai",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ade1f6e9-44c0-4a2e-9991-a69673ff9edf",
+  "path": "skills/windows-server",
+  "path_key": "skills/windows-server",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

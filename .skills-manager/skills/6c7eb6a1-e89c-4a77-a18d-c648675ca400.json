@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6c7eb6a1-e89c-4a77-a18d-c648675ca400",
+  "path": "plugins/agentic-awesome-skills/skills/xiaohongshu-content-strategist",
+  "path_key": "plugins/agentic-awesome-skills/skills/xiaohongshu-content-strategist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

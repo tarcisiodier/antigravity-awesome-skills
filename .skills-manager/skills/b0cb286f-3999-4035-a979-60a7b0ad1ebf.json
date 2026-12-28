@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b0cb286f-3999-4035-a979-60a7b0ad1ebf",
+  "path": "skills/input-systems",
+  "path_key": "skills/input-systems",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

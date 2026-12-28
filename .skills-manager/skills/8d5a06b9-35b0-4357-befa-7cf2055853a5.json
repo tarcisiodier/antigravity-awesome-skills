@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8d5a06b9-35b0-4357-befa-7cf2055853a5",
+  "path": "skills/conductor-implement",
+  "path_key": "skills/conductor-implement",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

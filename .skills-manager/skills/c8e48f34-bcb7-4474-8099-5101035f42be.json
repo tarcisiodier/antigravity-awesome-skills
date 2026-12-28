@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c8e48f34-bcb7-4474-8099-5101035f42be",
+  "path": "plugins/agentic-awesome-skills/skills/sast-configuration",
+  "path_key": "plugins/agentic-awesome-skills/skills/sast-configuration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

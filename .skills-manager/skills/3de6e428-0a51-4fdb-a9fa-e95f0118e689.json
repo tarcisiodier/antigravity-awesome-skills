@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3de6e428-0a51-4fdb-a9fa-e95f0118e689",
+  "path": "plugins/agentic-awesome-skills/skills/godot-shaders",
+  "path_key": "plugins/agentic-awesome-skills/skills/godot-shaders",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

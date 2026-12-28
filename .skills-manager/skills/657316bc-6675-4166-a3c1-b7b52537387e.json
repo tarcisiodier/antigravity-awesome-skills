@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "657316bc-6675-4166-a3c1-b7b52537387e",
+  "path": "skills/market-validator",
+  "path_key": "skills/market-validator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "db96f0c3-614b-439a-9a37-a73a8c731482",
+  "path": "plugins/agentic-awesome-skills/skills/discord-bot-architect",
+  "path_key": "plugins/agentic-awesome-skills/skills/discord-bot-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

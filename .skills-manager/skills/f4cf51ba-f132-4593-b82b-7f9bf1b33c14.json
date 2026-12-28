@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f4cf51ba-f132-4593-b82b-7f9bf1b33c14",
+  "path": "skills/og-tag-generator",
+  "path_key": "skills/og-tag-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

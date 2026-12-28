@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1df7eff6-a6fe-4643-b793-ac78ef03cd35",
+  "path": "plugins/agentic-awesome-skills/skills/java-pro",
+  "path_key": "plugins/agentic-awesome-skills/skills/java-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

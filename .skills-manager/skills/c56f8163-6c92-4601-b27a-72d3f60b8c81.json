@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c56f8163-6c92-4601-b27a-72d3f60b8c81",
+  "path": "plugins/aasb-web-app/skills/nodejs-best-practices",
+  "path_key": "plugins/aasb-web-app/skills/nodejs-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

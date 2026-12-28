@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5140c684-7c83-4148-8a6e-473f55e9022e",
+  "path": "plugins/agentic-awesome-skills/skills/azure-resource-manager-cosmosdb-dotnet",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-resource-manager-cosmosdb-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

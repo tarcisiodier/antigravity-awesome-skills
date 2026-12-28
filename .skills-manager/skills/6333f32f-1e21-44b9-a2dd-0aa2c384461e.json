@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6333f32f-1e21-44b9-a2dd-0aa2c384461e",
+  "path": "skills/azure-identity-rust",
+  "path_key": "skills/azure-identity-rust",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

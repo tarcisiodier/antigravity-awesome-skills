@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "252655df-775c-4af2-be57-6f3551f23a2e",
+  "path": "skills/agenttrace-session-audit",
+  "path_key": "skills/agenttrace-session-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

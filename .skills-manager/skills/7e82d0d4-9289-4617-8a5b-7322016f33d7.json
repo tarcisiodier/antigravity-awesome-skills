@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7e82d0d4-9289-4617-8a5b-7322016f33d7",
+  "path": "plugins/agentic-awesome-skills/skills/trtc-ai-realtime-interpreter",
+  "path_key": "plugins/agentic-awesome-skills/skills/trtc-ai-realtime-interpreter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

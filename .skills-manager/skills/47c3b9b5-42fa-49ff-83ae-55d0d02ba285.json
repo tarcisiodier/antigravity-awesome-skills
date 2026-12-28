@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "47c3b9b5-42fa-49ff-83ae-55d0d02ba285",
+  "path": "plugins/agentic-awesome-skills/skills/kotler-macro-analyzer",
+  "path_key": "plugins/agentic-awesome-skills/skills/kotler-macro-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

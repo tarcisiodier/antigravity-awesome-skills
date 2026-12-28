@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "503105ca-7441-43d3-a95c-a5df8b3717d3",
+  "path": "skills/agent-squad/mason",
+  "path_key": "skills/agent-squad/mason",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

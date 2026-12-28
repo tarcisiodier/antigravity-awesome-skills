@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3b346036-899d-45ce-a01e-b2fc25070dfb",
+  "path": "skills/database-admin",
+  "path_key": "skills/database-admin",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

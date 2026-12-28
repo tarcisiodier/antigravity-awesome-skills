@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1d9a621c-968e-412c-875a-05b62ac534bd",
+  "path": "skills/phase-gated-debugging",
+  "path_key": "skills/phase-gated-debugging",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

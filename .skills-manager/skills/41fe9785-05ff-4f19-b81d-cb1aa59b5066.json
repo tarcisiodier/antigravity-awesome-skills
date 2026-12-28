@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "41fe9785-05ff-4f19-b81d-cb1aa59b5066",
+  "path": "skills/poster-design-studio",
+  "path_key": "skills/poster-design-studio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

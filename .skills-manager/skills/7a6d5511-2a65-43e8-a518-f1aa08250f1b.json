@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7a6d5511-2a65-43e8-a518-f1aa08250f1b",
+  "path": "plugins/agentic-awesome-skills/skills/firmware-analyst",
+  "path_key": "plugins/agentic-awesome-skills/skills/firmware-analyst",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

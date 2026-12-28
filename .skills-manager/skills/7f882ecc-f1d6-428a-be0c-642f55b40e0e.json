@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7f882ecc-f1d6-428a-be0c-642f55b40e0e",
+  "path": "skills/subagent-orchestrator",
+  "path_key": "skills/subagent-orchestrator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f20a87af-662b-44af-910b-84961b259ea3",
+  "path": "skills/voice-agents",
+  "path_key": "skills/voice-agents",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

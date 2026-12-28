@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "865d662d-f6a7-4e7d-b3aa-8c50c9848423",
+  "path": "plugins/agentic-bundle-aas-qa-test-automation/skills/code-review-checklist",
+  "path_key": "plugins/agentic-bundle-aas-qa-test-automation/skills/code-review-checklist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

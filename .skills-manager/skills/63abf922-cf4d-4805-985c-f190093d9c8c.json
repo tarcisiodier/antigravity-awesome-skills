@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "63abf922-cf4d-4805-985c-f190093d9c8c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/cloudflare-workers-expert",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/cloudflare-workers-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

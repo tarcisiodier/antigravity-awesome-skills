@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d4d2a293-65f1-47c3-9476-ea558f4d6fd4",
+  "path": "skills/godogen-asset-gen",
+  "path_key": "skills/godogen-asset-gen",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

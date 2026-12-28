@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9baafff8-de74-4805-a062-d1dd8260e9ea",
+  "path": "plugins/aasb-commerce-payments/skills/paypal-integration",
+  "path_key": "plugins/aasb-commerce-payments/skills/paypal-integration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7f798b54-0e10-4802-b6a1-2571ff05ce37",
+  "path": "plugins/agentic-awesome-skills/skills/security-audit-static",
+  "path_key": "plugins/agentic-awesome-skills/skills/security-audit-static",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

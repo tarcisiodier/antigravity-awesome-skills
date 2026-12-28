@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1822202f-9395-4ce6-a418-e6170e05aa03",
+  "path": "plugins/agentic-awesome-skills/skills/wordpress-woocommerce-development",
+  "path_key": "plugins/agentic-awesome-skills/skills/wordpress-woocommerce-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

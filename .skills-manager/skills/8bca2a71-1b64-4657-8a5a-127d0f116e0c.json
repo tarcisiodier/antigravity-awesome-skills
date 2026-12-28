@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8bca2a71-1b64-4657-8a5a-127d0f116e0c",
+  "path": "plugins/agentic-awesome-skills/skills/agent-squad/max",
+  "path_key": "plugins/agentic-awesome-skills/skills/agent-squad/max",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

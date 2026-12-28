@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1c3d2969-eab3-4582-8cd5-f02e8dba31ed",
+  "path": "plugins/agentic-awesome-skills/skills/policy-acknowledgement",
+  "path_key": "plugins/agentic-awesome-skills/skills/policy-acknowledgement",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

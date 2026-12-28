@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6edfc008-390f-444d-a95a-a364a946a785",
+  "path": "plugins/agentic-awesome-skills-claude/skills/varlock-claude-skill",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/varlock-claude-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b5eb3bb3-d3ca-4e51-99c6-8989883ff864",
+  "path": "skills/nullclear-firewall",
+  "path_key": "skills/nullclear-firewall",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

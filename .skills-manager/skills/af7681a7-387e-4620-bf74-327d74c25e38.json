@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "af7681a7-387e-4620-bf74-327d74c25e38",
+  "path": "skills/lore",
+  "path_key": "skills/lore",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

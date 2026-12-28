@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e32fc1f4-af9d-4485-b838-67e790883915",
+  "path": "plugins/agentic-awesome-skills-claude/skills/og-tag-generator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/og-tag-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

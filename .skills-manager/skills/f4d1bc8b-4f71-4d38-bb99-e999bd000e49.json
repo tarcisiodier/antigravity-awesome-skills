@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f4d1bc8b-4f71-4d38-bb99-e999bd000e49",
+  "path": "plugins/agentic-awesome-skills-claude/skills/explainer-video",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/explainer-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

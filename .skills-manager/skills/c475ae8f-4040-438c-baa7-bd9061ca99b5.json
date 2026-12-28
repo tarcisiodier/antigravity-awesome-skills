@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c475ae8f-4040-438c-baa7-bd9061ca99b5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/variant-analysis",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/variant-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

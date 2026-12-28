@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c36fcf7b-0260-4308-b7e2-112c962aed67",
+  "path": "skills/user-thoughts",
+  "path_key": "skills/user-thoughts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

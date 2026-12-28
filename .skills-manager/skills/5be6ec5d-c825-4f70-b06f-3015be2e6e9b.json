@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5be6ec5d-c825-4f70-b06f-3015be2e6e9b",
+  "path": "plugins/agentic-awesome-skills/skills/app-store-changelog",
+  "path_key": "plugins/agentic-awesome-skills/skills/app-store-changelog",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

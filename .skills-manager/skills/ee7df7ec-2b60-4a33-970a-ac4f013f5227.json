@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ee7df7ec-2b60-4a33-970a-ac4f013f5227",
+  "path": "skills/laravel-expert",
+  "path_key": "skills/laravel-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

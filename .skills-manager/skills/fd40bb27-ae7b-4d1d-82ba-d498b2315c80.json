@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fd40bb27-ae7b-4d1d-82ba-d498b2315c80",
+  "path": "plugins/agentic-awesome-skills/skills/k8s-manifest-generator",
+  "path_key": "plugins/agentic-awesome-skills/skills/k8s-manifest-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

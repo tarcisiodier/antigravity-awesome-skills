@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "df03d1b3-074a-4d0d-9d64-dbb191d9a442",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ax-extract-workflow",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ax-extract-workflow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ff007f12-c7b3-4489-ae26-073a06e4793a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/geo-platform-optimizer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/geo-platform-optimizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

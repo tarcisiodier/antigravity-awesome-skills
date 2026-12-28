@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "291c1c8c-6c0d-4109-b48a-c790aa588c52",
+  "path": "plugins/agentic-awesome-skills-claude/skills/sqlalchemy-alembic",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/sqlalchemy-alembic",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

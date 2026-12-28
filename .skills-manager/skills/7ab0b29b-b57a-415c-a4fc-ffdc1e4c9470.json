@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7ab0b29b-b57a-415c-a4fc-ffdc1e4c9470",
+  "path": "skills/simplify-code",
+  "path_key": "skills/simplify-code",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

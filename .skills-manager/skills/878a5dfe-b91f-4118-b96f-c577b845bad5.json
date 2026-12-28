@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "878a5dfe-b91f-4118-b96f-c577b845bad5",
+  "path": "skills/text-to-html-converter",
+  "path_key": "skills/text-to-html-converter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

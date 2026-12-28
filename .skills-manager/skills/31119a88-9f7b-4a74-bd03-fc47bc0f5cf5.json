@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "31119a88-9f7b-4a74-bd03-fc47bc0f5cf5",
+  "path": "skills/cv-generator",
+  "path_key": "skills/cv-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

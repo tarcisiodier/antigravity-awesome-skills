@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "31731c6c-78a8-4d65-b0bf-050d1f2adde0",
+  "path": "skills/cloud-iam-deep",
+  "path_key": "skills/cloud-iam-deep",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

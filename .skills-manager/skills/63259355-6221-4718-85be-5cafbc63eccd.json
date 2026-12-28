@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "63259355-6221-4718-85be-5cafbc63eccd",
+  "path": "plugins/agentic-awesome-skills/skills/kubestellar-console",
+  "path_key": "plugins/agentic-awesome-skills/skills/kubestellar-console",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

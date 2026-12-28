@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0091e076-faf7-464c-bc57-67b4756e0146",
+  "path": "plugins/agentic-awesome-skills/skills/slo-implementation",
+  "path_key": "plugins/agentic-awesome-skills/skills/slo-implementation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

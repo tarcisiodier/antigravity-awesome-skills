@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7428d8bd-731d-4787-ba81-3787f48cca07",
+  "path": "plugins/agentic-awesome-skills-claude/skills/product-inventor",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/product-inventor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

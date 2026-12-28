@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4c4313e1-6e1a-460e-95a5-a4d92df8d3a8",
+  "path": "skills/dealport-us-company-filings",
+  "path_key": "skills/dealport-us-company-filings",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

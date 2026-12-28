@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d26fcc9d-f3f1-4ffb-98bb-b2ce0a4818d9",
+  "path": "skills/paid-ads",
+  "path_key": "skills/paid-ads",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4ff410d5-6b0c-43b9-ba14-c3eb5183f5a5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/cn-shorts-studio",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/cn-shorts-studio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

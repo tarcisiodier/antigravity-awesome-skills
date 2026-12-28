@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f7d55eb0-c265-4f8d-8b45-caa46b99e3a9",
+  "path": "plugins/agentic-awesome-skills/skills/app-builder",
+  "path_key": "plugins/agentic-awesome-skills/skills/app-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

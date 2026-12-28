@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b972c385-b560-4d07-a187-e20032c03414",
+  "path": "plugins/agentic-awesome-skills/skills/contract-document-renewal",
+  "path_key": "plugins/agentic-awesome-skills/skills/contract-document-renewal",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

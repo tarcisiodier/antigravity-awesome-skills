@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "509651d5-7c01-49ec-8b1d-29beada1f24f",
+  "path": "skills/asin-mcp",
+  "path_key": "skills/asin-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

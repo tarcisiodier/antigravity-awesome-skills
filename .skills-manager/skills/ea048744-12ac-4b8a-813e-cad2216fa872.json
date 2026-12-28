@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ea048744-12ac-4b8a-813e-cad2216fa872",
+  "path": "plugins/agentic-awesome-skills/skills/scarcity-urgency-psychologist",
+  "path_key": "plugins/agentic-awesome-skills/skills/scarcity-urgency-psychologist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

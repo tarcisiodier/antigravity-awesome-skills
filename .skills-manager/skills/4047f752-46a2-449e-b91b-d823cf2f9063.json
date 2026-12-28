@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4047f752-46a2-449e-b91b-d823cf2f9063",
+  "path": "skills/opentype-hmtx-metric-coverage-audit",
+  "path_key": "skills/opentype-hmtx-metric-coverage-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

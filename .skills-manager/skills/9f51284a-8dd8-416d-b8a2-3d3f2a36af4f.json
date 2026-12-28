@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9f51284a-8dd8-416d-b8a2-3d3f2a36af4f",
+  "path": "plugins/agentic-bundle-aas-python-api-builder/skills/python-testing-patterns",
+  "path_key": "plugins/agentic-bundle-aas-python-api-builder/skills/python-testing-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

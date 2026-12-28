@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dae29bb3-74de-4a9d-87af-5af665305490",
+  "path": "plugins/agentic-awesome-skills/skills/mcp-dependency-drift-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/mcp-dependency-drift-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a01d2941-531e-4f7c-935b-2cd0d659452c",
+  "path": "plugins/agentic-awesome-skills/skills/verifeed-skillguard",
+  "path_key": "plugins/agentic-awesome-skills/skills/verifeed-skillguard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f82e5528-8ce7-4087-9ebd-2c8384ec6764",
+  "path": "plugins/agentic-bundle-design-studio/skills/ui-from-screenshot",
+  "path_key": "plugins/agentic-bundle-design-studio/skills/ui-from-screenshot",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

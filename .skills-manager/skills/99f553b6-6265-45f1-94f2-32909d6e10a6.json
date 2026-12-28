@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "99f553b6-6265-45f1-94f2-32909d6e10a6",
+  "path": "skills/value-curve",
+  "path_key": "skills/value-curve",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "12be8035-d3cb-45e7-aba6-d2b08155c6dd",
+  "path": "plugins/agentic-awesome-skills/skills/date-input-calendar-values",
+  "path_key": "plugins/agentic-awesome-skills/skills/date-input-calendar-values",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

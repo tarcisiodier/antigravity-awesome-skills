@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "237280c3-0d27-40c7-a705-86a5441277cc",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-noir-style",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-noir-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

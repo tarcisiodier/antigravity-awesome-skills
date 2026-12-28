@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3f0d0c61-a1aa-4fa7-9826-0079e17777ac",
+  "path": "plugins/agentic-awesome-skills/skills/xdg-icon-theme-fallback-testing",
+  "path_key": "plugins/agentic-awesome-skills/skills/xdg-icon-theme-fallback-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

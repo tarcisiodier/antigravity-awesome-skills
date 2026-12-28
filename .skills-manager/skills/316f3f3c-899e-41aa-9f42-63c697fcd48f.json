@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "316f3f3c-899e-41aa-9f42-63c697fcd48f",
+  "path": "skills/health-wellness",
+  "path_key": "skills/health-wellness",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

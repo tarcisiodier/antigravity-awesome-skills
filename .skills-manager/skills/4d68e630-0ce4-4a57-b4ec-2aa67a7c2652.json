@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4d68e630-0ce4-4a57-b4ec-2aa67a7c2652",
+  "path": "plugins/agentic-awesome-skills-claude/skills/rayden-use",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/rayden-use",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

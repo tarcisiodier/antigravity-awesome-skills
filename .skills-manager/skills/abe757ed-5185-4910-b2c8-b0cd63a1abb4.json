@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "abe757ed-5185-4910-b2c8-b0cd63a1abb4",
+  "path": "plugins/agentic-awesome-skills/skills/opentype-stat-axis-label-coverage",
+  "path_key": "plugins/agentic-awesome-skills/skills/opentype-stat-axis-label-coverage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

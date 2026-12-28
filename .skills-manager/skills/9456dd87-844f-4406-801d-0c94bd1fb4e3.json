@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9456dd87-844f-4406-801d-0c94bd1fb4e3",
+  "path": "skills/gcp-networking",
+  "path_key": "skills/gcp-networking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

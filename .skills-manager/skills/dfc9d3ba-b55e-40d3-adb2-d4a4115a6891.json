@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dfc9d3ba-b55e-40d3-adb2-d4a4115a6891",
+  "path": "plugins/agentic-awesome-skills/skills/macos-spm-app-packaging",
+  "path_key": "plugins/agentic-awesome-skills/skills/macos-spm-app-packaging",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

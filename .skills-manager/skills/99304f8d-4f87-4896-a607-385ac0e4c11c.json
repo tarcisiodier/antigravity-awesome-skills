@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "99304f8d-4f87-4896-a607-385ac0e4c11c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/unslop",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/unslop",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

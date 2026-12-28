@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "464504c2-056c-4a77-a099-f6d071e7ca86",
+  "path": "skills/youtube-seo-optimizer",
+  "path_key": "skills/youtube-seo-optimizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

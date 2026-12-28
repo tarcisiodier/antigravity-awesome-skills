@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0483568d-37a9-4757-bbe3-870f4ed939ca",
+  "path": "skills/gemini-agents",
+  "path_key": "skills/gemini-agents",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

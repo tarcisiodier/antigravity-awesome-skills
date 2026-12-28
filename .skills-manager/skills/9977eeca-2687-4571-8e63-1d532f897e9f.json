@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9977eeca-2687-4571-8e63-1d532f897e9f",
+  "path": "skills/change-management",
+  "path_key": "skills/change-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

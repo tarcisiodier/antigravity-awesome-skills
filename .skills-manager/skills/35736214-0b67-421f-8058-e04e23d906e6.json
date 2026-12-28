@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "35736214-0b67-421f-8058-e04e23d906e6",
+  "path": "skills/super-code/dart",
+  "path_key": "skills/super-code/dart",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

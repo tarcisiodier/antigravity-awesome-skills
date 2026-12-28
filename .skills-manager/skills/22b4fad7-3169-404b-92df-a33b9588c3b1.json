@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "22b4fad7-3169-404b-92df-a33b9588c3b1",
+  "path": "skills/packshot",
+  "path_key": "skills/packshot",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

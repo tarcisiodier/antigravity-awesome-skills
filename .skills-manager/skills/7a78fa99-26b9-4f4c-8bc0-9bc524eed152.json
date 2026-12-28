@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7a78fa99-26b9-4f4c-8bc0-9bc524eed152",
+  "path": "skills/tweetapi",
+  "path_key": "skills/tweetapi",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

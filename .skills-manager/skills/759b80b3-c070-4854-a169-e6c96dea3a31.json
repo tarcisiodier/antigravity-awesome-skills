@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "759b80b3-c070-4854-a169-e6c96dea3a31",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-storage-blob-rust",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-storage-blob-rust",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4487d7f6-bb75-4efc-871c-2965c10b1e96",
+  "path": "skills/healthcare-job-search",
+  "path_key": "skills/healthcare-job-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "abec5ae5-f8fb-43be-83f2-a57bc948c754",
+  "path": "skills/kubernetes-crd-storage-version-audit",
+  "path_key": "skills/kubernetes-crd-storage-version-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

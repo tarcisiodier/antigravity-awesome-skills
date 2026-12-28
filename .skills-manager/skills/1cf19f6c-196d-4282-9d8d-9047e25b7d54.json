@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1cf19f6c-196d-4282-9d8d-9047e25b7d54",
+  "path": "plugins/agentic-awesome-skills-claude/skills/00-andruia-consultant",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/00-andruia-consultant",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

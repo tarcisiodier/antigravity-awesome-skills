@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4a9cf794-d2c3-4895-b733-e74af1a917cc",
+  "path": "skills/scarcity-urgency-psychologist",
+  "path_key": "skills/scarcity-urgency-psychologist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

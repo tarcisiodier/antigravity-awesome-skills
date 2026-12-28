@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "00f05830-8d25-470d-9b22-b16b72250f92",
+  "path": "plugins/agentic-awesome-skills-claude/skills/recsys-pipeline-architect",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/recsys-pipeline-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

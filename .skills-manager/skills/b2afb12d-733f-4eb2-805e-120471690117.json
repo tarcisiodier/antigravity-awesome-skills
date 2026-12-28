@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b2afb12d-733f-4eb2-805e-120471690117",
+  "path": "plugins/agentic-awesome-skills-claude/skills/agent-framework-azure-ai-py",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/agent-framework-azure-ai-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

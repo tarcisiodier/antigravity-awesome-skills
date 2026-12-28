@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e9298610-0607-433b-a02f-e94cd50f7c81",
+  "path": "skills/outreachgenie-list-audit",
+  "path_key": "skills/outreachgenie-list-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

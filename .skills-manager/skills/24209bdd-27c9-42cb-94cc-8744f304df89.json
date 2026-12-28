@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "24209bdd-27c9-42cb-94cc-8744f304df89",
+  "path": "skills/veida-image-studio",
+  "path_key": "skills/veida-image-studio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

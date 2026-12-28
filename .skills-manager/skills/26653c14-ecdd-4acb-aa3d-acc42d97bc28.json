@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "26653c14-ecdd-4acb-aa3d-acc42d97bc28",
+  "path": "skills/paypal-integration",
+  "path_key": "skills/paypal-integration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "20014e41-d69b-454b-9b83-3c1bb9f1f0fd",
+  "path": "skills/dbos-typescript",
+  "path_key": "skills/dbos-typescript",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

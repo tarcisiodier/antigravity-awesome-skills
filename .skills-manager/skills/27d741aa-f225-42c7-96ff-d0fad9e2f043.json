@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "27d741aa-f225-42c7-96ff-d0fad9e2f043",
+  "path": "skills/fal-image-edit",
+  "path_key": "skills/fal-image-edit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

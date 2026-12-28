@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "89caa5d6-abea-42c7-b292-219beed01104",
+  "path": "skills/pqc-radar",
+  "path_key": "skills/pqc-radar",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

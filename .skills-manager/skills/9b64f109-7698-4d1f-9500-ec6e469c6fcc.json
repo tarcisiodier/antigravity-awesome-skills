@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9b64f109-7698-4d1f-9500-ec6e469c6fcc",
+  "path": "skills/blender-genre-racing-sports",
+  "path_key": "skills/blender-genre-racing-sports",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

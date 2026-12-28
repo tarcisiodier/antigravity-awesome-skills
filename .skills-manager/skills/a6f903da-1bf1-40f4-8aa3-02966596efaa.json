@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a6f903da-1bf1-40f4-8aa3-02966596efaa",
+  "path": "skills/distributed-debugging-debug-trace",
+  "path_key": "skills/distributed-debugging-debug-trace",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

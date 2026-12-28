@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2977f7ed-acc3-4554-aefa-ed87c22709ac",
+  "path": "skills/backlink-tracking-template-generator",
+  "path_key": "skills/backlink-tracking-template-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

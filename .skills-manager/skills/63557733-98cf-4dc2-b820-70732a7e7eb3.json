@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "63557733-98cf-4dc2-b820-70732a7e7eb3",
+  "path": "skills/rust-cargo-package-verification",
+  "path_key": "skills/rust-cargo-package-verification",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

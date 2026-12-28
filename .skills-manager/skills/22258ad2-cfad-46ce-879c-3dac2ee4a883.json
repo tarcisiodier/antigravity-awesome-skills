@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "22258ad2-cfad-46ce-879c-3dac2ee4a883",
+  "path": "plugins/agentic-awesome-skills-claude/skills/pg-incident",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/pg-incident",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

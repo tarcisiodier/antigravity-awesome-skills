@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "40388af7-5a92-437b-b57d-fdb62db3e4a2",
+  "path": "skills/threejs-gltf-loading",
+  "path_key": "skills/threejs-gltf-loading",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

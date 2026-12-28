@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "745f8426-0ec6-4b3b-8ae3-fb91aac7c136",
+  "path": "skills/design-it/maximalism",
+  "path_key": "skills/design-it/maximalism",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

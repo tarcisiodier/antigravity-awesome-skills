@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a2ef7453-a37e-4799-a10a-9ecca6c1bbac",
+  "path": "plugins/agentic-awesome-skills-claude/skills/payroll-finance",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/payroll-finance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

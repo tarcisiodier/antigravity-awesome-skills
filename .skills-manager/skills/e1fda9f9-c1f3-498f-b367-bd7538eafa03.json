@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e1fda9f9-c1f3-498f-b367-bd7538eafa03",
+  "path": "plugins/agentic-awesome-skills/skills/design-it/aurora-ui",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-it/aurora-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

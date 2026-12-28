@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7f79a361-7b6c-4243-aa72-2341826a412b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/design-it/typography-first",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/design-it/typography-first",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

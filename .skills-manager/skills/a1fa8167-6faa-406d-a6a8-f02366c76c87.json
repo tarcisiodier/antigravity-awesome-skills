@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a1fa8167-6faa-406d-a6a8-f02366c76c87",
+  "path": "plugins/agentic-awesome-skills/skills/aws-cdk-development",
+  "path_key": "plugins/agentic-awesome-skills/skills/aws-cdk-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

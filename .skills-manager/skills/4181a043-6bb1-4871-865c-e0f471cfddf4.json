@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4181a043-6bb1-4871-865c-e0f471cfddf4",
+  "path": "plugins/agentic-awesome-skills/skills/oci-image-platform-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/oci-image-platform-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

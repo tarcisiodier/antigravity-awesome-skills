@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bf8c4906-93cd-4140-9896-220ddad7027b",
+  "path": "plugins/agentic-awesome-skills/skills/review-response-generator",
+  "path_key": "plugins/agentic-awesome-skills/skills/review-response-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

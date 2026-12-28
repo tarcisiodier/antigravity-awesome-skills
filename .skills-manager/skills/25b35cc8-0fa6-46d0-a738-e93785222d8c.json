@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "25b35cc8-0fa6-46d0-a738-e93785222d8c",
+  "path": "skills/mental-health-analyzer",
+  "path_key": "skills/mental-health-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

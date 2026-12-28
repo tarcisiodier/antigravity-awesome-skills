@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a5fd5dc7-ee21-415f-be88-184764f7ff2d",
+  "path": "skills/html-dialog-confirmation-result",
+  "path_key": "skills/html-dialog-confirmation-result",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

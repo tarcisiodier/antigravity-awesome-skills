@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1a8dee61-222b-4297-8fbf-86a6f9482fa7",
+  "path": "plugins/agentic-awesome-skills/skills/100-looks",
+  "path_key": "plugins/agentic-awesome-skills/skills/100-looks",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

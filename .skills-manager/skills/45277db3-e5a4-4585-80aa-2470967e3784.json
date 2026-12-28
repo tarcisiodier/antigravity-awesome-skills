@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "45277db3-e5a4-4585-80aa-2470967e3784",
+  "path": "plugins/agentic-awesome-skills-claude/skills/riglint",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/riglint",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ebec1521-b87e-45cd-bb77-60f336946fe9",
+  "path": "plugins/agentic-bundle-indie-game-dev/skills/3d-games",
+  "path_key": "plugins/agentic-bundle-indie-game-dev/skills/3d-games",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

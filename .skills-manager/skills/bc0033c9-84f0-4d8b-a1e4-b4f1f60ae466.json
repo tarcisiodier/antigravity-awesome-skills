@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bc0033c9-84f0-4d8b-a1e4-b4f1f60ae466",
+  "path": "skills/textured-gradients",
+  "path_key": "skills/textured-gradients",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

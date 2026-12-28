@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1f6ec5b7-0ee0-44d6-9f3f-9e935b70e5d0",
+  "path": "skills/mobile-developer",
+  "path_key": "skills/mobile-developer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

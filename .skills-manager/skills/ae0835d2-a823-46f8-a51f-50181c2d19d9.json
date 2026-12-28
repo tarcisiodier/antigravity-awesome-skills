@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ae0835d2-a823-46f8-a51f-50181c2d19d9",
+  "path": "plugins/aasb-architecture-design/skills/event-store-design",
+  "path_key": "plugins/aasb-architecture-design/skills/event-store-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

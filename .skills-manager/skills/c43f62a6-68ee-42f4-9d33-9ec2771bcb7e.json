@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c43f62a6-68ee-42f4-9d33-9ec2771bcb7e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/intercom-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/intercom-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

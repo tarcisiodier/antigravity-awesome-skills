@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4bb309a9-5a75-4082-9bea-328b8d20c39f",
+  "path": "skills/ai-keyword-explainer",
+  "path_key": "skills/ai-keyword-explainer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

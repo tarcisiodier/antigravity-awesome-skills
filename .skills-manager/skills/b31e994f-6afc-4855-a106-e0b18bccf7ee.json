@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b31e994f-6afc-4855-a106-e0b18bccf7ee",
+  "path": "plugins/agentic-awesome-skills/skills/machine-learning-ops-ml-pipeline",
+  "path_key": "plugins/agentic-awesome-skills/skills/machine-learning-ops-ml-pipeline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

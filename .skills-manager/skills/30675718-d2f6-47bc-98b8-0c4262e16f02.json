@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "30675718-d2f6-47bc-98b8-0c4262e16f02",
+  "path": "plugins/agentic-awesome-skills/skills/dbos-python",
+  "path_key": "plugins/agentic-awesome-skills/skills/dbos-python",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

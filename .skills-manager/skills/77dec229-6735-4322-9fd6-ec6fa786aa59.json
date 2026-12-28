@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "77dec229-6735-4322-9fd6-ec6fa786aa59",
+  "path": "plugins/agentic-awesome-skills/skills/pc-parts-sold-prices",
+  "path_key": "plugins/agentic-awesome-skills/skills/pc-parts-sold-prices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

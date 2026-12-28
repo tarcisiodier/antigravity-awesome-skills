@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cf450c5f-6379-44b4-b648-1fc6fc341a47",
+  "path": "plugins/agentic-awesome-skills-claude/skills/emil-ui-prototype",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/emil-ui-prototype",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

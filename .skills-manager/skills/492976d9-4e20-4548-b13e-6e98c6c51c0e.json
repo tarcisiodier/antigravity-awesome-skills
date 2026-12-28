@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "492976d9-4e20-4548-b13e-6e98c6c51c0e",
+  "path": "plugins/agentic-awesome-skills/skills/brand-perception-psychologist",
+  "path_key": "plugins/agentic-awesome-skills/skills/brand-perception-psychologist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

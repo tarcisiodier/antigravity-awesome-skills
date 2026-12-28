@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "be40e8f9-1cf8-448f-9dc0-96de7b8a3a2d",
+  "path": "skills/unity-developer",
+  "path_key": "skills/unity-developer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

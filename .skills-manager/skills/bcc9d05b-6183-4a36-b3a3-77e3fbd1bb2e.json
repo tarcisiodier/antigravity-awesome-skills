@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bcc9d05b-6183-4a36-b3a3-77e3fbd1bb2e",
+  "path": "plugins/aasb-aas-agent-mcp-builder/skills/skill-security-audit",
+  "path_key": "plugins/aasb-aas-agent-mcp-builder/skills/skill-security-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2aa4798c-60ad-4f32-9ddd-d68d0796bb36",
+  "path": "skills/threejs-textures",
+  "path_key": "skills/threejs-textures",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c210ab6d-067d-4003-8f4c-4d30fd9705d2",
+  "path": "skills/fixing-motion-performance",
+  "path_key": "skills/fixing-motion-performance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d0310d07-5947-4b97-bee8-5567ae5fc8dc",
+  "path": "plugins/agentic-bundle-aas-python-api-builder/skills/python-patterns",
+  "path_key": "plugins/agentic-bundle-aas-python-api-builder/skills/python-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

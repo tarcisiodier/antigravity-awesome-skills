@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7ed0b0b9-67e9-4a09-a6e8-d34356681ee3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/mobile-developer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/mobile-developer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "780b8f5f-f1a0-4ca6-a442-d488f5bf61b9",
+  "path": "plugins/agentic-awesome-skills/skills/conductor-validator",
+  "path_key": "plugins/agentic-awesome-skills/skills/conductor-validator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

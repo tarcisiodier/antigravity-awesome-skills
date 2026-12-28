@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a6dd010f-ab87-421f-b166-6e50e05209c7",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-dream-weirdcore-style",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-dream-weirdcore-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

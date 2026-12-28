@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0ae738ce-56a0-4f21-8bb5-e24739b75759",
+  "path": "skills/link-relevance-evaluator",
+  "path_key": "skills/link-relevance-evaluator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

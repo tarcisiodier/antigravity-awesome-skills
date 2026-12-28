@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e5b4f954-3da1-421e-8f92-f58e4853bb65",
+  "path": "plugins/agentic-awesome-skills-claude/skills/threejs-loaders",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/threejs-loaders",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

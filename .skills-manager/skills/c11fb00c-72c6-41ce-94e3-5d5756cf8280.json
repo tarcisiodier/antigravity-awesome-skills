@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c11fb00c-72c6-41ce-94e3-5d5756cf8280",
+  "path": "plugins/agentic-awesome-skills/skills/paypal-integration",
+  "path_key": "plugins/agentic-awesome-skills/skills/paypal-integration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

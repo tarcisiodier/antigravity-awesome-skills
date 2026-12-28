@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "af462da2-c437-4916-afc1-4e29b88c0485",
+  "path": "skills/the-honoured-one",
+  "path_key": "skills/the-honoured-one",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

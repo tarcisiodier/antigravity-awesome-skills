@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a16473dd-f83a-4ea8-85ad-cb0c3e79c442",
+  "path": "plugins/agentic-awesome-skills-claude/skills/claude-code-breaking-changes",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/claude-code-breaking-changes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f13dec0f-aa38-4b56-8e05-05a8496bc381",
+  "path": "plugins/agentic-awesome-skills-claude/skills/not-human-search-mcp",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/not-human-search-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

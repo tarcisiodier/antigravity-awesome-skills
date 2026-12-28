@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "13f93b88-3ad2-4c8f-a54c-6f88e81eebc3",
+  "path": "plugins/agentic-awesome-skills/skills/nerdzao-elite-gemini-high",
+  "path_key": "plugins/agentic-awesome-skills/skills/nerdzao-elite-gemini-high",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

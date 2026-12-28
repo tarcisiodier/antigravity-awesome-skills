@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bad09d9b-8d2a-4a11-93ef-d5c5596cfbd5",
+  "path": "skills/satori",
+  "path_key": "skills/satori",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

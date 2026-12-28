@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2f3dd146-c5d2-40c9-8530-afd95be886f5",
+  "path": "plugins/agentic-bundle-sybil-solutions/skills/effect-smol-bundle-analysis",
+  "path_key": "plugins/agentic-bundle-sybil-solutions/skills/effect-smol-bundle-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

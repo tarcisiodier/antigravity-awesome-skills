@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9641f6fc-f107-4836-bb77-a844a6356db3",
+  "path": "plugins/aasb-oss-maintainer/skills/git-advanced-workflows",
+  "path_key": "plugins/aasb-oss-maintainer/skills/git-advanced-workflows",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

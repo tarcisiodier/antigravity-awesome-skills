@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "28dd16db-b3c8-4313-8a64-61d8683a8a6e",
+  "path": "plugins/agentic-awesome-skills/skills/monday-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/monday-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

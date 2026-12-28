@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "61a08010-2f87-4129-b197-1be26defe40b",
+  "path": "skills/box-automation",
+  "path_key": "skills/box-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

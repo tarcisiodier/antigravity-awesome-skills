@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2b239d58-268f-42ab-b576-27660e05d515",
+  "path": "skills/gifenc",
+  "path_key": "skills/gifenc",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

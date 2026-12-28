@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f32fb13f-4afc-4ec7-8f28-a454989200ec",
+  "path": "skills/readability-enhancer",
+  "path_key": "skills/readability-enhancer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

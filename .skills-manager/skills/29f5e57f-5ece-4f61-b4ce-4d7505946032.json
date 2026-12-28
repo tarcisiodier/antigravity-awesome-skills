@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "29f5e57f-5ece-4f61-b4ce-4d7505946032",
+  "path": "skills/vercel-optimize",
+  "path_key": "skills/vercel-optimize",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

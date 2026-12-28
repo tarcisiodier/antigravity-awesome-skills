@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5f5394f1-5101-4c35-874e-1bba11e68486",
+  "path": "plugins/agentic-awesome-skills-claude/skills/papers-skill",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/papers-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

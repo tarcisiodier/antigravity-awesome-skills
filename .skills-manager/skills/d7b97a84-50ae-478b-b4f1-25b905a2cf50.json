@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d7b97a84-50ae-478b-b4f1-25b905a2cf50",
+  "path": "plugins/agentic-awesome-skills/skills/nodejs-backend-patterns",
+  "path_key": "plugins/agentic-awesome-skills/skills/nodejs-backend-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

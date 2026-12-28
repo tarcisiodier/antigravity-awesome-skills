@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b5933bf9-b46a-4f66-8faa-2a6732046681",
+  "path": "plugins/agentic-awesome-skills/skills/startup-business-analyst-market-opportunity",
+  "path_key": "plugins/agentic-awesome-skills/skills/startup-business-analyst-market-opportunity",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

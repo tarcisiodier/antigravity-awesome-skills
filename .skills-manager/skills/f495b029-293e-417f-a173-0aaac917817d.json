@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f495b029-293e-417f-a173-0aaac917817d",
+  "path": "skills/runware-media",
+  "path_key": "skills/runware-media",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1e1440c6-1dcd-42de-9e0e-1b44e19fb0f1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/saga-orchestration",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/saga-orchestration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

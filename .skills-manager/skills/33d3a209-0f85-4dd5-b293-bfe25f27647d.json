@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "33d3a209-0f85-4dd5-b293-bfe25f27647d",
+  "path": "plugins/agentic-awesome-skills/skills/skill-porter",
+  "path_key": "plugins/agentic-awesome-skills/skills/skill-porter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

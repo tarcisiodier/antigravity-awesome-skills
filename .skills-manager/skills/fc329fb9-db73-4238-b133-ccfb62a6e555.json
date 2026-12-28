@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fc329fb9-db73-4238-b133-ccfb62a6e555",
+  "path": "skills/design-how-migrate-design-system",
+  "path_key": "skills/design-how-migrate-design-system",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "775827e0-be75-4143-a6c8-da1263c7fda9",
+  "path": "skills/odoo-backup-strategy",
+  "path_key": "skills/odoo-backup-strategy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

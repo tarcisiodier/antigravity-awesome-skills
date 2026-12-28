@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "54f12050-aa3f-4797-89ac-22dc1ecc76f7",
+  "path": "plugins/agentic-awesome-skills/skills/n8n-multi-instance",
+  "path_key": "plugins/agentic-awesome-skills/skills/n8n-multi-instance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

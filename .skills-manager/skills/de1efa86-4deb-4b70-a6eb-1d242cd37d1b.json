@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "de1efa86-4deb-4b70-a6eb-1d242cd37d1b",
+  "path": "plugins/agentic-awesome-skills/skills/azure-security-keyvault-secrets-java",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-security-keyvault-secrets-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

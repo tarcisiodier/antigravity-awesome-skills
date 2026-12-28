@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b33d5467-5cfc-4da3-ac98-eaf7fbf8cec6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/launch-video",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/launch-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

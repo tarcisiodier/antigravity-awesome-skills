@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c7661e20-1626-4063-bfde-e9edc2ef905d",
+  "path": "plugins/agentic-bundle-aas-observability-ir/skills/incident-responder",
+  "path_key": "plugins/agentic-bundle-aas-observability-ir/skills/incident-responder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

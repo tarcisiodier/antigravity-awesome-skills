@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "603dcb59-d5d1-45de-ba32-2fdb1ff82f3f",
+  "path": "plugins/aasb-design-how/skills/design-how-design-system-boss",
+  "path_key": "plugins/aasb-design-how/skills/design-how-design-system-boss",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

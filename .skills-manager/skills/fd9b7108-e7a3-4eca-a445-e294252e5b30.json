@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fd9b7108-e7a3-4eca-a445-e294252e5b30",
+  "path": "skills/pytest-skill",
+  "path_key": "skills/pytest-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dbe3bc18-164b-48f9-82c8-76faabd450ef",
+  "path": "plugins/agentic-awesome-skills-claude/skills/macos-menubar-tuist-app",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/macos-menubar-tuist-app",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

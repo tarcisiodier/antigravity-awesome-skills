@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e9ba37f1-820d-4d60-9865-2fcb3350c1f0",
+  "path": "plugins/agentic-awesome-skills/skills/case-review",
+  "path_key": "plugins/agentic-awesome-skills/skills/case-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

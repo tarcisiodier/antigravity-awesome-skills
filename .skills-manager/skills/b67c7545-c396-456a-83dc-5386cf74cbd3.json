@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b67c7545-c396-456a-83dc-5386cf74cbd3",
+  "path": "skills/binary-diff",
+  "path_key": "skills/binary-diff",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

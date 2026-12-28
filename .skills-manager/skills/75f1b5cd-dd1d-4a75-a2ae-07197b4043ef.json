@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "75f1b5cd-dd1d-4a75-a2ae-07197b4043ef",
+  "path": "plugins/agentic-awesome-skills/skills/vibe-delegate",
+  "path_key": "plugins/agentic-awesome-skills/skills/vibe-delegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

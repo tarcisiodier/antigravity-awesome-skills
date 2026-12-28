@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "71941935-8b12-46a3-8045-7f279160e91b",
+  "path": "skills/boring-marketing-creative",
+  "path_key": "skills/boring-marketing-creative",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f5ef86f3-e69a-4939-af14-238f97f9ef45",
+  "path": "plugins/agentic-awesome-skills/skills/recognition-rewards",
+  "path_key": "plugins/agentic-awesome-skills/skills/recognition-rewards",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

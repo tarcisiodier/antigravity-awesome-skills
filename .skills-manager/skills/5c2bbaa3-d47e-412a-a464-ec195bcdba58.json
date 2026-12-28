@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5c2bbaa3-d47e-412a-a464-ec195bcdba58",
+  "path": "plugins/aasb-sybil-solutions/skills/effect-smol-ci-maintenance",
+  "path_key": "plugins/aasb-sybil-solutions/skills/effect-smol-ci-maintenance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

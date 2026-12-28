@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "73253df8-365a-4a15-afe9-32671344c214",
+  "path": "plugins/agentic-awesome-skills-claude/skills/rust-dashmap-guard-scope",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/rust-dashmap-guard-scope",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

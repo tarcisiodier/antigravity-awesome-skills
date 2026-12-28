@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "83380402-0209-4dd0-a91a-460b48487e38",
+  "path": "plugins/agentic-awesome-skills-claude/skills/creative-brief",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/creative-brief",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

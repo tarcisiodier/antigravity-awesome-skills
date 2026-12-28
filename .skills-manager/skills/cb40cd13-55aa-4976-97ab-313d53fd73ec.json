@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cb40cd13-55aa-4976-97ab-313d53fd73ec",
+  "path": "skills/boring-marketing-find-local-clients",
+  "path_key": "skills/boring-marketing-find-local-clients",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

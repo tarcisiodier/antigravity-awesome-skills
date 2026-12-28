@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4aa8993b-c87b-447c-8628-65e743463c37",
+  "path": "plugins/agentic-awesome-skills-claude/skills/launch-strategy",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/launch-strategy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

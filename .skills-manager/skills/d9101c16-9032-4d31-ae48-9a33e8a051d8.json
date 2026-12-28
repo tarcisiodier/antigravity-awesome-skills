@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d9101c16-9032-4d31-ae48-9a33e8a051d8",
+  "path": "skills/swiftui-liquid-glass",
+  "path_key": "skills/swiftui-liquid-glass",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

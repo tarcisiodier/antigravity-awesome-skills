@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "26fa4011-c622-4c44-8b83-19a2cd64b74d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/uxui-principles",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/uxui-principles",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

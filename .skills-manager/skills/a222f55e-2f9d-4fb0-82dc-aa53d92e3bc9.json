@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a222f55e-2f9d-4fb0-82dc-aa53d92e3bc9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-comic-book-style",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-comic-book-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

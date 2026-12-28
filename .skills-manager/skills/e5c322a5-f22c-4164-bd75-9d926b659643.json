@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e5c322a5-f22c-4164-bd75-9d926b659643",
+  "path": "skills/webly",
+  "path_key": "skills/webly",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

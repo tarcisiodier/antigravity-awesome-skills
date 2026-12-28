@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "24cac728-e32b-4109-9af3-899c2fe22b60",
+  "path": "plugins/agentic-awesome-skills/skills/azure-ai-projects-dotnet",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-ai-projects-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

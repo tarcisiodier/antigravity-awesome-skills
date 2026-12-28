@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e87223f6-5440-4dab-87fb-2f76b85d9b90",
+  "path": "skills/referral-program",
+  "path_key": "skills/referral-program",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

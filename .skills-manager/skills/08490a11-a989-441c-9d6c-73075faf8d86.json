@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "08490a11-a989-441c-9d6c-73075faf8d86",
+  "path": "plugins/agentic-awesome-skills/skills/blender-anime-style",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-anime-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

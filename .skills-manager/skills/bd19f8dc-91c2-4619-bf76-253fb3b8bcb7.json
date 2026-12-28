@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bd19f8dc-91c2-4619-bf76-253fb3b8bcb7",
+  "path": "plugins/agentic-awesome-skills-claude/skills/power-user-cultivation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/power-user-cultivation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

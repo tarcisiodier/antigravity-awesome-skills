@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dd2aebad-e35a-4e59-9984-7c09fd164285",
+  "path": "plugins/agentic-bundle-architecture-design/skills/saga-orchestration",
+  "path_key": "plugins/agentic-bundle-architecture-design/skills/saga-orchestration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

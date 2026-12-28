@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "53845b05-8bcb-48f0-8477-93038c4a37a1",
+  "path": "skills/seo-aeo-landing-page-writer",
+  "path_key": "skills/seo-aeo-landing-page-writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

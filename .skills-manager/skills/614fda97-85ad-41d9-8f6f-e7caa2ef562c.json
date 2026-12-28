@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "614fda97-85ad-41d9-8f6f-e7caa2ef562c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/huntapi-mcp",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/huntapi-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

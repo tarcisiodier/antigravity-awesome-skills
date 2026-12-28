@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c5d0f3c9-2c8e-4f01-aaa1-c9bc7c507171",
+  "path": "skills/monte-carlo-monitor-creation",
+  "path_key": "skills/monte-carlo-monitor-creation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

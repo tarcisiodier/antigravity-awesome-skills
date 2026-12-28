@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3c67c558-965d-42f0-aa50-ef594ac12e8b",
+  "path": "plugins/agentic-awesome-skills/skills/django-pro",
+  "path_key": "plugins/agentic-awesome-skills/skills/django-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

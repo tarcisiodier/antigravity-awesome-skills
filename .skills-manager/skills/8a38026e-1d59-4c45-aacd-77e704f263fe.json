@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8a38026e-1d59-4c45-aacd-77e704f263fe",
+  "path": "plugins/aasb-aas-localization-international-growth/skills/seo-content-planner",
+  "path_key": "plugins/aasb-aas-localization-international-growth/skills/seo-content-planner",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

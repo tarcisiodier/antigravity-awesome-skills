@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bf557e43-1d2a-4a26-a9d9-f28d554b09fc",
+  "path": "skills/diagram-animation",
+  "path_key": "skills/diagram-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

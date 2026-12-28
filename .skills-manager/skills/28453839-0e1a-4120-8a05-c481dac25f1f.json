@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "28453839-0e1a-4120-8a05-c481dac25f1f",
+  "path": "skills/pydantic-models-py",
+  "path_key": "skills/pydantic-models-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

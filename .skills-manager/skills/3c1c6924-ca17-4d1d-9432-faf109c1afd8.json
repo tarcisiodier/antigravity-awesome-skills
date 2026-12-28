@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3c1c6924-ca17-4d1d-9432-faf109c1afd8",
+  "path": "skills/fp-backend",
+  "path_key": "skills/fp-backend",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4ba99011-7e7c-42f2-b130-01130d0ba7c5",
+  "path": "skills/odoo-manufacturing-advisor",
+  "path_key": "skills/odoo-manufacturing-advisor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

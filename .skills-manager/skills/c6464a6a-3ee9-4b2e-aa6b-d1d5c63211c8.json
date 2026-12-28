@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c6464a6a-3ee9-4b2e-aa6b-d1d5c63211c8",
+  "path": "plugins/agentic-awesome-skills/skills/linear-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/linear-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

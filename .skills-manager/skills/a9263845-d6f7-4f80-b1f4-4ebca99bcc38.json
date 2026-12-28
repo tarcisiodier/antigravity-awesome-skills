@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a9263845-d6f7-4f80-b1f4-4ebca99bcc38",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hashicorp-vault",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hashicorp-vault",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "33a69c2e-e2bf-427f-8727-4c7773d4cd39",
+  "path": "skills/industrial-brutalist-ui",
+  "path_key": "skills/industrial-brutalist-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

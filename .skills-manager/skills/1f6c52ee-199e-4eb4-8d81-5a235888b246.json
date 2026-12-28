@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1f6c52ee-199e-4eb4-8d81-5a235888b246",
+  "path": "skills/mcp-registry-lint",
+  "path_key": "skills/mcp-registry-lint",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

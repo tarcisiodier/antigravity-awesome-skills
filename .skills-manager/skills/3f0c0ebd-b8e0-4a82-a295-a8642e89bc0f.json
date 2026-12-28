@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3f0c0ebd-b8e0-4a82-a295-a8642e89bc0f",
+  "path": "skills/discord-bot-architect",
+  "path_key": "skills/discord-bot-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

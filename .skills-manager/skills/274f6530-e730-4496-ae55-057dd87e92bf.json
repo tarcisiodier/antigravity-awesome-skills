@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "274f6530-e730-4496-ae55-057dd87e92bf",
+  "path": "skills/artifact-renderer",
+  "path_key": "skills/artifact-renderer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

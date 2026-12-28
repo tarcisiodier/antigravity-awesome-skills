@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "97f68a62-c3c1-4713-9438-10dd4077a164",
+  "path": "skills/foliyo",
+  "path_key": "skills/foliyo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

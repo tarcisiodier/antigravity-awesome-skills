@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0fd0ca48-ad86-4027-bb1a-c8f5272a8695",
+  "path": "plugins/aasb-aas-automation-builder/skills/notion-automation",
+  "path_key": "plugins/aasb-aas-automation-builder/skills/notion-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "93dc6833-f385-40c6-864b-74fc397e9031",
+  "path": "skills/visual-emotion-engineer",
+  "path_key": "skills/visual-emotion-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

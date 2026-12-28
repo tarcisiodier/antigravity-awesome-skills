@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fa4536b5-473e-4cab-b7b8-550a43eed327",
+  "path": "plugins/agentic-bundle-aas-mobile-app-builder/skills/hig-inputs",
+  "path_key": "plugins/agentic-bundle-aas-mobile-app-builder/skills/hig-inputs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

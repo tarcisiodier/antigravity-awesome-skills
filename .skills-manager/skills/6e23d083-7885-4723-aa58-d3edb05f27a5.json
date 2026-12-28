@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6e23d083-7885-4723-aa58-d3edb05f27a5",
+  "path": "skills/dispatch",
+  "path_key": "skills/dispatch",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

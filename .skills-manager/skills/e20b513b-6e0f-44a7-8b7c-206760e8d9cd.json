@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e20b513b-6e0f-44a7-8b7c-206760e8d9cd",
+  "path": "skills/asset-inventory",
+  "path_key": "skills/asset-inventory",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

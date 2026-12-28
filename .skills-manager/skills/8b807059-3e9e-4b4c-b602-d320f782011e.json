@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8b807059-3e9e-4b4c-b602-d320f782011e",
+  "path": "plugins/agentic-awesome-skills/skills/trl-training",
+  "path_key": "plugins/agentic-awesome-skills/skills/trl-training",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

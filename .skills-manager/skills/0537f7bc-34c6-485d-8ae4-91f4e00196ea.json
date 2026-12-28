@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0537f7bc-34c6-485d-8ae4-91f4e00196ea",
+  "path": "plugins/agentic-awesome-skills-claude/skills/two-js",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/two-js",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

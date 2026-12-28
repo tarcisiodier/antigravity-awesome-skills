@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aac86496-b3f5-4e92-90aa-4d27f26715b3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/bluebook-writing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/bluebook-writing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

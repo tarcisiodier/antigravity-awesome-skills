@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "62435541-bcc3-4c09-ae1c-75f1727f33c0",
+  "path": "plugins/agentic-awesome-skills/skills/geopackage-tile-matrix-set-extent-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/geopackage-tile-matrix-set-extent-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

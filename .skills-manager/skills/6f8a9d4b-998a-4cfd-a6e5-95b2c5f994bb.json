@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6f8a9d4b-998a-4cfd-a6e5-95b2c5f994bb",
+  "path": "plugins/agentic-bundle-aas-automation-builder/skills/make-automation",
+  "path_key": "plugins/agentic-bundle-aas-automation-builder/skills/make-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

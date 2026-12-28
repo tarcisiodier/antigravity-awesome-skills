@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "144db081-7fcc-4a1a-b53e-588a8be5c998",
+  "path": "plugins/agentic-awesome-skills/skills/claude-win11-speckit-update-skill",
+  "path_key": "plugins/agentic-awesome-skills/skills/claude-win11-speckit-update-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

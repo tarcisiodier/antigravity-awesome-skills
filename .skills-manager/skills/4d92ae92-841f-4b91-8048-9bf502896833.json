@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4d92ae92-841f-4b91-8048-9bf502896833",
+  "path": "skills/bullmq-specialist",
+  "path_key": "skills/bullmq-specialist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

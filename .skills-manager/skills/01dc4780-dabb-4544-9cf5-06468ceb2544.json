@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "01dc4780-dabb-4544-9cf5-06468ceb2544",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ditto",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ditto",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

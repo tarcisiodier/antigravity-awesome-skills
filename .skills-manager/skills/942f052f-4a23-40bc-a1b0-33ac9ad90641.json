@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "942f052f-4a23-40bc-a1b0-33ac9ad90641",
+  "path": "plugins/agentic-awesome-skills-claude/skills/outlook-calendar-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/outlook-calendar-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d921bb54-81f1-4f85-b592-afb4af423e96",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ui-score",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ui-score",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

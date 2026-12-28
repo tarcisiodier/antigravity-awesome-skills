@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "069544ef-ec19-4181-a3cf-964df902ee1a",
+  "path": "skills/internal-link-suggestion-tool",
+  "path_key": "skills/internal-link-suggestion-tool",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

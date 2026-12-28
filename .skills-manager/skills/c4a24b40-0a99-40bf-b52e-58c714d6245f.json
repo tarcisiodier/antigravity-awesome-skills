@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c4a24b40-0a99-40bf-b52e-58c714d6245f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/super-code/csharp",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/super-code/csharp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

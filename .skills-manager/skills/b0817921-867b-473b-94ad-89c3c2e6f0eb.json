@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b0817921-867b-473b-94ad-89c3c2e6f0eb",
+  "path": "plugins/agentic-awesome-skills/skills/database-migrations-sql-migrations",
+  "path_key": "plugins/agentic-awesome-skills/skills/database-migrations-sql-migrations",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

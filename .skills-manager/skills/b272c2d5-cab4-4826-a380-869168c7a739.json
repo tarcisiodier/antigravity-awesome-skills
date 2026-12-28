@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b272c2d5-cab4-4826-a380-869168c7a739",
+  "path": "skills/event-staffing-ordering",
+  "path_key": "skills/event-staffing-ordering",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

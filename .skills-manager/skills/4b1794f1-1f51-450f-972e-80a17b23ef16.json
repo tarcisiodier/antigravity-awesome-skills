@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4b1794f1-1f51-450f-972e-80a17b23ef16",
+  "path": "plugins/agentic-awesome-skills-claude/skills/five-axis-code-review",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/five-axis-code-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

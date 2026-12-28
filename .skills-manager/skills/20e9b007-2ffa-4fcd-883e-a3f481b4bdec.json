@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "20e9b007-2ffa-4fcd-883e-a3f481b4bdec",
+  "path": "plugins/aasb-aas-devops-cloud/skills/github-actions-templates",
+  "path_key": "plugins/aasb-aas-devops-cloud/skills/github-actions-templates",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "00724c12-c0c5-4f24-b212-a454248c9f56",
+  "path": "plugins/agentic-awesome-skills-claude/skills/neon-postgres-branches",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/neon-postgres-branches",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

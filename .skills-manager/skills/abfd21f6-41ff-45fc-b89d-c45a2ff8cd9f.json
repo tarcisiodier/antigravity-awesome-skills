@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "abfd21f6-41ff-45fc-b89d-c45a2ff8cd9f",
+  "path": "plugins/agentic-awesome-skills/skills/ai-analyzer",
+  "path_key": "plugins/agentic-awesome-skills/skills/ai-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

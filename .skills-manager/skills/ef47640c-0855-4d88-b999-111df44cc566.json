@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef47640c-0855-4d88-b999-111df44cc566",
+  "path": "skills/faf-expert",
+  "path_key": "skills/faf-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9a6e9c3e-f47f-4991-b4e2-a1b429e64e49",
+  "path": "skills/ethical-hacking-methodology",
+  "path_key": "skills/ethical-hacking-methodology",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

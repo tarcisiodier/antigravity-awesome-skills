@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4eb7d7e8-4a4c-4a4e-8918-914139ce569a",
+  "path": "skills/title-meta-length-counter",
+  "path_key": "skills/title-meta-length-counter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

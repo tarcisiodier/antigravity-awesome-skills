@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e5522be-9645-4352-ae36-a2e0f45f5d74",
+  "path": "plugins/aasb-aas-accessibility-inclusive-ux/skills/screen-reader-testing",
+  "path_key": "plugins/aasb-aas-accessibility-inclusive-ux/skills/screen-reader-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

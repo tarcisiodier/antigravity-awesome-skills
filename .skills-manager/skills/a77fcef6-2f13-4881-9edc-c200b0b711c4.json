@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a77fcef6-2f13-4881-9edc-c200b0b711c4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/keyword-density-checker",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/keyword-density-checker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

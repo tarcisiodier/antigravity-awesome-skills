@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "34eb5e33-a8d8-4344-a25e-3990cd910804",
+  "path": "skills/azure-ai-vision-imageanalysis-py",
+  "path_key": "skills/azure-ai-vision-imageanalysis-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

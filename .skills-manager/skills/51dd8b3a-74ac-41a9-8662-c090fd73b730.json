@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "51dd8b3a-74ac-41a9-8662-c090fd73b730",
+  "path": "plugins/agentic-awesome-skills/skills/laravel-expert",
+  "path_key": "plugins/agentic-awesome-skills/skills/laravel-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

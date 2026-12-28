@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d8f96cdd-1b90-49cc-8f8f-7268109aa385",
+  "path": "plugins/agentic-awesome-skills-claude/skills/webly",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/webly",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

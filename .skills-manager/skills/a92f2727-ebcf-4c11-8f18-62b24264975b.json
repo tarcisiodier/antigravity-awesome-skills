@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a92f2727-ebcf-4c11-8f18-62b24264975b",
+  "path": "skills/value-proposition",
+  "path_key": "skills/value-proposition",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

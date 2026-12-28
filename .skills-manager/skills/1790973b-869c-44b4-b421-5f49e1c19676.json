@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1790973b-869c-44b4-b421-5f49e1c19676",
+  "path": "skills/shader-glsl",
+  "path_key": "skills/shader-glsl",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

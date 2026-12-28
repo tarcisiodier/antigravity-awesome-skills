@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c2861576-8c04-4fc2-a585-17a07464ece2",
+  "path": "skills/debugging-toolkit",
+  "path_key": "skills/debugging-toolkit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

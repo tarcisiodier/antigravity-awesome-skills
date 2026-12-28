@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f7a46221-b66b-47cb-8ad2-6dd16d7bcfc4",
+  "path": "skills/blender-supreme",
+  "path_key": "skills/blender-supreme",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

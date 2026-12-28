@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "49c6aab2-fbab-44c0-8fe0-2f6994504803",
+  "path": "plugins/agentic-awesome-skills/skills/quant-analyst",
+  "path_key": "plugins/agentic-awesome-skills/skills/quant-analyst",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

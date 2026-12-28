@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d6f4ae58-2ade-4c36-8b3c-4a0fa1fd9049",
+  "path": "plugins/agentic-awesome-skills/skills/logic-lens",
+  "path_key": "plugins/agentic-awesome-skills/skills/logic-lens",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

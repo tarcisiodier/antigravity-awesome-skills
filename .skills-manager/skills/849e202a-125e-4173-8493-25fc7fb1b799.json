@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "849e202a-125e-4173-8493-25fc7fb1b799",
+  "path": "skills/music-generation-studio",
+  "path_key": "skills/music-generation-studio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

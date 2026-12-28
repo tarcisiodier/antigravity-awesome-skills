@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0385f2bb-9a7a-48a6-be91-7596feb5c9eb",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-cosmos-db-py",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-cosmos-db-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

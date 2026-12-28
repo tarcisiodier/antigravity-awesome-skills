@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0b01eca3-d940-494f-870f-57238a592c37",
+  "path": "skills/ldraw-vehicles",
+  "path_key": "skills/ldraw-vehicles",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

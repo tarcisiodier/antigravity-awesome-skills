@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f3bb8c6c-0705-4eff-b17b-33ff797eb358",
+  "path": "plugins/agentic-awesome-skills/skills/openapi-spec-generator",
+  "path_key": "plugins/agentic-awesome-skills/skills/openapi-spec-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

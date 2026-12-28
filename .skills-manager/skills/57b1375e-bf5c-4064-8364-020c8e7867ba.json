@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "57b1375e-bf5c-4064-8364-020c8e7867ba",
+  "path": "plugins/agentic-awesome-skills-claude/skills/api-designer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/api-designer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d1afd2c0-2b08-436a-a32f-11f9c412e30e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/referral-program",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/referral-program",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

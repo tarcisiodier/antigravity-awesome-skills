@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1f94e3d1-c34d-4d3e-9af7-1c78c599a788",
+  "path": "skills/copywriting-psychologist",
+  "path_key": "skills/copywriting-psychologist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

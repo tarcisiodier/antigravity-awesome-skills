@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "be27f954-005c-4a51-b124-9312a79f05e3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/unity-developer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/unity-developer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

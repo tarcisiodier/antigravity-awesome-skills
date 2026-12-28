@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e9eae1ff-48d2-4db4-8d9d-deb2323949b1",
+  "path": "skills/power-user-cultivation",
+  "path_key": "skills/power-user-cultivation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

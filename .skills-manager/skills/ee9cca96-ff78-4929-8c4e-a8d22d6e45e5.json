@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ee9cca96-ff78-4929-8c4e-a8d22d6e45e5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-meshy-3d",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-meshy-3d",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

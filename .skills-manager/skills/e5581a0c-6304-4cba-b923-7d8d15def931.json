@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e5581a0c-6304-4cba-b923-7d8d15def931",
+  "path": "plugins/agentic-awesome-skills/skills/e2e",
+  "path_key": "plugins/agentic-awesome-skills/skills/e2e",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

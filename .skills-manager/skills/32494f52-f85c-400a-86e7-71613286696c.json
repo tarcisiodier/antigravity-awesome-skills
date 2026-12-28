@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "32494f52-f85c-400a-86e7-71613286696c",
+  "path": "skills/linktree-link-hub",
+  "path_key": "skills/linktree-link-hub",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

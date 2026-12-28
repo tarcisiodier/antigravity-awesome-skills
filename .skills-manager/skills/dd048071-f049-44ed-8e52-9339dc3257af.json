@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dd048071-f049-44ed-8e52-9339dc3257af",
+  "path": "plugins/agentic-awesome-skills/skills/design-ux",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-ux",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

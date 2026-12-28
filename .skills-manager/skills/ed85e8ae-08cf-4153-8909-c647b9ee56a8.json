@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ed85e8ae-08cf-4153-8909-c647b9ee56a8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/react-native-architecture",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/react-native-architecture",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

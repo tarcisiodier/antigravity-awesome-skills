@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b090c3a1-ab34-4c41-a35d-4aa7fbf44f38",
+  "path": "plugins/agentic-awesome-skills-claude/skills/lightning-factory-explainer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/lightning-factory-explainer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b0ba4cdf-2d24-43b6-881b-0288bb4723ba",
+  "path": "skills/reel-low-poly",
+  "path_key": "skills/reel-low-poly",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "97d42983-39f3-4b26-a7f3-9c2c89339413",
+  "path": "skills/commandcode-delegate",
+  "path_key": "skills/commandcode-delegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

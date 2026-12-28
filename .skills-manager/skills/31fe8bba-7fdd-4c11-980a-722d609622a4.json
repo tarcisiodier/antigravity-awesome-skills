@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "31fe8bba-7fdd-4c11-980a-722d609622a4",
+  "path": "skills/identity-federation",
+  "path_key": "skills/identity-federation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

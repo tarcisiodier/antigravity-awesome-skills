@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c969be7e-bfed-4d89-970a-deb19d80b358",
+  "path": "skills/stability-ai",
+  "path_key": "skills/stability-ai",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

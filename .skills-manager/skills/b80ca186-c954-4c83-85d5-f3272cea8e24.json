@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b80ca186-c954-4c83-85d5-f3272cea8e24",
+  "path": "plugins/agentic-awesome-skills-claude/skills/speed",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/speed",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

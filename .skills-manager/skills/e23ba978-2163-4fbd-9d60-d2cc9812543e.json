@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e23ba978-2163-4fbd-9d60-d2cc9812543e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/mlops-engineer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/mlops-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

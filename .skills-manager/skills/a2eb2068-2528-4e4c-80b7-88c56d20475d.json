@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a2eb2068-2528-4e4c-80b7-88c56d20475d",
+  "path": "plugins/agentic-awesome-skills/skills/pre-ship-gate",
+  "path_key": "plugins/agentic-awesome-skills/skills/pre-ship-gate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

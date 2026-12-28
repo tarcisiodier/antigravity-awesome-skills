@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6c6a4614-1e61-431a-87f6-c7656cc4cb32",
+  "path": "skills/database-migrations-migration-observability",
+  "path_key": "skills/database-migrations-migration-observability",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

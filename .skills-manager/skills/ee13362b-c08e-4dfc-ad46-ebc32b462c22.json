@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ee13362b-c08e-4dfc-ad46-ebc32b462c22",
+  "path": "plugins/agentic-awesome-skills/skills/data-storytelling",
+  "path_key": "plugins/agentic-awesome-skills/skills/data-storytelling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

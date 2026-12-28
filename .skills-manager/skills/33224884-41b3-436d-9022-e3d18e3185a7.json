@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "33224884-41b3-436d-9022-e3d18e3185a7",
+  "path": "skills/court",
+  "path_key": "skills/court",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

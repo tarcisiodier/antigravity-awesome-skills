@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f0fe84c0-6f30-46ee-a8c5-ba5d0d746e81",
+  "path": "skills/ui-from-screenshot",
+  "path_key": "skills/ui-from-screenshot",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "95695bf6-ae8b-41b4-8061-dc61b0e2f7ab",
+  "path": "plugins/agentic-awesome-skills/skills/artifact-yylo",
+  "path_key": "plugins/agentic-awesome-skills/skills/artifact-yylo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

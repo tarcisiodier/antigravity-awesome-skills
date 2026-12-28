@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d9b12ed9-2661-451e-8132-842bce825713",
+  "path": "plugins/agentic-awesome-skills/skills/soroban-storage-ttl-lifecycle",
+  "path_key": "plugins/agentic-awesome-skills/skills/soroban-storage-ttl-lifecycle",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

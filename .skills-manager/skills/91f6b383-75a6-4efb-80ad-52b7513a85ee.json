@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "91f6b383-75a6-4efb-80ad-52b7513a85ee",
+  "path": "plugins/agentic-awesome-skills-claude/skills/devops-deploy",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/devops-deploy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

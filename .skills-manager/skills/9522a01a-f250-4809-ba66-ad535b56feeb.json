@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9522a01a-f250-4809-ba66-ad535b56feeb",
+  "path": "plugins/agentic-awesome-skills/skills/android-app-link-association-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/android-app-link-association-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

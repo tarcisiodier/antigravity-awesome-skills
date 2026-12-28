@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "25c936d0-1197-43f1-87cb-4bf54c52e1cb",
+  "path": "plugins/agentic-awesome-skills-claude/skills/building-native-ui",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/building-native-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

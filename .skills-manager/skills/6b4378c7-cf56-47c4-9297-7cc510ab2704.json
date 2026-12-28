@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6b4378c7-cf56-47c4-9297-7cc510ab2704",
+  "path": "plugins/agentic-bundle-aas-devops-cloud/skills/bash-linux",
+  "path_key": "plugins/agentic-bundle-aas-devops-cloud/skills/bash-linux",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

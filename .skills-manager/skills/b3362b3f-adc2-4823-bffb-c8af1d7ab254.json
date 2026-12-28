@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b3362b3f-adc2-4823-bffb-c8af1d7ab254",
+  "path": "skills/cli-for-agents",
+  "path_key": "skills/cli-for-agents",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

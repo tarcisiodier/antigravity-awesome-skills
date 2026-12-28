@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6c5f9400-70f2-42bd-b8f3-60448a5109c3",
+  "path": "skills/hf-cloud-aws-context-discovery",
+  "path_key": "skills/hf-cloud-aws-context-discovery",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

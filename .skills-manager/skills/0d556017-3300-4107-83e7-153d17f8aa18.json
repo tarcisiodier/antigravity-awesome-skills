@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0d556017-3300-4107-83e7-153d17f8aa18",
+  "path": "skills/reel-graph",
+  "path_key": "skills/reel-graph",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

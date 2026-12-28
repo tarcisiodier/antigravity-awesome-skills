@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2a6cfb8a-9037-44d8-b4fa-af500b0756a9",
+  "path": "skills/codex-subagent",
+  "path_key": "skills/codex-subagent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

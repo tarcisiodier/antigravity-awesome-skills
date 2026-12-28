@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "80fdc690-5e4e-4a54-b8cd-39515d0f5d87",
+  "path": "plugins/agentic-awesome-skills/skills/blender-character-archetypes",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-character-archetypes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f207724d-734e-48a2-8d9f-ff282f5a4c5f",
+  "path": "skills/context-manager",
+  "path_key": "skills/context-manager",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

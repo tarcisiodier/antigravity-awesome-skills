@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "880c8f2f-b3c5-4b78-a3a2-171b6b434815",
+  "path": "plugins/agentic-awesome-skills/skills/formik-patterns",
+  "path_key": "plugins/agentic-awesome-skills/skills/formik-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

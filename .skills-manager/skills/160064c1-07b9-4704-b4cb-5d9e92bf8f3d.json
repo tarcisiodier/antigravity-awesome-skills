@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "160064c1-07b9-4704-b4cb-5d9e92bf8f3d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/input-systems",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/input-systems",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

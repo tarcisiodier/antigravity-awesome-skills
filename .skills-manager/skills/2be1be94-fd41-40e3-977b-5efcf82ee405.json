@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2be1be94-fd41-40e3-977b-5efcf82ee405",
+  "path": "plugins/agentic-awesome-skills-claude/skills/photo-slideshow",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/photo-slideshow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

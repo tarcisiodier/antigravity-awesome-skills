@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "862711c8-85ce-47e8-9481-12dc284d348e",
+  "path": "plugins/agentic-awesome-skills/skills/laravel-security-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/laravel-security-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

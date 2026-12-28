@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c4e06b14-3190-47d9-aa22-861809ac3385",
+  "path": "plugins/agentic-awesome-skills/skills/photopea-embedded-editor",
+  "path_key": "plugins/agentic-awesome-skills/skills/photopea-embedded-editor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

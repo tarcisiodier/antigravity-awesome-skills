@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2190a084-ac6c-4e5a-b457-fba3ab9020ef",
+  "path": "skills/animated-infographic",
+  "path_key": "skills/animated-infographic",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

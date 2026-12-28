@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "30416658-efe7-430f-bb4d-5b14407be0ce",
+  "path": "plugins/agentic-bundle-aas-mobile-app-builder/skills/app-store-optimization",
+  "path_key": "plugins/agentic-bundle-aas-mobile-app-builder/skills/app-store-optimization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

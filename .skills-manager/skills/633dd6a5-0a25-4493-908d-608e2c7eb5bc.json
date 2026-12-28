@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "633dd6a5-0a25-4493-908d-608e2c7eb5bc",
+  "path": "plugins/agentic-awesome-skills/skills/unity-build-size",
+  "path_key": "plugins/agentic-awesome-skills/skills/unity-build-size",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

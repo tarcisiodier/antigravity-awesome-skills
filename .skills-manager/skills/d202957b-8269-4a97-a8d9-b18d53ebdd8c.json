@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d202957b-8269-4a97-a8d9-b18d53ebdd8c",
+  "path": "plugins/agentic-awesome-skills/skills/accessibility-compliance-accessibility-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/accessibility-compliance-accessibility-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

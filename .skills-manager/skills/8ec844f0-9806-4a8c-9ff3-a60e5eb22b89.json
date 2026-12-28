@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ec844f0-9806-4a8c-9ff3-a60e5eb22b89",
+  "path": "skills/taasky",
+  "path_key": "skills/taasky",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

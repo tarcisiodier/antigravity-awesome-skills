@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cd7cb9c6-d063-44d5-92ee-03e463c8954b",
+  "path": "skills/epub-accessibility-audit",
+  "path_key": "skills/epub-accessibility-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

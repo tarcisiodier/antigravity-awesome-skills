@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a47b7c3b-656f-4e79-b27a-d4c4b117a09f",
+  "path": "plugins/agentic-awesome-skills/skills/scroll-3d-world",
+  "path_key": "plugins/agentic-awesome-skills/skills/scroll-3d-world",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

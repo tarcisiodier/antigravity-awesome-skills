@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "47b9eaaa-2901-41a9-91a7-87f7dc97999d",
+  "path": "skills/blender-horror-style",
+  "path_key": "skills/blender-horror-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

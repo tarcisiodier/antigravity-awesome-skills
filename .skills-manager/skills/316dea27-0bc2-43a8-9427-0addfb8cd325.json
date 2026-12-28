@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "316dea27-0bc2-43a8-9427-0addfb8cd325",
+  "path": "skills/libreoffice/base",
+  "path_key": "skills/libreoffice/base",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

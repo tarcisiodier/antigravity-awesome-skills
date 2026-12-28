@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "36b888e2-1c2f-4fc9-ba30-cd9fc2040d63",
+  "path": "skills/competitor-keyword-overlap-checker",
+  "path_key": "skills/competitor-keyword-overlap-checker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

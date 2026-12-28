@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "40dd2073-7c12-4595-bb73-c470599ec27b",
+  "path": "plugins/agentic-bundle-aas-qa-test-automation/skills/browser-automation",
+  "path_key": "plugins/agentic-bundle-aas-qa-test-automation/skills/browser-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

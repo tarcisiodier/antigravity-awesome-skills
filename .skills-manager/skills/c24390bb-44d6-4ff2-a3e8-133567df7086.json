@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c24390bb-44d6-4ff2-a3e8-133567df7086",
+  "path": "plugins/agentic-awesome-skills/skills/examprep-ai",
+  "path_key": "plugins/agentic-awesome-skills/skills/examprep-ai",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

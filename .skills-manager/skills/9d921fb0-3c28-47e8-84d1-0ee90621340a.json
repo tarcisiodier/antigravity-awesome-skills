@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9d921fb0-3c28-47e8-84d1-0ee90621340a",
+  "path": "skills/markstream-install",
+  "path_key": "skills/markstream-install",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

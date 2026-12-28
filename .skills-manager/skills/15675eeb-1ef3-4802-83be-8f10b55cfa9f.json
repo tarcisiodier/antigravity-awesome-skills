@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "15675eeb-1ef3-4802-83be-8f10b55cfa9f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/why-did-this-post-flop",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/why-did-this-post-flop",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4e676304-e4a6-4f49-875e-4b320fb15ec1",
+  "path": "plugins/aasb-aas-data-analytics/skills/analytics-tracking",
+  "path_key": "plugins/aasb-aas-data-analytics/skills/analytics-tracking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

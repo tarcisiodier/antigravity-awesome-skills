@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c64835ae-1bc9-44e1-84e2-339a084d5c53",
+  "path": "plugins/agentic-awesome-skills/skills/seo-snippet-hunter",
+  "path_key": "plugins/agentic-awesome-skills/skills/seo-snippet-hunter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

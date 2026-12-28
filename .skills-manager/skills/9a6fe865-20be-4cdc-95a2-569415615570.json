@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9a6fe865-20be-4cdc-95a2-569415615570",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-communication-callautomation-java",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-communication-callautomation-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

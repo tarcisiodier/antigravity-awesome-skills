@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7e877264-c2de-4788-8f45-afcdf62bba73",
+  "path": "plugins/agentic-awesome-skills/skills/privacy-mask",
+  "path_key": "plugins/agentic-awesome-skills/skills/privacy-mask",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

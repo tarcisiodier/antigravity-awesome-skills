@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fb10cf7d-e219-472f-894a-e134bac4db50",
+  "path": "plugins/agentic-awesome-skills-claude/skills/threejs-lighting",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/threejs-lighting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

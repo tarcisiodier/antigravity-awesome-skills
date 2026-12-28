@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c977a3d0-fef3-4109-852f-42fcc61cfc10",
+  "path": "plugins/agentic-awesome-skills-claude/skills/derive-tests",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/derive-tests",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

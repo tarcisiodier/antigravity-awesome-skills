@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ac8f1e84-c652-4774-81f7-9e06aa4ebb28",
+  "path": "plugins/agentic-awesome-skills-claude/skills/lint-and-validate",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/lint-and-validate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

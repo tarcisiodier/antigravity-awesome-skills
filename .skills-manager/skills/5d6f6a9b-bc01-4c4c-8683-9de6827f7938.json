@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5d6f6a9b-bc01-4c4c-8683-9de6827f7938",
+  "path": "skills/chord-token-safety-check",
+  "path_key": "skills/chord-token-safety-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

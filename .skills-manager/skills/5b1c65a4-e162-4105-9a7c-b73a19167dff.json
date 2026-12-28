@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5b1c65a4-e162-4105-9a7c-b73a19167dff",
+  "path": "skills/expo-ui-jetpack-compose",
+  "path_key": "skills/expo-ui-jetpack-compose",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

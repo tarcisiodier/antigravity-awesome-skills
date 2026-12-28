@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6f2b7d9c-1ebd-4de0-a4ab-690dcc5bed6c",
+  "path": "skills/ai-loop",
+  "path_key": "skills/ai-loop",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

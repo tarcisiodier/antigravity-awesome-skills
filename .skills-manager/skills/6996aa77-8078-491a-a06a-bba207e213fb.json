@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6996aa77-8078-491a-a06a-bba207e213fb",
+  "path": "skills/hyperframes-registry",
+  "path_key": "skills/hyperframes-registry",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

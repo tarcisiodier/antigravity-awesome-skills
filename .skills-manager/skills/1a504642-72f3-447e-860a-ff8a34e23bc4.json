@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1a504642-72f3-447e-860a-ff8a34e23bc4",
+  "path": "plugins/aasb-systems-programming/skills/go-concurrency-patterns",
+  "path_key": "plugins/aasb-systems-programming/skills/go-concurrency-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

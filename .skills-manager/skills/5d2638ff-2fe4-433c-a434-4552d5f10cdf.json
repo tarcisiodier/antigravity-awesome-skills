@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5d2638ff-2fe4-433c-a434-4552d5f10cdf",
+  "path": "skills/render-reel",
+  "path_key": "skills/render-reel",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

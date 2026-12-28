@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6d82e456-af84-4302-9ec1-5995d8a9ca42",
+  "path": "skills/osint-methodology",
+  "path_key": "skills/osint-methodology",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

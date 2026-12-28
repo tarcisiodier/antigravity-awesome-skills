@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "538cf2fa-685c-4a37-a6c9-b15d732c9c4e",
+  "path": "skills/map-animation",
+  "path_key": "skills/map-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

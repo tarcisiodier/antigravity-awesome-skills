@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0a44a9eb-fe9b-4069-89f6-9bd822239e33",
+  "path": "plugins/agentic-awesome-skills/skills/tianji-ziwei",
+  "path_key": "plugins/agentic-awesome-skills/skills/tianji-ziwei",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

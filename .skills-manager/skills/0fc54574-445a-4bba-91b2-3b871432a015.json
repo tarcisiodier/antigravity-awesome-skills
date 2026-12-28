@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0fc54574-445a-4bba-91b2-3b871432a015",
+  "path": "skills/doom-pay",
+  "path_key": "skills/doom-pay",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

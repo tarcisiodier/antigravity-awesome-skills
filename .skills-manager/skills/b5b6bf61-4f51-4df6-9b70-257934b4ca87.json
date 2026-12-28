@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b5b6bf61-4f51-4df6-9b70-257934b4ca87",
+  "path": "plugins/agentic-awesome-skills-claude/skills/robot-framework-skill",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/robot-framework-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

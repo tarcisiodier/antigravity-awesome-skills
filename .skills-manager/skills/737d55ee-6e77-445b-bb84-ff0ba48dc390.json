@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "737d55ee-6e77-445b-bb84-ff0ba48dc390",
+  "path": "skills/ollama-stack",
+  "path_key": "skills/ollama-stack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

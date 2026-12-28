@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4a10c8af-7694-4dc1-9186-537efce2ff34",
+  "path": "plugins/agentic-awesome-skills-claude/skills/anti-sycophancy",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/anti-sycophancy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

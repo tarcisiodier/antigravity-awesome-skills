@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f36c8732-63c6-451e-a079-a6c64153d4ae",
+  "path": "plugins/agentic-awesome-skills/skills/skill-writer",
+  "path_key": "plugins/agentic-awesome-skills/skills/skill-writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

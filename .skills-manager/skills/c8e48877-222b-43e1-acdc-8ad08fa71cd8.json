@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c8e48877-222b-43e1-acdc-8ad08fa71cd8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/browser-bridge",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/browser-bridge",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

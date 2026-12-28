@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4c365163-0df0-48a3-81f9-37bb3cecfe06",
+  "path": "skills/godot-multiplayer",
+  "path_key": "skills/godot-multiplayer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

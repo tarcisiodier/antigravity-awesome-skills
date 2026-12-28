@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "489ca3cb-c30e-4d2b-8d2e-c15a8ac4260c",
+  "path": "skills/rust-ndarray-row-major-output",
+  "path_key": "skills/rust-ndarray-row-major-output",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

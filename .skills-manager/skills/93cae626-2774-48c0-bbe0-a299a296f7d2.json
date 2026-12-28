@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "93cae626-2774-48c0-bbe0-a299a296f7d2",
+  "path": "skills/bamboohr-automation",
+  "path_key": "skills/bamboohr-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

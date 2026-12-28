@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c3248897-6364-4f10-b1d8-58b54f664ad4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/people-directory",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/people-directory",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b64debc0-0aac-4f18-9cd0-6b9b101ddf7e",
+  "path": "skills/kryptera-preflight-guard",
+  "path_key": "skills/kryptera-preflight-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

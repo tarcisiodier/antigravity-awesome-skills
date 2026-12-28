@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "868c1a4e-b48c-4019-93a3-4d49bdfc2617",
+  "path": "plugins/aasb-aas-localization-international-growth/skills/seo-content-writer",
+  "path_key": "plugins/aasb-aas-localization-international-growth/skills/seo-content-writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

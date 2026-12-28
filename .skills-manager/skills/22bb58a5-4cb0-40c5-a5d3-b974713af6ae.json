@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "22bb58a5-4cb0-40c5-a5d3-b974713af6ae",
+  "path": "skills/unity-animation",
+  "path_key": "skills/unity-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

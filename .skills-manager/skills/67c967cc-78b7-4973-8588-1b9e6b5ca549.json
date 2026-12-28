@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "67c967cc-78b7-4973-8588-1b9e6b5ca549",
+  "path": "skills/vibecode-launch-audit",
+  "path_key": "skills/vibecode-launch-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

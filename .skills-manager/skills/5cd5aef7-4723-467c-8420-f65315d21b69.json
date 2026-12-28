@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5cd5aef7-4723-467c-8420-f65315d21b69",
+  "path": "skills/bdi-mental-states",
+  "path_key": "skills/bdi-mental-states",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

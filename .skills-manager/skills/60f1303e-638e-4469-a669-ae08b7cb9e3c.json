@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "60f1303e-638e-4469-a669-ae08b7cb9e3c",
+  "path": "plugins/agentic-awesome-skills/skills/blender-genre-puzzle-platformer",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-genre-puzzle-platformer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

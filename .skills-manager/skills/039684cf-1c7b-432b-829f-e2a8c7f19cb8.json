@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "039684cf-1c7b-432b-829f-e2a8c7f19cb8",
+  "path": "skills/blender-vehicle-artist",
+  "path_key": "skills/blender-vehicle-artist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70521d11-bf33-4f0f-8a33-af1269f1509d",
+  "path": "skills/getyoutubetranscript",
+  "path_key": "skills/getyoutubetranscript",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

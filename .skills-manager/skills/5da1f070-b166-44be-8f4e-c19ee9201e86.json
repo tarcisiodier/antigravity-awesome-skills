@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5da1f070-b166-44be-8f4e-c19ee9201e86",
+  "path": "plugins/aasb-sybil-solutions/skills/effect-smol-migration-guidance",
+  "path_key": "plugins/aasb-sybil-solutions/skills/effect-smol-migration-guidance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

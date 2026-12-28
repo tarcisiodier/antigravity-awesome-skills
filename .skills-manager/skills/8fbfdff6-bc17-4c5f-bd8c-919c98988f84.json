@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8fbfdff6-bc17-4c5f-bd8c-919c98988f84",
+  "path": "plugins/agentic-awesome-skills-claude/skills/fastapi-pro",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/fastapi-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

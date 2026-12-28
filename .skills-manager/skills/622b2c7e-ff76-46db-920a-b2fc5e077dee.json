@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "622b2c7e-ff76-46db-920a-b2fc5e077dee",
+  "path": "plugins/agentic-awesome-skills/skills/leaflow",
+  "path_key": "plugins/agentic-awesome-skills/skills/leaflow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

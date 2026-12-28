@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5203bf12-4817-412c-945e-c2f10be9311b",
+  "path": "skills/impression-to-click-ratio-calculator",
+  "path_key": "skills/impression-to-click-ratio-calculator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

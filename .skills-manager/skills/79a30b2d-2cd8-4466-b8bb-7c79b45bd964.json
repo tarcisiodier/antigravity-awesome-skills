@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "79a30b2d-2cd8-4466-b8bb-7c79b45bd964",
+  "path": "plugins/agentic-awesome-skills-claude/skills/pci-dss-compliance",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/pci-dss-compliance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

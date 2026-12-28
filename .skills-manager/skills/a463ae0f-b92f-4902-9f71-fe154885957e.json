@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a463ae0f-b92f-4902-9f71-fe154885957e",
+  "path": "skills/kubernetes-endpointslice-readiness-audit",
+  "path_key": "skills/kubernetes-endpointslice-readiness-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

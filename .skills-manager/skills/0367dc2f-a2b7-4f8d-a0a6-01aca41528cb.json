@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0367dc2f-a2b7-4f8d-a0a6-01aca41528cb",
+  "path": "plugins/agentic-awesome-skills/skills/shipping-and-launch",
+  "path_key": "plugins/agentic-awesome-skills/skills/shipping-and-launch",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

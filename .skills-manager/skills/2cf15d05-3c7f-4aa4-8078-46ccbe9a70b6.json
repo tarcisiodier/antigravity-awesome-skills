@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2cf15d05-3c7f-4aa4-8078-46ccbe9a70b6",
+  "path": "skills/senior-architect",
+  "path_key": "skills/senior-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

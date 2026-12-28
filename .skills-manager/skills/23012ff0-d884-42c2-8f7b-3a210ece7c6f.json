@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "23012ff0-d884-42c2-8f7b-3a210ece7c6f",
+  "path": "skills/legacy-modernizer",
+  "path_key": "skills/legacy-modernizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

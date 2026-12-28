@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b6a8dba8-9bcc-4571-87ca-ad3c2d26758d",
+  "path": "skills/recon-scope-triage",
+  "path_key": "skills/recon-scope-triage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

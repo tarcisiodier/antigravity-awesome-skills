@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "89ca69d6-1830-4efa-b884-4e3f5510594a",
+  "path": "plugins/agentic-awesome-skills/skills/roblox-luau",
+  "path_key": "plugins/agentic-awesome-skills/skills/roblox-luau",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

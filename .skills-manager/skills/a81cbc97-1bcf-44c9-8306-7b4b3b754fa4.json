@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a81cbc97-1bcf-44c9-8306-7b4b3b754fa4",
+  "path": "plugins/agentic-bundle-aas-agent-mcp-builder/skills/prompt-caching",
+  "path_key": "plugins/agentic-bundle-aas-agent-mcp-builder/skills/prompt-caching",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

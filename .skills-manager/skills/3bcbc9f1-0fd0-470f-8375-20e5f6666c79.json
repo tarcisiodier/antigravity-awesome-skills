@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3bcbc9f1-0fd0-470f-8375-20e5f6666c79",
+  "path": "plugins/agentic-awesome-skills/skills/bun-development",
+  "path_key": "plugins/agentic-awesome-skills/skills/bun-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

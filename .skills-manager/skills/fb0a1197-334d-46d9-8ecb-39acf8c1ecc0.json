@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fb0a1197-334d-46d9-8ecb-39acf8c1ecc0",
+  "path": "skills/ffuf-claude-skill",
+  "path_key": "skills/ffuf-claude-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

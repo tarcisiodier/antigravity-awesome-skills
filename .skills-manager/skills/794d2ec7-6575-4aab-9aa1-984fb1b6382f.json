@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "794d2ec7-6575-4aab-9aa1-984fb1b6382f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/isometric-technical-svg",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/isometric-technical-svg",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

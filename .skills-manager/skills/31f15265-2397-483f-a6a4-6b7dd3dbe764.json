@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "31f15265-2397-483f-a6a4-6b7dd3dbe764",
+  "path": "plugins/agentic-awesome-skills-claude/skills/database-optimizer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/database-optimizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

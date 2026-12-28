@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ca40682d-fe34-4058-8a00-87c8863340f9",
+  "path": "plugins/agentic-awesome-skills/skills/blitz-seo",
+  "path_key": "plugins/agentic-awesome-skills/skills/blitz-seo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

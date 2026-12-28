@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "00ebdc4a-1b14-4b98-a036-9a1519a4ac0c",
+  "path": "plugins/agentic-awesome-skills/skills/iconsax-library",
+  "path_key": "plugins/agentic-awesome-skills/skills/iconsax-library",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

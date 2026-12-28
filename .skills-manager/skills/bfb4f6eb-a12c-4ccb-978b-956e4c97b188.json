@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bfb4f6eb-a12c-4ccb-978b-956e4c97b188",
+  "path": "skills/mary4beauty",
+  "path_key": "skills/mary4beauty",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

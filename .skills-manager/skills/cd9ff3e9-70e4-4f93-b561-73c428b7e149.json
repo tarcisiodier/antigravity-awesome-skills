@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cd9ff3e9-70e4-4f93-b561-73c428b7e149",
+  "path": "skills/context-agent",
+  "path_key": "skills/context-agent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "39983efd-7c14-4771-8003-575579d29536",
+  "path": "plugins/agentic-awesome-skills-claude/skills/local-seo-audit-checklist",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/local-seo-audit-checklist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

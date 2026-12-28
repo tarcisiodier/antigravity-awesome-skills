@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "74ca58a6-b676-4544-9a3b-7bcbc0444ce4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ldraw-format",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ldraw-format",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

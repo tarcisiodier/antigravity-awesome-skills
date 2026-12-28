@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "525099c8-f924-46cb-9103-532013848998",
+  "path": "skills/akf-trust-metadata",
+  "path_key": "skills/akf-trust-metadata",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

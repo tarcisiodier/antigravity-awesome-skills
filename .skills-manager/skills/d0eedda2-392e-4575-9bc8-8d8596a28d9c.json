@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d0eedda2-392e-4575-9bc8-8d8596a28d9c",
+  "path": "skills/kustomize",
+  "path_key": "skills/kustomize",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

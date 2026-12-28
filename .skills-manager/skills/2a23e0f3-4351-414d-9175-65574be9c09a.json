@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2a23e0f3-4351-414d-9175-65574be9c09a",
+  "path": "skills/ask-copilot",
+  "path_key": "skills/ask-copilot",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

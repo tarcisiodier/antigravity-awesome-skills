@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2111d4f5-b968-49ca-9d07-8b84e0973901",
+  "path": "skills/testmu-embody",
+  "path_key": "skills/testmu-embody",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

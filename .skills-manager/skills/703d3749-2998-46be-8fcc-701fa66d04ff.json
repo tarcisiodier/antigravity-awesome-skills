@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "703d3749-2998-46be-8fcc-701fa66d04ff",
+  "path": "skills/cursor-delegate",
+  "path_key": "skills/cursor-delegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

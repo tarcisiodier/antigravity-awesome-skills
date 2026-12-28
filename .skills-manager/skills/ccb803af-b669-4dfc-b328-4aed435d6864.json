@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ccb803af-b669-4dfc-b328-4aed435d6864",
+  "path": "skills/ignav-flight-search",
+  "path_key": "skills/ignav-flight-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

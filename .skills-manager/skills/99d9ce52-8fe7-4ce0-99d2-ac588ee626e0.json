@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "99d9ce52-8fe7-4ce0-99d2-ac588ee626e0",
+  "path": "skills/ai-meta-tag-writer",
+  "path_key": "skills/ai-meta-tag-writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "728c6231-e611-4671-ad26-14d7157088c6",
+  "path": "plugins/agentic-awesome-skills/skills/test-automator",
+  "path_key": "plugins/agentic-awesome-skills/skills/test-automator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

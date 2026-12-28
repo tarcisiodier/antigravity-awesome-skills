@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c5941693-716c-45dc-a720-0d3cdc889c23",
+  "path": "plugins/agentic-awesome-skills-claude/skills/idea-os",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/idea-os",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

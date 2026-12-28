@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3aa3cdd6-4f07-4207-a2ed-696f712e7ada",
+  "path": "skills/agent-qa-debug-fix",
+  "path_key": "skills/agent-qa-debug-fix",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

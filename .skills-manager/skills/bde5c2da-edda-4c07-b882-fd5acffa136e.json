@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bde5c2da-edda-4c07-b882-fd5acffa136e",
+  "path": "plugins/agentic-awesome-skills/skills/since-cutoff",
+  "path_key": "plugins/agentic-awesome-skills/skills/since-cutoff",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

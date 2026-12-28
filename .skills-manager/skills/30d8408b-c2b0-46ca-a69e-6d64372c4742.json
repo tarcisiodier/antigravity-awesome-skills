@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "30d8408b-c2b0-46ca-a69e-6d64372c4742",
+  "path": "skills/azure-storage-file-share-py",
+  "path_key": "skills/azure-storage-file-share-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

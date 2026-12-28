@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "170ad605-e0d8-4226-afc9-cb5635fb10b8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/design-it/brutalist-typography",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/design-it/brutalist-typography",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

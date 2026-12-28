@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ddc14e02-cf58-454b-8448-47fb5da5d006",
+  "path": "plugins/agentic-awesome-skills/skills/sqlx-sqlite-transactions",
+  "path_key": "plugins/agentic-awesome-skills/skills/sqlx-sqlite-transactions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6ab35a8e-a3db-4b70-ab33-63c912b7050a",
+  "path": "plugins/agentic-bundle-architecture-design/skills/projection-patterns",
+  "path_key": "plugins/agentic-bundle-architecture-design/skills/projection-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9ea720c6-bc1b-4c20-9d0b-983ee0186d60",
+  "path": "plugins/agentic-awesome-skills/skills/openclips-video-ads",
+  "path_key": "plugins/agentic-awesome-skills/skills/openclips-video-ads",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

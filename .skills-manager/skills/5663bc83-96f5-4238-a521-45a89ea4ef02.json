@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5663bc83-96f5-4238-a521-45a89ea4ef02",
+  "path": "skills/domain-migration",
+  "path_key": "skills/domain-migration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

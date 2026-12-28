@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e278768f-5578-48b4-b052-e8a79a400fb8",
+  "path": "skills/graphql-architect",
+  "path_key": "skills/graphql-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

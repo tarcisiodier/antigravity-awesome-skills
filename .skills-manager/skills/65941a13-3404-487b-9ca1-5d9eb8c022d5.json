@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "65941a13-3404-487b-9ca1-5d9eb8c022d5",
+  "path": "skills/baseguard",
+  "path_key": "skills/baseguard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

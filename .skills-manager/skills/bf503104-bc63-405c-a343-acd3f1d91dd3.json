@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bf503104-bc63-405c-a343-acd3f1d91dd3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ios-appstore-preflight",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ios-appstore-preflight",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

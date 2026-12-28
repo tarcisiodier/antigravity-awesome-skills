@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "768c8178-8200-4624-a642-49f9f21339ea",
+  "path": "plugins/agentic-awesome-skills-claude/skills/edgrapi",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/edgrapi",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

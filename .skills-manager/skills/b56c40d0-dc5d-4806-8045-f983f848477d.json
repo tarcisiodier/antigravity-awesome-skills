@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b56c40d0-dc5d-4806-8045-f983f848477d",
+  "path": "skills/rayden-use",
+  "path_key": "skills/rayden-use",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

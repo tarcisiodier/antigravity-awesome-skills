@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7e4c0156-8f54-43e5-ae9d-c0f93349b723",
+  "path": "skills/ai-logo-maker",
+  "path_key": "skills/ai-logo-maker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

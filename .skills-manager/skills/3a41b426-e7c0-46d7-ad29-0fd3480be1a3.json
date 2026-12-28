@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3a41b426-e7c0-46d7-ad29-0fd3480be1a3",
+  "path": "plugins/agentic-awesome-skills/skills/privilege-escalation-methods",
+  "path_key": "plugins/agentic-awesome-skills/skills/privilege-escalation-methods",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1f035847-1c66-4a50-8fb0-a55368426c47",
+  "path": "plugins/agentic-awesome-skills/skills/hunt-laravel",
+  "path_key": "plugins/agentic-awesome-skills/skills/hunt-laravel",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

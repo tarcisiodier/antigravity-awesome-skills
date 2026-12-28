@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "daede3e4-4a95-440d-bc51-fd415249af99",
+  "path": "skills/aws-ec2",
+  "path_key": "skills/aws-ec2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

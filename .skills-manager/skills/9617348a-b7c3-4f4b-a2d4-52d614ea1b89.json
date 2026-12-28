@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9617348a-b7c3-4f4b-a2d4-52d614ea1b89",
+  "path": "plugins/agentic-awesome-skills/skills/llm-prompt-optimizer",
+  "path_key": "plugins/agentic-awesome-skills/skills/llm-prompt-optimizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

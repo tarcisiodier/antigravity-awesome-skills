@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "91b63d75-f691-4c5c-8d70-c211dbe7ba97",
+  "path": "skills/beautiful-prose",
+  "path_key": "skills/beautiful-prose",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "895e321f-9d6d-453f-a988-9561b7fe0fbe",
+  "path": "plugins/agentic-awesome-skills-claude/skills/rust-globset-path-separators",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/rust-globset-path-separators",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

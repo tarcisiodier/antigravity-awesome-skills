@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d2dbf19b-8f4b-4d76-badf-3cbb084c1414",
+  "path": "plugins/agentic-awesome-skills/skills/blender-hard-surface",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-hard-surface",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

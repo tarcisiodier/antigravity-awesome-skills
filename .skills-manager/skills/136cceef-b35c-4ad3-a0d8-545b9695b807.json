@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "136cceef-b35c-4ad3-a0d8-545b9695b807",
+  "path": "plugins/agentic-awesome-skills/skills/seo-title-optimization",
+  "path_key": "plugins/agentic-awesome-skills/skills/seo-title-optimization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

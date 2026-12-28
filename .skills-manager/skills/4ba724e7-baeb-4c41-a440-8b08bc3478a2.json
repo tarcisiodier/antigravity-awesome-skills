@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4ba724e7-baeb-4c41-a440-8b08bc3478a2",
+  "path": "plugins/agentic-awesome-skills-claude/skills/micro-saas-launcher",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/micro-saas-launcher",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d798c443-b307-4fe8-a644-53b44ef9abb3",
+  "path": "skills/create-canvas",
+  "path_key": "skills/create-canvas",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

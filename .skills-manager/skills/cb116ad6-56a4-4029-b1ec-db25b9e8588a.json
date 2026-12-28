@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cb116ad6-56a4-4029-b1ec-db25b9e8588a",
+  "path": "skills/property-based-testing",
+  "path_key": "skills/property-based-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

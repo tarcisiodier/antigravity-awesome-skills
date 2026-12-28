@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cbcf925f-bf60-421e-ba6d-e15944eb8628",
+  "path": "plugins/agentic-awesome-skills/skills/blender-genre-soulslike",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-genre-soulslike",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

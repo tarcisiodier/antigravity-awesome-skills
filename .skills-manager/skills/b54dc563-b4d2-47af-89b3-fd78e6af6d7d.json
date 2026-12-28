@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b54dc563-b4d2-47af-89b3-fd78e6af6d7d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/tool-design",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/tool-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

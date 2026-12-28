@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cd645630-ef31-4f6f-b72b-5044a1547982",
+  "path": "skills/defold-core",
+  "path_key": "skills/defold-core",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

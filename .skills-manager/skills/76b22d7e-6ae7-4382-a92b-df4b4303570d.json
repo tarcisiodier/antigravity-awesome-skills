@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "76b22d7e-6ae7-4382-a92b-df4b4303570d",
+  "path": "plugins/aasb-web-app/skills/nextjs-best-practices",
+  "path_key": "plugins/aasb-web-app/skills/nextjs-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

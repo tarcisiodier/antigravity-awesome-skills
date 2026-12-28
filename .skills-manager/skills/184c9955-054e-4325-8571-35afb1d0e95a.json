@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "184c9955-054e-4325-8571-35afb1d0e95a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/boring-marketing-competitive-intel",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/boring-marketing-competitive-intel",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

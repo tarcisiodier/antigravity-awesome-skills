@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "80f61106-8e1b-4c4a-a6a4-172e26db389d",
+  "path": "plugins/agentic-awesome-skills/skills/zambo",
+  "path_key": "plugins/agentic-awesome-skills/skills/zambo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e925cf62-cf64-4718-b4ae-8a9690a8a412",
+  "path": "plugins/agentic-awesome-skills-claude/skills/email-marketing-bible",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/email-marketing-bible",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

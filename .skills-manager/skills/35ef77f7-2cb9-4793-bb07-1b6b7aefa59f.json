@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "35ef77f7-2cb9-4793-bb07-1b6b7aefa59f",
+  "path": "skills/tianji-ziwei",
+  "path_key": "skills/tianji-ziwei",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

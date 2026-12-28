@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4e0852aa-6248-4de2-a3e0-dbba7ed45c6d",
+  "path": "plugins/agentic-awesome-skills/skills/personal-tool-builder",
+  "path_key": "plugins/agentic-awesome-skills/skills/personal-tool-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

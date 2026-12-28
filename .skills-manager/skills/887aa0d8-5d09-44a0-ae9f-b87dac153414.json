@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "887aa0d8-5d09-44a0-ae9f-b87dac153414",
+  "path": "skills/hunt-open-redirect",
+  "path_key": "skills/hunt-open-redirect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

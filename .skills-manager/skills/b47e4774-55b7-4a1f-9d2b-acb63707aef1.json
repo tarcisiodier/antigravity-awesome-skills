@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b47e4774-55b7-4a1f-9d2b-acb63707aef1",
+  "path": "plugins/agentic-awesome-skills/skills/defi-yield-strategy-allocator",
+  "path_key": "plugins/agentic-awesome-skills/skills/defi-yield-strategy-allocator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

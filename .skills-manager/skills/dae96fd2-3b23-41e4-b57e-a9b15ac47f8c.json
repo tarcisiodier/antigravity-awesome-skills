@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dae96fd2-3b23-41e4-b57e-a9b15ac47f8c",
+  "path": "skills/fxmacrodata",
+  "path_key": "skills/fxmacrodata",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3a8b2cdb-515a-4684-a272-f1a451905bc1",
+  "path": "skills/uncle-bob-craft",
+  "path_key": "skills/uncle-bob-craft",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

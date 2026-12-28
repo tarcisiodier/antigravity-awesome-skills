@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f3ea0d9b-8c0d-4997-af53-4fa10c4b5240",
+  "path": "skills/incremental-implementation",
+  "path_key": "skills/incremental-implementation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2ed16209-c50a-40cc-bce0-a9b59accafe5",
+  "path": "skills/block-ai-scrapers",
+  "path_key": "skills/block-ai-scrapers",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fda72aa4-7ddc-421f-ae9c-86511178a8b7",
+  "path": "skills/smart-contract-upgrade-governance",
+  "path_key": "skills/smart-contract-upgrade-governance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6872699d-5d93-456c-9b17-d0f9677f0d23",
+  "path": "skills/fal-audio",
+  "path_key": "skills/fal-audio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

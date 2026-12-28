@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2e80eebf-e142-404d-8419-34424906e445",
+  "path": "plugins/aasb-aas-ai-product-evaluation-ops/skills/ab-test-setup",
+  "path_key": "plugins/aasb-aas-ai-product-evaluation-ops/skills/ab-test-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

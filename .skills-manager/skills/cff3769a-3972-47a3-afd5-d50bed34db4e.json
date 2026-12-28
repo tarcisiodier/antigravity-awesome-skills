@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cff3769a-3972-47a3-afd5-d50bed34db4e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/matplotlib",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/matplotlib",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "39c92417-348a-4b52-a66b-4d158e0ed04d",
+  "path": "plugins/agentic-bundle-aas-security-engineer/skills/ethical-hacking-methodology",
+  "path_key": "plugins/agentic-bundle-aas-security-engineer/skills/ethical-hacking-methodology",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

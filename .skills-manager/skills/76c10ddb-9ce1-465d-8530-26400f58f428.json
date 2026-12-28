@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "76c10ddb-9ce1-465d-8530-26400f58f428",
+  "path": "plugins/agentic-awesome-skills/skills/shifty",
+  "path_key": "plugins/agentic-awesome-skills/skills/shifty",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

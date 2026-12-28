@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3a7832d5-cca9-4aad-9e5d-cb1d1593af1a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/code-documentation-code-explain",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/code-documentation-code-explain",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

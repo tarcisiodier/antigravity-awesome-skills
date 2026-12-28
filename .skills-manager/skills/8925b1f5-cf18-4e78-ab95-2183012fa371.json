@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8925b1f5-cf18-4e78-ab95-2183012fa371",
+  "path": "plugins/agentic-bundle-aas-ai-product-evaluation-ops/skills/product-manager",
+  "path_key": "plugins/agentic-bundle-aas-ai-product-evaluation-ops/skills/product-manager",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "284ee796-b172-4471-9c8f-2851620d9f89",
+  "path": "skills/travel-health-analyzer",
+  "path_key": "skills/travel-health-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

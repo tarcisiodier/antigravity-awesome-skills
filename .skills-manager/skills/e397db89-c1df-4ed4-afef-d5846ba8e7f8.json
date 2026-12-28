@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e397db89-c1df-4ed4-afef-d5846ba8e7f8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/conductor-status",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/conductor-status",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

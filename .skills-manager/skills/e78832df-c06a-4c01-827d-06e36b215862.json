@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e78832df-c06a-4c01-827d-06e36b215862",
+  "path": "skills/azure-communication-callautomation-java",
+  "path_key": "skills/azure-communication-callautomation-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

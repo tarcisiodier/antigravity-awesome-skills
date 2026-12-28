@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a6da2c4d-b0ee-4bda-a914-86937bfd72e6",
+  "path": "plugins/agentic-awesome-skills/skills/wcag-audit-patterns",
+  "path_key": "plugins/agentic-awesome-skills/skills/wcag-audit-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

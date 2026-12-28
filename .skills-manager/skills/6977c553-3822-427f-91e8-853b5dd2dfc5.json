@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6977c553-3822-427f-91e8-853b5dd2dfc5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/context-manager",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/context-manager",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

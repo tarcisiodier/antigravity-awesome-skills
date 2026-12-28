@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d3616d9c-15f4-4934-84bf-b87c1bb64d96",
+  "path": "plugins/agentic-awesome-skills/skills/hunt-cicd",
+  "path_key": "plugins/agentic-awesome-skills/skills/hunt-cicd",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1fd96955-8426-40b2-85a1-7773d74431bb",
+  "path": "skills/macos-screen-recorder",
+  "path_key": "skills/macos-screen-recorder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

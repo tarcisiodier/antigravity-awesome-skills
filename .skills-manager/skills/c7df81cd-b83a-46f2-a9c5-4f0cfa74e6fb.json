@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c7df81cd-b83a-46f2-a9c5-4f0cfa74e6fb",
+  "path": "plugins/agentic-awesome-skills/skills/vercel-vgpu",
+  "path_key": "plugins/agentic-awesome-skills/skills/vercel-vgpu",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

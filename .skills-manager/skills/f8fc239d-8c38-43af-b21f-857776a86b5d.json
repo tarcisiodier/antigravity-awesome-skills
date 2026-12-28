@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f8fc239d-8c38-43af-b21f-857776a86b5d",
+  "path": "skills/anti-reversing-techniques",
+  "path_key": "skills/anti-reversing-techniques",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

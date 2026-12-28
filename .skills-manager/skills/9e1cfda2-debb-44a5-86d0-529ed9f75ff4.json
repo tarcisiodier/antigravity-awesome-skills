@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9e1cfda2-debb-44a5-86d0-529ed9f75ff4",
+  "path": "skills/sync-lipsync",
+  "path_key": "skills/sync-lipsync",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

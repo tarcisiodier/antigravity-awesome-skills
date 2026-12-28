@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a24fbbae-4241-45bf-8f2d-33818339b3be",
+  "path": "plugins/aasb-aas-python-api-builder/skills/python-pro",
+  "path_key": "plugins/aasb-aas-python-api-builder/skills/python-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

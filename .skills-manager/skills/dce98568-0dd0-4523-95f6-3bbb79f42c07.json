@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dce98568-0dd0-4523-95f6-3bbb79f42c07",
+  "path": "skills/noosphere",
+  "path_key": "skills/noosphere",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

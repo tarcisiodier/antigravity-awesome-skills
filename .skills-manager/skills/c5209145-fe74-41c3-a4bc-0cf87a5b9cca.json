@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c5209145-fe74-41c3-a4bc-0cf87a5b9cca",
+  "path": "skills/keyword-gap-finder",
+  "path_key": "skills/keyword-gap-finder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

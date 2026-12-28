@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6970ed52-d6c3-45d6-ae01-8255f729ad00",
+  "path": "plugins/agentic-awesome-skills/skills/libreoffice/draw",
+  "path_key": "plugins/agentic-awesome-skills/skills/libreoffice/draw",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "067b3ed6-9d2a-49bd-916b-006942a8d8b5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/new-relic",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/new-relic",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

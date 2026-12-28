@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c757c3a4-7833-4655-8040-700adbc91aa6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/soroban-oracle-data-feed-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/soroban-oracle-data-feed-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

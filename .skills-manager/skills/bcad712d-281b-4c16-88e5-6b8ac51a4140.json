@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bcad712d-281b-4c16-88e5-6b8ac51a4140",
+  "path": "skills/konva",
+  "path_key": "skills/konva",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

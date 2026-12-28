@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "821e8ea4-8c0e-4c24-a578-6b51c79b8ea6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/cc-skill-frontend-patterns",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/cc-skill-frontend-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

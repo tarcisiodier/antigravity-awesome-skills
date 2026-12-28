@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "34421555-1370-4990-8b50-ddf4221829e4",
+  "path": "skills/differential-review",
+  "path_key": "skills/differential-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

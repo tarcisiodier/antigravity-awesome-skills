@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6582e9f8-0d9c-4c0a-ad43-1f6e0cc36fb3",
+  "path": "plugins/agentic-awesome-skills/skills/local-llm-expert",
+  "path_key": "plugins/agentic-awesome-skills/skills/local-llm-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

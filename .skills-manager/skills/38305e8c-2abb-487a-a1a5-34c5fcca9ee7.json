@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "38305e8c-2abb-487a-a1a5-34c5fcca9ee7",
+  "path": "skills/revops",
+  "path_key": "skills/revops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "35fab522-fa1a-4498-b81d-ef1c47bafa4b",
+  "path": "plugins/agentic-awesome-skills/skills/gcp-secret-manager",
+  "path_key": "plugins/agentic-awesome-skills/skills/gcp-secret-manager",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

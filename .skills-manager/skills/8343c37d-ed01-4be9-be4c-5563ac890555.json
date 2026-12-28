@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8343c37d-ed01-4be9-be4c-5563ac890555",
+  "path": "plugins/agentic-awesome-skills/skills/ship-check",
+  "path_key": "plugins/agentic-awesome-skills/skills/ship-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

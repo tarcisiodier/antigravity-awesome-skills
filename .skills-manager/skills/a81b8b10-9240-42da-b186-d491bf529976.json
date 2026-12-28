@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a81b8b10-9240-42da-b186-d491bf529976",
+  "path": "skills/gemini-api-dev",
+  "path_key": "skills/gemini-api-dev",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

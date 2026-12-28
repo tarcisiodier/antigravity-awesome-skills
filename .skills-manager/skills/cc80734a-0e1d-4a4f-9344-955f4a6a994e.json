@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cc80734a-0e1d-4a4f-9344-955f4a6a994e",
+  "path": "plugins/agentic-awesome-skills/skills/landing-page-design",
+  "path_key": "plugins/agentic-awesome-skills/skills/landing-page-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

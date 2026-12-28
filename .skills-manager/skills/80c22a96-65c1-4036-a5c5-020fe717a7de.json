@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "80c22a96-65c1-4036-a5c5-020fe717a7de",
+  "path": "skills/dast-scanning",
+  "path_key": "skills/dast-scanning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

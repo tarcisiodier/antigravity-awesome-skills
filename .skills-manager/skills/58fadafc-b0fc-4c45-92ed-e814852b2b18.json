@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "58fadafc-b0fc-4c45-92ed-e814852b2b18",
+  "path": "skills/apify-linkedin-jobs-scraper",
+  "path_key": "skills/apify-linkedin-jobs-scraper",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

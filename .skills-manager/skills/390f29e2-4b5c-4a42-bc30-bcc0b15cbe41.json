@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "390f29e2-4b5c-4a42-bc30-bcc0b15cbe41",
+  "path": "plugins/agentic-awesome-skills-claude/skills/testng-skill",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/testng-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

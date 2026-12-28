@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c9885321-a552-4fdd-b468-64dcfad741b9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-storage-blob-java",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-storage-blob-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

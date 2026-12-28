@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "126e3ed0-6c67-4a6e-a47c-db4c90e61021",
+  "path": "plugins/aasb-essentials/skills/concise-planning",
+  "path_key": "plugins/aasb-essentials/skills/concise-planning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

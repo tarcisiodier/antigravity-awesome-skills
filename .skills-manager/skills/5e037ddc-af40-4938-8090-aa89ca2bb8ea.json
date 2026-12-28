@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5e037ddc-af40-4938-8090-aa89ca2bb8ea",
+  "path": "plugins/agentic-awesome-skills/skills/metasploit-framework",
+  "path_key": "plugins/agentic-awesome-skills/skills/metasploit-framework",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

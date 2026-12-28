@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2069e98d-1222-4dc1-b3e5-3f914f42822c",
+  "path": "plugins/aasb-aas-documents-presentations/skills/google-docs-automation",
+  "path_key": "plugins/aasb-aas-documents-presentations/skills/google-docs-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

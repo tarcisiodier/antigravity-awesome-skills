@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "341b556b-04fe-41f4-8a48-bf05ffa94fe9",
+  "path": "skills/test-harness",
+  "path_key": "skills/test-harness",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

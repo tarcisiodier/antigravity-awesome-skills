@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8e5264f5-74c6-4d20-8779-2d277011bc99",
+  "path": "skills/grok-agents",
+  "path_key": "skills/grok-agents",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

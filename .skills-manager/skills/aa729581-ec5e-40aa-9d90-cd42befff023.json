@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aa729581-ec5e-40aa-9d90-cd42befff023",
+  "path": "plugins/agentic-awesome-skills-claude/skills/supabase-postgres-best-practices",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/supabase-postgres-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

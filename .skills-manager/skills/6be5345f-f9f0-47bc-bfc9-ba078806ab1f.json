@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6be5345f-f9f0-47bc-bfc9-ba078806ab1f",
+  "path": "skills/super-code/cpp",
+  "path_key": "skills/super-code/cpp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

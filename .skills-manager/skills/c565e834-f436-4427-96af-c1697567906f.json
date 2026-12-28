@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c565e834-f436-4427-96af-c1697567906f",
+  "path": "plugins/agentic-awesome-skills/skills/talivia-agent-kit",
+  "path_key": "plugins/agentic-awesome-skills/skills/talivia-agent-kit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b7a1a3e9-305d-48d3-8533-6a8792b25811",
+  "path": "plugins/aasb-makepad-builder/skills/makepad-shaders",
+  "path_key": "plugins/aasb-makepad-builder/skills/makepad-shaders",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

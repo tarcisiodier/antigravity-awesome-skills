@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0f1d2563-b2fb-4aed-8fff-b7ad37137b57",
+  "path": "plugins/agentic-awesome-skills/skills/shopify-jan1-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/shopify-jan1-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

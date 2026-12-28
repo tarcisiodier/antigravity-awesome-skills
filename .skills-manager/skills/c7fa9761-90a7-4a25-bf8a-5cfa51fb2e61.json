@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c7fa9761-90a7-4a25-bf8a-5cfa51fb2e61",
+  "path": "skills/sfxmint",
+  "path_key": "skills/sfxmint",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

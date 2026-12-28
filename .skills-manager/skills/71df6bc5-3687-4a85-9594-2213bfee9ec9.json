@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "71df6bc5-3687-4a85-9594-2213bfee9ec9",
+  "path": "skills/trtc-ai-realtime-interpreter",
+  "path_key": "skills/trtc-ai-realtime-interpreter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

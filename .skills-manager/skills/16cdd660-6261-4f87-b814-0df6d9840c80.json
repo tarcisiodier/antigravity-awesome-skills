@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "16cdd660-6261-4f87-b814-0df6d9840c80",
+  "path": "skills/travel-planner",
+  "path_key": "skills/travel-planner",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

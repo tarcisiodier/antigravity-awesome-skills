@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b6c9ca67-16d7-4c28-ab2d-c9fe11036f5c",
+  "path": "plugins/agentic-awesome-skills/skills/claude-motion-mcp",
+  "path_key": "plugins/agentic-awesome-skills/skills/claude-motion-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

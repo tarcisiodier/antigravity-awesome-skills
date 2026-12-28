@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9593ff61-2ce9-4c76-be41-567f2971a66a",
+  "path": "plugins/agentic-awesome-skills/skills/ai-prompt-regression-testing",
+  "path_key": "plugins/agentic-awesome-skills/skills/ai-prompt-regression-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

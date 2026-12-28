@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e0e6e9dd-dc16-4aef-8cef-4933732da554",
+  "path": "skills/deed-page",
+  "path_key": "skills/deed-page",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "27f748b1-7091-4bb2-890f-31ef99995958",
+  "path": "skills/aws-penetration-testing",
+  "path_key": "skills/aws-penetration-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

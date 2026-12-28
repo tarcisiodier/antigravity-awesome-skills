@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "49d71a3e-a829-4c70-ac03-6d33a948cc44",
+  "path": "plugins/agentic-awesome-skills/skills/libreoffice/calc",
+  "path_key": "plugins/agentic-awesome-skills/skills/libreoffice/calc",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

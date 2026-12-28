@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "746db94f-b273-4641-8a9d-5e6a077629f5",
+  "path": "skills/wrike-automation",
+  "path_key": "skills/wrike-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

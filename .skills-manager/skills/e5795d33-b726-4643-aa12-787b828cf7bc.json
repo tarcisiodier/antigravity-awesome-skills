@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e5795d33-b726-4643-aa12-787b828cf7bc",
+  "path": "skills/uv-package-manager",
+  "path_key": "skills/uv-package-manager",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

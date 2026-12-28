@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bc8ac75a-f397-48af-be56-d76a29cfa07d",
+  "path": "skills/ddd-strategic-design",
+  "path_key": "skills/ddd-strategic-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

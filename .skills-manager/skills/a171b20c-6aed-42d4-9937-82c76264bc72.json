@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a171b20c-6aed-42d4-9937-82c76264bc72",
+  "path": "skills/llm-api-purity-check",
+  "path_key": "skills/llm-api-purity-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

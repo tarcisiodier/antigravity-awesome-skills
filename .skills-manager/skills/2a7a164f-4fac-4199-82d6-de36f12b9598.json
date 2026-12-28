@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2a7a164f-4fac-4199-82d6-de36f12b9598",
+  "path": "skills/azure-security-keyvault-keys-dotnet",
+  "path_key": "skills/azure-security-keyvault-keys-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

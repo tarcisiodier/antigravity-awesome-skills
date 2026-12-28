@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9df85bc4-08a8-4be7-b0bf-07def80057a7",
+  "path": "plugins/agentic-awesome-skills/skills/faf-context",
+  "path_key": "plugins/agentic-awesome-skills/skills/faf-context",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

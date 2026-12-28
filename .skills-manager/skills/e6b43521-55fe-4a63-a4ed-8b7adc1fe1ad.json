@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e6b43521-55fe-4a63-a4ed-8b7adc1fe1ad",
+  "path": "plugins/agentic-awesome-skills-claude/skills/map-animation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/map-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

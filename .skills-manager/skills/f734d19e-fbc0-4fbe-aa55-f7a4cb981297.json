@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f734d19e-fbc0-4fbe-aa55-f7a4cb981297",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-set-dressing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-set-dressing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5b12e947-0e9b-497a-bfc3-a18ebfb0612c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/sales-profit-health-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/sales-profit-health-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

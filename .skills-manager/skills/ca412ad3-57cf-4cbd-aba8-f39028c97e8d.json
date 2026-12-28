@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ca412ad3-57cf-4cbd-aba8-f39028c97e8d",
+  "path": "skills/azure-ai-voicelive-dotnet",
+  "path_key": "skills/azure-ai-voicelive-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

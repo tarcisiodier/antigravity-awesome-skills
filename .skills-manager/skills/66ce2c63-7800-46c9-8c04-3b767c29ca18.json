@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "66ce2c63-7800-46c9-8c04-3b767c29ca18",
+  "path": "skills/boring-marketing-google-business-profile",
+  "path_key": "skills/boring-marketing-google-business-profile",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

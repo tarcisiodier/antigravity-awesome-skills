@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1f416e54-66ab-4cae-b819-4221b26ae276",
+  "path": "skills/using-neon",
+  "path_key": "skills/using-neon",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

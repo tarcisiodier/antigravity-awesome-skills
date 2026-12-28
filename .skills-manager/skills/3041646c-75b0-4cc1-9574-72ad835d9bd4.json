@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3041646c-75b0-4cc1-9574-72ad835d9bd4",
+  "path": "plugins/agentic-awesome-skills/skills/cocomem",
+  "path_key": "plugins/agentic-awesome-skills/skills/cocomem",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

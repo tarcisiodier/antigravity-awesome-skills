@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "44af59ef-4bac-472f-8fdd-cbeea7512c52",
+  "path": "skills/tool-use-guardian",
+  "path_key": "skills/tool-use-guardian",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ff760dfc-336e-400d-92ff-27b346ecd2a3",
+  "path": "skills/brooks-test",
+  "path_key": "skills/brooks-test",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

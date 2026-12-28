@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cac8d4c1-b950-4b41-bb91-147bea2896de",
+  "path": "plugins/agentic-awesome-skills/skills/nestjs-expert",
+  "path_key": "plugins/agentic-awesome-skills/skills/nestjs-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

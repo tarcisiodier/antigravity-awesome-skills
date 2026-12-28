@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e26e578c-e57a-49cf-b238-0721af44c813",
+  "path": "skills/cold-email",
+  "path_key": "skills/cold-email",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

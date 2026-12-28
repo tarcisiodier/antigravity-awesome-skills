@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3659e827-8b2e-4eb1-9af5-6993e2bbbc31",
+  "path": "plugins/aasb-design-how/skills/design-how-make-font",
+  "path_key": "plugins/aasb-design-how/skills/design-how-make-font",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

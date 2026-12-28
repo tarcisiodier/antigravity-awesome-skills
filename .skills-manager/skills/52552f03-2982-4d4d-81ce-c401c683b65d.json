@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "52552f03-2982-4d4d-81ce-c401c683b65d",
+  "path": "plugins/agentic-awesome-skills/skills/qrx",
+  "path_key": "plugins/agentic-awesome-skills/skills/qrx",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

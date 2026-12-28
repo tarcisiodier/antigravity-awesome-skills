@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d2746931-8a9e-4a21-935e-8810d9e926d0",
+  "path": "plugins/agentic-awesome-skills/skills/create-branch",
+  "path_key": "plugins/agentic-awesome-skills/skills/create-branch",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

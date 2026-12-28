@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "78136df1-9650-4b80-9056-4ecc8f210685",
+  "path": "skills/posix-shell-pro",
+  "path_key": "skills/posix-shell-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7d7fe581-5b5e-40d2-8dac-e9515c9581dd",
+  "path": "plugins/agentic-awesome-skills/skills/monopoly",
+  "path_key": "plugins/agentic-awesome-skills/skills/monopoly",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

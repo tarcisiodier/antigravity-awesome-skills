@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8192be48-295d-4910-944a-fcf249fce5c9",
+  "path": "plugins/agentic-awesome-skills/skills/arm-cortex-expert",
+  "path_key": "plugins/agentic-awesome-skills/skills/arm-cortex-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

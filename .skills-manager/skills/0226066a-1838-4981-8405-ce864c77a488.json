@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0226066a-1838-4981-8405-ce864c77a488",
+  "path": "plugins/agentic-awesome-skills-claude/skills/design-it/data-dense-design",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/design-it/data-dense-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

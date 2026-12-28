@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "13891bea-b7cf-4bd1-819d-2b55704fa832",
+  "path": "skills/javascript-animation",
+  "path_key": "skills/javascript-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

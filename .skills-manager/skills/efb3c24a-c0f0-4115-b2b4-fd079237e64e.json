@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "efb3c24a-c0f0-4115-b2b4-fd079237e64e",
+  "path": "skills/page-speed-score-simulator",
+  "path_key": "skills/page-speed-score-simulator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

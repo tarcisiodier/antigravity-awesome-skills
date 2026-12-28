@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d86e99f0-4722-402d-942f-00f2d02b6101",
+  "path": "plugins/agentic-awesome-skills/skills/cred-omega",
+  "path_key": "plugins/agentic-awesome-skills/skills/cred-omega",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

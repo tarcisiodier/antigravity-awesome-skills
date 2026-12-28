@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c3c13193-8f9c-4b37-a7c9-c106d28ea4ac",
+  "path": "skills/web-design-system",
+  "path_key": "skills/web-design-system",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

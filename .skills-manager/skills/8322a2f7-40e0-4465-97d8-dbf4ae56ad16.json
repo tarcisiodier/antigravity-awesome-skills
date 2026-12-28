@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8322a2f7-40e0-4465-97d8-dbf4ae56ad16",
+  "path": "skills/notion-manual-import",
+  "path_key": "skills/notion-manual-import",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

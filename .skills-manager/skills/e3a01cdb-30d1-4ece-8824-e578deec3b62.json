@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e3a01cdb-30d1-4ece-8824-e578deec3b62",
+  "path": "plugins/agentic-awesome-skills-claude/skills/apk-reverse",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/apk-reverse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

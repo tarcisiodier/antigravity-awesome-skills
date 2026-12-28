@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c1e19a31-b884-47ab-8c11-b9531903d7b8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/database-cloud-optimization-cost-optimize",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/database-cloud-optimization-cost-optimize",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

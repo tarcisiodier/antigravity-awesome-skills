@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "24cfa73e-2dac-42fc-8359-77c2abbf5d16",
+  "path": "plugins/agentic-awesome-skills-claude/skills/system-prompt-lookup",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/system-prompt-lookup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

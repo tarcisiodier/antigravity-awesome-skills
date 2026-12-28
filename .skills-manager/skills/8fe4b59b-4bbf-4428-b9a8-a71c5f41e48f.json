@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8fe4b59b-4bbf-4428-b9a8-a71c5f41e48f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/git-name-status-path-parsing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/git-name-status-path-parsing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

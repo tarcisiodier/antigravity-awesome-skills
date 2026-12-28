@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "611078a3-82ec-4f14-8fcb-93bd56483901",
+  "path": "plugins/agentic-awesome-skills-claude/skills/llm-ops",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/llm-ops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

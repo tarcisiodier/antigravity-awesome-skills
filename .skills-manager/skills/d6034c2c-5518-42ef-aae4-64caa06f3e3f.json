@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d6034c2c-5518-42ef-aae4-64caa06f3e3f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/test-guard",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/test-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

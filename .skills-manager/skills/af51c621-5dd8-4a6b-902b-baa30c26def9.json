@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "af51c621-5dd8-4a6b-902b-baa30c26def9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/super-code/go",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/super-code/go",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

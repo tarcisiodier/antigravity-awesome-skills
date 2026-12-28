@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8a6c5cfe-cf86-45e3-830c-cf75394d349c",
+  "path": "plugins/agentic-bundle-aas-saas-launch-revenue/skills/product-manager-toolkit",
+  "path_key": "plugins/agentic-bundle-aas-saas-launch-revenue/skills/product-manager-toolkit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

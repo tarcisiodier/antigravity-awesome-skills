@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ce07f615-39c9-490e-8f7f-fa6bca1d4e24",
+  "path": "skills/codex-review",
+  "path_key": "skills/codex-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

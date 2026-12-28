@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bbde40b0-f6bf-4e7a-ab7c-6467db04b51a",
+  "path": "plugins/agentic-awesome-skills/skills/kimi-delegate",
+  "path_key": "plugins/agentic-awesome-skills/skills/kimi-delegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e7fc9ced-3a23-4aff-9808-d8af12bfa4f3",
+  "path": "plugins/agentic-awesome-skills/skills/understand-customers",
+  "path_key": "plugins/agentic-awesome-skills/skills/understand-customers",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

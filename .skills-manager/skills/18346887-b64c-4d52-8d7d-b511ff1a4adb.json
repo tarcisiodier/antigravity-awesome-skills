@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "18346887-b64c-4d52-8d7d-b511ff1a4adb",
+  "path": "skills/pc-parts-sold-prices",
+  "path_key": "skills/pc-parts-sold-prices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c8c0343f-ee10-4d99-a8f5-0fa6bc10aace",
+  "path": "skills/deprecation-and-migration",
+  "path_key": "skills/deprecation-and-migration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f7bca4ca-8d66-4b36-8b2b-4334120cb1d6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/board-governance",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/board-governance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

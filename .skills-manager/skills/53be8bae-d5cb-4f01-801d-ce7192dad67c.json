@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "53be8bae-d5cb-4f01-801d-ce7192dad67c",
+  "path": "skills/ios-redteam-pipeline",
+  "path_key": "skills/ios-redteam-pipeline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

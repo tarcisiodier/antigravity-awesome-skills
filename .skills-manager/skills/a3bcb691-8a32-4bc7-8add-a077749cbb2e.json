@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a3bcb691-8a32-4bc7-8add-a077749cbb2e",
+  "path": "skills/csvw-metadata-contract-testing",
+  "path_key": "skills/csvw-metadata-contract-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

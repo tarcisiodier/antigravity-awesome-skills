@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a8537c3a-05dc-4c84-8a73-640deb3d68b7",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hunt-http-smuggling",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hunt-http-smuggling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

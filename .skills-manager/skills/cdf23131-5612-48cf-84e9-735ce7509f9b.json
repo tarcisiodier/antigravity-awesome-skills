@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cdf23131-5612-48cf-84e9-735ce7509f9b",
+  "path": "skills/azure-keyvault-keys-ts",
+  "path_key": "skills/azure-keyvault-keys-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9442a867-4780-47e5-99d1-a4895c9718fa",
+  "path": "skills/analytics-tracking",
+  "path_key": "skills/analytics-tracking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

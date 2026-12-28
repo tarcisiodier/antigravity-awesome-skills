@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a07c623f-ebd1-413c-a95d-3fc41ad6630a",
+  "path": "skills/youtube-summarizer",
+  "path_key": "skills/youtube-summarizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

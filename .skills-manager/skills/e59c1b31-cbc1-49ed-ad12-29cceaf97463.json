@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e59c1b31-cbc1-49ed-ad12-29cceaf97463",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ldraw-vehicles",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ldraw-vehicles",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

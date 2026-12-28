@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a1fbd5c0-fb7b-41e7-9596-681d68bd340c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ypipe-open-medical-reasoning",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ypipe-open-medical-reasoning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "32fd55c0-8824-4ee9-b53a-e827da9dec64",
+  "path": "plugins/agentic-awesome-skills/skills/threejs-interaction",
+  "path_key": "plugins/agentic-awesome-skills/skills/threejs-interaction",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

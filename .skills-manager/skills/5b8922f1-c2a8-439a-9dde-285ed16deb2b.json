@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5b8922f1-c2a8-439a-9dde-285ed16deb2b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/performance-profiling",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/performance-profiling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

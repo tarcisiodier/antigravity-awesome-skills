@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2e37a5f4-9de0-40bb-8dce-4735a2f04e0c",
+  "path": "skills/multi-advisor",
+  "path_key": "skills/multi-advisor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

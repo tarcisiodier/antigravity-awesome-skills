@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d36cc20f-43b8-42be-bcff-8f1ed74fd37f",
+  "path": "skills/digital-forensics",
+  "path_key": "skills/digital-forensics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

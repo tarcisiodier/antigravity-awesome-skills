@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e015fd3f-a89b-48b7-a83a-5cc973fa9436",
+  "path": "plugins/agentic-awesome-skills/skills/skill-seekers",
+  "path_key": "plugins/agentic-awesome-skills/skills/skill-seekers",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

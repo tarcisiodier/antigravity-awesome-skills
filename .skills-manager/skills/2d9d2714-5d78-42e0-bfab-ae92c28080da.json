@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2d9d2714-5d78-42e0-bfab-ae92c28080da",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hybrid-search-implementation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hybrid-search-implementation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

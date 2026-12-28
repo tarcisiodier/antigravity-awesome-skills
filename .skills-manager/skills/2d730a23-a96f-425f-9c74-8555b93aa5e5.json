@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2d730a23-a96f-425f-9c74-8555b93aa5e5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/stride-analysis-patterns",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/stride-analysis-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

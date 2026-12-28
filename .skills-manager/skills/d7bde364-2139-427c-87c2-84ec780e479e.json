@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d7bde364-2139-427c-87c2-84ec780e479e",
+  "path": "skills/azure-mgmt-applicationinsights-dotnet",
+  "path_key": "skills/azure-mgmt-applicationinsights-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

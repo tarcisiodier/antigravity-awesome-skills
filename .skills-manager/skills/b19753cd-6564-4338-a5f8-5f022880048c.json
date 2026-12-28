@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b19753cd-6564-4338-a5f8-5f022880048c",
+  "path": "skills/ux-copy",
+  "path_key": "skills/ux-copy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

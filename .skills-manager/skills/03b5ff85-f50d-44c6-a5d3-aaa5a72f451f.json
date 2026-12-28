@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "03b5ff85-f50d-44c6-a5d3-aaa5a72f451f",
+  "path": "plugins/agentic-awesome-skills/skills/jarbird-cost-guard",
+  "path_key": "plugins/agentic-awesome-skills/skills/jarbird-cost-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9eea97d5-3692-40f3-884c-800896ea663f",
+  "path": "skills/odoo-sales-crm-expert",
+  "path_key": "skills/odoo-sales-crm-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

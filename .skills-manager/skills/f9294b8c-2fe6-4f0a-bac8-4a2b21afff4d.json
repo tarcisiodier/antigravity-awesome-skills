@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f9294b8c-2fe6-4f0a-bac8-4a2b21afff4d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/content-length-comparator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/content-length-comparator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

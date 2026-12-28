@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6eea23bd-6187-4c75-b395-aec3e918d971",
+  "path": "plugins/agentic-awesome-skills/skills/churn-prevention",
+  "path_key": "plugins/agentic-awesome-skills/skills/churn-prevention",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

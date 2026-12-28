@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5e53c7df-58d4-4a24-b3f6-1a299a1ec8bb",
+  "path": "skills/markstream-custom-components",
+  "path_key": "skills/markstream-custom-components",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

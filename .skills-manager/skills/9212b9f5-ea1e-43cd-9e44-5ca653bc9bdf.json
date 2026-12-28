@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9212b9f5-ea1e-43cd-9e44-5ca653bc9bdf",
+  "path": "plugins/agentic-bundle-aas-observability-ir/skills/devops-troubleshooter",
+  "path_key": "plugins/agentic-bundle-aas-observability-ir/skills/devops-troubleshooter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

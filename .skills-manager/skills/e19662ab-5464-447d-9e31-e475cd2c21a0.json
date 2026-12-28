@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e19662ab-5464-447d-9e31-e475cd2c21a0",
+  "path": "plugins/agentic-awesome-skills/skills/design-token-contrast",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-token-contrast",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

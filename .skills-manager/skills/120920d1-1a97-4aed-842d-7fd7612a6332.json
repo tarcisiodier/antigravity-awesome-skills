@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "120920d1-1a97-4aed-842d-7fd7612a6332",
+  "path": "plugins/agentic-awesome-skills/skills/wordpress-plugin-development",
+  "path_key": "plugins/agentic-awesome-skills/skills/wordpress-plugin-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

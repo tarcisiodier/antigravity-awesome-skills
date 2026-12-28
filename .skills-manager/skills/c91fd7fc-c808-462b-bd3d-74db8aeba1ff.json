@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c91fd7fc-c808-462b-bd3d-74db8aeba1ff",
+  "path": "skills/rust-tracing-async-spans",
+  "path_key": "skills/rust-tracing-async-spans",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

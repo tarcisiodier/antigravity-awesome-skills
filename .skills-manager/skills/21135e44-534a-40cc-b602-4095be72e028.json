@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "21135e44-534a-40cc-b602-4095be72e028",
+  "path": "plugins/agentic-awesome-skills/skills/update-swiftui-apis",
+  "path_key": "plugins/agentic-awesome-skills/skills/update-swiftui-apis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8940e7f1-8158-4805-9af9-260fb0bd75ce",
+  "path": "skills/better-layout",
+  "path_key": "skills/better-layout",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

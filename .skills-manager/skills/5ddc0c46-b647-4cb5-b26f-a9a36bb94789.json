@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5ddc0c46-b647-4cb5-b26f-a9a36bb94789",
+  "path": "plugins/agentic-awesome-skills-claude/skills/boring-marketing-find-local-clients",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/boring-marketing-find-local-clients",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

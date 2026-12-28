@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dcc9b38c-b2ca-4b56-b738-860d2cb50b68",
+  "path": "plugins/agentic-awesome-skills-claude/skills/mailtrap-sending-emails",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/mailtrap-sending-emails",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

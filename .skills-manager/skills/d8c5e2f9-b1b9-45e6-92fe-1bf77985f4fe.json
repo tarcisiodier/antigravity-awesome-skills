@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d8c5e2f9-b1b9-45e6-92fe-1bf77985f4fe",
+  "path": "skills/mobilebox-cloud-phones",
+  "path_key": "skills/mobilebox-cloud-phones",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

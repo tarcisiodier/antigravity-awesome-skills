@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e08bea6c-d987-4c38-8936-daa3b154ed5b",
+  "path": "skills/azure-maps-search-dotnet",
+  "path_key": "skills/azure-maps-search-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

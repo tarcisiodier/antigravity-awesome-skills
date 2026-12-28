@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "846febf9-0e94-42ec-ae54-2212195b24c2",
+  "path": "plugins/agentic-awesome-skills/skills/design-it/retro-futurism",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-it/retro-futurism",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

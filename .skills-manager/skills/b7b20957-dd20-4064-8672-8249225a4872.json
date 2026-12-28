@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b7b20957-dd20-4064-8672-8249225a4872",
+  "path": "skills/rust-cargo-feature-unification",
+  "path_key": "skills/rust-cargo-feature-unification",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1a995e67-fb89-472d-b234-d2a77a88b709",
+  "path": "plugins/agentic-awesome-skills/skills/pentest-checklist",
+  "path_key": "plugins/agentic-awesome-skills/skills/pentest-checklist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

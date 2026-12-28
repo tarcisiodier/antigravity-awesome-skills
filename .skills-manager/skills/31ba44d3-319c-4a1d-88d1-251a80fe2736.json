@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "31ba44d3-319c-4a1d-88d1-251a80fe2736",
+  "path": "plugins/agentic-awesome-skills/skills/orchestrate",
+  "path_key": "plugins/agentic-awesome-skills/skills/orchestrate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

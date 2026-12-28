@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "85b51556-bb24-41ec-80a7-be432e92b701",
+  "path": "plugins/agentic-awesome-skills/skills/ldraw-cli-contracts",
+  "path_key": "plugins/agentic-awesome-skills/skills/ldraw-cli-contracts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

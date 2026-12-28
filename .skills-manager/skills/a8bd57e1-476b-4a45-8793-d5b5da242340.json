@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a8bd57e1-476b-4a45-8793-d5b5da242340",
+  "path": "skills/makepad-2-0-widgets",
+  "path_key": "skills/makepad-2-0-widgets",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

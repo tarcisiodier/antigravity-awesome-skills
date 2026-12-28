@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "386c14be-747d-46d8-be0a-d3facad2cd18",
+  "path": "skills/geo-crawlers",
+  "path_key": "skills/geo-crawlers",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

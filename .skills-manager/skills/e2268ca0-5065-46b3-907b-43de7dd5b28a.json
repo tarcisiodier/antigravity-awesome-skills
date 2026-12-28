@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e2268ca0-5065-46b3-907b-43de7dd5b28a",
+  "path": "skills/aws-ecs-fargate",
+  "path_key": "skills/aws-ecs-fargate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

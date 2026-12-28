@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8796718b-a5a0-47e8-bdf8-3337d985fd2b",
+  "path": "skills/azure-eventhub-java",
+  "path_key": "skills/azure-eventhub-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

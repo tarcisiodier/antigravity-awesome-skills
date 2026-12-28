@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "59c09145-ff9a-4e96-9012-1a4cf64aec3b",
+  "path": "skills/shopify-apps",
+  "path_key": "skills/shopify-apps",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

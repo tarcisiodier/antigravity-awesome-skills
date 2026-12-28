@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "15f025ee-64e5-4fbb-ad80-255a3f0c128f",
+  "path": "skills/cpp-pro",
+  "path_key": "skills/cpp-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

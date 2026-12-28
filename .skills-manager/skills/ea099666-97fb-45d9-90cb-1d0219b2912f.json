@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ea099666-97fb-45d9-90cb-1d0219b2912f",
+  "path": "plugins/aasb-aas-devops-cloud/skills/terraform-specialist",
+  "path_key": "plugins/aasb-aas-devops-cloud/skills/terraform-specialist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

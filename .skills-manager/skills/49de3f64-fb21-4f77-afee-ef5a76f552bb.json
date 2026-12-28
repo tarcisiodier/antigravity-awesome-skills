@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "49de3f64-fb21-4f77-afee-ef5a76f552bb",
+  "path": "skills/fp-refactor",
+  "path_key": "skills/fp-refactor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eaa63b8d-2a22-4a67-a191-211c6a48e7f8",
+  "path": "skills/sku-claim-review",
+  "path_key": "skills/sku-claim-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

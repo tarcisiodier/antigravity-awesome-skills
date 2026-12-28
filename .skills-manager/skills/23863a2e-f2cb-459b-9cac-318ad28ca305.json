@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "23863a2e-f2cb-459b-9cac-318ad28ca305",
+  "path": "plugins/agentic-awesome-skills/skills/takeout-coupon",
+  "path_key": "plugins/agentic-awesome-skills/skills/takeout-coupon",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

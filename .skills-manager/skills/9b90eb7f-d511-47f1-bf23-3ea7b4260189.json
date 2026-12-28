@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9b90eb7f-d511-47f1-bf23-3ea7b4260189",
+  "path": "plugins/aasb-architecture-design/skills/projection-patterns",
+  "path_key": "plugins/aasb-architecture-design/skills/projection-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

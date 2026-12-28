@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1f0f57a0-d066-4efd-9b28-9aa0b08006bc",
+  "path": "skills/robius-widget-patterns",
+  "path_key": "skills/robius-widget-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

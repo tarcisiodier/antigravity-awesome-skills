@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8e00321f-b655-43b5-a9c6-f4d4caa232e0",
+  "path": "skills/x402-wire-watch",
+  "path_key": "skills/x402-wire-watch",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

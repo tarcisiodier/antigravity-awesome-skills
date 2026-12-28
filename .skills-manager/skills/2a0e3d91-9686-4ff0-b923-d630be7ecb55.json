@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2a0e3d91-9686-4ff0-b923-d630be7ecb55",
+  "path": "skills/junit-5-skill",
+  "path_key": "skills/junit-5-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

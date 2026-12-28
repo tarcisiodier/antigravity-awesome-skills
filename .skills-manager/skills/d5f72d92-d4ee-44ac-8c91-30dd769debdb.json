@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d5f72d92-d4ee-44ac-8c91-30dd769debdb",
+  "path": "plugins/agentic-awesome-skills/skills/sops-encryption",
+  "path_key": "plugins/agentic-awesome-skills/skills/sops-encryption",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

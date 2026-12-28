@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e564265-a0c2-403c-b3c7-ff028b649f60",
+  "path": "plugins/agentic-awesome-skills-claude/skills/observability-monitoring-slo-implement",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/observability-monitoring-slo-implement",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

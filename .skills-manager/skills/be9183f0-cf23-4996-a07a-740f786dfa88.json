@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "be9183f0-cf23-4996-a07a-740f786dfa88",
+  "path": "plugins/agentic-awesome-skills/skills/b2b-lead-github-hn-data-intel",
+  "path_key": "plugins/agentic-awesome-skills/skills/b2b-lead-github-hn-data-intel",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

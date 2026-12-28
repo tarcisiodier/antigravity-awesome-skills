@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "895dcc3f-0ace-46e4-8dc6-b2af41cba898",
+  "path": "plugins/agentic-awesome-skills/skills/app-store-optimization",
+  "path_key": "plugins/agentic-awesome-skills/skills/app-store-optimization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

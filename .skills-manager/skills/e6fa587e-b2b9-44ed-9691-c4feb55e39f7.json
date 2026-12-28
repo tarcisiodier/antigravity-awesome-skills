@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e6fa587e-b2b9-44ed-9691-c4feb55e39f7",
+  "path": "plugins/aasb-aas-devops-cloud/skills/aws-serverless",
+  "path_key": "plugins/aasb-aas-devops-cloud/skills/aws-serverless",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

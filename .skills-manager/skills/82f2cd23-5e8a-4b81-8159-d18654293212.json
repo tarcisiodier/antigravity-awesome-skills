@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "82f2cd23-5e8a-4b81-8159-d18654293212",
+  "path": "skills/product-engineering-competitor-analysis",
+  "path_key": "skills/product-engineering-competitor-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

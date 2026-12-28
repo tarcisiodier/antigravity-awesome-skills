@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d1e59a21-0d48-4078-ae28-66e95872fe47",
+  "path": "skills/aws-agentic-ai",
+  "path_key": "skills/aws-agentic-ai",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

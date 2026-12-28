@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "06a4af73-b324-49de-b084-526dd6ed5029",
+  "path": "plugins/agentic-awesome-skills/skills/suprsonic-web-data",
+  "path_key": "plugins/agentic-awesome-skills/skills/suprsonic-web-data",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

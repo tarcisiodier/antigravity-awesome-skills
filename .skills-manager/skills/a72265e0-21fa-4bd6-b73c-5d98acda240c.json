@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a72265e0-21fa-4bd6-b73c-5d98acda240c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/email-deliverability-gate",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/email-deliverability-gate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6a2efacf-753a-44f6-a4d3-82813f52e535",
+  "path": "plugins/agentic-awesome-skills/skills/full-output-enforcement",
+  "path_key": "plugins/agentic-awesome-skills/skills/full-output-enforcement",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f492e1d4-28e1-4653-a19d-7442f75f117e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/makepad-2-0-widgets",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/makepad-2-0-widgets",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9d337c35-ed9f-4308-8e8e-d381838833a8",
+  "path": "skills/professional-proofreader",
+  "path_key": "skills/professional-proofreader",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

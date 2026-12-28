@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6d98fed7-8919-4005-a041-59b848116bc3",
+  "path": "plugins/aasb-aas-ai-product-evaluation-ops/skills/context-window-management",
+  "path_key": "plugins/aasb-aas-ai-product-evaluation-ops/skills/context-window-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

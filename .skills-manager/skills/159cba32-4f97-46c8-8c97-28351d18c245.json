@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "159cba32-4f97-46c8-8c97-28351d18c245",
+  "path": "plugins/agentic-awesome-skills/skills/apify-youtube-transcript-scraper",
+  "path_key": "plugins/agentic-awesome-skills/skills/apify-youtube-transcript-scraper",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

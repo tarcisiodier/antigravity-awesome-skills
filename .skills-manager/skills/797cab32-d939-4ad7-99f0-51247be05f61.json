@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "797cab32-d939-4ad7-99f0-51247be05f61",
+  "path": "plugins/agentic-awesome-skills-claude/skills/trtc-conference",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/trtc-conference",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "85482b6b-6649-4c19-afb8-089811af96e8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/data-quality-frameworks",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/data-quality-frameworks",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

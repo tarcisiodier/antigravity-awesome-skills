@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9bf9c9c4-d8f5-4010-84cb-28efea447f0d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/mentorship-program",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/mentorship-program",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

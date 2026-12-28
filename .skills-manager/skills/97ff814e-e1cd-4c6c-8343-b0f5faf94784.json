@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "97ff814e-e1cd-4c6c-8343-b0f5faf94784",
+  "path": "plugins/agentic-awesome-skills/skills/iso27001-compliance",
+  "path_key": "plugins/agentic-awesome-skills/skills/iso27001-compliance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1ea39ac5-f6b5-472e-857c-4d126dbd981a",
+  "path": "skills/saascity-launch-audit",
+  "path_key": "skills/saascity-launch-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

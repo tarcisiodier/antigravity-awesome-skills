@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "63951e55-36cd-4f38-adf3-800397ea8a2d",
+  "path": "skills/modern-javascript-patterns",
+  "path_key": "skills/modern-javascript-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

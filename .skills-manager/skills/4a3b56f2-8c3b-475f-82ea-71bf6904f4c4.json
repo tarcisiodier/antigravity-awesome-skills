@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4a3b56f2-8c3b-475f-82ea-71bf6904f4c4",
+  "path": "skills/design-it/neumorphism",
+  "path_key": "skills/design-it/neumorphism",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "44610b2b-c17b-4422-ab05-3b67db105a3a",
+  "path": "skills/story-bible-continuity",
+  "path_key": "skills/story-bible-continuity",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

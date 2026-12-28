@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d04c8f14-1c29-4ca9-94a1-7b8534e1677f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/agent-orchestration-multi-agent-optimize",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/agent-orchestration-multi-agent-optimize",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

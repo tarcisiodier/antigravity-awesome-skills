@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4ceb433e-be8a-4ba6-8305-5a74a13a1a8d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/office-productivity",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/office-productivity",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

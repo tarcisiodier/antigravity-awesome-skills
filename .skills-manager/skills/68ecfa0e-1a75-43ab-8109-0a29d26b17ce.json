@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "68ecfa0e-1a75-43ab-8109-0a29d26b17ce",
+  "path": "plugins/agentic-awesome-skills/skills/multi-agent-task-orchestrator",
+  "path_key": "plugins/agentic-awesome-skills/skills/multi-agent-task-orchestrator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "df47c2fd-b5cb-430e-84f9-8e9bdf589500",
+  "path": "plugins/agentic-bundle-oss-maintainer/skills/changelog-automation",
+  "path_key": "plugins/agentic-bundle-oss-maintainer/skills/changelog-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

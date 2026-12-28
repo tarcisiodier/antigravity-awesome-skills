@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8714e4ab-a573-4ae1-a8bf-e9e76050f1ba",
+  "path": "skills/code-review-excellence",
+  "path_key": "skills/code-review-excellence",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "17cb7a26-68e4-4a8d-b099-434e13adee16",
+  "path": "plugins/agentic-bundle-makepad-builder/skills/makepad-shaders",
+  "path_key": "plugins/agentic-bundle-makepad-builder/skills/makepad-shaders",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6358d63d-a973-40e0-9de5-9f247e8dfad4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/clerk-production",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/clerk-production",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

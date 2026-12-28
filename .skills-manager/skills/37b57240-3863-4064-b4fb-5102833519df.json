@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "37b57240-3863-4064-b4fb-5102833519df",
+  "path": "skills/email-deliverability-gate",
+  "path_key": "skills/email-deliverability-gate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

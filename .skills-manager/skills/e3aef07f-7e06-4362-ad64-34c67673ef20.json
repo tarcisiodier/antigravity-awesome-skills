@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e3aef07f-7e06-4362-ad64-34c67673ef20",
+  "path": "plugins/aasb-aas-marketing-seo-growth/skills/content-creator",
+  "path_key": "plugins/aasb-aas-marketing-seo-growth/skills/content-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

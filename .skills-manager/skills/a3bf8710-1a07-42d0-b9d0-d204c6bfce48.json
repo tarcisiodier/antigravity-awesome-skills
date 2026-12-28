@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a3bf8710-1a07-42d0-b9d0-d204c6bfce48",
+  "path": "plugins/agentic-awesome-skills/skills/deja-history",
+  "path_key": "plugins/agentic-awesome-skills/skills/deja-history",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7abeb525-2a8c-49b1-8aa2-22c0307c57db",
+  "path": "skills/fastapi-templates",
+  "path_key": "skills/fastapi-templates",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8c66c732-3853-4973-8306-98d177a0b658",
+  "path": "skills/azure-communication-callingserver-java",
+  "path_key": "skills/azure-communication-callingserver-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

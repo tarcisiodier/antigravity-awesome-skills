@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "09c6ddb8-2f2d-4a72-a424-2534989ad108",
+  "path": "skills/seo-content-writer",
+  "path_key": "skills/seo-content-writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

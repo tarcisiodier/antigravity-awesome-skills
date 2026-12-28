@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "368918ff-aac3-4ed7-bef0-9e07c1da45c6",
+  "path": "plugins/agentic-awesome-skills/skills/rust-tokio-child-timeout-cleanup",
+  "path_key": "plugins/agentic-awesome-skills/skills/rust-tokio-child-timeout-cleanup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "24d25a41-3d88-4729-b649-d0aaf940fc1b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/protocol-reverse-engineering",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/protocol-reverse-engineering",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

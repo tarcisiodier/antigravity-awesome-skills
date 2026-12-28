@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "982ba3a3-ee44-40a1-9dde-95018e196ec3",
+  "path": "skills/obsidian-clipper-template-creator",
+  "path_key": "skills/obsidian-clipper-template-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

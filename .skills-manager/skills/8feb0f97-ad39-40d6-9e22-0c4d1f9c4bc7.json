@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8feb0f97-ad39-40d6-9e22-0c4d1f9c4bc7",
+  "path": "skills/game-development/engine-selection",
+  "path_key": "skills/game-development/engine-selection",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

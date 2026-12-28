@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fbb7b591-9d11-4309-9418-c1adbc68e55f",
+  "path": "plugins/agentic-awesome-skills/skills/tavily-web",
+  "path_key": "plugins/agentic-awesome-skills/skills/tavily-web",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5b233cba-e285-4624-8e17-ff7c86d328a7",
+  "path": "plugins/agentic-awesome-skills/skills/constraint-driven-development",
+  "path_key": "plugins/agentic-awesome-skills/skills/constraint-driven-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

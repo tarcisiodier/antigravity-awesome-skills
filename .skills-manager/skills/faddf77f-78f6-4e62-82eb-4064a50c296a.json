@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "faddf77f-78f6-4e62-82eb-4064a50c296a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hotapi",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hotapi",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

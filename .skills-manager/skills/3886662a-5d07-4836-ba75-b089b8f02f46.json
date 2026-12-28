@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3886662a-5d07-4836-ba75-b089b8f02f46",
+  "path": "skills/keyword-intent-identifier",
+  "path_key": "skills/keyword-intent-identifier",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

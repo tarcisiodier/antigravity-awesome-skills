@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e27fc30d-ab80-4145-a917-aa14c3c4f15d",
+  "path": "plugins/agentic-awesome-skills/skills/platform-engineering",
+  "path_key": "plugins/agentic-awesome-skills/skills/platform-engineering",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

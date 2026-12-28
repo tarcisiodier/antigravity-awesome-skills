@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d007702a-29d4-4a80-a093-93f1e484a883",
+  "path": "skills/full-output-enforcement",
+  "path_key": "skills/full-output-enforcement",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

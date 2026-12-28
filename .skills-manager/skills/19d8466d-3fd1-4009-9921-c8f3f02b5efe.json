@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "19d8466d-3fd1-4009-9921-c8f3f02b5efe",
+  "path": "skills/ime-composition-form-testing",
+  "path_key": "skills/ime-composition-form-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

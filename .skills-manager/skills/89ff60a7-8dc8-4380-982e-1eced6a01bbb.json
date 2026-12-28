@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "89ff60a7-8dc8-4380-982e-1eced6a01bbb",
+  "path": "plugins/agentic-awesome-skills-claude/skills/runthere",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/runthere",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

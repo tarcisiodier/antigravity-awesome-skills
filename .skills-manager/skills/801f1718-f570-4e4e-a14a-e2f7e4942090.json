@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "801f1718-f570-4e4e-a14a-e2f7e4942090",
+  "path": "plugins/aasb-aas-accessibility-inclusive-ux/skills/accesslint-audit",
+  "path_key": "plugins/aasb-aas-accessibility-inclusive-ux/skills/accesslint-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

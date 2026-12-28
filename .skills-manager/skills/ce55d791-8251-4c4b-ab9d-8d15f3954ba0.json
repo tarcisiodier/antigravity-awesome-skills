@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ce55d791-8251-4c4b-ab9d-8d15f3954ba0",
+  "path": "skills/eas-update-insights",
+  "path_key": "skills/eas-update-insights",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

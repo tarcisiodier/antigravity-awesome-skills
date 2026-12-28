@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f023e136-9238-4f16-9a76-b3be12127ab8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-ai-projects-java",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-ai-projects-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

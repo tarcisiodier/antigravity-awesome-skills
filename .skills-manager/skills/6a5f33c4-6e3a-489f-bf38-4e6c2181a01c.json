@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6a5f33c4-6e3a-489f-bf38-4e6c2181a01c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/turn-this-into-a-thread",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/turn-this-into-a-thread",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

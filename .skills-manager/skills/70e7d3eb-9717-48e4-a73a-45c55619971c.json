@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70e7d3eb-9717-48e4-a73a-45c55619971c",
+  "path": "plugins/agentic-awesome-skills/skills/jev-social",
+  "path_key": "plugins/agentic-awesome-skills/skills/jev-social",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

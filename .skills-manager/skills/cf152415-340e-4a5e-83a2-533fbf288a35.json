@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cf152415-340e-4a5e-83a2-533fbf288a35",
+  "path": "skills/unity-build-pipeline",
+  "path_key": "skills/unity-build-pipeline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

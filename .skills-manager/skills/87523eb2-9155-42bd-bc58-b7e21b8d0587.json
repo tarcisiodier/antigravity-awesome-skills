@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "87523eb2-9155-42bd-bc58-b7e21b8d0587",
+  "path": "plugins/agentic-awesome-skills/skills/docs-generator",
+  "path_key": "plugins/agentic-awesome-skills/skills/docs-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

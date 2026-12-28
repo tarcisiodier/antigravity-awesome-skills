@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a28db4f4-bd14-4c94-b9da-5de711894fb1",
+  "path": "skills/azure-storage-file-datalake-py",
+  "path_key": "skills/azure-storage-file-datalake-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c3ae7e62-cf8c-4caa-8350-667febd48cc3",
+  "path": "plugins/agentic-awesome-skills/skills/animate",
+  "path_key": "plugins/agentic-awesome-skills/skills/animate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

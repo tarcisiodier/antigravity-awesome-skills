@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3591da17-fc25-4dec-96f6-9cb312fbb13e",
+  "path": "skills/unslop-ui",
+  "path_key": "skills/unslop-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

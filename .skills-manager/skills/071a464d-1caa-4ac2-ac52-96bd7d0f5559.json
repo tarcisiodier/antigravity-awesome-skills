@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "071a464d-1caa-4ac2-ac52-96bd7d0f5559",
+  "path": "plugins/agentic-awesome-skills/skills/hunt-auth-bypass",
+  "path_key": "plugins/agentic-awesome-skills/skills/hunt-auth-bypass",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

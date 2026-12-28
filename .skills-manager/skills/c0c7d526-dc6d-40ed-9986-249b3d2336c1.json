@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c0c7d526-dc6d-40ed-9986-249b3d2336c1",
+  "path": "skills/dev-to-hashnode",
+  "path_key": "skills/dev-to-hashnode",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

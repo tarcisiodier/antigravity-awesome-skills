@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "493487f4-2663-4cae-b7c7-28bcbb3393e1",
+  "path": "skills/unreal-cpp-gameplay",
+  "path_key": "skills/unreal-cpp-gameplay",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

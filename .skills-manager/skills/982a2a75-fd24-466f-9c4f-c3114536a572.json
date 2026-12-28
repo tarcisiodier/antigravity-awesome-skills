@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "982a2a75-fd24-466f-9c4f-c3114536a572",
+  "path": "plugins/agentic-awesome-skills/skills/constant-time-analysis",
+  "path_key": "plugins/agentic-awesome-skills/skills/constant-time-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

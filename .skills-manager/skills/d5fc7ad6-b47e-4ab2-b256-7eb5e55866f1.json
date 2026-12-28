@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d5fc7ad6-b47e-4ab2-b256-7eb5e55866f1",
+  "path": "skills/apify-actorization",
+  "path_key": "skills/apify-actorization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

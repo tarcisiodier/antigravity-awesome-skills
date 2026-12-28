@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a9e3ee39-504e-493c-a701-9a7b3ebdccbc",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ai-inference-service-mesh",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ai-inference-service-mesh",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

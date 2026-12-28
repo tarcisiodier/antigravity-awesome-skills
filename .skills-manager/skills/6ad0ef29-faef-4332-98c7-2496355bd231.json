@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6ad0ef29-faef-4332-98c7-2496355bd231",
+  "path": "skills/azure-search-documents-py",
+  "path_key": "skills/azure-search-documents-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

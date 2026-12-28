@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "caadb896-3287-44b1-b147-a4d6c30f8d2e",
+  "path": "plugins/agentic-awesome-skills/skills/seaborn",
+  "path_key": "plugins/agentic-awesome-skills/skills/seaborn",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

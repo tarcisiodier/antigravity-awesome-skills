@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2d4ed8fb-fe53-4626-99af-ed7aefac82ec",
+  "path": "skills/gcp-audit-logs",
+  "path_key": "skills/gcp-audit-logs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

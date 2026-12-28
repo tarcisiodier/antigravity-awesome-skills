@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "40752115-443a-40e1-a577-9e40af41e247",
+  "path": "skills/isometric-animation",
+  "path_key": "skills/isometric-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

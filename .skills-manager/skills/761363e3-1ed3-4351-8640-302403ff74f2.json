@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "761363e3-1ed3-4351-8640-302403ff74f2",
+  "path": "plugins/agentic-awesome-skills/skills/usage-based-pricing",
+  "path_key": "plugins/agentic-awesome-skills/skills/usage-based-pricing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2cf0443b-51be-4a37-80fc-986baf7e51e4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/dispatching-parallel-agents",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/dispatching-parallel-agents",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

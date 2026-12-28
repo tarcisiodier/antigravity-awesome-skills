@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6826f735-f295-4a1e-9f6b-91f6962d3577",
+  "path": "plugins/agentic-awesome-skills-claude/skills/firmware-analyst",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/firmware-analyst",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

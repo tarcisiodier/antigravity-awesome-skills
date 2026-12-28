@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "634ec1de-cb08-45a9-aa40-b4ae9522fbb9",
+  "path": "skills/video-router",
+  "path_key": "skills/video-router",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

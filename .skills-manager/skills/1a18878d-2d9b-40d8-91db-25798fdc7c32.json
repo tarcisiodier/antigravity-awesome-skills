@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1a18878d-2d9b-40d8-91db-25798fdc7c32",
+  "path": "plugins/agentic-awesome-skills/skills/eol-resistor-calculator",
+  "path_key": "plugins/agentic-awesome-skills/skills/eol-resistor-calculator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

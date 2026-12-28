@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6c31e57b-7546-4b49-a30c-b3a831794333",
+  "path": "skills/salary-benchmarking",
+  "path_key": "skills/salary-benchmarking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

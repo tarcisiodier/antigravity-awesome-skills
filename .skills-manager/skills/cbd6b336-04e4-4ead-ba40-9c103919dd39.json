@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cbd6b336-04e4-4ead-ba40-9c103919dd39",
+  "path": "plugins/agentic-awesome-skills/skills/independent-review",
+  "path_key": "plugins/agentic-awesome-skills/skills/independent-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

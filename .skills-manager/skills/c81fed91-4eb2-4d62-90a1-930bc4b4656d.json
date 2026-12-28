@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c81fed91-4eb2-4d62-90a1-930bc4b4656d",
+  "path": "skills/mcp-security-evidence-audit",
+  "path_key": "skills/mcp-security-evidence-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

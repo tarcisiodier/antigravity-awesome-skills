@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d9801bde-d692-4d7f-80c3-402e3ce44046",
+  "path": "plugins/agentic-awesome-skills/skills/physics-tuning",
+  "path_key": "plugins/agentic-awesome-skills/skills/physics-tuning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

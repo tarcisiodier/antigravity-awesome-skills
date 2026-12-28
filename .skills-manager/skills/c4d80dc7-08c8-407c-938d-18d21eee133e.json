@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c4d80dc7-08c8-407c-938d-18d21eee133e",
+  "path": "skills/c-pro",
+  "path_key": "skills/c-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "baea6fae-1155-4eb9-85bc-5cf963efe767",
+  "path": "skills/audit-skills",
+  "path_key": "skills/audit-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "594da00e-481f-424e-9221-1d7897aa192c",
+  "path": "skills/c4-container",
+  "path_key": "skills/c4-container",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

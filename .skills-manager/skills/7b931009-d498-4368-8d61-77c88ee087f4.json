@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7b931009-d498-4368-8d61-77c88ee087f4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-mgmt-fabric-dotnet",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-mgmt-fabric-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

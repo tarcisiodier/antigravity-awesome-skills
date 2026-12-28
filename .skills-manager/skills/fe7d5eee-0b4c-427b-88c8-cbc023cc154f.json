@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fe7d5eee-0b4c-427b-88c8-cbc023cc154f",
+  "path": "skills/ax-extract-workflow",
+  "path_key": "skills/ax-extract-workflow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

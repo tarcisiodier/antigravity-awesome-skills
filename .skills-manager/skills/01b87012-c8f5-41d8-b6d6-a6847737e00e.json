@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "01b87012-c8f5-41d8-b6d6-a6847737e00e",
+  "path": "plugins/aasb-sybil-solutions/skills/effect-smol-test-development",
+  "path_key": "plugins/aasb-sybil-solutions/skills/effect-smol-test-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

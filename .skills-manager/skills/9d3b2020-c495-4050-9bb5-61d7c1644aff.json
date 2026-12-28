@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9d3b2020-c495-4050-9bb5-61d7c1644aff",
+  "path": "plugins/agentic-awesome-skills-claude/skills/fedramp-compliance",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/fedramp-compliance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

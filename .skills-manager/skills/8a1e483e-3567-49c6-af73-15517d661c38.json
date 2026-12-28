@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8a1e483e-3567-49c6-af73-15517d661c38",
+  "path": "skills/unity-navmesh",
+  "path_key": "skills/unity-navmesh",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

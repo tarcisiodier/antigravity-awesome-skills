@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2e9b99cb-2327-40b3-ab15-5cdc87792bdb",
+  "path": "skills/http-range-response-testing",
+  "path_key": "skills/http-range-response-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

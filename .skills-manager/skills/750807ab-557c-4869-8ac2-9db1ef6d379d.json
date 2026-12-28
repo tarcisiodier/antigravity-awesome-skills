@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "750807ab-557c-4869-8ac2-9db1ef6d379d",
+  "path": "plugins/aasb-aas-documents-presentations/skills/google-slides-automation",
+  "path_key": "plugins/aasb-aas-documents-presentations/skills/google-slides-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

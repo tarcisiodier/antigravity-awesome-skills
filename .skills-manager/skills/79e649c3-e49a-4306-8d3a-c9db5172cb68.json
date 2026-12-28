@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "79e649c3-e49a-4306-8d3a-c9db5172cb68",
+  "path": "plugins/agentic-awesome-skills/skills/policy-library",
+  "path_key": "plugins/agentic-awesome-skills/skills/policy-library",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

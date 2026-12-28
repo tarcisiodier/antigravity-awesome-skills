@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ad43249a-d5a8-4497-90b5-279156b2755a",
+  "path": "skills/bash-defensive-patterns",
+  "path_key": "skills/bash-defensive-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

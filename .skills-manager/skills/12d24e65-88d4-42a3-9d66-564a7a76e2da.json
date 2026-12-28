@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "12d24e65-88d4-42a3-9d66-564a7a76e2da",
+  "path": "skills/rust-arc-swap-snapshot-reads",
+  "path_key": "skills/rust-arc-swap-snapshot-reads",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "adaa4c55-bbec-4a29-b91b-2ed81f7b9a09",
+  "path": "plugins/agentic-awesome-skills-claude/skills/the-honoured-one",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/the-honoured-one",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "69290e6c-d4f8-427f-b10f-ce90f296cb0d",
+  "path": "skills/blender-unreal-export",
+  "path_key": "skills/blender-unreal-export",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

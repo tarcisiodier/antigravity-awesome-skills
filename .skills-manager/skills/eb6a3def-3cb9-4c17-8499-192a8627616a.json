@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eb6a3def-3cb9-4c17-8499-192a8627616a",
+  "path": "skills/nosql-expert",
+  "path_key": "skills/nosql-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

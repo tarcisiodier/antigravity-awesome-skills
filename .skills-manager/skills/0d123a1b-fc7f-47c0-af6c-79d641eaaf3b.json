@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0d123a1b-fc7f-47c0-af6c-79d641eaaf3b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/swift-concurrency-expert",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/swift-concurrency-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

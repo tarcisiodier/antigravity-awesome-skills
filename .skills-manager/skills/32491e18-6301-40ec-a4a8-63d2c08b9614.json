@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "32491e18-6301-40ec-a4a8-63d2c08b9614",
+  "path": "skills/code-showcase-core-components",
+  "path_key": "skills/code-showcase-core-components",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

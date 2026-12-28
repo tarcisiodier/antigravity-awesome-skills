@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "62d4a8ee-10a2-43f6-b4e9-4f37f209bc0f",
+  "path": "skills/codebase-cleanup-tech-debt",
+  "path_key": "skills/codebase-cleanup-tech-debt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

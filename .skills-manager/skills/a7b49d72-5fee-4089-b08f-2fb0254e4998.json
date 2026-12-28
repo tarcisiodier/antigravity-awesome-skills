@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a7b49d72-5fee-4089-b08f-2fb0254e4998",
+  "path": "plugins/agentic-bundle-aas-documents-presentations/skills/office-productivity",
+  "path_key": "plugins/agentic-bundle-aas-documents-presentations/skills/office-productivity",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

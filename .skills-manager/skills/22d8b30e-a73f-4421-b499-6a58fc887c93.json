@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "22d8b30e-a73f-4421-b499-6a58fc887c93",
+  "path": "plugins/agentic-awesome-skills/skills/design-it/material-design",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-it/material-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

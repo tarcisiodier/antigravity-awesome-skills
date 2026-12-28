@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "43f72718-b95f-4bf3-b006-d1b6e2452341",
+  "path": "plugins/agentic-awesome-skills/skills/odoo-hr-payroll-setup",
+  "path_key": "plugins/agentic-awesome-skills/skills/odoo-hr-payroll-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

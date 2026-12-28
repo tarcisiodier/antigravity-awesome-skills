@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dbb90263-f93d-4007-a2f1-e738107ff452",
+  "path": "plugins/agentic-awesome-skills/skills/supply-chain-risk-auditor",
+  "path_key": "plugins/agentic-awesome-skills/skills/supply-chain-risk-auditor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

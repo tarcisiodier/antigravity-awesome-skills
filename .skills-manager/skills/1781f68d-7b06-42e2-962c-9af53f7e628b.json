@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1781f68d-7b06-42e2-962c-9af53f7e628b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/fitness-analyzer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/fitness-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

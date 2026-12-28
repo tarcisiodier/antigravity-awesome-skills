@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4d37f0bc-e60e-4b88-86e0-d9de27555fd7",
+  "path": "skills/risk-metrics-calculation",
+  "path_key": "skills/risk-metrics-calculation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0b99d120-56c4-4b5d-83b3-9518c999171e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hunt-business-logic",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hunt-business-logic",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

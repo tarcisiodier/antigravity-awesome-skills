@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "db7caf2e-7282-4c0b-b0f1-eb5619e6f6a1",
+  "path": "skills/jest-skill",
+  "path_key": "skills/jest-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

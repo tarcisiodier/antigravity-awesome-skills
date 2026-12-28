@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "36709d52-3cf9-488e-b877-807598eb1272",
+  "path": "plugins/agentic-awesome-skills/skills/customer-support",
+  "path_key": "plugins/agentic-awesome-skills/skills/customer-support",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

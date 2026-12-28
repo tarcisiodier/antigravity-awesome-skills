@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f8e23518-b4a2-445d-82ee-315d71c0b132",
+  "path": "skills/tone-of-voice-analyzer",
+  "path_key": "skills/tone-of-voice-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

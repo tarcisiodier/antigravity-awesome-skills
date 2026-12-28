@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e2c69bd8-ddcc-4518-86cc-b7e86d04f809",
+  "path": "plugins/agentic-awesome-skills-claude/skills/axonx",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/axonx",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "527ffd80-b6b0-4abb-9fdf-da97f19afb74",
+  "path": "plugins/agentic-bundle-aas-automation-builder/skills/outlook-calendar-automation",
+  "path_key": "plugins/agentic-bundle-aas-automation-builder/skills/outlook-calendar-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

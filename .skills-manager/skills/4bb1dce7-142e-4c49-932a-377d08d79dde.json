@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4bb1dce7-142e-4c49-932a-377d08d79dde",
+  "path": "skills/android-cli",
+  "path_key": "skills/android-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

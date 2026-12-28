@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "82cd21dc-3825-4200-bb16-2e2ca53bf418",
+  "path": "plugins/agentic-bundle-aas-observability-ir/skills/langfuse",
+  "path_key": "plugins/agentic-bundle-aas-observability-ir/skills/langfuse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

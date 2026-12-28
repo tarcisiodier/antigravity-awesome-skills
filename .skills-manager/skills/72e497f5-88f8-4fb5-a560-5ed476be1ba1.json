@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "72e497f5-88f8-4fb5-a560-5ed476be1ba1",
+  "path": "plugins/agentic-awesome-skills/skills/brooks-sweep",
+  "path_key": "plugins/agentic-awesome-skills/skills/brooks-sweep",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

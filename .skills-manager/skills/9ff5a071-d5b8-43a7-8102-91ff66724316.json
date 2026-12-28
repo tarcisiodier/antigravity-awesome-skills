@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9ff5a071-d5b8-43a7-8102-91ff66724316",
+  "path": "plugins/agentic-awesome-skills-claude/skills/incident-runbook-templates",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/incident-runbook-templates",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6a9bdc71-c339-4e91-a123-17169bc6b59c",
+  "path": "plugins/agentic-awesome-skills/skills/svg-animation",
+  "path_key": "plugins/agentic-awesome-skills/skills/svg-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

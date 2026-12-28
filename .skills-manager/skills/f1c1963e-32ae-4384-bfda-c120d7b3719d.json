@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f1c1963e-32ae-4384-bfda-c120d7b3719d",
+  "path": "plugins/agentic-awesome-skills/skills/database-migrations-migration-observability",
+  "path_key": "plugins/agentic-awesome-skills/skills/database-migrations-migration-observability",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

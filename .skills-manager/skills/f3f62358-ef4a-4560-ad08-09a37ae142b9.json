@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f3f62358-ef4a-4560-ad08-09a37ae142b9",
+  "path": "skills/seo-structure-architect",
+  "path_key": "skills/seo-structure-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

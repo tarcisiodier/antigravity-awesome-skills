@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fc6e1b85-9a39-40aa-8b56-bd497de3e3c6",
+  "path": "skills/threejs-animation",
+  "path_key": "skills/threejs-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

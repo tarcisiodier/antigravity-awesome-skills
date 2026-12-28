@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "886f49cc-69ce-4fa8-b51d-f465e342aaa5",
+  "path": "plugins/agentic-awesome-skills/skills/better-colors",
+  "path_key": "plugins/agentic-awesome-skills/skills/better-colors",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

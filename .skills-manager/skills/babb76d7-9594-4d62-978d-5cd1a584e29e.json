@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "babb76d7-9594-4d62-978d-5cd1a584e29e",
+  "path": "plugins/agentic-awesome-skills/skills/audiogram",
+  "path_key": "plugins/agentic-awesome-skills/skills/audiogram",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

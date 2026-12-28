@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ae1ff62e-f8f6-4144-89b5-4f16f48ae61f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-mgmt-applicationinsights-dotnet",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-mgmt-applicationinsights-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

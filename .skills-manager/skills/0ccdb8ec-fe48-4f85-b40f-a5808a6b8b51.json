@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0ccdb8ec-fe48-4f85-b40f-a5808a6b8b51",
+  "path": "plugins/aasb-odoo-erp/skills/odoo-orm-expert",
+  "path_key": "plugins/aasb-odoo-erp/skills/odoo-orm-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

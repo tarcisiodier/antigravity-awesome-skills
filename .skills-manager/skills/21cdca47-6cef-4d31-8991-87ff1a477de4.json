@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "21cdca47-6cef-4d31-8991-87ff1a477de4",
+  "path": "skills/nap-consistency-checker",
+  "path_key": "skills/nap-consistency-checker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

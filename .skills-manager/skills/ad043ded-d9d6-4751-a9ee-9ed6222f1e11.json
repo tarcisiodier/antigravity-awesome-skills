@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ad043ded-d9d6-4751-a9ee-9ed6222f1e11",
+  "path": "plugins/agentic-awesome-skills-claude/skills/opentype-hmtx-metric-coverage-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/opentype-hmtx-metric-coverage-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

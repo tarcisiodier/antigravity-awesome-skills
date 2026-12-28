@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "386cfdf9-3502-4b98-a478-9b9ab288e2b6",
+  "path": "skills/dns-management",
+  "path_key": "skills/dns-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

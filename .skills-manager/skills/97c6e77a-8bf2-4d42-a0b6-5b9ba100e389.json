@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "97c6e77a-8bf2-4d42-a0b6-5b9ba100e389",
+  "path": "plugins/agentic-awesome-skills-claude/skills/chart-animation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/chart-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

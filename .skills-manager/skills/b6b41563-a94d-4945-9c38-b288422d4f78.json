@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b6b41563-a94d-4945-9c38-b288422d4f78",
+  "path": "skills/llm-structured-output",
+  "path_key": "skills/llm-structured-output",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

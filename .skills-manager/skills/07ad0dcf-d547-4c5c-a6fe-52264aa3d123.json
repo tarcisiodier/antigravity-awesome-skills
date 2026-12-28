@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "07ad0dcf-d547-4c5c-a6fe-52264aa3d123",
+  "path": "plugins/agentic-awesome-skills-claude/skills/vector-database-engineer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/vector-database-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

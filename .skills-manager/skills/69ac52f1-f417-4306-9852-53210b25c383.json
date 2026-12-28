@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "69ac52f1-f417-4306-9852-53210b25c383",
+  "path": "skills/confluence-automation",
+  "path_key": "skills/confluence-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

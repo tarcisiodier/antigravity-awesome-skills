@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8040f8a9-b532-4a19-a3e2-85b505f7b7b6",
+  "path": "skills/team-composition-analysis",
+  "path_key": "skills/team-composition-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4074b3c7-c634-4e6b-803b-87ccae126051",
+  "path": "plugins/agentic-awesome-skills-claude/skills/multi-layer-seo-governance",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/multi-layer-seo-governance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

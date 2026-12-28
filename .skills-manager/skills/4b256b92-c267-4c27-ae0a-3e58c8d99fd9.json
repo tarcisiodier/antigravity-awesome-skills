@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4b256b92-c267-4c27-ae0a-3e58c8d99fd9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/triage-validation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/triage-validation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

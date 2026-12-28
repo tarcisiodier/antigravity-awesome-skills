@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c0ee8f79-42c7-4bff-b6ed-f0014d3ba3bc",
+  "path": "skills/design-it/layered-design",
+  "path_key": "skills/design-it/layered-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

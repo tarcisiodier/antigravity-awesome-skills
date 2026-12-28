@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4a402086-f2a2-40f8-901d-2d9be809f74e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/social-metadata-hardening",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/social-metadata-hardening",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

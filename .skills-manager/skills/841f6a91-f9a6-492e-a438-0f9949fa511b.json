@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "841f6a91-f9a6-492e-a438-0f9949fa511b",
+  "path": "plugins/agentic-awesome-skills/skills/mailtrap-managing-contacts",
+  "path_key": "plugins/agentic-awesome-skills/skills/mailtrap-managing-contacts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

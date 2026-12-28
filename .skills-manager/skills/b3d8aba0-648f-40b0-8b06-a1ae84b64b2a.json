@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b3d8aba0-648f-40b0-8b06-a1ae84b64b2a",
+  "path": "plugins/agentic-awesome-skills/skills/visual-emotion-engineer",
+  "path_key": "plugins/agentic-awesome-skills/skills/visual-emotion-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

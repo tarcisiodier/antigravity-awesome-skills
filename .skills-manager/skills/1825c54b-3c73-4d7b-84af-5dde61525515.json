@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1825c54b-3c73-4d7b-84af-5dde61525515",
+  "path": "skills/oceandive",
+  "path_key": "skills/oceandive",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

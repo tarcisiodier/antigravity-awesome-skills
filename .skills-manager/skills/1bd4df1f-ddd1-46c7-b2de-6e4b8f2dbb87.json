@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1bd4df1f-ddd1-46c7-b2de-6e4b8f2dbb87",
+  "path": "skills/markstream-svelte",
+  "path_key": "skills/markstream-svelte",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

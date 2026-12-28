@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c7e69fd5-ab48-4e43-9ab1-8b7ed7e88b54",
+  "path": "skills/langgraph",
+  "path_key": "skills/langgraph",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

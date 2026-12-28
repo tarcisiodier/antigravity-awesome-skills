@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a5f12675-fffd-494a-b602-7529147f2cf1",
+  "path": "skills/remote-gpu-trainer",
+  "path_key": "skills/remote-gpu-trainer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

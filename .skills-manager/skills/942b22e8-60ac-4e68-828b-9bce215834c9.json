@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "942b22e8-60ac-4e68-828b-9bce215834c9",
+  "path": "skills/whiteboard-animation",
+  "path_key": "skills/whiteboard-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

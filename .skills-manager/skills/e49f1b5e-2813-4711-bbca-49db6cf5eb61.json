@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e49f1b5e-2813-4711-bbca-49db6cf5eb61",
+  "path": "skills/search-preview-simulator",
+  "path_key": "skills/search-preview-simulator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

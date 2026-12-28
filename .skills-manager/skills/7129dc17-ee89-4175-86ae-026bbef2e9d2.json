@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7129dc17-ee89-4175-86ae-026bbef2e9d2",
+  "path": "skills/goal-instruction-writer",
+  "path_key": "skills/goal-instruction-writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

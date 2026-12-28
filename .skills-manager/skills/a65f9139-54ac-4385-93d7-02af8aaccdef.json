@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a65f9139-54ac-4385-93d7-02af8aaccdef",
+  "path": "plugins/agentic-bundle-aas-data-analytics/skills/market-sizing-analysis",
+  "path_key": "plugins/agentic-bundle-aas-data-analytics/skills/market-sizing-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

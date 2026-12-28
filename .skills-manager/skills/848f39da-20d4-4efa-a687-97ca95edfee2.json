@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "848f39da-20d4-4efa-a687-97ca95edfee2",
+  "path": "plugins/agentic-awesome-skills/skills/gpu-rental-budget",
+  "path_key": "plugins/agentic-awesome-skills/skills/gpu-rental-budget",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

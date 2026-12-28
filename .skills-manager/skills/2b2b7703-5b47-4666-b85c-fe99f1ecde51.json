@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2b2b7703-5b47-4666-b85c-fe99f1ecde51",
+  "path": "plugins/agentic-bundle-design-studio/skills/algorithmic-art",
+  "path_key": "plugins/agentic-bundle-design-studio/skills/algorithmic-art",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

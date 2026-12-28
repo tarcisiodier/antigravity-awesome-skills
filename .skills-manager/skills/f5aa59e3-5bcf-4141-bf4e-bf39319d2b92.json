@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f5aa59e3-5bcf-4141-bf4e-bf39319d2b92",
+  "path": "plugins/agentic-awesome-skills-claude/skills/xdg-autostart-entry-selection-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/xdg-autostart-entry-selection-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

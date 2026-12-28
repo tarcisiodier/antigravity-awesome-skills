@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8069b588-527f-4506-b179-ccb7037637eb",
+  "path": "plugins/agentic-awesome-skills-claude/skills/boring-marketing-brand-voice",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/boring-marketing-brand-voice",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7cbbb508-e101-4d5f-95c3-091d54b0e847",
+  "path": "plugins/agentic-awesome-skills/skills/js-reverse",
+  "path_key": "plugins/agentic-awesome-skills/skills/js-reverse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

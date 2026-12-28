@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a9f23f96-dc76-43da-8fc9-873db8c4f2ca",
+  "path": "skills/zustand-store-ts",
+  "path_key": "skills/zustand-store-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

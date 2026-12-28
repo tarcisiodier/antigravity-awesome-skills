@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1b46722e-2eb3-4628-a51d-81f98888c1dc",
+  "path": "skills/linkedin-automation",
+  "path_key": "skills/linkedin-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

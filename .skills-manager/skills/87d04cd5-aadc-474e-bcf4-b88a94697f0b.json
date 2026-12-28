@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "87d04cd5-aadc-474e-bcf4-b88a94697f0b",
+  "path": "skills/little-canary",
+  "path_key": "skills/little-canary",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

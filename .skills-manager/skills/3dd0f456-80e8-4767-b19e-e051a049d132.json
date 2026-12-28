@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3dd0f456-80e8-4767-b19e-e051a049d132",
+  "path": "skills/unslop-ui-audit",
+  "path_key": "skills/unslop-ui-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

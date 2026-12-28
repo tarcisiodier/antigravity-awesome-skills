@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ce53b1f0-0c90-43c5-aa2c-9bb934d2cebb",
+  "path": "skills/remove-animations",
+  "path_key": "skills/remove-animations",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

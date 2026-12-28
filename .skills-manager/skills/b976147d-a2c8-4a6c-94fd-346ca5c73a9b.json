@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b976147d-a2c8-4a6c-94fd-346ca5c73a9b",
+  "path": "plugins/agentic-awesome-skills/skills/darkmoon-pentest",
+  "path_key": "plugins/agentic-awesome-skills/skills/darkmoon-pentest",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

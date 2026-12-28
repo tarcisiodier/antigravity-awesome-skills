@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ddc0c14a-88c1-4132-857b-50d62c68f545",
+  "path": "skills/environment-setup-guide",
+  "path_key": "skills/environment-setup-guide",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

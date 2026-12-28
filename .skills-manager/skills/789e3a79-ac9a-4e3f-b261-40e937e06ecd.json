@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "789e3a79-ac9a-4e3f-b261-40e937e06ecd",
+  "path": "plugins/agentic-awesome-skills/skills/vietqr-emv-offline",
+  "path_key": "plugins/agentic-awesome-skills/skills/vietqr-emv-offline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

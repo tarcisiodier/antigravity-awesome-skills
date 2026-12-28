@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a7cb006f-9027-4cd7-ae02-dfe905213c97",
+  "path": "skills/hunt-saml",
+  "path_key": "skills/hunt-saml",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

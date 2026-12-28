@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "992c1ba8-48a9-4f90-a24c-f8793b4e837c",
+  "path": "plugins/agentic-awesome-skills/skills/boring-marketing-site-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/boring-marketing-site-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

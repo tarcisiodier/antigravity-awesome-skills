@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5443cd58-546e-4dc0-a0ee-9cf0e42d3172",
+  "path": "skills/internal-linking-planner",
+  "path_key": "skills/internal-linking-planner",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

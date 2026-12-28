@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b1b6fcfc-68d2-4e51-9604-826cae38e36f",
+  "path": "plugins/agentic-awesome-skills/skills/sympy",
+  "path_key": "plugins/agentic-awesome-skills/skills/sympy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

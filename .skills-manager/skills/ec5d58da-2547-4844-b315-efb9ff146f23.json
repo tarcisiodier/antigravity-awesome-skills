@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ec5d58da-2547-4844-b315-efb9ff146f23",
+  "path": "skills/blender-retopology",
+  "path_key": "skills/blender-retopology",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "50990af6-1ab2-47ac-99b6-7fc8b1bc2da4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/dopamine-talk",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/dopamine-talk",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

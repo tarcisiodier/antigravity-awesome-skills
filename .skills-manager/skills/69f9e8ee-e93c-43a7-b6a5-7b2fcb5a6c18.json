@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "69f9e8ee-e93c-43a7-b6a5-7b2fcb5a6c18",
+  "path": "plugins/agentic-awesome-skills/skills/parrotrank",
+  "path_key": "plugins/agentic-awesome-skills/skills/parrotrank",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

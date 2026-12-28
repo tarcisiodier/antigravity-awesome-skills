@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7321c6f8-66cd-4aa6-8b6d-ae4d3b77f32b",
+  "path": "skills/rust-migration",
+  "path_key": "skills/rust-migration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

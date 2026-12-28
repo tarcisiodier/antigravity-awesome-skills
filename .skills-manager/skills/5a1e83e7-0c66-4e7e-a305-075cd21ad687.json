@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5a1e83e7-0c66-4e7e-a305-075cd21ad687",
+  "path": "skills/production-runtime-certification",
+  "path_key": "skills/production-runtime-certification",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

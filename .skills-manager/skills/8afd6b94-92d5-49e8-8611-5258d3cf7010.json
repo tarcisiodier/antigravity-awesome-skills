@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8afd6b94-92d5-49e8-8611-5258d3cf7010",
+  "path": "skills/claude-api",
+  "path_key": "skills/claude-api",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

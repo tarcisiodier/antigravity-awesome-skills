@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fa5de407-1dd6-4a4b-a4b1-bee8b850ff55",
+  "path": "skills/azure-functions-devsec",
+  "path_key": "skills/azure-functions-devsec",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

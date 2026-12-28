@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "20ea5e58-aed1-4f7a-8d63-0a8082993124",
+  "path": "plugins/agentic-awesome-skills/skills/design-how-component-docs",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-how-component-docs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

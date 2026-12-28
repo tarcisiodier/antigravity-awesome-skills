@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a5c58b33-8e70-4f38-b6e8-b90eff5398fa",
+  "path": "plugins/agentic-bundle-aas-api-platform-builder/skills/backend-dev-guidelines",
+  "path_key": "plugins/agentic-bundle-aas-api-platform-builder/skills/backend-dev-guidelines",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

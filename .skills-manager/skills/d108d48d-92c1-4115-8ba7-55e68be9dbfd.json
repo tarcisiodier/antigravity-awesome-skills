@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d108d48d-92c1-4115-8ba7-55e68be9dbfd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-mgmt-apimanagement-dotnet",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-mgmt-apimanagement-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

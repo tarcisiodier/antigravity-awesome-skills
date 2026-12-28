@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a5ad89a3-7550-4b8b-9436-9ac1ba9302b5",
+  "path": "skills/beatra",
+  "path_key": "skills/beatra",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1a883fd9-45e3-4e60-86ce-32ebf862515b",
+  "path": "plugins/aasb-design-studio/skills/ui-ux-pro-max",
+  "path_key": "plugins/aasb-design-studio/skills/ui-ux-pro-max",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c8c074a7-2fac-498c-bb47-d7685207070c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/text-message-animation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/text-message-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

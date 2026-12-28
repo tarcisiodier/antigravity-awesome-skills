@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "621be525-72e7-40ad-a1f9-5ab4145ccb89",
+  "path": "plugins/aasb-aas-ai-product-evaluation-ops/skills/langfuse",
+  "path_key": "plugins/aasb-aas-ai-product-evaluation-ops/skills/langfuse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "08201c1f-d655-48a3-a7ea-7b9ca86cf0ee",
+  "path": "skills/claude-code-expert",
+  "path_key": "skills/claude-code-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

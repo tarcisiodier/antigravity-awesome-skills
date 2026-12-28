@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c7715a5f-4d80-4e4c-88af-0b735ff9d9ca",
+  "path": "skills/boring-marketing-service-area-pages",
+  "path_key": "skills/boring-marketing-service-area-pages",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

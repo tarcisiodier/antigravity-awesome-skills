@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e4aad82a-b5ef-4734-a5bf-94c7f0851ea5",
+  "path": "skills/automated-triage",
+  "path_key": "skills/automated-triage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

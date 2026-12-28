@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e7d35d82-7294-4d5f-9c08-e86d067df670",
+  "path": "plugins/agentic-awesome-skills-claude/skills/threejs-skills",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/threejs-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

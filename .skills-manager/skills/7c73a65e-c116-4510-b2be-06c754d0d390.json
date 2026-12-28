@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7c73a65e-c116-4510-b2be-06c754d0d390",
+  "path": "skills/linkerd-patterns",
+  "path_key": "skills/linkerd-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

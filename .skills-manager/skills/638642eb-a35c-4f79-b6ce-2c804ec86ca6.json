@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "638642eb-a35c-4f79-b6ce-2c804ec86ca6",
+  "path": "skills/ghidra-reverse",
+  "path_key": "skills/ghidra-reverse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

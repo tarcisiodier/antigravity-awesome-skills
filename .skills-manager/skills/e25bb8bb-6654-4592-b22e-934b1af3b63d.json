@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e25bb8bb-6654-4592-b22e-934b1af3b63d",
+  "path": "skills/social-media-setup",
+  "path_key": "skills/social-media-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8389a766-c5f7-4b83-b46e-d0bd4bd11ebd",
+  "path": "skills/postey-social-media-manager",
+  "path_key": "skills/postey-social-media-manager",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b644a306-0024-4dac-8cb6-9d141f88607a",
+  "path": "plugins/agentic-awesome-skills/skills/design-token-alias-validation",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-token-alias-validation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "06fc5b5c-d72f-4098-871b-b2c987bfb04c",
+  "path": "skills/agent-squad/rex",
+  "path_key": "skills/agent-squad/rex",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "40e5d810-4931-423f-8608-36a352e78bc2",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-mascot-puppet-horror",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-mascot-puppet-horror",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

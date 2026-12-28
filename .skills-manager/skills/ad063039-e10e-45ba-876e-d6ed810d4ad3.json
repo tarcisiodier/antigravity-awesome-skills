@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ad063039-e10e-45ba-876e-d6ed810d4ad3",
+  "path": "plugins/agentic-awesome-skills/skills/xdg-desktop-id-precedence-testing",
+  "path_key": "plugins/agentic-awesome-skills/skills/xdg-desktop-id-precedence-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

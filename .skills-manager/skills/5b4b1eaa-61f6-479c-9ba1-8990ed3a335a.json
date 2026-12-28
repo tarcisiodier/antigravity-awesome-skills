@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5b4b1eaa-61f6-479c-9ba1-8990ed3a335a",
+  "path": "skills/slidemuse",
+  "path_key": "skills/slidemuse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

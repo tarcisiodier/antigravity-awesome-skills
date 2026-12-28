@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2dc17410-4116-4e46-a1ce-1b2422cdc6cb",
+  "path": "plugins/agentic-awesome-skills-claude/skills/whisperx-diarized-captions",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/whisperx-diarized-captions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

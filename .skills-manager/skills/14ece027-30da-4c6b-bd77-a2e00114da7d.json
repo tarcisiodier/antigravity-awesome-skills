@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "14ece027-30da-4c6b-bd77-a2e00114da7d",
+  "path": "skills/sql-pro",
+  "path_key": "skills/sql-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

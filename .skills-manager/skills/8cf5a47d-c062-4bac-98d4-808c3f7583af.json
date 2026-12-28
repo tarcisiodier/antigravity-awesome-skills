@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8cf5a47d-c062-4bac-98d4-808c3f7583af",
+  "path": "skills/google-drive-automation",
+  "path_key": "skills/google-drive-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "03d2bc8b-bcba-4d5a-b274-2496524ee041",
+  "path": "skills/biome-toolchain",
+  "path_key": "skills/biome-toolchain",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

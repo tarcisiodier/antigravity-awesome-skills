@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c3b1ad39-9c7a-4808-bebf-6f25e594ba67",
+  "path": "plugins/agentic-awesome-skills/skills/saas-billing-ui-edge-cases",
+  "path_key": "plugins/agentic-awesome-skills/skills/saas-billing-ui-edge-cases",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

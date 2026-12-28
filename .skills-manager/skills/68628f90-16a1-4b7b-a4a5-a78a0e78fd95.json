@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "68628f90-16a1-4b7b-a4a5-a78a0e78fd95",
+  "path": "plugins/aasb-aas-mobile-app-builder/skills/expo-api-routes",
+  "path_key": "plugins/aasb-aas-mobile-app-builder/skills/expo-api-routes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

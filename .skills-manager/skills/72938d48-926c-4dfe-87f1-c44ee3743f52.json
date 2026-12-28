@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "72938d48-926c-4dfe-87f1-c44ee3743f52",
+  "path": "skills/idea-refine",
+  "path_key": "skills/idea-refine",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1a093827-4f53-4cce-8528-367cb0f55f86",
+  "path": "skills/odoo-edi-connector",
+  "path_key": "skills/odoo-edi-connector",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

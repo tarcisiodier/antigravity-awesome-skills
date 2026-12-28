@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "89c9766d-9523-49b3-bb36-144717f3a3a2",
+  "path": "skills/moatmri",
+  "path_key": "skills/moatmri",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

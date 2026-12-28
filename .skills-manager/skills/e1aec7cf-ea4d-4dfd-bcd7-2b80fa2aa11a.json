@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e1aec7cf-ea4d-4dfd-bcd7-2b80fa2aa11a",
+  "path": "skills/sendblue/sendblue-notify",
+  "path_key": "skills/sendblue/sendblue-notify",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

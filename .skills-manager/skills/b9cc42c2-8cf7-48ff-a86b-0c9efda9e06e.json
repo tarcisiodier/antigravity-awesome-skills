@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b9cc42c2-8cf7-48ff-a86b-0c9efda9e06e",
+  "path": "plugins/agentic-bundle-web-app/skills/react-best-practices",
+  "path_key": "plugins/agentic-bundle-web-app/skills/react-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

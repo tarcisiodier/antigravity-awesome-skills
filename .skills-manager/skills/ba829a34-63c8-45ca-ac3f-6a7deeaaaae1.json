@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ba829a34-63c8-45ca-ac3f-6a7deeaaaae1",
+  "path": "skills/roblox-luau",
+  "path_key": "skills/roblox-luau",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

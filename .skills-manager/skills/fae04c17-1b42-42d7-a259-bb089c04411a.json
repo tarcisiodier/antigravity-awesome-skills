@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fae04c17-1b42-42d7-a259-bb089c04411a",
+  "path": "plugins/agentic-awesome-skills/skills/wasm-component-wit-compatibility",
+  "path_key": "plugins/agentic-awesome-skills/skills/wasm-component-wit-compatibility",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

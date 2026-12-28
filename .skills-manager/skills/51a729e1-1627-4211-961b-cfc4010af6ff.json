@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "51a729e1-1627-4211-961b-cfc4010af6ff",
+  "path": "skills/wikivectors",
+  "path_key": "skills/wikivectors",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

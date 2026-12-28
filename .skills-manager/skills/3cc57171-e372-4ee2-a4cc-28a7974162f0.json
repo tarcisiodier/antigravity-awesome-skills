@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3cc57171-e372-4ee2-a4cc-28a7974162f0",
+  "path": "skills/iceberg-snapshot-maintenance-review",
+  "path_key": "skills/iceberg-snapshot-maintenance-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

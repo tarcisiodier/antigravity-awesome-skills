@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d99b495a-a3d8-4b1c-9147-870f44d295e7",
+  "path": "skills/wechat-official-account-strategist",
+  "path_key": "skills/wechat-official-account-strategist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

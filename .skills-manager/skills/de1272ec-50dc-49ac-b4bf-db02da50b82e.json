@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "de1272ec-50dc-49ac-b4bf-db02da50b82e",
+  "path": "plugins/agentic-awesome-skills/skills/test-fixing",
+  "path_key": "plugins/agentic-awesome-skills/skills/test-fixing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a53b06c8-407e-4e1e-8d0a-1ebea7cfa624",
+  "path": "plugins/agentic-awesome-skills-claude/skills/context-optimization",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/context-optimization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

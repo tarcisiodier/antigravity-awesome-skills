@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "94a493ef-125c-4b5b-a3dd-9554c920eaea",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ux-feedback",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ux-feedback",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

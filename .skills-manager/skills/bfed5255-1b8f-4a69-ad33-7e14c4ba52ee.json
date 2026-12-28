@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bfed5255-1b8f-4a69-ad33-7e14c4ba52ee",
+  "path": "plugins/agentic-awesome-skills-claude/skills/trading-ledger",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/trading-ledger",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

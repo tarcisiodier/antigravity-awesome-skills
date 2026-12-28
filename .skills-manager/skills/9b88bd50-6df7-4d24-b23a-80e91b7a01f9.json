@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9b88bd50-6df7-4d24-b23a-80e91b7a01f9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-apocalypse-worlds",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-apocalypse-worlds",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

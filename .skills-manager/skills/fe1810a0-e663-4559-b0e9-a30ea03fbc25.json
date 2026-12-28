@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fe1810a0-e663-4559-b0e9-a30ea03fbc25",
+  "path": "plugins/agentic-bundle-aas-devops-cloud/skills/secrets-management",
+  "path_key": "plugins/agentic-bundle-aas-devops-cloud/skills/secrets-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

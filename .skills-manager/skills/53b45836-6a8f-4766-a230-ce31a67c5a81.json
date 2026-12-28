@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "53b45836-6a8f-4766-a230-ce31a67c5a81",
+  "path": "plugins/agentic-awesome-skills/skills/frontend-security-coder",
+  "path_key": "plugins/agentic-awesome-skills/skills/frontend-security-coder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

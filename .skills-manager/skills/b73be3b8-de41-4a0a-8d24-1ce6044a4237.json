@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b73be3b8-de41-4a0a-8d24-1ce6044a4237",
+  "path": "plugins/agentic-awesome-skills-claude/skills/social-orchestrator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/social-orchestrator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

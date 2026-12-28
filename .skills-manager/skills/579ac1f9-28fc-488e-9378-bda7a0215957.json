@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "579ac1f9-28fc-488e-9378-bda7a0215957",
+  "path": "skills/azure-eventgrid-dotnet",
+  "path_key": "skills/azure-eventgrid-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e59a5b02-8344-42db-9bed-78303b6ec934",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hugging-face-paper-publisher",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hugging-face-paper-publisher",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

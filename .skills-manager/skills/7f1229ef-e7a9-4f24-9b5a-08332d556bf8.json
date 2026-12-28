@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7f1229ef-e7a9-4f24-9b5a-08332d556bf8",
+  "path": "skills/shader-programming-glsl",
+  "path_key": "skills/shader-programming-glsl",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

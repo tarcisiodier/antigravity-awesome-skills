@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b1ecb920-baa5-4f10-8ef8-9cc78169ece7",
+  "path": "skills/probation-tracker",
+  "path_key": "skills/probation-tracker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

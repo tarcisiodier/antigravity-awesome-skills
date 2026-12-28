@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "13e61f37-2692-4be4-adf7-4014535c3d04",
+  "path": "skills/redirect-301-generator",
+  "path_key": "skills/redirect-301-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

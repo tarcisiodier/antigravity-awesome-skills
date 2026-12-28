@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "60f7edc2-6906-4cc1-a973-5fb090c899b0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ebitengine-game",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ebitengine-game",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

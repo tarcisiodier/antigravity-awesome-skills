@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3e00eae2-7758-4e80-8e46-bef87100fd34",
+  "path": "skills/typescript-advanced-types",
+  "path_key": "skills/typescript-advanced-types",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

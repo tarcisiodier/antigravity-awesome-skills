@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b551c9ca-4597-4dea-9f04-d54353652a7c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/accept-session",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/accept-session",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

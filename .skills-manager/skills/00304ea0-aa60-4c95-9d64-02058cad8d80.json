@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "00304ea0-aa60-4c95-9d64-02058cad8d80",
+  "path": "plugins/agentic-awesome-skills/skills/team-collaboration-standup-notes",
+  "path_key": "plugins/agentic-awesome-skills/skills/team-collaboration-standup-notes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

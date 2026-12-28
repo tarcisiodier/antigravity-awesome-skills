@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e67cdb53-6a2a-4cd2-a52d-d5bc03797e02",
+  "path": "skills/workorai",
+  "path_key": "skills/workorai",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

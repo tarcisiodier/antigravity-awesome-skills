@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1e1b8a2b-25d7-4c5f-91fa-7e2d375a3116",
+  "path": "skills/git-evidence-cv",
+  "path_key": "skills/git-evidence-cv",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

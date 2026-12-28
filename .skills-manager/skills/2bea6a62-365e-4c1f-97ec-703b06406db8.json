@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2bea6a62-365e-4c1f-97ec-703b06406db8",
+  "path": "skills/bagit-declaration-encoding-audit",
+  "path_key": "skills/bagit-declaration-encoding-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

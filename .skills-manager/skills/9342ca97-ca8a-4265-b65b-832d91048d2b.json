@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9342ca97-ca8a-4265-b65b-832d91048d2b",
+  "path": "skills/analytics-product",
+  "path_key": "skills/analytics-product",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

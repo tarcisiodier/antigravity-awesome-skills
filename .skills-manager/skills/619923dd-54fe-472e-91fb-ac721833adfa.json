@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "619923dd-54fe-472e-91fb-ac721833adfa",
+  "path": "plugins/agentic-awesome-skills/skills/pci-compliance",
+  "path_key": "plugins/agentic-awesome-skills/skills/pci-compliance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

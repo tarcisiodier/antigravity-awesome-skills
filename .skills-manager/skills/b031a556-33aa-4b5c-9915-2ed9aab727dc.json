@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b031a556-33aa-4b5c-9915-2ed9aab727dc",
+  "path": "plugins/agentic-awesome-skills/skills/ranking-progress-tracker",
+  "path_key": "plugins/agentic-awesome-skills/skills/ranking-progress-tracker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

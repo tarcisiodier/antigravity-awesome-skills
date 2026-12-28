@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "98d0d812-5cc4-4d21-8a25-8e3376db9a88",
+  "path": "skills/ai-security-hardening",
+  "path_key": "skills/ai-security-hardening",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

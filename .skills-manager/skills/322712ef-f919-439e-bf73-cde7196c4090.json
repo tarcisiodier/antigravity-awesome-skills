@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "322712ef-f919-439e-bf73-cde7196c4090",
+  "path": "skills/landing-page-design",
+  "path_key": "skills/landing-page-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

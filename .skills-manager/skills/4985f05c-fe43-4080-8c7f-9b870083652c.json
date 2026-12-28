@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4985f05c-fe43-4080-8c7f-9b870083652c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/odoo-migration-helper",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/odoo-migration-helper",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

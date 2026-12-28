@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "778be9fa-405e-4de5-8bb2-a3f8090c819c",
+  "path": "plugins/aasb-aas-agent-mcp-builder/skills/agent-memory-systems",
+  "path_key": "plugins/aasb-aas-agent-mcp-builder/skills/agent-memory-systems",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

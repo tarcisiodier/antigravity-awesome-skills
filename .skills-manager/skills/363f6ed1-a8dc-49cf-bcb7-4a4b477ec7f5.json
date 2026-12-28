@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "363f6ed1-a8dc-49cf-bcb7-4a4b477ec7f5",
+  "path": "plugins/agentic-awesome-skills/skills/mongodb",
+  "path_key": "plugins/agentic-awesome-skills/skills/mongodb",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "241cc943-3901-4f5d-86d3-6e8703abe3ae",
+  "path": "plugins/agentic-awesome-skills/skills/azure-ai-transcription-py",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-ai-transcription-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

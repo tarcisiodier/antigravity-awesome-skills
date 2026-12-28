@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8af3ff4e-8dc7-43f7-9047-c9442394f6fe",
+  "path": "skills/azure-search-documents-ts",
+  "path_key": "skills/azure-search-documents-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

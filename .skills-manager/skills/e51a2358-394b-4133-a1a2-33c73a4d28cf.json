@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e51a2358-394b-4133-a1a2-33c73a4d28cf",
+  "path": "plugins/agentic-awesome-skills-claude/skills/unreal-behavior-trees",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/unreal-behavior-trees",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

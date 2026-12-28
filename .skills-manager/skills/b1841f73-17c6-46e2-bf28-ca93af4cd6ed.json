@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b1841f73-17c6-46e2-bf28-ca93af4cd6ed",
+  "path": "plugins/agentic-awesome-skills/skills/lottie-animation",
+  "path_key": "plugins/agentic-awesome-skills/skills/lottie-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

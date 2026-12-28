@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c9343625-e021-4486-acea-3b66ebfbd3c3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/geopackage-related-tables-mapping-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/geopackage-related-tables-mapping-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

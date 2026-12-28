@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7972e834-8262-4983-9421-423ec97011bb",
+  "path": "plugins/agentic-awesome-skills/skills/outdated-advice-check",
+  "path_key": "plugins/agentic-awesome-skills/skills/outdated-advice-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

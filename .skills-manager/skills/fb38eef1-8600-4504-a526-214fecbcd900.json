@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fb38eef1-8600-4504-a526-214fecbcd900",
+  "path": "skills/ldraw-aircraft",
+  "path_key": "skills/ldraw-aircraft",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

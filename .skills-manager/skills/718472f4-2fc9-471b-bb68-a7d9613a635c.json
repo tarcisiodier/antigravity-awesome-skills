@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "718472f4-2fc9-471b-bb68-a7d9613a635c",
+  "path": "skills/smart-git-automation",
+  "path_key": "skills/smart-git-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

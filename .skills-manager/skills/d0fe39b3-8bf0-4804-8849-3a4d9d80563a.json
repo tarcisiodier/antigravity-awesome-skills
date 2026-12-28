@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d0fe39b3-8bf0-4804-8849-3a4d9d80563a",
+  "path": "skills/upstash-redis",
+  "path_key": "skills/upstash-redis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

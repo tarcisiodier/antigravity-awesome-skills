@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9fdc49df-e7af-41f5-b10a-a48e85c8ba21",
+  "path": "skills/treg",
+  "path_key": "skills/treg",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

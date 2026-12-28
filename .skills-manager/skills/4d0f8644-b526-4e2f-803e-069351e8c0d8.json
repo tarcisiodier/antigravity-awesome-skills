@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4d0f8644-b526-4e2f-803e-069351e8c0d8",
+  "path": "plugins/agentic-awesome-skills/skills/cross-platform-contract-propagation-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/cross-platform-contract-propagation-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

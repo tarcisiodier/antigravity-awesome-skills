@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "524b5aab-95f5-4624-91ea-e32c85a89761",
+  "path": "plugins/agentic-awesome-skills-claude/skills/test-harness",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/test-harness",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

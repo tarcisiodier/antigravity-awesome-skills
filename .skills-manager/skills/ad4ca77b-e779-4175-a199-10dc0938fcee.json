@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ad4ca77b-e779-4175-a199-10dc0938fcee",
+  "path": "plugins/aasb-aas-automation-builder/skills/github-automation",
+  "path_key": "plugins/aasb-aas-automation-builder/skills/github-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

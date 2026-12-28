@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "12a1523a-db0e-4624-a5ee-05e7b39f0b28",
+  "path": "skills/blender-comic-book-style",
+  "path_key": "skills/blender-comic-book-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

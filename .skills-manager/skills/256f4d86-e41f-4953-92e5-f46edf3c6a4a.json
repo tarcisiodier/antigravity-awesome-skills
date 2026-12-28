@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "256f4d86-e41f-4953-92e5-f46edf3c6a4a",
+  "path": "skills/security-requirement-extraction",
+  "path_key": "skills/security-requirement-extraction",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

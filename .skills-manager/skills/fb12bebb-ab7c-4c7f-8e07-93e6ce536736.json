@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fb12bebb-ab7c-4c7f-8e07-93e6ce536736",
+  "path": "skills/outreach-email-template-generator",
+  "path_key": "skills/outreach-email-template-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

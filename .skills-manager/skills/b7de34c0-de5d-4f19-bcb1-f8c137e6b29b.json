@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b7de34c0-de5d-4f19-bcb1-f8c137e6b29b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/codex-profiles",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/codex-profiles",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a88c7a97-da45-4904-ba3b-d62421ae0b8b",
+  "path": "plugins/agentic-bundle-commerce-payments/skills/hubspot-integration",
+  "path_key": "plugins/agentic-bundle-commerce-payments/skills/hubspot-integration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

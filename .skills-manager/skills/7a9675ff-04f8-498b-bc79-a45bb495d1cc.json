@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7a9675ff-04f8-498b-bc79-a45bb495d1cc",
+  "path": "plugins/agentic-awesome-skills-claude/skills/marketing-plan",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/marketing-plan",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

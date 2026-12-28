@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "21dd540f-6ca2-4c02-b271-8038ca298c1f",
+  "path": "skills/game-docs",
+  "path_key": "skills/game-docs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

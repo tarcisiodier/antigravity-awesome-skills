@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b5ea2df5-d590-41f6-b872-e86d9bc4ef08",
+  "path": "plugins/agentic-awesome-skills-claude/skills/biopython",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/biopython",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

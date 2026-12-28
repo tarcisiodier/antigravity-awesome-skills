@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "96241057-1dd5-4952-96a6-3866856d3209",
+  "path": "plugins/agentic-awesome-skills-claude/skills/nitrosend-mailchimp-migration",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/nitrosend-mailchimp-migration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

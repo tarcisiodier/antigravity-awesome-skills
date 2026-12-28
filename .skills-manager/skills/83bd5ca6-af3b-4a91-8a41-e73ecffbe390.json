@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "83bd5ca6-af3b-4a91-8a41-e73ecffbe390",
+  "path": "skills/hosted-agents",
+  "path_key": "skills/hosted-agents",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

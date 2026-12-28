@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6ab53250-f627-4d19-ae60-6dfcf27219c8",
+  "path": "plugins/agentic-awesome-skills/skills/3dstudio-ai-render",
+  "path_key": "plugins/agentic-awesome-skills/skills/3dstudio-ai-render",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

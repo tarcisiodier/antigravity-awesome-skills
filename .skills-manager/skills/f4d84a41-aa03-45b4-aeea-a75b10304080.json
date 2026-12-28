@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f4d84a41-aa03-45b4-aeea-a75b10304080",
+  "path": "skills/roblox-datastores",
+  "path_key": "skills/roblox-datastores",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7ce22a6c-0e76-4575-ac3b-38ba6e40f3aa",
+  "path": "skills/geopackage-tile-matrix-set-extent-audit",
+  "path_key": "skills/geopackage-tile-matrix-set-extent-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8a13675c-951d-41a4-b819-cebd3de1c79f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ux-persuasion-engineer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ux-persuasion-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

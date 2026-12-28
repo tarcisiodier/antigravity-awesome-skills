@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "50dfa535-294d-4024-be9f-3a84835b5e70",
+  "path": "plugins/agentic-awesome-skills-claude/skills/snowflake-development",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/snowflake-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

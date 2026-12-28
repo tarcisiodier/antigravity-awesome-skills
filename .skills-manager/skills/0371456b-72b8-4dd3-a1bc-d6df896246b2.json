@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0371456b-72b8-4dd3-a1bc-d6df896246b2",
+  "path": "plugins/agentic-bundle-aas-observability-ir/skills/performance-engineer",
+  "path_key": "plugins/agentic-bundle-aas-observability-ir/skills/performance-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

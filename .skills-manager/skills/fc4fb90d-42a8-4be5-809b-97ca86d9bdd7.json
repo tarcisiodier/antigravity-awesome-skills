@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fc4fb90d-42a8-4be5-809b-97ca86d9bdd7",
+  "path": "plugins/agentic-awesome-skills/skills/seo-keyword-strategist",
+  "path_key": "plugins/agentic-awesome-skills/skills/seo-keyword-strategist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

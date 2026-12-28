@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7545e43a-7ffe-486e-9ff5-ab15532f4389",
+  "path": "plugins/agentic-awesome-skills-claude/skills/postgresql-cli",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/postgresql-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "56b5e1b6-5b88-4034-97fb-b0252b287ed5",
+  "path": "plugins/agentic-awesome-skills/skills/claude-scientific-skills",
+  "path_key": "plugins/agentic-awesome-skills/skills/claude-scientific-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

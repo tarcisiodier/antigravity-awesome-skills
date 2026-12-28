@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "95a132d6-fe41-420d-a786-335ee80eb5b4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/boring-marketing-meta-ads",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/boring-marketing-meta-ads",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

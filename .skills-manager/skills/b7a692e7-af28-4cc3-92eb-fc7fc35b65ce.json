@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b7a692e7-af28-4cc3-92eb-fc7fc35b65ce",
+  "path": "skills/transcriptfetch",
+  "path_key": "skills/transcriptfetch",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

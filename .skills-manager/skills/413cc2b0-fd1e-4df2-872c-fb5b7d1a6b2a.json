@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "413cc2b0-fd1e-4df2-872c-fb5b7d1a6b2a",
+  "path": "skills/business-website-setup",
+  "path_key": "skills/business-website-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

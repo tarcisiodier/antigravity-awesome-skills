@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4e52e6ad-aa04-47fc-bad8-6959d6830bbd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/readability-score-calculator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/readability-score-calculator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

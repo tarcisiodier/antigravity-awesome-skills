@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e9dace1b-ab93-4e60-a806-822598f0b509",
+  "path": "skills/anywrite",
+  "path_key": "skills/anywrite",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

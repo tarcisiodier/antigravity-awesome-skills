@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d4e83227-d766-404e-906b-184da8e71acf",
+  "path": "skills/itch-publish",
+  "path_key": "skills/itch-publish",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

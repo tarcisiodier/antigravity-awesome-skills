@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "db6cfb75-5a0f-408c-bcaf-37ed1823dcd9",
+  "path": "skills/nutrition-analyzer",
+  "path_key": "skills/nutrition-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

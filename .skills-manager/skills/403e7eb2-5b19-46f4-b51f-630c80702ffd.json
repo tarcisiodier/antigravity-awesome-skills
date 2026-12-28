@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "403e7eb2-5b19-46f4-b51f-630c80702ffd",
+  "path": "skills/audit-agent-run-evidence",
+  "path_key": "skills/audit-agent-run-evidence",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

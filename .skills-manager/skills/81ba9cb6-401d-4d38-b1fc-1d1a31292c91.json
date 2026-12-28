@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "81ba9cb6-401d-4d38-b1fc-1d1a31292c91",
+  "path": "skills/godot-nodes-scenes",
+  "path_key": "skills/godot-nodes-scenes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

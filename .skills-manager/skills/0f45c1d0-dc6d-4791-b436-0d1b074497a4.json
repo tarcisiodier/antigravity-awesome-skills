@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0f45c1d0-dc6d-4791-b436-0d1b074497a4",
+  "path": "skills/nia-teams-agent-bridge",
+  "path_key": "skills/nia-teams-agent-bridge",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

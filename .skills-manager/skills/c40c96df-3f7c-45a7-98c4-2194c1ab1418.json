@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c40c96df-3f7c-45a7-98c4-2194c1ab1418",
+  "path": "skills/playwright-java",
+  "path_key": "skills/playwright-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

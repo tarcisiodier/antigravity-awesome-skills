@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ded6defc-6054-4c5c-b1a1-c2daf90aa815",
+  "path": "skills/presentation-deck",
+  "path_key": "skills/presentation-deck",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

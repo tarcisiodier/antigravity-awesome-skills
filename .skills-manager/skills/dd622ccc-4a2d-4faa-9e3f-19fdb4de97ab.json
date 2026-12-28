@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dd622ccc-4a2d-4faa-9e3f-19fdb4de97ab",
+  "path": "plugins/aasb-aas-saas-launch-revenue/skills/pricing-strategy",
+  "path_key": "plugins/aasb-aas-saas-launch-revenue/skills/pricing-strategy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

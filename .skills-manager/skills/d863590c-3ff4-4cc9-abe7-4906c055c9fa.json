@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d863590c-3ff4-4cc9-abe7-4906c055c9fa",
+  "path": "plugins/agentic-awesome-skills/skills/unpaid-intern",
+  "path_key": "plugins/agentic-awesome-skills/skills/unpaid-intern",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d5a22852-05e8-47f9-aafe-9df30fd34b1a",
+  "path": "skills/ingest-youtube",
+  "path_key": "skills/ingest-youtube",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

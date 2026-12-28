@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "12f1f324-cfb6-4bcd-b829-4631117a3de0",
+  "path": "skills/image-alt-tag-generator",
+  "path_key": "skills/image-alt-tag-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

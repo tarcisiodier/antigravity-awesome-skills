@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9f3583e2-379d-403d-90bc-390157ae7627",
+  "path": "plugins/agentic-bundle-design-studio/skills/ui-a11y",
+  "path_key": "plugins/agentic-bundle-design-studio/skills/ui-a11y",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

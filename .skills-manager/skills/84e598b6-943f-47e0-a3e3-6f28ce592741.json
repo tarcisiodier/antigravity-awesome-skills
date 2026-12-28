@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "84e598b6-943f-47e0-a3e3-6f28ce592741",
+  "path": "plugins/agentic-awesome-skills-claude/skills/readability-enhancer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/readability-enhancer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

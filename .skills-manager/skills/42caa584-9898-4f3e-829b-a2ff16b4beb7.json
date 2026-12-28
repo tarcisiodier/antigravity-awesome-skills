@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "42caa584-9898-4f3e-829b-a2ff16b4beb7",
+  "path": "skills/gdb-cli",
+  "path_key": "skills/gdb-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

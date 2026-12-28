@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "437f1ef1-5676-4b1f-a3d0-4bb1a06bf5b2",
+  "path": "skills/http-status-code-tester",
+  "path_key": "skills/http-status-code-tester",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

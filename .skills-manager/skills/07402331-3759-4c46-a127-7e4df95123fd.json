@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "07402331-3759-4c46-a127-7e4df95123fd",
+  "path": "skills/swiftui-view-refactor",
+  "path_key": "skills/swiftui-view-refactor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

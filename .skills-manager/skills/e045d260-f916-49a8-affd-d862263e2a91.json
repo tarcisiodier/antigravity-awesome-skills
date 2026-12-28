@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e045d260-f916-49a8-affd-d862263e2a91",
+  "path": "skills/rust-sqlx-nullable-scalar-lookups",
+  "path_key": "skills/rust-sqlx-nullable-scalar-lookups",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

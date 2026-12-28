@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e614170f-cdee-4752-9192-bbd791c88569",
+  "path": "plugins/agentic-awesome-skills/skills/bugs-are-annoying",
+  "path_key": "plugins/agentic-awesome-skills/skills/bugs-are-annoying",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0f2c7b3a-78eb-4a50-a67a-f1f9d6c8c1ce",
+  "path": "plugins/agentic-awesome-skills-claude/skills/freshdesk-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/freshdesk-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

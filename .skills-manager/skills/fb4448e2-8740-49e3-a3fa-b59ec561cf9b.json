@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fb4448e2-8740-49e3-a3fa-b59ec561cf9b",
+  "path": "skills/ai-wrapper-product",
+  "path_key": "skills/ai-wrapper-product",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

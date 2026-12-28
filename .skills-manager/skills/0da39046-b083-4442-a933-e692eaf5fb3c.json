@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0da39046-b083-4442-a933-e692eaf5fb3c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-monitor-opentelemetry-py",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-monitor-opentelemetry-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

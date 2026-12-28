@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c5330be7-d754-4b41-9d71-236e9d0fd107",
+  "path": "skills/ai-code-generation-guardrails",
+  "path_key": "skills/ai-code-generation-guardrails",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

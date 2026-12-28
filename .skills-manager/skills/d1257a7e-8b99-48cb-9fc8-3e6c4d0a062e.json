@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d1257a7e-8b99-48cb-9fc8-3e6c4d0a062e",
+  "path": "plugins/agentic-bundle-aas-security-engineer/skills/vulnerability-scanner",
+  "path_key": "plugins/agentic-bundle-aas-security-engineer/skills/vulnerability-scanner",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

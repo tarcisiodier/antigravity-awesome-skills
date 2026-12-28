@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "34201990-4712-421d-a2df-6a1d072f93cb",
+  "path": "skills/nextjs-seo-indexing",
+  "path_key": "skills/nextjs-seo-indexing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

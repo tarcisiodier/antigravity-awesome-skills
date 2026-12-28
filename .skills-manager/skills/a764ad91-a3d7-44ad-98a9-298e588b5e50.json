@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a764ad91-a3d7-44ad-98a9-298e588b5e50",
+  "path": "skills/tanstack-query-expert",
+  "path_key": "skills/tanstack-query-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

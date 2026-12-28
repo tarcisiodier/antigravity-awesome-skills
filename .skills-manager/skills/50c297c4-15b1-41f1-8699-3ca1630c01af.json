@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "50c297c4-15b1-41f1-8699-3ca1630c01af",
+  "path": "plugins/agentic-awesome-skills/skills/battle-training-compete",
+  "path_key": "plugins/agentic-awesome-skills/skills/battle-training-compete",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

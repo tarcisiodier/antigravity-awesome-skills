@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ed5e7d10-d7cd-4cce-8610-50751db45d85",
+  "path": "skills/bebee-jobs-salaries",
+  "path_key": "skills/bebee-jobs-salaries",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

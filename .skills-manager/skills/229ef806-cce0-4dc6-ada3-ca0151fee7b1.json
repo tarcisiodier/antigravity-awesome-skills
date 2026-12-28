@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "229ef806-cce0-4dc6-ada3-ca0151fee7b1",
+  "path": "skills/credit-cycle-analysis",
+  "path_key": "skills/credit-cycle-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

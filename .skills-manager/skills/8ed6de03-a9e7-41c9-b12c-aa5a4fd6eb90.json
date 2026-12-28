@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ed6de03-a9e7-41c9-b12c-aa5a4fd6eb90",
+  "path": "plugins/agentic-awesome-skills-claude/skills/airtable-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/airtable-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

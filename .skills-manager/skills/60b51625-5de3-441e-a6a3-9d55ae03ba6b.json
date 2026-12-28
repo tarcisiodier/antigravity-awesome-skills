@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "60b51625-5de3-441e-a6a3-9d55ae03ba6b",
+  "path": "skills/hugging-face-cli",
+  "path_key": "skills/hugging-face-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

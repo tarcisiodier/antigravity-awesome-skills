@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d5729e90-5d1a-4120-8e0d-8a7e4cd58bec",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-monitor-ingestion-java",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-monitor-ingestion-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

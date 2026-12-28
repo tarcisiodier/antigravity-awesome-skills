@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c1164fe7-d55e-4e17-addb-1c24442989a9",
+  "path": "skills/sdk-dx",
+  "path_key": "skills/sdk-dx",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

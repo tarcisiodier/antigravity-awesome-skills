@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "484f7f77-8d58-460b-a936-8c60e39ddd1d",
+  "path": "skills/paper-research",
+  "path_key": "skills/paper-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

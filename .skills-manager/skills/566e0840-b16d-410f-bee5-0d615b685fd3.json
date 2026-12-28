@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "566e0840-b16d-410f-bee5-0d615b685fd3",
+  "path": "plugins/agentic-awesome-skills/skills/comprehensive-review-pr-enhance",
+  "path_key": "plugins/agentic-awesome-skills/skills/comprehensive-review-pr-enhance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

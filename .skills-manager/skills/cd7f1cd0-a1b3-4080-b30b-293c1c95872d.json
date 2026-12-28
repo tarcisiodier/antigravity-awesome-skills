@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cd7f1cd0-a1b3-4080-b30b-293c1c95872d",
+  "path": "skills/popup-cro",
+  "path_key": "skills/popup-cro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1cfae50b-72af-4267-a669-12ea03da1804",
+  "path": "skills/traffic-potential-calculator",
+  "path_key": "skills/traffic-potential-calculator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

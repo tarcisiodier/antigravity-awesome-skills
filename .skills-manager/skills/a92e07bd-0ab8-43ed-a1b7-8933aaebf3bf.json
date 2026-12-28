@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a92e07bd-0ab8-43ed-a1b7-8933aaebf3bf",
+  "path": "skills/agent-memory-mcp",
+  "path_key": "skills/agent-memory-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

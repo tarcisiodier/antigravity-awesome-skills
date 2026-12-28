@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e22ff376-58e3-404a-81c1-11bbc66b24c6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/fedora-hyprland-installer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/fedora-hyprland-installer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

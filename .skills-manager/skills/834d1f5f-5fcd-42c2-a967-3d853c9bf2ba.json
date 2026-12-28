@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "834d1f5f-5fcd-42c2-a967-3d853c9bf2ba",
+  "path": "plugins/agentic-awesome-skills/skills/design-it/cyberpunk-ui",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-it/cyberpunk-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

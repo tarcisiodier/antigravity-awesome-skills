@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "141e9d76-922d-4f74-b9bb-a708bfd208ff",
+  "path": "plugins/agentic-awesome-skills/skills/cv-generator",
+  "path_key": "plugins/agentic-awesome-skills/skills/cv-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

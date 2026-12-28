@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5eab715e-aa67-428d-bad8-732bf493ca29",
+  "path": "skills/korean-text-qa",
+  "path_key": "skills/korean-text-qa",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

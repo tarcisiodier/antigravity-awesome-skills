@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3e88fddd-5c6a-438f-a093-7d22359eed42",
+  "path": "skills/seo-aeo-internal-linking",
+  "path_key": "skills/seo-aeo-internal-linking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

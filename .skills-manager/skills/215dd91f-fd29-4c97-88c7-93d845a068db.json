@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "215dd91f-fd29-4c97-88c7-93d845a068db",
+  "path": "plugins/agentic-bundle-commerce-payments/skills/algolia-search",
+  "path_key": "plugins/agentic-bundle-commerce-payments/skills/algolia-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a14b9eae-e6a5-428a-83b7-b09611ad5226",
+  "path": "skills/azure-cosmos-java",
+  "path_key": "skills/azure-cosmos-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

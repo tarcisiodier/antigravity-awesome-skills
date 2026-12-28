@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "150f866d-8614-4acc-af46-37976e16d753",
+  "path": "plugins/agentic-bundle-design-studio/skills/mobile-design",
+  "path_key": "plugins/agentic-bundle-design-studio/skills/mobile-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "99e0c022-7fef-4050-aaf9-91a30358bcce",
+  "path": "plugins/aasb-aas-qa-test-automation/skills/e2e-testing-patterns",
+  "path_key": "plugins/aasb-aas-qa-test-automation/skills/e2e-testing-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

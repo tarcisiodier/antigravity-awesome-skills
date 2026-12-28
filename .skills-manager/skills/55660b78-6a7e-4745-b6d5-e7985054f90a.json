@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "55660b78-6a7e-4745-b6d5-e7985054f90a",
+  "path": "skills/context-fundamentals",
+  "path_key": "skills/context-fundamentals",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

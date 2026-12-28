@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ea612a3e-0696-4afd-8d69-96b96894f444",
+  "path": "plugins/agentic-awesome-skills/skills/write-in-my-voice",
+  "path_key": "plugins/agentic-awesome-skills/skills/write-in-my-voice",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

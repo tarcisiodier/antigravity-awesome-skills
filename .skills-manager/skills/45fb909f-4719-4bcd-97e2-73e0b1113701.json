@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "45fb909f-4719-4bcd-97e2-73e0b1113701",
+  "path": "plugins/agentic-awesome-skills/skills/eu-web-compliance",
+  "path_key": "plugins/agentic-awesome-skills/skills/eu-web-compliance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

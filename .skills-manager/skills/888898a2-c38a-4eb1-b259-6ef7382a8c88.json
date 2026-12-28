@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "888898a2-c38a-4eb1-b259-6ef7382a8c88",
+  "path": "plugins/agentic-awesome-skills/skills/workflow-yylo",
+  "path_key": "plugins/agentic-awesome-skills/skills/workflow-yylo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

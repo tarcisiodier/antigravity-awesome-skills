@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1a40c5aa-bea4-4b92-aec5-e893574ac0dc",
+  "path": "plugins/agentic-awesome-skills/skills/busybox-on-windows",
+  "path_key": "plugins/agentic-awesome-skills/skills/busybox-on-windows",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

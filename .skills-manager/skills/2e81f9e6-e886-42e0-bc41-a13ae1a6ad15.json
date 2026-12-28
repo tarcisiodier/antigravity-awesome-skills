@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2e81f9e6-e886-42e0-bc41-a13ae1a6ad15",
+  "path": "skills/andrej-karpathy",
+  "path_key": "skills/andrej-karpathy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

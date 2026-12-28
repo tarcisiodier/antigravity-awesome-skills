@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b1eefe8a-2c47-4c6c-bd6e-dc261d18c67f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/senior-fullstack",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/senior-fullstack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

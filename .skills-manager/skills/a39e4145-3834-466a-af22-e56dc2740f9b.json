@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a39e4145-3834-466a-af22-e56dc2740f9b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/team-calendar",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/team-calendar",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c5e8c351-85bf-4737-9986-5c6dcca97d5e",
+  "path": "plugins/aasb-aas-automation-builder/skills/google-calendar-automation",
+  "path_key": "plugins/aasb-aas-automation-builder/skills/google-calendar-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

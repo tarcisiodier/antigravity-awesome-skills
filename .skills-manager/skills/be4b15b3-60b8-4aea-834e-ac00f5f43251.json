@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "be4b15b3-60b8-4aea-834e-ac00f5f43251",
+  "path": "plugins/agentic-awesome-skills-claude/skills/m365-agents-dotnet",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/m365-agents-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

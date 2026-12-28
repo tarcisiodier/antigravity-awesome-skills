@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "47411de2-e7c9-40c2-9a92-a0b221227b14",
+  "path": "skills/public-relations",
+  "path_key": "skills/public-relations",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

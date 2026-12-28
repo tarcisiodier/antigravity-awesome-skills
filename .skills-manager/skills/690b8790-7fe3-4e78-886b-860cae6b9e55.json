@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "690b8790-7fe3-4e78-886b-860cae6b9e55",
+  "path": "skills/gemini-omni-flash-api",
+  "path_key": "skills/gemini-omni-flash-api",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

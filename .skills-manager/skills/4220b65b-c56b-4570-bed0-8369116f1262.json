@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4220b65b-c56b-4570-bed0-8369116f1262",
+  "path": "skills/apify-facebook-ads-library-scraper",
+  "path_key": "skills/apify-facebook-ads-library-scraper",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

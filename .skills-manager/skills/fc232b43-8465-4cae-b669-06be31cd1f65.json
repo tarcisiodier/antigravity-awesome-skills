@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fc232b43-8465-4cae-b669-06be31cd1f65",
+  "path": "skills/pinnfeed-pinnacle-odds",
+  "path_key": "skills/pinnfeed-pinnacle-odds",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

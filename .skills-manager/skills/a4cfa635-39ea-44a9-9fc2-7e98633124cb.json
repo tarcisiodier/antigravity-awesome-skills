@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a4cfa635-39ea-44a9-9fc2-7e98633124cb",
+  "path": "skills/understand-customers",
+  "path_key": "skills/understand-customers",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

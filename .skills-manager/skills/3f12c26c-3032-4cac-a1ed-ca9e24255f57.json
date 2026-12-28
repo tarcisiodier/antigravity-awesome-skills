@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3f12c26c-3032-4cac-a1ed-ca9e24255f57",
+  "path": "plugins/agentic-bundle-design-studio/skills/ui-ux-pro-max",
+  "path_key": "plugins/agentic-bundle-design-studio/skills/ui-ux-pro-max",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

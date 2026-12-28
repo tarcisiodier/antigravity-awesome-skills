@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "342281d9-5477-4dc0-bbae-27d1ccf1b8b1",
+  "path": "plugins/agentic-awesome-skills/skills/marches-du-maroc",
+  "path_key": "plugins/agentic-awesome-skills/skills/marches-du-maroc",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

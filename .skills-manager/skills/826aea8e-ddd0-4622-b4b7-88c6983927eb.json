@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "826aea8e-ddd0-4622-b4b7-88c6983927eb",
+  "path": "plugins/agentic-awesome-skills/skills/azure-monitor-query-py",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-monitor-query-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f29dd7bc-287a-4b49-834e-0a1c77cab0df",
+  "path": "skills/complexity-cuts",
+  "path_key": "skills/complexity-cuts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

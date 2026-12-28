@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a6d1dfdb-fe61-4e20-b93a-ed7ad6ebba5b",
+  "path": "skills/zeroize-audit",
+  "path_key": "skills/zeroize-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

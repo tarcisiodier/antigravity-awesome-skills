@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "850df371-78f1-4b27-93db-f04b655167dc",
+  "path": "skills/alphasift",
+  "path_key": "skills/alphasift",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

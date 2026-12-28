@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fb7f42c1-d228-459d-b73d-fcf4db244a6a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/readme",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/readme",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

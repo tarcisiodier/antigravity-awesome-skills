@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f491a306-87c7-4946-8e94-9d982d13f965",
+  "path": "skills/fp-either-ref",
+  "path_key": "skills/fp-either-ref",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

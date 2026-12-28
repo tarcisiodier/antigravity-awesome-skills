@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "77c46a62-5b4c-4b66-8a6a-f71333aa0758",
+  "path": "plugins/agentic-awesome-skills/skills/competitor-gap-analyzer",
+  "path_key": "plugins/agentic-awesome-skills/skills/competitor-gap-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

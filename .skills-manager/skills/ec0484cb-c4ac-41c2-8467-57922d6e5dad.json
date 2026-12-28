@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ec0484cb-c4ac-41c2-8467-57922d6e5dad",
+  "path": "skills/research-dataset-discovery",
+  "path_key": "skills/research-dataset-discovery",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

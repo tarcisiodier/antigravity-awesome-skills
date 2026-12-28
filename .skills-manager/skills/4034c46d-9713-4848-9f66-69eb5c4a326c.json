@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4034c46d-9713-4848-9f66-69eb5c4a326c",
+  "path": "plugins/agentic-awesome-skills/skills/blender-geometry-nodes",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-geometry-nodes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

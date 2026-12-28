@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "af2ae804-ef1c-4d82-948b-b22a939e982a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/netcdf-cf-time-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/netcdf-cf-time-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cb3efa07-ed9b-406d-b400-770f71c702ab",
+  "path": "skills/business-analyst",
+  "path_key": "skills/business-analyst",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

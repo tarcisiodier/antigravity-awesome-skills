@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "58bccffa-45ce-46e3-9538-324107cda1e6",
+  "path": "skills/github-automation",
+  "path_key": "skills/github-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

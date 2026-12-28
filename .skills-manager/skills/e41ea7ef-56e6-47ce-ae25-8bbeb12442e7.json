@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e41ea7ef-56e6-47ce-ae25-8bbeb12442e7",
+  "path": "plugins/agentic-awesome-skills-claude/skills/runaway-guard",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/runaway-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

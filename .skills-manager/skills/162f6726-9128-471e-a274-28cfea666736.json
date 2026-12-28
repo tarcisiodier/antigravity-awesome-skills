@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "162f6726-9128-471e-a274-28cfea666736",
+  "path": "plugins/agentic-awesome-skills-claude/skills/startup-business-analyst-market-opportunity",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/startup-business-analyst-market-opportunity",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

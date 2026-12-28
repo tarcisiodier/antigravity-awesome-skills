@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef0e819d-aff7-48dc-920a-1b332d160ba9",
+  "path": "plugins/agentic-awesome-skills/skills/wifi-wireless",
+  "path_key": "plugins/agentic-awesome-skills/skills/wifi-wireless",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

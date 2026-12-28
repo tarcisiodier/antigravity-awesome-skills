@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "80a2e0a3-3d9e-4395-890f-dc9287400839",
+  "path": "plugins/agentic-awesome-skills-claude/skills/eas-app-stores",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/eas-app-stores",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "82b704e2-b8c7-4d49-aebb-83d9551cce5e",
+  "path": "skills/azure-resource-manager-redis-dotnet",
+  "path_key": "skills/azure-resource-manager-redis-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

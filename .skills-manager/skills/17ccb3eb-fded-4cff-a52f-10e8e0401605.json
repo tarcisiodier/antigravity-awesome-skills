@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "17ccb3eb-fded-4cff-a52f-10e8e0401605",
+  "path": "plugins/agentic-awesome-skills/skills/apify-linkedin-jobs-scraper",
+  "path_key": "plugins/agentic-awesome-skills/skills/apify-linkedin-jobs-scraper",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

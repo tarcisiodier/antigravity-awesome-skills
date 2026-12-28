@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d88e83ea-6177-47bc-9c7d-306fcf5e8183",
+  "path": "skills/what-could-break",
+  "path_key": "skills/what-could-break",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

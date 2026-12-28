@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e8c5d2e1-c4e0-4a8b-acec-10318c1954f4",
+  "path": "skills/puzzle",
+  "path_key": "skills/puzzle",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

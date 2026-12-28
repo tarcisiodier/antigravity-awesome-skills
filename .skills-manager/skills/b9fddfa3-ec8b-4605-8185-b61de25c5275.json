@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b9fddfa3-ec8b-4605-8185-b61de25c5275",
+  "path": "plugins/agentic-awesome-skills/skills/content-strategy",
+  "path_key": "plugins/agentic-awesome-skills/skills/content-strategy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

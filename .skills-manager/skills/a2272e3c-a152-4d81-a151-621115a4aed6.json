@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a2272e3c-a152-4d81-a151-621115a4aed6",
+  "path": "plugins/agentic-awesome-skills/skills/api-integration",
+  "path_key": "plugins/agentic-awesome-skills/skills/api-integration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a1b01bde-2501-4f99-80f9-5040eb4082d5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/facial-anthropometry-norms",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/facial-anthropometry-norms",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

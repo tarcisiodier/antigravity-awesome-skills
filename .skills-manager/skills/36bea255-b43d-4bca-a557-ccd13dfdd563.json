@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "36bea255-b43d-4bca-a557-ccd13dfdd563",
+  "path": "plugins/agentic-awesome-skills-claude/skills/geoffrey-hinton",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/geoffrey-hinton",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

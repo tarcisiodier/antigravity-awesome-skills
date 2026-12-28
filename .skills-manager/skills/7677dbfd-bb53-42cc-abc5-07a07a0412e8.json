@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7677dbfd-bb53-42cc-abc5-07a07a0412e8",
+  "path": "plugins/agentic-awesome-skills/skills/surfaceloom-verify",
+  "path_key": "plugins/agentic-awesome-skills/skills/surfaceloom-verify",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

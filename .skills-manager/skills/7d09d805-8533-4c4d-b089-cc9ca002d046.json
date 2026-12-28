@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7d09d805-8533-4c4d-b089-cc9ca002d046",
+  "path": "plugins/agentic-awesome-skills-claude/skills/diagram-generator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/diagram-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

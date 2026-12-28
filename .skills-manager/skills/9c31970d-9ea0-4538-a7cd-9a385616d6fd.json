@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9c31970d-9ea0-4538-a7cd-9a385616d6fd",
+  "path": "skills/codex-delegate",
+  "path_key": "skills/codex-delegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

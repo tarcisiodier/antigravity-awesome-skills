@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "145e338f-060c-4d3a-8780-4a8220193570",
+  "path": "skills/openclaw-github-repo-commander",
+  "path_key": "skills/openclaw-github-repo-commander",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

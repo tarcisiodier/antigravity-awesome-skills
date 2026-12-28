@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "feeb1e55-e259-4e27-a04e-c70aa63af5e4",
+  "path": "skills/quant-backtest-guard",
+  "path_key": "skills/quant-backtest-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

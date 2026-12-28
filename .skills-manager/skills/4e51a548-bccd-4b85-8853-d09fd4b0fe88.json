@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4e51a548-bccd-4b85-8853-d09fd4b0fe88",
+  "path": "skills/frontend-mobile-development-component-scaffold",
+  "path_key": "skills/frontend-mobile-development-component-scaffold",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

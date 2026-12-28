@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "398236f4-2dac-4cb4-b0ca-23c1ecc3be55",
+  "path": "plugins/agentic-awesome-skills-claude/skills/react-best-practices",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/react-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

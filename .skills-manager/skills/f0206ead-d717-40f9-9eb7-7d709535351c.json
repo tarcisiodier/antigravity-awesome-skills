@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f0206ead-d717-40f9-9eb7-7d709535351c",
+  "path": "skills/aas-review-stack",
+  "path_key": "skills/aas-review-stack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

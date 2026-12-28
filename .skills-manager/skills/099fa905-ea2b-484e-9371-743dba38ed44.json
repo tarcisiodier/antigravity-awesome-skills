@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "099fa905-ea2b-484e-9371-743dba38ed44",
+  "path": "plugins/agentic-awesome-skills-claude/skills/monte-carlo-context-detection",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/monte-carlo-context-detection",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

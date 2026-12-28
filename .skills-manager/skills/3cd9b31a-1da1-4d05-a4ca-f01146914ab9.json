@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3cd9b31a-1da1-4d05-a4ca-f01146914ab9",
+  "path": "plugins/agentic-awesome-skills/skills/rag-engineer",
+  "path_key": "plugins/agentic-awesome-skills/skills/rag-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

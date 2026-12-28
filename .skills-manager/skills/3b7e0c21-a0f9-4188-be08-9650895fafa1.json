@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3b7e0c21-a0f9-4188-be08-9650895fafa1",
+  "path": "skills/flatpak-exported-desktop-artifact-audit",
+  "path_key": "skills/flatpak-exported-desktop-artifact-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

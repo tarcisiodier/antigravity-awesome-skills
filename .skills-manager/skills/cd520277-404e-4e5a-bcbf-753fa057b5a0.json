@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cd520277-404e-4e5a-bcbf-753fa057b5a0",
+  "path": "plugins/aasb-aas-api-platform-builder/skills/api-endpoint-builder",
+  "path_key": "plugins/aasb-aas-api-platform-builder/skills/api-endpoint-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e205924-d7ca-45a0-9a70-da92cb68f38c",
+  "path": "plugins/agentic-awesome-skills/skills/mermaid-expert",
+  "path_key": "plugins/agentic-awesome-skills/skills/mermaid-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

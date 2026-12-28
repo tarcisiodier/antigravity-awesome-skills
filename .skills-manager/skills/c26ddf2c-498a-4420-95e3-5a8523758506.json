@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c26ddf2c-498a-4420-95e3-5a8523758506",
+  "path": "plugins/agentic-awesome-skills-claude/skills/gltf-extension-consumer-compatibility-review",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/gltf-extension-consumer-compatibility-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

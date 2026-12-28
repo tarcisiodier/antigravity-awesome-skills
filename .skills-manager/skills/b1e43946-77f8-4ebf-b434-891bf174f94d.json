@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b1e43946-77f8-4ebf-b434-891bf174f94d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/itil-expert",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/itil-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

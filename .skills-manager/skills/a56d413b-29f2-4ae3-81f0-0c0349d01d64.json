@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a56d413b-29f2-4ae3-81f0-0c0349d01d64",
+  "path": "plugins/agentic-awesome-skills-claude/skills/au-privacy-adm-compliance",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/au-privacy-adm-compliance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

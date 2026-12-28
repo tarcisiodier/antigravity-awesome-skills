@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7d7cab0a-7aec-4277-8b55-846343a8883b",
+  "path": "plugins/agentic-bundle-skill-author/skills/documentation-generation-doc-generate",
+  "path_key": "plugins/agentic-bundle-skill-author/skills/documentation-generation-doc-generate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

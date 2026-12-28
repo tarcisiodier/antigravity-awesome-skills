@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "daef0af5-a112-419e-9327-3461e5cf1d40",
+  "path": "plugins/agentic-awesome-skills/skills/jira-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/jira-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

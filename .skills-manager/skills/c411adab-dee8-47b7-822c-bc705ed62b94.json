@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c411adab-dee8-47b7-822c-bc705ed62b94",
+  "path": "skills/ai-crawler-robots-audit",
+  "path_key": "skills/ai-crawler-robots-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

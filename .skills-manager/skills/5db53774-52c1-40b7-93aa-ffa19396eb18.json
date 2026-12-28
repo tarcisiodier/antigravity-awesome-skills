@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5db53774-52c1-40b7-93aa-ffa19396eb18",
+  "path": "skills/it-manager-pro",
+  "path_key": "skills/it-manager-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

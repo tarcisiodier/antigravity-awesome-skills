@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5b1b7754-67de-499f-83e0-9845fa45d58a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/zoho-crm-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/zoho-crm-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

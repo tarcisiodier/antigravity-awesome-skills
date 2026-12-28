@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "73ccef1c-3118-422b-aaab-c33a5aa574da",
+  "path": "skills/mcp-config-guard",
+  "path_key": "skills/mcp-config-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

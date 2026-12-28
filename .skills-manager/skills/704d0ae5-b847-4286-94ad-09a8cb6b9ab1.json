@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "704d0ae5-b847-4286-94ad-09a8cb6b9ab1",
+  "path": "plugins/agentic-awesome-skills/skills/javascript-pro",
+  "path_key": "plugins/agentic-awesome-skills/skills/javascript-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ac6440a4-c985-4e2b-946a-4f0683e5713f",
+  "path": "skills/godot-resources",
+  "path_key": "skills/godot-resources",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

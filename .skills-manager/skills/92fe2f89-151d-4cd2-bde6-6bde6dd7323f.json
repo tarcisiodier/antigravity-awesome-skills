@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "92fe2f89-151d-4cd2-bde6-6bde6dd7323f",
+  "path": "skills/blender-character-archetypes",
+  "path_key": "skills/blender-character-archetypes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

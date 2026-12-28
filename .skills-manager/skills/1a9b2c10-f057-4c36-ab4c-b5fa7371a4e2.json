@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1a9b2c10-f057-4c36-ab4c-b5fa7371a4e2",
+  "path": "skills/seo-checklist-generator",
+  "path_key": "skills/seo-checklist-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

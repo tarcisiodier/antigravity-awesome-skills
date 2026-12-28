@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "54f8825b-c27f-4a75-b42d-b7823931819a",
+  "path": "skills/unreal-niagara",
+  "path_key": "skills/unreal-niagara",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

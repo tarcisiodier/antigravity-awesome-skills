@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cfe6f17d-b903-4e18-8365-ecedef7a8f1d",
+  "path": "skills/aws-cloudtrail",
+  "path_key": "skills/aws-cloudtrail",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

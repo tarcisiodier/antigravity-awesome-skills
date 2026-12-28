@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b2884550-edac-4e06-bef9-138d29c31644",
+  "path": "plugins/agentic-awesome-skills/skills/chatexport-need-miner",
+  "path_key": "plugins/agentic-awesome-skills/skills/chatexport-need-miner",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

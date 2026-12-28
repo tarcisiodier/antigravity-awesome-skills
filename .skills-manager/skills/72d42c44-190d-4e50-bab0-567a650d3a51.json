@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "72d42c44-190d-4e50-bab0-567a650d3a51",
+  "path": "skills/javascript-pro",
+  "path_key": "skills/javascript-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

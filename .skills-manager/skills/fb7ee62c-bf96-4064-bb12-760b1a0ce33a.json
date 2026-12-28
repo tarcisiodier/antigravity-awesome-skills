@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fb7ee62c-bf96-4064-bb12-760b1a0ce33a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/openclaw-local-mac-mini",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/openclaw-local-mac-mini",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4f5900f4-03fb-47cc-a794-7f60a5efaeb4",
+  "path": "plugins/agentic-awesome-skills/skills/salary-wage-accounting",
+  "path_key": "plugins/agentic-awesome-skills/skills/salary-wage-accounting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

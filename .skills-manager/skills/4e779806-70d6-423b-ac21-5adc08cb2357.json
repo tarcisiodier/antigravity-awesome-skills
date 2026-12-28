@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4e779806-70d6-423b-ac21-5adc08cb2357",
+  "path": "plugins/agentic-awesome-skills/skills/product-engineering-competitor-analysis",
+  "path_key": "plugins/agentic-awesome-skills/skills/product-engineering-competitor-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

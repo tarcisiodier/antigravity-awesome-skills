@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b2feca8d-24aa-4acf-953b-4f48fe614442",
+  "path": "plugins/agentic-awesome-skills-claude/skills/reddit-rules-first",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/reddit-rules-first",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

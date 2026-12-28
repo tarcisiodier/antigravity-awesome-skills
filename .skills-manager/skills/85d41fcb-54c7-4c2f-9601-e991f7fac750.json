@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "85d41fcb-54c7-4c2f-9601-e991f7fac750",
+  "path": "skills/super-code/kotlin",
+  "path_key": "skills/super-code/kotlin",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

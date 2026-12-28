@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "85d3f354-4e70-49ed-8736-41d5e5e40557",
+  "path": "plugins/agentic-awesome-skills/skills/issue-grievance-tracker",
+  "path_key": "plugins/agentic-awesome-skills/skills/issue-grievance-tracker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e88049b7-95e9-486b-9c5d-11afd24385c2",
+  "path": "skills/html-form-submit-intent",
+  "path_key": "skills/html-form-submit-intent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

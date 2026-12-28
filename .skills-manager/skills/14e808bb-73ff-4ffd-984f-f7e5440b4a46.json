@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "14e808bb-73ff-4ffd-984f-f7e5440b4a46",
+  "path": "plugins/agentic-awesome-skills-claude/skills/pressplot",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/pressplot",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

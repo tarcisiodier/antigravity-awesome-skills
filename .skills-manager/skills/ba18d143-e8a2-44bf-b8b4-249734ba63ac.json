@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ba18d143-e8a2-44bf-b8b4-249734ba63ac",
+  "path": "plugins/agentic-awesome-skills/skills/azure-search-documents-dotnet",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-search-documents-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

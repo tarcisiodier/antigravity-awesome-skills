@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5f942b41-f19e-4aaf-a6f5-554d87e0cf83",
+  "path": "plugins/agentic-awesome-skills/skills/ai-content-outline-generator",
+  "path_key": "plugins/agentic-awesome-skills/skills/ai-content-outline-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

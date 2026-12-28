@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "73e9a3e2-61cf-45c4-bf66-36639fa8db41",
+  "path": "plugins/agentic-awesome-skills-claude/skills/gxp-validation-csa",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/gxp-validation-csa",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

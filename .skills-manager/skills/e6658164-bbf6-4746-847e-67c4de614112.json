@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e6658164-bbf6-4746-847e-67c4de614112",
+  "path": "skills/cockney",
+  "path_key": "skills/cockney",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7b7618be-8376-4545-84e7-613751c99c5d",
+  "path": "skills/local-seo-audit-checklist",
+  "path_key": "skills/local-seo-audit-checklist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

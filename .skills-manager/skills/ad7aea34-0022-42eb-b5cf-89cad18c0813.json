@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ad7aea34-0022-42eb-b5cf-89cad18c0813",
+  "path": "skills/seo-content-auditor",
+  "path_key": "skills/seo-content-auditor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

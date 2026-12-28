@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2a464150-4032-463f-96cb-0e432fa04f8b",
+  "path": "skills/defi-protocol-templates",
+  "path_key": "skills/defi-protocol-templates",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

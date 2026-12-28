@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f601e04a-f1ea-4a9a-bfaa-16c427a50b35",
+  "path": "skills/security-audit-static",
+  "path_key": "skills/security-audit-static",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

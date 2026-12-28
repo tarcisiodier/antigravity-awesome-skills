@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "25b1050e-0365-4d15-90f0-ea450399f462",
+  "path": "skills/security/aws-security-audit",
+  "path_key": "skills/security/aws-security-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3ffff0d4-1aa5-42d7-91e0-c52a519599a1",
+  "path": "skills/flatpak-sandbox-permission-delta-review",
+  "path_key": "skills/flatpak-sandbox-permission-delta-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

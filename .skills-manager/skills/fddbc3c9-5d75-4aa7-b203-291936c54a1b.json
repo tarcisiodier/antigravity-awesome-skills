@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fddbc3c9-5d75-4aa7-b203-291936c54a1b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/animation-performance",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/animation-performance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

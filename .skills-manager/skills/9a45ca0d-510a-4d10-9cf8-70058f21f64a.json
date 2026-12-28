@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9a45ca0d-510a-4d10-9cf8-70058f21f64a",
+  "path": "plugins/agentic-awesome-skills/skills/screen-reader-testing",
+  "path_key": "plugins/agentic-awesome-skills/skills/screen-reader-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

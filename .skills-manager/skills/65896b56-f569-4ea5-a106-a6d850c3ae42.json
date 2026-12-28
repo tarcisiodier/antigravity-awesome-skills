@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "65896b56-f569-4ea5-a106-a6d850c3ae42",
+  "path": "skills/link-source-categorizer",
+  "path_key": "skills/link-source-categorizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

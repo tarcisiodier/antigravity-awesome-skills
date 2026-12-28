@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "293e106c-6714-4689-b547-4e56cdb9f38d",
+  "path": "plugins/agentic-awesome-skills/skills/azure-containerregistry-py",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-containerregistry-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

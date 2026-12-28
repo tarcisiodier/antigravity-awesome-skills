@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0d435c3f-3a61-4389-a7a1-96f5910fd9c2",
+  "path": "plugins/agentic-awesome-skills/skills/cross-source-metric-reconciliation",
+  "path_key": "plugins/agentic-awesome-skills/skills/cross-source-metric-reconciliation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

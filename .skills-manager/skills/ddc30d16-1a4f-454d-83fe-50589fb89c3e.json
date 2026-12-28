@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ddc30d16-1a4f-454d-83fe-50589fb89c3e",
+  "path": "skills/magic-ui-generator",
+  "path_key": "skills/magic-ui-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

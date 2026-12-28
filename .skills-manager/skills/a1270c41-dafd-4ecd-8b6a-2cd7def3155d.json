@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a1270c41-dafd-4ecd-8b6a-2cd7def3155d",
+  "path": "skills/memory-handoff",
+  "path_key": "skills/memory-handoff",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

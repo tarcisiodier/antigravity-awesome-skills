@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "67781a2d-04ab-4941-809a-55d7417d9c38",
+  "path": "plugins/agentic-awesome-skills-claude/skills/cc-skill-security-review",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/cc-skill-security-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

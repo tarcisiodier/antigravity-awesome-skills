@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f28a7bf7-dfe2-4b9c-827d-f8ca80115ff6",
+  "path": "skills/emil-ui-prototype",
+  "path_key": "skills/emil-ui-prototype",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

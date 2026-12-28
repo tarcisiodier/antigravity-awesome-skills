@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ec0a1948-2d2a-4cb8-9a25-5a336b623b04",
+  "path": "plugins/agentic-bundle-aas-localization-international-growth/skills/content-creator",
+  "path_key": "plugins/agentic-bundle-aas-localization-international-growth/skills/content-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

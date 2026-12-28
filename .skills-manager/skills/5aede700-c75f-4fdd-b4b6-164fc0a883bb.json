@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5aede700-c75f-4fdd-b4b6-164fc0a883bb",
+  "path": "skills/people-data",
+  "path_key": "skills/people-data",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

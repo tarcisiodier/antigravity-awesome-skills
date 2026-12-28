@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "32c311af-5fa1-4b89-91fb-9e90874aa325",
+  "path": "skills/punchtape",
+  "path_key": "skills/punchtape",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

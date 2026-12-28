@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fa3d83b5-8000-4f6c-834e-525feb533202",
+  "path": "plugins/agentic-bundle-aas-ai-product-evaluation-ops/skills/ab-test-setup",
+  "path_key": "plugins/agentic-bundle-aas-ai-product-evaluation-ops/skills/ab-test-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

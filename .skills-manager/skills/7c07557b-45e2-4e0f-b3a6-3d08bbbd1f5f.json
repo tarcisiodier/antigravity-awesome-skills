@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7c07557b-45e2-4e0f-b3a6-3d08bbbd1f5f",
+  "path": "plugins/agentic-awesome-skills/skills/yes-md",
+  "path_key": "plugins/agentic-awesome-skills/skills/yes-md",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

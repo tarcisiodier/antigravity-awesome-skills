@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f1c18426-3884-4e03-9ab0-fc7041f0f1cf",
+  "path": "plugins/agentic-awesome-skills-claude/skills/baseguard",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/baseguard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

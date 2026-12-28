@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "78fd8efb-a7f9-4aaa-b78c-9bff7ec2fc4e",
+  "path": "plugins/agentic-awesome-skills/skills/error-debugging-multi-agent-review",
+  "path_key": "plugins/agentic-awesome-skills/skills/error-debugging-multi-agent-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "adbb0197-eaa7-441d-9b12-ab2b4035b182",
+  "path": "plugins/agentic-bundle-aas-secure-app-builder/skills/django-access-review",
+  "path_key": "plugins/agentic-bundle-aas-secure-app-builder/skills/django-access-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

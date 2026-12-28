@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d104d06e-7918-44d8-aa41-72483c9eb2f7",
+  "path": "plugins/aasb-aas-data-engineering-platform/skills/warehouse",
+  "path_key": "plugins/aasb-aas-data-engineering-platform/skills/warehouse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "64a9b8e1-9dac-46a5-bb06-d813893140ed",
+  "path": "plugins/agentic-awesome-skills/skills/clarvia-aeo-check",
+  "path_key": "plugins/agentic-awesome-skills/skills/clarvia-aeo-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

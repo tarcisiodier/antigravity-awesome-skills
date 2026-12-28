@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3130c818-c034-46fb-b719-8b572142ab96",
+  "path": "plugins/agentic-awesome-skills-claude/skills/canonical-url-builder",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/canonical-url-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0792d8f8-cd94-4510-98b5-f5c2044935da",
+  "path": "plugins/agentic-bundle-aas-accessibility-inclusive-ux/skills/screen-reader-testing",
+  "path_key": "plugins/agentic-bundle-aas-accessibility-inclusive-ux/skills/screen-reader-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

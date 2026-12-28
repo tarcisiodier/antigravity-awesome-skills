@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a3631fef-0ac1-4922-991b-3773238b16fb",
+  "path": "skills/incident-response-smart-fix",
+  "path_key": "skills/incident-response-smart-fix",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

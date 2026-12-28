@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8009c2f5-086d-4989-af70-07d9e64592a1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/gitlab-ci",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/gitlab-ci",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

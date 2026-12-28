@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6dbb4b10-2591-4fdd-95f3-d34d532439da",
+  "path": "skills/animation-vocabulary",
+  "path_key": "skills/animation-vocabulary",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

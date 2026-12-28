@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "565f34a9-b5a0-4c4c-b2a3-d0989c379c64",
+  "path": "skills/competitor-analysis",
+  "path_key": "skills/competitor-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

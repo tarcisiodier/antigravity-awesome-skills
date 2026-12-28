@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ddaf0f48-5459-45df-b12c-55bfcf6d79a3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/security-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/security-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

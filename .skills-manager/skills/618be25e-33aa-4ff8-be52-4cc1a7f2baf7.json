@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "618be25e-33aa-4ff8-be52-4cc1a7f2baf7",
+  "path": "plugins/agentic-awesome-skills/skills/expo-observe",
+  "path_key": "plugins/agentic-awesome-skills/skills/expo-observe",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

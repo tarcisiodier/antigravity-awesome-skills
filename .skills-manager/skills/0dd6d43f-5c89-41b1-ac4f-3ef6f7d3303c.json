@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0dd6d43f-5c89-41b1-ac4f-3ef6f7d3303c",
+  "path": "plugins/agentic-awesome-skills/skills/source-document-filing",
+  "path_key": "plugins/agentic-awesome-skills/skills/source-document-filing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b28381de-cbd9-4b56-ade6-3089f306724c",
+  "path": "plugins/agentic-bundle-aas-automation-builder/skills/hubspot-automation",
+  "path_key": "plugins/agentic-bundle-aas-automation-builder/skills/hubspot-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

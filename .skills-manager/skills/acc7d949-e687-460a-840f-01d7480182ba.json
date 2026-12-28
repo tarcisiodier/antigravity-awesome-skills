@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "acc7d949-e687-460a-840f-01d7480182ba",
+  "path": "skills/cyber-audit",
+  "path_key": "skills/cyber-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

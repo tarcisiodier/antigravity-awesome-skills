@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "600e941d-19c1-4be3-8fef-9ea290f009ae",
+  "path": "skills/pro-motion",
+  "path_key": "skills/pro-motion",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

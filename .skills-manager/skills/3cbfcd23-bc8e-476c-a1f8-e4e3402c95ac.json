@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3cbfcd23-bc8e-476c-a1f8-e4e3402c95ac",
+  "path": "skills/git-submodule-release-archive-coverage",
+  "path_key": "skills/git-submodule-release-archive-coverage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

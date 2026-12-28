@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a9344b60-f455-47c5-855a-958422c70274",
+  "path": "plugins/agentic-awesome-skills-claude/skills/diagnosing-bugs",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/diagnosing-bugs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

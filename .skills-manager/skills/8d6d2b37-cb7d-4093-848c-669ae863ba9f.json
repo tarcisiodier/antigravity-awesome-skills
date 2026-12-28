@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8d6d2b37-cb7d-4093-848c-669ae863ba9f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/multi-agent-patterns",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/multi-agent-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

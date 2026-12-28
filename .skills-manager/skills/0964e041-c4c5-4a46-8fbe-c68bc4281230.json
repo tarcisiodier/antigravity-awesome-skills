@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0964e041-c4c5-4a46-8fbe-c68bc4281230",
+  "path": "skills/figma-designer",
+  "path_key": "skills/figma-designer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

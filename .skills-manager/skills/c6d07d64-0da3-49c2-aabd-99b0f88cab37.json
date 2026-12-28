@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c6d07d64-0da3-49c2-aabd-99b0f88cab37",
+  "path": "skills/ldraw-transmissions",
+  "path_key": "skills/ldraw-transmissions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

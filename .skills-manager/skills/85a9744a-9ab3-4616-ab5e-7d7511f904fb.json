@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "85a9744a-9ab3-4616-ab5e-7d7511f904fb",
+  "path": "skills/plaid-fintech",
+  "path_key": "skills/plaid-fintech",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

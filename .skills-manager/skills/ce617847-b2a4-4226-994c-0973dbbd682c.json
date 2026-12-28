@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ce617847-b2a4-4226-994c-0973dbbd682c",
+  "path": "plugins/agentic-awesome-skills/skills/music-for-robots",
+  "path_key": "plugins/agentic-awesome-skills/skills/music-for-robots",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

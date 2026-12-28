@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f18729d1-2875-4a83-ac13-8ae0c77835c3",
+  "path": "skills/rag-observability-evals",
+  "path_key": "skills/rag-observability-evals",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

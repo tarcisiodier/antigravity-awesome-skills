@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3f5be853-b10d-4cb6-9aae-48dc4b488576",
+  "path": "skills/keyword-placement-highlighter",
+  "path_key": "skills/keyword-placement-highlighter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

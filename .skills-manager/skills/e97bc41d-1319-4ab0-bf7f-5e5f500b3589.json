@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e97bc41d-1319-4ab0-bf7f-5e5f500b3589",
+  "path": "plugins/agentic-awesome-skills-claude/skills/brave-man",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/brave-man",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

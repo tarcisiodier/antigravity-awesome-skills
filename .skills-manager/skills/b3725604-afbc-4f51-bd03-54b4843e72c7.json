@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b3725604-afbc-4f51-bd03-54b4843e72c7",
+  "path": "plugins/aasb-aas-python-api-builder/skills/python-testing-patterns",
+  "path_key": "plugins/aasb-aas-python-api-builder/skills/python-testing-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

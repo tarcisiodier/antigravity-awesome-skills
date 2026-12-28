@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "18bab2e0-44f4-4e5a-b4ef-1aa0dad37911",
+  "path": "skills/nexrad-radar-visualization",
+  "path_key": "skills/nexrad-radar-visualization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

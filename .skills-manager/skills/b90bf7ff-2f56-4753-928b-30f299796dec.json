@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b90bf7ff-2f56-4753-928b-30f299796dec",
+  "path": "skills/sveltekit",
+  "path_key": "skills/sveltekit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

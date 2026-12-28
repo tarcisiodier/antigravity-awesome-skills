@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef788f06-f09d-4872-9492-5c87cd95e5b4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/kickinpon",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/kickinpon",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "057018b7-25ae-439e-a737-908d1a450c6a",
+  "path": "plugins/agentic-awesome-skills/skills/vector-database-ops",
+  "path_key": "plugins/agentic-awesome-skills/skills/vector-database-ops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

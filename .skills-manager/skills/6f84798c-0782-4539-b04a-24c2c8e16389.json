@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6f84798c-0782-4539-b04a-24c2c8e16389",
+  "path": "plugins/agentic-bundle-aas-marketing-seo-growth/skills/email-sequence",
+  "path_key": "plugins/agentic-bundle-aas-marketing-seo-growth/skills/email-sequence",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

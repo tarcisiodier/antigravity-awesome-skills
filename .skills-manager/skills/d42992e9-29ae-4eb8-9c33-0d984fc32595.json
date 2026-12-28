@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d42992e9-29ae-4eb8-9c33-0d984fc32595",
+  "path": "skills/conductor-status",
+  "path_key": "skills/conductor-status",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

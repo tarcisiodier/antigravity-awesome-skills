@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "87cbec6e-3834-413b-aca0-1de6c3d8faa6",
+  "path": "skills/polis-protocol",
+  "path_key": "skills/polis-protocol",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

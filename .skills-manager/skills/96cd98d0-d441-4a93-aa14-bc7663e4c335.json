@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "96cd98d0-d441-4a93-aa14-bc7663e4c335",
+  "path": "plugins/agentic-awesome-skills-claude/skills/skin-health-analyzer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/skin-health-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c6a5ce2c-4e69-4bc7-9ed0-95fae88ddfdd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/convex-backend",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/convex-backend",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

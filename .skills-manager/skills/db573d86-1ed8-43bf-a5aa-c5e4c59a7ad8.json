@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "db573d86-1ed8-43bf-a5aa-c5e4c59a7ad8",
+  "path": "skills/blender-voxel-style",
+  "path_key": "skills/blender-voxel-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

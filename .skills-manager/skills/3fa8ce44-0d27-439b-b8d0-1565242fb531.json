@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3fa8ce44-0d27-439b-b8d0-1565242fb531",
+  "path": "plugins/agentic-bundle-aas-documents-presentations/skills/doc-coauthoring",
+  "path_key": "plugins/agentic-bundle-aas-documents-presentations/skills/doc-coauthoring",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

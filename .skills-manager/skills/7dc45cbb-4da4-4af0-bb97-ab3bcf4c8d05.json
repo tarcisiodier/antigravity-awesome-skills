@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7dc45cbb-4da4-4af0-bb97-ab3bcf4c8d05",
+  "path": "plugins/agentic-awesome-skills/skills/x402-express-wrapper",
+  "path_key": "plugins/agentic-awesome-skills/skills/x402-express-wrapper",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

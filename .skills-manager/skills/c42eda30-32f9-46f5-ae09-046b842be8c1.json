@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c42eda30-32f9-46f5-ae09-046b842be8c1",
+  "path": "plugins/agentic-awesome-skills/skills/parcel-coupon",
+  "path_key": "plugins/agentic-awesome-skills/skills/parcel-coupon",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

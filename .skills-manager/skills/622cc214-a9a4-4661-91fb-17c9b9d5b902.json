@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "622cc214-a9a4-4661-91fb-17c9b9d5b902",
+  "path": "skills/pkg-config-static-link-closure-testing",
+  "path_key": "skills/pkg-config-static-link-closure-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

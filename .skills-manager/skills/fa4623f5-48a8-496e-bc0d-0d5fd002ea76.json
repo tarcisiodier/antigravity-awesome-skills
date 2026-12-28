@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fa4623f5-48a8-496e-bc0d-0d5fd002ea76",
+  "path": "plugins/agentic-bundle-oss-maintainer/skills/commit",
+  "path_key": "plugins/agentic-bundle-oss-maintainer/skills/commit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

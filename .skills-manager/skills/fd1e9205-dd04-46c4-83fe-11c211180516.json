@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fd1e9205-dd04-46c4-83fe-11c211180516",
+  "path": "skills/git-lfs-pointer-payload-audit",
+  "path_key": "skills/git-lfs-pointer-payload-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8a54dd3c-2cdb-4354-b9a5-427bca7defee",
+  "path": "plugins/agentic-bundle-aas-devops-cloud/skills/incident-responder",
+  "path_key": "plugins/agentic-bundle-aas-devops-cloud/skills/incident-responder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

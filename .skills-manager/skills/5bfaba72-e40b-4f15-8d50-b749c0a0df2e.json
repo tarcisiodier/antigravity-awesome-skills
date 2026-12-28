@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5bfaba72-e40b-4f15-8d50-b749c0a0df2e",
+  "path": "skills/server-management",
+  "path_key": "skills/server-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

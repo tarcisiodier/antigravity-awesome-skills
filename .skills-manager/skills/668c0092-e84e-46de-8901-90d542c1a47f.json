@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "668c0092-e84e-46de-8901-90d542c1a47f",
+  "path": "plugins/aasb-commerce-payments/skills/plaid-fintech",
+  "path_key": "plugins/aasb-commerce-payments/skills/plaid-fintech",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

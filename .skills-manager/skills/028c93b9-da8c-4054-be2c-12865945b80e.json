@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "028c93b9-da8c-4054-be2c-12865945b80e",
+  "path": "plugins/agentic-awesome-skills/skills/design-philosophy",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-philosophy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

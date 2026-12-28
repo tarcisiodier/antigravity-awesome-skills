@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f1584205-932a-42d8-b6c2-e80da343b6a7",
+  "path": "skills/webrouter-browser",
+  "path_key": "skills/webrouter-browser",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

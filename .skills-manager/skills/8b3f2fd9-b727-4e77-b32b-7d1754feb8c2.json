@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8b3f2fd9-b727-4e77-b32b-7d1754feb8c2",
+  "path": "skills/backend-development-feature-development",
+  "path_key": "skills/backend-development-feature-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

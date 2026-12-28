@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1171433e-b403-4634-a558-b4c2344ac558",
+  "path": "plugins/agentic-awesome-skills/skills/apify-generate-output-schema",
+  "path_key": "plugins/agentic-awesome-skills/skills/apify-generate-output-schema",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

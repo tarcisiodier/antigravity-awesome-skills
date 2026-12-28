@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "61736dbf-43c6-473d-82d3-cf9ff8cbb72b",
+  "path": "skills/design-it/retro-design",
+  "path_key": "skills/design-it/retro-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7eb4f16b-c20f-46dd-93b6-93934c21e0df",
+  "path": "skills/social-proof-architect",
+  "path_key": "skills/social-proof-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "095a7cbb-8a23-4401-bbb8-c8d7c575ad20",
+  "path": "plugins/agentic-awesome-skills-claude/skills/remove-animations",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/remove-animations",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

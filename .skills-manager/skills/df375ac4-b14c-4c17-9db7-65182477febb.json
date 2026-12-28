@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "df375ac4-b14c-4c17-9db7-65182477febb",
+  "path": "skills/product-design-harness",
+  "path_key": "skills/product-design-harness",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

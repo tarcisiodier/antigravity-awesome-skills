@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "45fcaca5-0552-4001-96ee-1fbea3ac6e92",
+  "path": "plugins/agentic-bundle-aas-agent-mcp-builder/skills/skill-security-audit",
+  "path_key": "plugins/agentic-bundle-aas-agent-mcp-builder/skills/skill-security-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

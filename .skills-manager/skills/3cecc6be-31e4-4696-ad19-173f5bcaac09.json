@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3cecc6be-31e4-4696-ad19-173f5bcaac09",
+  "path": "skills/linear-claude-skill",
+  "path_key": "skills/linear-claude-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

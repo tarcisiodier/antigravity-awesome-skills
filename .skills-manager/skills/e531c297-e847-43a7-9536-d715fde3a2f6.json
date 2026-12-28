@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e531c297-e847-43a7-9536-d715fde3a2f6",
+  "path": "skills/penetration-testing",
+  "path_key": "skills/penetration-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

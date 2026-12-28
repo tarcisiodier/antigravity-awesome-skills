@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c379308e-b58f-4a02-89aa-fb1aad824e11",
+  "path": "plugins/agentic-awesome-skills-claude/skills/game-development/mobile-games",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/game-development/mobile-games",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

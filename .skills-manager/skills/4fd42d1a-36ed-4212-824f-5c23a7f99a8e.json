@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4fd42d1a-36ed-4212-824f-5c23a7f99a8e",
+  "path": "skills/cutline-drops",
+  "path_key": "skills/cutline-drops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

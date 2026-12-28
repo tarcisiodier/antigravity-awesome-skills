@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fc44b09f-eced-49ad-9a09-5db962671e99",
+  "path": "skills/ffmpeg-lufs-voiceover-mastering",
+  "path_key": "skills/ffmpeg-lufs-voiceover-mastering",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

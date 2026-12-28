@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "30cc3dd8-ac48-486f-8667-78922d9cf7bc",
+  "path": "skills/neon-postgres-egress-optimizer",
+  "path_key": "skills/neon-postgres-egress-optimizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

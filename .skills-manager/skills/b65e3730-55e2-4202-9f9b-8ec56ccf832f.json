@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b65e3730-55e2-4202-9f9b-8ec56ccf832f",
+  "path": "plugins/agentic-awesome-skills/skills/doc2math",
+  "path_key": "plugins/agentic-awesome-skills/skills/doc2math",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

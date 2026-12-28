@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f346a1a8-caf7-4842-8336-b8ea1b242360",
+  "path": "plugins/agentic-awesome-skills/skills/android-apk-split-signing-consistency-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/android-apk-split-signing-consistency-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

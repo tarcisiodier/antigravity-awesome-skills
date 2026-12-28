@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "102dd8da-57a0-4be7-8187-f128a8ec2949",
+  "path": "plugins/agentic-awesome-skills-claude/skills/threejs-animation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/threejs-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

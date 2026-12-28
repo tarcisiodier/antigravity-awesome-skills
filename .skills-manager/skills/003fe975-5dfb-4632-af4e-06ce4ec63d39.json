@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "003fe975-5dfb-4632-af4e-06ce4ec63d39",
+  "path": "plugins/aasb-aas-devops-cloud/skills/bash-linux",
+  "path_key": "plugins/aasb-aas-devops-cloud/skills/bash-linux",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

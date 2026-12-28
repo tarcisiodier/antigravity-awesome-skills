@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d60b0f08-5cc8-4c42-b2b5-656c911026cf",
+  "path": "skills/deepapi",
+  "path_key": "skills/deepapi",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

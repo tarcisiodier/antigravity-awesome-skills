@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d3bf713e-1374-49a7-af94-e98fef2cca3c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/tiktok-slideshows",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/tiktok-slideshows",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e9b9529f-21be-42b5-9278-6c77102edc6b",
+  "path": "skills/independent-review",
+  "path_key": "skills/independent-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

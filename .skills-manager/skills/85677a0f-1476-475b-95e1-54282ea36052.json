@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "85677a0f-1476-475b-95e1-54282ea36052",
+  "path": "plugins/agentic-awesome-skills/skills/azure-maps-search-dotnet",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-maps-search-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

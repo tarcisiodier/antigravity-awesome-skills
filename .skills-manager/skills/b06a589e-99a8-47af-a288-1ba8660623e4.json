@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b06a589e-99a8-47af-a288-1ba8660623e4",
+  "path": "plugins/agentic-awesome-skills/skills/finetune-llm",
+  "path_key": "plugins/agentic-awesome-skills/skills/finetune-llm",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

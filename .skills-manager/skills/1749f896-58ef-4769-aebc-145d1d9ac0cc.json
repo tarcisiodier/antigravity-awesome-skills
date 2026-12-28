@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1749f896-58ef-4769-aebc-145d1d9ac0cc",
+  "path": "skills/helm-charts",
+  "path_key": "skills/helm-charts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "16cb00ad-199d-421f-abbf-39b99656fa2c",
+  "path": "plugins/agentic-awesome-skills/skills/vllm-server",
+  "path_key": "plugins/agentic-awesome-skills/skills/vllm-server",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

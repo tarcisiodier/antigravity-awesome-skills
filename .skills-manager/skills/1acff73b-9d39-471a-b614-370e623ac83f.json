@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1acff73b-9d39-471a-b614-370e623ac83f",
+  "path": "skills/vpn-setup",
+  "path_key": "skills/vpn-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

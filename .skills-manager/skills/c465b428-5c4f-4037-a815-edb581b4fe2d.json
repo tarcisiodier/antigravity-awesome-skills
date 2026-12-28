@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c465b428-5c4f-4037-a815-edb581b4fe2d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/flowhunt-skill",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/flowhunt-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

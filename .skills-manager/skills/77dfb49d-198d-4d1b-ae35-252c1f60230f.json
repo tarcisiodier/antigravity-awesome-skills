@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "77dfb49d-198d-4d1b-ae35-252c1f60230f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/wordpress-centric-high-seo-optimized-blogwriting-skill",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/wordpress-centric-high-seo-optimized-blogwriting-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d74a219c-90bd-45a8-8dd9-deb7af1479e7",
+  "path": "plugins/agentic-awesome-skills/skills/client-secret-exposure-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/client-secret-exposure-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

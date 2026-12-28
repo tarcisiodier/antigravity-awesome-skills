@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "47989229-1b30-4b7d-9794-b13414a6f3e5",
+  "path": "plugins/agentic-awesome-skills/skills/lightweight-charts-react-components",
+  "path_key": "plugins/agentic-awesome-skills/skills/lightweight-charts-react-components",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

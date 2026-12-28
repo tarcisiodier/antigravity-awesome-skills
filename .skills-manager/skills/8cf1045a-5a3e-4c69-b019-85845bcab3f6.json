@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8cf1045a-5a3e-4c69-b019-85845bcab3f6",
+  "path": "plugins/agentic-awesome-skills/skills/design-it/layered-design",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-it/layered-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d5fc480b-34be-48d1-b130-7de9ec85c4eb",
+  "path": "skills/worktable-mcp",
+  "path_key": "skills/worktable-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

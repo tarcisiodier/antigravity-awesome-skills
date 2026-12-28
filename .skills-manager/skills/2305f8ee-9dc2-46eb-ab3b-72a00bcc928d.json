@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2305f8ee-9dc2-46eb-ab3b-72a00bcc928d",
+  "path": "plugins/agentic-awesome-skills/skills/trpc-fullstack",
+  "path_key": "plugins/agentic-awesome-skills/skills/trpc-fullstack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

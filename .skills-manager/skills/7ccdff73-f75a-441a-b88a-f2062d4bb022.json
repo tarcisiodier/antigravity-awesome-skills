@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7ccdff73-f75a-441a-b88a-f2062d4bb022",
+  "path": "skills/content-coverage",
+  "path_key": "skills/content-coverage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

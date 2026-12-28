@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c2c7bbfe-8802-4378-b4a3-607fccd8351d",
+  "path": "skills/jenkins",
+  "path_key": "skills/jenkins",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

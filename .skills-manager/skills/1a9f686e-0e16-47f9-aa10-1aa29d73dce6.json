@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1a9f686e-0e16-47f9-aa10-1aa29d73dce6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-search-documents-ts",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-search-documents-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

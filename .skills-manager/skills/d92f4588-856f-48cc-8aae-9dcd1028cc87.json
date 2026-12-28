@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d92f4588-856f-48cc-8aae-9dcd1028cc87",
+  "path": "skills/interactive-portfolio",
+  "path_key": "skills/interactive-portfolio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

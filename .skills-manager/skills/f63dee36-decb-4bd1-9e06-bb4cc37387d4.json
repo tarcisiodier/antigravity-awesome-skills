@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f63dee36-decb-4bd1-9e06-bb4cc37387d4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/segment-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/segment-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

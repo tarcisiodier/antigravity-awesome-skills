@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "07f6e75f-d469-4dd4-9379-de2d29062b3d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hugging-face-trackio",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hugging-face-trackio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

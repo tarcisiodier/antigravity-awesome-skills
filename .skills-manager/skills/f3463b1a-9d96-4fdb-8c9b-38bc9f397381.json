@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f3463b1a-9d96-4fdb-8c9b-38bc9f397381",
+  "path": "skills/stellar-asset-clawback-compliance",
+  "path_key": "skills/stellar-asset-clawback-compliance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

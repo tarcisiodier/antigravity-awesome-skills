@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "acd953ee-3ffe-407c-af6b-abae066e7322",
+  "path": "plugins/agentic-awesome-skills-claude/skills/geo-keyword-expansion-tool",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/geo-keyword-expansion-tool",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

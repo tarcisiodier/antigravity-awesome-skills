@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "83a72ca4-aacb-4c7e-bcca-14cf02d96f99",
+  "path": "plugins/aasb-aas-observability-ir/skills/on-call-handoff-patterns",
+  "path_key": "plugins/aasb-aas-observability-ir/skills/on-call-handoff-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

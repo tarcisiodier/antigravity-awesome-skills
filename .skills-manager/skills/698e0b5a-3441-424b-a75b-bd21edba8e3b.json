@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "698e0b5a-3441-424b-a75b-bd21edba8e3b",
+  "path": "skills/geo-brand-mentions",
+  "path_key": "skills/geo-brand-mentions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

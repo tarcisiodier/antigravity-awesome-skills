@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a2330840-5826-4bf1-b14c-1bf53506ab81",
+  "path": "plugins/agentic-awesome-skills/skills/kdp-latex-book-typesetting",
+  "path_key": "plugins/agentic-awesome-skills/skills/kdp-latex-book-typesetting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

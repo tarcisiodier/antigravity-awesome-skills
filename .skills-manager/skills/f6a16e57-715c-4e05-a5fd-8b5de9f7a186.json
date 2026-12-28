@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f6a16e57-715c-4e05-a5fd-8b5de9f7a186",
+  "path": "skills/whatsapp-automation",
+  "path_key": "skills/whatsapp-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

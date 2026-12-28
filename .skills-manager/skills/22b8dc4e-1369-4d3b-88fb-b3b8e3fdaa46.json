@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "22b8dc4e-1369-4d3b-88fb-b3b8e3fdaa46",
+  "path": "skills/buddy-program-manager",
+  "path_key": "skills/buddy-program-manager",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

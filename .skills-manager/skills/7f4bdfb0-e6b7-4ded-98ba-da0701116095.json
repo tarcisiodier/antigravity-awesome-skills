@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7f4bdfb0-e6b7-4ded-98ba-da0701116095",
+  "path": "plugins/agentic-awesome-skills/skills/unreal-cpp-gameplay",
+  "path_key": "plugins/agentic-awesome-skills/skills/unreal-cpp-gameplay",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

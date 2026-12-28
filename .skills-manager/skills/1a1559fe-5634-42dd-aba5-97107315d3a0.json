@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1a1559fe-5634-42dd-aba5-97107315d3a0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-servicebus-dotnet",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-servicebus-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

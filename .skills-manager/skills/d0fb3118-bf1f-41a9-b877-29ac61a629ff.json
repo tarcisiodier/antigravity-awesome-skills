@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d0fb3118-bf1f-41a9-b877-29ac61a629ff",
+  "path": "skills/dialectic-citation-guard",
+  "path_key": "skills/dialectic-citation-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

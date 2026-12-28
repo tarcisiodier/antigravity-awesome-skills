@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "42bd5b4d-7276-4998-a467-c99d9ad0e782",
+  "path": "plugins/agentic-awesome-skills/skills/blue-green-deploy",
+  "path_key": "plugins/agentic-awesome-skills/skills/blue-green-deploy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

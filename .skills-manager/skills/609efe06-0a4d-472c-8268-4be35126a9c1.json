@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "609efe06-0a4d-472c-8268-4be35126a9c1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/observability-and-instrumentation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/observability-and-instrumentation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

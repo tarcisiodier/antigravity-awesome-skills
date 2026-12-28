@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "735d52e0-3c86-4893-98e8-f0948456261e",
+  "path": "skills/drizzle-migration-conflict",
+  "path_key": "skills/drizzle-migration-conflict",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

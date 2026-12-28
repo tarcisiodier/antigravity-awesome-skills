@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5cb883df-e29c-43e0-b5d6-a7131c38de39",
+  "path": "plugins/agentic-awesome-skills-claude/skills/create-game-assets",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/create-game-assets",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "948b057d-ff93-470e-8fb5-5144431c2fe7",
+  "path": "skills/observability-engineer",
+  "path_key": "skills/observability-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

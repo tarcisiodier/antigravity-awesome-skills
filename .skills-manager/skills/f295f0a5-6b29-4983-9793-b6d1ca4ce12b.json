@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f295f0a5-6b29-4983-9793-b6d1ca4ce12b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/code-refactoring-context-restore",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/code-refactoring-context-restore",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

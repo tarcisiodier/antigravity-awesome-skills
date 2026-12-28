@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "91fe6507-6419-4bd5-ba95-c19f24d6e0e8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/stripe-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/stripe-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

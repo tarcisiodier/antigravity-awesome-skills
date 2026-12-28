@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0feba7e8-a880-4133-be76-ac23506d987b",
+  "path": "skills/openapi-spec-generator",
+  "path_key": "skills/openapi-spec-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fd3824f3-2a1c-4aef-930f-e17acc93953f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/jobgpt",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/jobgpt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

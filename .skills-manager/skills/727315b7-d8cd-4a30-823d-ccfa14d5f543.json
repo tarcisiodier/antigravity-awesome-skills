@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "727315b7-d8cd-4a30-823d-ccfa14d5f543",
+  "path": "plugins/agentic-awesome-skills-claude/skills/fact-check-x-complete",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/fact-check-x-complete",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1e3e34dc-fd60-404c-b852-4b41f6b09963",
+  "path": "plugins/agentic-awesome-skills-claude/skills/recallmax",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/recallmax",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "62da03c4-a05f-4333-b7f2-5a168b946a6c",
+  "path": "plugins/agentic-awesome-skills/skills/hosted-agents-v2-py",
+  "path_key": "plugins/agentic-awesome-skills/skills/hosted-agents-v2-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

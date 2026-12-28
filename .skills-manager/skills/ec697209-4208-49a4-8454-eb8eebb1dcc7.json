@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ec697209-4208-49a4-8454-eb8eebb1dcc7",
+  "path": "skills/shopify-automation",
+  "path_key": "skills/shopify-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

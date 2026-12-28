@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a67eb666-4b0b-49f1-8592-8220530d3400",
+  "path": "plugins/agentic-awesome-skills/skills/basecamp-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/basecamp-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

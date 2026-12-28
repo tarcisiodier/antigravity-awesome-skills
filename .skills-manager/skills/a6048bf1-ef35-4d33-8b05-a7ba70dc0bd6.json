@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a6048bf1-ef35-4d33-8b05-a7ba70dc0bd6",
+  "path": "skills/market-segments",
+  "path_key": "skills/market-segments",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

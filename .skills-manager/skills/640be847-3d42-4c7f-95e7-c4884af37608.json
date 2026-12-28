@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "640be847-3d42-4c7f-95e7-c4884af37608",
+  "path": "skills/github-actions-debugger",
+  "path_key": "skills/github-actions-debugger",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

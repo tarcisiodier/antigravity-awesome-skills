@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "25f9dab2-f8d2-440a-92d3-8ac9b022f878",
+  "path": "skills/ui-lint",
+  "path_key": "skills/ui-lint",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

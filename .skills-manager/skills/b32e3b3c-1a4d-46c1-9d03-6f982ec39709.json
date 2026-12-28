@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b32e3b3c-1a4d-46c1-9d03-6f982ec39709",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ios-screens",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ios-screens",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

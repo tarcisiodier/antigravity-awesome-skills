@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0aea6bc2-f1b6-4bf3-8c28-a046b208d15b",
+  "path": "plugins/agentic-awesome-skills/skills/accint-solve",
+  "path_key": "plugins/agentic-awesome-skills/skills/accint-solve",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

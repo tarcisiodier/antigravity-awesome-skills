@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c64e73cd-0d97-4c5f-b239-48f28a4bb1b8",
+  "path": "skills/xdg-autostart-entry-selection-audit",
+  "path_key": "skills/xdg-autostart-entry-selection-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

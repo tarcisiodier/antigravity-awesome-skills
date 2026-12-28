@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "be3d18a4-6b11-45d6-b31f-65249b7153a3",
+  "path": "skills/microsoft-azure-webjobs-extensions-authentication-events-dotnet",
+  "path_key": "skills/microsoft-azure-webjobs-extensions-authentication-events-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

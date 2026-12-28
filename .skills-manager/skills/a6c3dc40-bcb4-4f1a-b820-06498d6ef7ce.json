@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a6c3dc40-bcb4-4f1a-b820-06498d6ef7ce",
+  "path": "plugins/agentic-awesome-skills-claude/skills/polars",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/polars",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

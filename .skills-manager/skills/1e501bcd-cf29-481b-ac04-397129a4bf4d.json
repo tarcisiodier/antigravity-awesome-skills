@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1e501bcd-cf29-481b-ac04-397129a4bf4d",
+  "path": "skills/tcm-constitution-analyzer",
+  "path_key": "skills/tcm-constitution-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

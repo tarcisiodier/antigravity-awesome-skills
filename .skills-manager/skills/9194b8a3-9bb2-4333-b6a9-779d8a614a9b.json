@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9194b8a3-9bb2-4333-b6a9-779d8a614a9b",
+  "path": "skills/canonical-url-builder",
+  "path_key": "skills/canonical-url-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

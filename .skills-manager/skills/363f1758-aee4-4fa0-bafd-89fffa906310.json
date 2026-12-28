@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "363f1758-aee4-4fa0-bafd-89fffa906310",
+  "path": "plugins/agentic-bundle-aas-qa-test-automation/skills/systematic-debugging",
+  "path_key": "plugins/agentic-bundle-aas-qa-test-automation/skills/systematic-debugging",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

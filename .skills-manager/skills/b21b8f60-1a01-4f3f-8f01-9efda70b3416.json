@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b21b8f60-1a01-4f3f-8f01-9efda70b3416",
+  "path": "plugins/agentic-awesome-skills/skills/last30days",
+  "path_key": "plugins/agentic-awesome-skills/skills/last30days",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

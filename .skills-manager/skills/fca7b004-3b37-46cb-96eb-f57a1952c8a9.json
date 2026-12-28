@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fca7b004-3b37-46cb-96eb-f57a1952c8a9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/postcapy",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/postcapy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ca0d1a29-2354-4f37-8197-88ef95a46de1",
+  "path": "skills/trtc-voice-ai-starter",
+  "path_key": "skills/trtc-voice-ai-starter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

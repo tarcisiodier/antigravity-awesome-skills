@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b26a1bb1-21a0-4ade-ad39-28cb05b2cb7f",
+  "path": "plugins/agentic-awesome-skills/skills/what-could-break",
+  "path_key": "plugins/agentic-awesome-skills/skills/what-could-break",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

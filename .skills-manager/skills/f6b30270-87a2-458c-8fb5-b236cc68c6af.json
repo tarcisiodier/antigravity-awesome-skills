@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f6b30270-87a2-458c-8fb5-b236cc68c6af",
+  "path": "plugins/agentic-awesome-skills/skills/manim",
+  "path_key": "plugins/agentic-awesome-skills/skills/manim",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

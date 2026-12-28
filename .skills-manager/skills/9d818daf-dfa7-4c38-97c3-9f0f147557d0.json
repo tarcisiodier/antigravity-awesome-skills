@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9d818daf-dfa7-4c38-97c3-9f0f147557d0",
+  "path": "skills/ikea-style-manual",
+  "path_key": "skills/ikea-style-manual",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "23ec3521-cb8f-4bdb-afdb-2f47e21db33f",
+  "path": "skills/hierarchical-agent-memory",
+  "path_key": "skills/hierarchical-agent-memory",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

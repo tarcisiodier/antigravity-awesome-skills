@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fbba5e91-b280-4eff-adf9-86c1c3581007",
+  "path": "skills/grpc-golang",
+  "path_key": "skills/grpc-golang",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

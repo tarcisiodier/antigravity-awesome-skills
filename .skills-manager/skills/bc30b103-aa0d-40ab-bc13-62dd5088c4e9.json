@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bc30b103-aa0d-40ab-bc13-62dd5088c4e9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/gbp-local-seo-intent",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/gbp-local-seo-intent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

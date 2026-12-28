@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3d498128-2e50-4afb-962b-3dfc0202ffbf",
+  "path": "plugins/agentic-awesome-skills-claude/skills/boring-marketing-first-screen-check",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/boring-marketing-first-screen-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

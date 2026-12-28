@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7bbbfe8c-c059-428b-a316-bcfc9b126e9b",
+  "path": "skills/reel-breakdown",
+  "path_key": "skills/reel-breakdown",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "78505594-ca2f-4783-9c77-b01984bce1c8",
+  "path": "skills/advogado-criminal",
+  "path_key": "skills/advogado-criminal",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

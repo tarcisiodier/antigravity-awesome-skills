@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bd20b746-9127-4edd-83ac-4b8e9fd06b79",
+  "path": "skills/m365-agents-py",
+  "path_key": "skills/m365-agents-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1eaacec5-b562-4963-b6b9-83281b42ea62",
+  "path": "plugins/agentic-awesome-skills-claude/skills/opentype-fvar-axis-instance-validation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/opentype-fvar-axis-instance-validation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "16d48dda-9e1a-4fe4-b640-707312298b4c",
+  "path": "skills/effective-agent-skills",
+  "path_key": "skills/effective-agent-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

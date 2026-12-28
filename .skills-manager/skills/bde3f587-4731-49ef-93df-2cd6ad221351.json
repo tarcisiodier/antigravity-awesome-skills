@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bde3f587-4731-49ef-93df-2cd6ad221351",
+  "path": "skills/dataforseo-serp",
+  "path_key": "skills/dataforseo-serp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

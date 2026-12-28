@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c1f0b7c1-2d92-477a-9b13-c87f2c7482a0",
+  "path": "plugins/agentic-awesome-skills/skills/prometheus-alert-rule-testing",
+  "path_key": "plugins/agentic-awesome-skills/skills/prometheus-alert-rule-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

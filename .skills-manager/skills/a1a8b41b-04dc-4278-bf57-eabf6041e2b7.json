@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a1a8b41b-04dc-4278-bf57-eabf6041e2b7",
+  "path": "skills/brand-perception-psychologist",
+  "path_key": "skills/brand-perception-psychologist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

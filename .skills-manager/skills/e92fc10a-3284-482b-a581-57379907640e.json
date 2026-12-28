@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e92fc10a-3284-482b-a581-57379907640e",
+  "path": "plugins/agentic-awesome-skills/skills/ldraw-connectors-and-snapping",
+  "path_key": "plugins/agentic-awesome-skills/skills/ldraw-connectors-and-snapping",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

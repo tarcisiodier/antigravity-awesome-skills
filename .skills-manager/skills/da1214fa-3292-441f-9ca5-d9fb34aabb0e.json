@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "da1214fa-3292-441f-9ca5-d9fb34aabb0e",
+  "path": "plugins/agentic-awesome-skills/skills/openhook",
+  "path_key": "plugins/agentic-awesome-skills/skills/openhook",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

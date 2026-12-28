@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2f7ee2fa-b991-48a4-9794-813d14e10231",
+  "path": "plugins/agentic-awesome-skills/skills/n8n-node-configuration",
+  "path_key": "plugins/agentic-awesome-skills/skills/n8n-node-configuration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

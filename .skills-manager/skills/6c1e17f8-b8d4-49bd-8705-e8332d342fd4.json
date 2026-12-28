@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6c1e17f8-b8d4-49bd-8705-e8332d342fd4",
+  "path": "plugins/agentic-awesome-skills/skills/remotion-license",
+  "path_key": "plugins/agentic-awesome-skills/skills/remotion-license",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

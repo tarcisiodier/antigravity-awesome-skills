@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bc9875c4-7c70-4645-b051-414b483db21c",
+  "path": "skills/codex-fable5",
+  "path_key": "skills/codex-fable5",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

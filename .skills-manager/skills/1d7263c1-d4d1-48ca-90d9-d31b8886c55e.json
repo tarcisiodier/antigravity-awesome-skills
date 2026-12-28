@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1d7263c1-d4d1-48ca-90d9-d31b8886c55e",
+  "path": "plugins/agentic-awesome-skills/skills/cooper-email",
+  "path_key": "plugins/agentic-awesome-skills/skills/cooper-email",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

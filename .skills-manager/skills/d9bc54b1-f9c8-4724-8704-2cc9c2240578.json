@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d9bc54b1-f9c8-4724-8704-2cc9c2240578",
+  "path": "skills/super-code/ruby",
+  "path_key": "skills/super-code/ruby",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

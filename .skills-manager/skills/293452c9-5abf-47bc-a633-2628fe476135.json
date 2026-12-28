@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "293452c9-5abf-47bc-a633-2628fe476135",
+  "path": "skills/ai-analyzer",
+  "path_key": "skills/ai-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

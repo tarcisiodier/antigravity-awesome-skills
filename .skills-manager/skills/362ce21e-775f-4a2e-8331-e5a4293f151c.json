@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "362ce21e-775f-4a2e-8331-e5a4293f151c",
+  "path": "plugins/agentic-awesome-skills/skills/helium-mcp",
+  "path_key": "plugins/agentic-awesome-skills/skills/helium-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

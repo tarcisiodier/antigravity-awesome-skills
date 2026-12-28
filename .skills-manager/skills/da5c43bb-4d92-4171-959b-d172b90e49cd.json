@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "da5c43bb-4d92-4171-959b-d172b90e49cd",
+  "path": "skills/create-game-assets",
+  "path_key": "skills/create-game-assets",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

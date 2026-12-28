@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2e7e1c9d-1434-4cd0-ae15-3dbc4e739785",
+  "path": "plugins/agentic-awesome-skills-claude/skills/rust-utf8-incremental-decoding",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/rust-utf8-incremental-decoding",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

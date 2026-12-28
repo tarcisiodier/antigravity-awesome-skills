@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cffba7a6-6cf1-4bf5-830c-d5cd0c8468c3",
+  "path": "plugins/agentic-bundle-web-app/skills/frontend-api-integration-patterns",
+  "path_key": "plugins/agentic-bundle-web-app/skills/frontend-api-integration-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

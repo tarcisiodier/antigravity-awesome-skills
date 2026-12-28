@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fa05cbc7-1b0a-4b4e-a109-dd58bda0ad31",
+  "path": "skills/geo-schema",
+  "path_key": "skills/geo-schema",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

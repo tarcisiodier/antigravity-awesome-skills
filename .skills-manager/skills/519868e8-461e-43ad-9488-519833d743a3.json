@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "519868e8-461e-43ad-9488-519833d743a3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/game-development/engine-selection",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/game-development/engine-selection",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

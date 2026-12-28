@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c0cc879f-0033-480e-a88c-29e6cd594321",
+  "path": "skills/threejs-skills",
+  "path_key": "skills/threejs-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

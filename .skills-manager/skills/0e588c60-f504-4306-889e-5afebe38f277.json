@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e588c60-f504-4306-889e-5afebe38f277",
+  "path": "skills/design-how-make-logo",
+  "path_key": "skills/design-how-make-logo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

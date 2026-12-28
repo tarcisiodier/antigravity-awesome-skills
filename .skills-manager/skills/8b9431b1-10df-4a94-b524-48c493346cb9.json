@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8b9431b1-10df-4a94-b524-48c493346cb9",
+  "path": "plugins/agentic-awesome-skills/skills/ldraw-suspension-steering",
+  "path_key": "plugins/agentic-awesome-skills/skills/ldraw-suspension-steering",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

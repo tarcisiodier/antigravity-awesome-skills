@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "78a0fa83-e5c5-4d6c-8233-86d4b7bcb62f",
+  "path": "skills/blender-godot-export",
+  "path_key": "skills/blender-godot-export",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

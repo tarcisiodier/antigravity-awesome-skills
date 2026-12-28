@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e43f73cc-0797-49a9-9f65-a880375a427a",
+  "path": "plugins/agentic-awesome-skills/skills/vercel-cli-with-tokens",
+  "path_key": "plugins/agentic-awesome-skills/skills/vercel-cli-with-tokens",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

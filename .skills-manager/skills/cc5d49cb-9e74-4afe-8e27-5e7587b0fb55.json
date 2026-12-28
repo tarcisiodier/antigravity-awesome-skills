@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cc5d49cb-9e74-4afe-8e27-5e7587b0fb55",
+  "path": "skills/mobbin",
+  "path_key": "skills/mobbin",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

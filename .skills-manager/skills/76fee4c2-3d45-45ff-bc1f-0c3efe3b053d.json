@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "76fee4c2-3d45-45ff-bc1f-0c3efe3b053d",
+  "path": "skills/expo-cicd-workflows",
+  "path_key": "skills/expo-cicd-workflows",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

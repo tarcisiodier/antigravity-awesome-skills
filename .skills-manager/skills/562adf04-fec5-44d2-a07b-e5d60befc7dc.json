@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "562adf04-fec5-44d2-a07b-e5d60befc7dc",
+  "path": "plugins/agentic-awesome-skills/skills/ldraw-flexible-parts",
+  "path_key": "plugins/agentic-awesome-skills/skills/ldraw-flexible-parts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

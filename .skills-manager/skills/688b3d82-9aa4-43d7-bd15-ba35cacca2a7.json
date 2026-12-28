@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "688b3d82-9aa4-43d7-bd15-ba35cacca2a7",
+  "path": "plugins/agentic-awesome-skills/skills/langgraph",
+  "path_key": "plugins/agentic-awesome-skills/skills/langgraph",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

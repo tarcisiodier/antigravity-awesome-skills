@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9e4057a0-ad5a-4bab-99fd-15f4937762a6",
+  "path": "skills/offensive-osint",
+  "path_key": "skills/offensive-osint",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

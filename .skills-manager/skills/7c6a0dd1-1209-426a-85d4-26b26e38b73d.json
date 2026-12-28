@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7c6a0dd1-1209-426a-85d4-26b26e38b73d",
+  "path": "skills/task-archive",
+  "path_key": "skills/task-archive",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

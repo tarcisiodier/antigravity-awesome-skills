@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a30e1fd9-352f-4ec9-97cc-19354114c698",
+  "path": "skills/framework-migration-legacy-modernize",
+  "path_key": "skills/framework-migration-legacy-modernize",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

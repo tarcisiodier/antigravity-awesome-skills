@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "09b2d5cc-fc4e-4971-9272-f035c617ab52",
+  "path": "skills/shopify-jan1-audit",
+  "path_key": "skills/shopify-jan1-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

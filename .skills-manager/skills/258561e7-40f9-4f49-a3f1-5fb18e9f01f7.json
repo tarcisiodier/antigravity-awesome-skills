@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "258561e7-40f9-4f49-a3f1-5fb18e9f01f7",
+  "path": "plugins/aasb-aas-python-api-builder/skills/api-design-principles",
+  "path_key": "plugins/aasb-aas-python-api-builder/skills/api-design-principles",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

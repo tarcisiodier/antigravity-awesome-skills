@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fc932903-970d-4940-a05d-42179221e286",
+  "path": "plugins/agentic-awesome-skills-claude/skills/on-page-seo-audit-checker",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/on-page-seo-audit-checker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

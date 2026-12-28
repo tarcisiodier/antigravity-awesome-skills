@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9d7c582b-3b49-4fc1-89f7-2366a2eae084",
+  "path": "plugins/agentic-awesome-skills-claude/skills/service-mesh-observability",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/service-mesh-observability",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "14b54e14-a7ef-4ea0-846d-dbc5f2e8e8b2",
+  "path": "skills/systemd-services",
+  "path_key": "skills/systemd-services",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

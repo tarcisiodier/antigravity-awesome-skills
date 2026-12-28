@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "52444b38-1086-490d-813d-5133f331cd1c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/data-engineer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/data-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

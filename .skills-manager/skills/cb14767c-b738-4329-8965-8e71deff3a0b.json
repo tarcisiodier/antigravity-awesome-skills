@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cb14767c-b738-4329-8965-8e71deff3a0b",
+  "path": "skills/the-ai-panel",
+  "path_key": "skills/the-ai-panel",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

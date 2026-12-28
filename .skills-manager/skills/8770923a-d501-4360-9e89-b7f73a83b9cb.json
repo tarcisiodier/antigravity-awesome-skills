@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8770923a-d501-4360-9e89-b7f73a83b9cb",
+  "path": "skills/datawebot",
+  "path_key": "skills/datawebot",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

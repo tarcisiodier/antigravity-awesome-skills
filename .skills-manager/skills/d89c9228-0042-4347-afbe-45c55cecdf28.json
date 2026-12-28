@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d89c9228-0042-4347-afbe-45c55cecdf28",
+  "path": "plugins/agentic-awesome-skills-claude/skills/windows-privilege-escalation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/windows-privilege-escalation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

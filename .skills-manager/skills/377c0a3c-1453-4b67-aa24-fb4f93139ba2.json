@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "377c0a3c-1453-4b67-aa24-fb4f93139ba2",
+  "path": "plugins/agentic-awesome-skills/skills/hunt-ato",
+  "path_key": "plugins/agentic-awesome-skills/skills/hunt-ato",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

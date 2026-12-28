@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e434acae-a04e-4fbb-8620-f5df60a721cd",
+  "path": "skills/oral-health-analyzer",
+  "path_key": "skills/oral-health-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

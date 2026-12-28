@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2c4e62b5-e050-48d2-8ca7-f8acf3aaa309",
+  "path": "skills/roblox-characters",
+  "path_key": "skills/roblox-characters",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

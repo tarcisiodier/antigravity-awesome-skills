@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "efe21624-3bf1-4cd3-89af-9b2ac28ebb00",
+  "path": "plugins/agentic-awesome-skills/skills/eas-hosting",
+  "path_key": "plugins/agentic-awesome-skills/skills/eas-hosting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d341f567-7b8c-47a5-a4f9-1d03d2549918",
+  "path": "plugins/agentic-awesome-skills/skills/improve-codebase-architecture",
+  "path_key": "plugins/agentic-awesome-skills/skills/improve-codebase-architecture",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

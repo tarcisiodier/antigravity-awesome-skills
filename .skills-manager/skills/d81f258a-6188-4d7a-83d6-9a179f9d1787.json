@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d81f258a-6188-4d7a-83d6-9a179f9d1787",
+  "path": "skills/ask-questions-if-underspecified",
+  "path_key": "skills/ask-questions-if-underspecified",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "15c71fe6-4a68-4a1b-889c-184d05e31c2e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/rexphone",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/rexphone",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

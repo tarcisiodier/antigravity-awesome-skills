@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "371da587-f24f-4cfb-abd2-5e2f80e6fa1e",
+  "path": "skills/c4-code",
+  "path_key": "skills/c4-code",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

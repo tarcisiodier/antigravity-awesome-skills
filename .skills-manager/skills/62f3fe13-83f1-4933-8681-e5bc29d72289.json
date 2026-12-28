@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "62f3fe13-83f1-4933-8681-e5bc29d72289",
+  "path": "plugins/agentic-awesome-skills/skills/syncbook-discovery",
+  "path_key": "plugins/agentic-awesome-skills/skills/syncbook-discovery",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

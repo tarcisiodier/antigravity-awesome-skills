@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bece23ee-7c6d-4536-9156-d080985ea072",
+  "path": "skills/pci-dss-compliance",
+  "path_key": "skills/pci-dss-compliance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

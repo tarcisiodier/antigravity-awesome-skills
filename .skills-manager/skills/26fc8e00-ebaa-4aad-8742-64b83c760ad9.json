@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "26fc8e00-ebaa-4aad-8742-64b83c760ad9",
+  "path": "skills/azure-keyvault-secrets-ts",
+  "path_key": "skills/azure-keyvault-secrets-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

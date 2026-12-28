@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3088c74d-dbec-446b-94ed-112747718a0c",
+  "path": "skills/puppeteer-skill",
+  "path_key": "skills/puppeteer-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

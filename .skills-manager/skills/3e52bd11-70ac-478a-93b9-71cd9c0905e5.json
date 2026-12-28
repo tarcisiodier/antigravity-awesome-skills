@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3e52bd11-70ac-478a-93b9-71cd9c0905e5",
+  "path": "skills/developer-onboarding",
+  "path_key": "skills/developer-onboarding",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

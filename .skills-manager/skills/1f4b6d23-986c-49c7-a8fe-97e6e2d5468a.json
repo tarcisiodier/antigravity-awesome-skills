@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1f4b6d23-986c-49c7-a8fe-97e6e2d5468a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/wechat-official-account-strategist",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/wechat-official-account-strategist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6a68557e-ba2e-4b49-9e16-1f13d0266fec",
+  "path": "plugins/agentic-awesome-skills-claude/skills/x-apikey",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/x-apikey",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

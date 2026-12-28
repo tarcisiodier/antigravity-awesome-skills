@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d4c1750f-e723-46cd-a9fb-3712718ebbca",
+  "path": "skills/argocd-gitops",
+  "path_key": "skills/argocd-gitops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

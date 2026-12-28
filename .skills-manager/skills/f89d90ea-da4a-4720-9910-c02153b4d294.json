@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f89d90ea-da4a-4720-9910-c02153b4d294",
+  "path": "plugins/agentic-awesome-skills/skills/partspec",
+  "path_key": "plugins/agentic-awesome-skills/skills/partspec",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

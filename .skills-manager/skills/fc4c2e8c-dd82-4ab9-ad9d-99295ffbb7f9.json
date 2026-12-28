@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fc4c2e8c-dd82-4ab9-ad9d-99295ffbb7f9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/outreachgenie-list-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/outreachgenie-list-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

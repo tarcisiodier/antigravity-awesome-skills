@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "47dd7089-ace2-4329-97d2-d094f957273d",
+  "path": "skills/cross-chain-relayer-audit",
+  "path_key": "skills/cross-chain-relayer-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

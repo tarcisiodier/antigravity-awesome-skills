@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "005bfdac-fbcb-4c09-b590-fa88bc84dd80",
+  "path": "plugins/agentic-awesome-skills/skills/digital-forensics",
+  "path_key": "plugins/agentic-awesome-skills/skills/digital-forensics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

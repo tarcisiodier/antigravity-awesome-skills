@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "55938348-66d5-492d-b919-b2389ce56352",
+  "path": "skills/design-spatial",
+  "path_key": "skills/design-spatial",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

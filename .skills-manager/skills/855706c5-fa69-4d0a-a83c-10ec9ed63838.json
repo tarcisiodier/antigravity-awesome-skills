@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "855706c5-fa69-4d0a-a83c-10ec9ed63838",
+  "path": "plugins/agentic-awesome-skills-claude/skills/kpi-tracker",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/kpi-tracker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

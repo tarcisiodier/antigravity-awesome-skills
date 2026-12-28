@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4638233b-9111-47fb-ba46-71b04a33de55",
+  "path": "plugins/agentic-awesome-skills/skills/idea-autopsy",
+  "path_key": "plugins/agentic-awesome-skills/skills/idea-autopsy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

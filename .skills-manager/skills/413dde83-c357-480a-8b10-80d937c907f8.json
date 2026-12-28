@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "413dde83-c357-480a-8b10-80d937c907f8",
+  "path": "plugins/agentic-bundle-indie-game-dev/skills/unity-developer",
+  "path_key": "plugins/agentic-bundle-indie-game-dev/skills/unity-developer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

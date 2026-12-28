@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1adae8de-093c-4807-ba65-c14fc8264817",
+  "path": "plugins/agentic-awesome-skills-claude/skills/odoo-project-timesheet",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/odoo-project-timesheet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

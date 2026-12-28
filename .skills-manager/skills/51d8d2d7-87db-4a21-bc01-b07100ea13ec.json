@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "51d8d2d7-87db-4a21-bc01-b07100ea13ec",
+  "path": "plugins/agentic-awesome-skills/skills/lovable-cleanup",
+  "path_key": "plugins/agentic-awesome-skills/skills/lovable-cleanup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

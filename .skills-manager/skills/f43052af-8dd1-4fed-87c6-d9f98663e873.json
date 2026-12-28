@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f43052af-8dd1-4fed-87c6-d9f98663e873",
+  "path": "skills/keenable-search-mcp",
+  "path_key": "skills/keenable-search-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

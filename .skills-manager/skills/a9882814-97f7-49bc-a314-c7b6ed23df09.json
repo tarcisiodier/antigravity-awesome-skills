@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a9882814-97f7-49bc-a314-c7b6ed23df09",
+  "path": "skills/app-builder",
+  "path_key": "skills/app-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e98547ae-8126-4a17-b5e6-355ed8b36e1c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/unsplash-integration",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/unsplash-integration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

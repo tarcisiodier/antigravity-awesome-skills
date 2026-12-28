@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8a273cb6-f863-4a2d-8705-6516874847ae",
+  "path": "skills/hipaa-compliance",
+  "path_key": "skills/hipaa-compliance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

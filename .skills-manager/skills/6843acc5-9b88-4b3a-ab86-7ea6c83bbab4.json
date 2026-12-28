@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6843acc5-9b88-4b3a-ab86-7ea6c83bbab4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/givagent",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/givagent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

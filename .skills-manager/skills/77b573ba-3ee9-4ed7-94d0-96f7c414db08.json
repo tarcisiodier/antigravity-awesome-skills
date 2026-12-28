@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "77b573ba-3ee9-4ed7-94d0-96f7c414db08",
+  "path": "skills/blender-materials",
+  "path_key": "skills/blender-materials",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

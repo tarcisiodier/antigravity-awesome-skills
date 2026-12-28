@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b60ca2c8-cba7-4cab-9bca-ae75fed8baac",
+  "path": "skills/gitlab-ci",
+  "path_key": "skills/gitlab-ci",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

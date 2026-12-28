@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "04ca2d44-1d59-48f3-b9c8-726eb319aed1",
+  "path": "plugins/agentic-awesome-skills/skills/petty-cash-management",
+  "path_key": "plugins/agentic-awesome-skills/skills/petty-cash-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

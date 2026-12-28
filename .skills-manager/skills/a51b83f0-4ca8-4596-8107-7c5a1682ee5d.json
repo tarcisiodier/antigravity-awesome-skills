@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a51b83f0-4ca8-4596-8107-7c5a1682ee5d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/openclaw-security-hardening",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/openclaw-security-hardening",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c643e03c-a1bb-4df4-90d5-924060538042",
+  "path": "skills/extract-taste",
+  "path_key": "skills/extract-taste",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

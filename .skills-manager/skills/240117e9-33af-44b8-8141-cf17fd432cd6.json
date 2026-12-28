@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "240117e9-33af-44b8-8141-cf17fd432cd6",
+  "path": "plugins/aasb-aas-data-analytics/skills/data-storytelling",
+  "path_key": "plugins/aasb-aas-data-analytics/skills/data-storytelling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

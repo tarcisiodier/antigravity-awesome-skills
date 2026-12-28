@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "85eaf1ba-93bd-4976-bfb9-dd4c240fe2c3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/prompt-caching",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/prompt-caching",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

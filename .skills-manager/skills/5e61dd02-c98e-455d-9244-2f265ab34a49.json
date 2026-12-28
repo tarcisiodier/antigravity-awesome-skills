@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5e61dd02-c98e-455d-9244-2f265ab34a49",
+  "path": "plugins/agentic-awesome-skills/skills/incident-response",
+  "path_key": "plugins/agentic-awesome-skills/skills/incident-response",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

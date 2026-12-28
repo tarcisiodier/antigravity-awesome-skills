@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "885def73-cd00-4392-9155-f63a1bfa1811",
+  "path": "plugins/agentic-awesome-skills-claude/skills/post-quantum-crypto-research",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/post-quantum-crypto-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f6732c15-9ba2-4c54-88ae-4941a402fb19",
+  "path": "skills/create-design-md",
+  "path_key": "skills/create-design-md",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

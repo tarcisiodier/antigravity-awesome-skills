@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d56d3404-fbae-4c87-95a7-04d4d47bc729",
+  "path": "skills/issues",
+  "path_key": "skills/issues",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

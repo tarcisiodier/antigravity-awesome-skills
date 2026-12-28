@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4f1dcbef-f2b1-4430-842c-219acace5fd6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/pi-web-search",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/pi-web-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

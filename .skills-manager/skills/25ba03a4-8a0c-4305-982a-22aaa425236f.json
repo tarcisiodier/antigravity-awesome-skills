@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "25ba03a4-8a0c-4305-982a-22aaa425236f",
+  "path": "skills/animated-github-profile",
+  "path_key": "skills/animated-github-profile",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

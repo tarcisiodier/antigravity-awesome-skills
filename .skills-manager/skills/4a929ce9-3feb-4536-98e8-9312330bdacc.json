@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4a929ce9-3feb-4536-98e8-9312330bdacc",
+  "path": "skills/browser-act",
+  "path_key": "skills/browser-act",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

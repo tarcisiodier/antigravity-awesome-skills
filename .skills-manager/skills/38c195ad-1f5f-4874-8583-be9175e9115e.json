@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "38c195ad-1f5f-4874-8583-be9175e9115e",
+  "path": "skills/rclone-cli",
+  "path_key": "skills/rclone-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

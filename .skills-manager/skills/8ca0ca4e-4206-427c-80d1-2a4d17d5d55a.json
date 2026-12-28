@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ca0ca4e-4206-427c-80d1-2a4d17d5d55a",
+  "path": "skills/hunt-tls-network",
+  "path_key": "skills/hunt-tls-network",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

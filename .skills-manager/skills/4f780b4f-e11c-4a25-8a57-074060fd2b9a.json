@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4f780b4f-e11c-4a25-8a57-074060fd2b9a",
+  "path": "skills/orchestrate-batch-refactor",
+  "path_key": "skills/orchestrate-batch-refactor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

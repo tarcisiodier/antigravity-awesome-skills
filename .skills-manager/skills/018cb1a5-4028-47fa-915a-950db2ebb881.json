@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "018cb1a5-4028-47fa-915a-950db2ebb881",
+  "path": "plugins/agentic-awesome-skills/skills/ask-human-expert",
+  "path_key": "plugins/agentic-awesome-skills/skills/ask-human-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

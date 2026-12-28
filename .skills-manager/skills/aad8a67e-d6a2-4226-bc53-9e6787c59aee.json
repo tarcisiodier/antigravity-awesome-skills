@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aad8a67e-d6a2-4226-bc53-9e6787c59aee",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-cosmos-ts",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-cosmos-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2a6a89da-acc1-45cb-b4b0-614b3afa72c0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/gha-security-review",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/gha-security-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

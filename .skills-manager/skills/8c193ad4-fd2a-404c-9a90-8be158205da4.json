@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8c193ad4-fd2a-404c-9a90-8be158205da4",
+  "path": "skills/interview-me",
+  "path_key": "skills/interview-me",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

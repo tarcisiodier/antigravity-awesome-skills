@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "992a1c75-42c0-47f3-9c8d-c4585cc938f6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/superpowers-lab",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/superpowers-lab",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

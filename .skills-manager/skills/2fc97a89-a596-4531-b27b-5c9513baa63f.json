@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2fc97a89-a596-4531-b27b-5c9513baa63f",
+  "path": "plugins/agentic-awesome-skills/skills/planning-and-task-breakdown",
+  "path_key": "plugins/agentic-awesome-skills/skills/planning-and-task-breakdown",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

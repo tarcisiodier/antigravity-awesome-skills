@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2ee9f7a8-907a-470a-b828-8c64e8e3ced7",
+  "path": "skills/stripe-integration",
+  "path_key": "skills/stripe-integration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

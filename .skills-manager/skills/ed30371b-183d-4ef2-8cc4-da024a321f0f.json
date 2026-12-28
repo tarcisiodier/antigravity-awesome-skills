@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ed30371b-183d-4ef2-8cc4-da024a321f0f",
+  "path": "plugins/agentic-awesome-skills/skills/voice-ai-development",
+  "path_key": "plugins/agentic-awesome-skills/skills/voice-ai-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9cba3857-559a-44be-8c37-9fbcc2b5fd23",
+  "path": "plugins/agentic-awesome-skills-claude/skills/gemini-live-api-dev",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/gemini-live-api-dev",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

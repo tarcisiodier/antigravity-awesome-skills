@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0f636533-6b0e-44a9-ad08-ca95cd15d3ba",
+  "path": "skills/broken-link-finder",
+  "path_key": "skills/broken-link-finder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

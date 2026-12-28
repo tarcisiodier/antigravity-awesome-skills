@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "59982b05-8076-4244-9d10-e578aefa4dc4",
+  "path": "skills/monopoly",
+  "path_key": "skills/monopoly",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

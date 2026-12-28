@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4e5bf5f6-db33-4d46-8ab4-cb35ab4a9bd4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/explorable-labs",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/explorable-labs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

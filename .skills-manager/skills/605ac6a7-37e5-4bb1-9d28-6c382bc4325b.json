@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "605ac6a7-37e5-4bb1-9d28-6c382bc4325b",
+  "path": "skills/react-state-management",
+  "path_key": "skills/react-state-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

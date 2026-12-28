@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c741a3c3-c79d-4a32-afe1-578c62713998",
+  "path": "plugins/agentic-awesome-skills/skills/design-it/retro-design",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-it/retro-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

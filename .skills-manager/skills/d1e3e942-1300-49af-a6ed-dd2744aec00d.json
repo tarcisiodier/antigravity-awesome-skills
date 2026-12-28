@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d1e3e942-1300-49af-a6ed-dd2744aec00d",
+  "path": "plugins/agentic-awesome-skills/skills/lumify-odds",
+  "path_key": "plugins/agentic-awesome-skills/skills/lumify-odds",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

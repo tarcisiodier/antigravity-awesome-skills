@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "32cad038-8157-4211-a8b5-ad06486a0cf0",
+  "path": "skills/tiktok-automation",
+  "path_key": "skills/tiktok-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

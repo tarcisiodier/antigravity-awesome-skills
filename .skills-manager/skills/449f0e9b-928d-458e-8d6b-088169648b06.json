@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "449f0e9b-928d-458e-8d6b-088169648b06",
+  "path": "plugins/agentic-awesome-skills/skills/ccc",
+  "path_key": "plugins/agentic-awesome-skills/skills/ccc",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "59d825d3-882e-4318-955f-3220e00bb9a4",
+  "path": "skills/testimonial-video",
+  "path_key": "skills/testimonial-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7fa7759d-2c70-454d-8ce2-d4b2cdd85880",
+  "path": "plugins/agentic-awesome-skills/skills/score-eval",
+  "path_key": "plugins/agentic-awesome-skills/skills/score-eval",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

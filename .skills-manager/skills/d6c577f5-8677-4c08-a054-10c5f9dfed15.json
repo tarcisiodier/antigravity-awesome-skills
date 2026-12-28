@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d6c577f5-8677-4c08-a054-10c5f9dfed15",
+  "path": "skills/aws-cost-optimization",
+  "path_key": "skills/aws-cost-optimization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

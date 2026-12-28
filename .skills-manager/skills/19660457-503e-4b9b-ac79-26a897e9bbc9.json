@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "19660457-503e-4b9b-ac79-26a897e9bbc9",
+  "path": "skills/composition-patterns",
+  "path_key": "skills/composition-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

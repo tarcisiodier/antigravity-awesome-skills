@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "97cf1b38-0b15-4fd2-a768-5b01f4dae070",
+  "path": "skills/hugging-face-model-trainer",
+  "path_key": "skills/hugging-face-model-trainer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

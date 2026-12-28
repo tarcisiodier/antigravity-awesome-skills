@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "66164ee4-2f98-4695-81ab-30d6d625b3f0",
+  "path": "skills/mobile-native",
+  "path_key": "skills/mobile-native",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

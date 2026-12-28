@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "300c7acd-70a5-41fd-91b2-2097649050b6",
+  "path": "skills/boring-marketing-paid-ads",
+  "path_key": "skills/boring-marketing-paid-ads",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

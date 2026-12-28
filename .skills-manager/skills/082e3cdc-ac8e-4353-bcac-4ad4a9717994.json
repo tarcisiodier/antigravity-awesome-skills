@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "082e3cdc-ac8e-4353-bcac-4ad4a9717994",
+  "path": "plugins/agentic-awesome-skills-claude/skills/framework-migration-code-migrate",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/framework-migration-code-migrate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

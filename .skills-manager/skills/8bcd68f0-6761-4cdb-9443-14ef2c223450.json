@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8bcd68f0-6761-4cdb-9443-14ef2c223450",
+  "path": "skills/cloudformation",
+  "path_key": "skills/cloudformation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

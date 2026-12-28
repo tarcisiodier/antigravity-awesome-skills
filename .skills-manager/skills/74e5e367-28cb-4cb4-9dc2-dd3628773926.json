@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "74e5e367-28cb-4cb4-9dc2-dd3628773926",
+  "path": "skills/mcp-dependency-drift-audit",
+  "path_key": "skills/mcp-dependency-drift-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

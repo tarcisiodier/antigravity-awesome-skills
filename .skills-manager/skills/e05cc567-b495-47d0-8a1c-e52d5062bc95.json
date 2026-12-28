@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e05cc567-b495-47d0-8a1c-e52d5062bc95",
+  "path": "skills/skill-installer",
+  "path_key": "skills/skill-installer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

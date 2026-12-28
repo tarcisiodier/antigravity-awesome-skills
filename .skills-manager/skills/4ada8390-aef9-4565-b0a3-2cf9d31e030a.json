@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4ada8390-aef9-4565-b0a3-2cf9d31e030a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/siever-ci",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/siever-ci",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

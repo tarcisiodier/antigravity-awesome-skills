@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3c898cc7-2f09-4b56-aaff-5880b8ab0029",
+  "path": "plugins/agentic-awesome-skills-claude/skills/employee-suggestion-hub",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/employee-suggestion-hub",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

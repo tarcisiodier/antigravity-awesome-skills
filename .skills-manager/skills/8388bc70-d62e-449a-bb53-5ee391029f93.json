@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8388bc70-d62e-449a-bb53-5ee391029f93",
+  "path": "skills/imagen",
+  "path_key": "skills/imagen",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

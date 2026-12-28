@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "abdeb120-a067-4244-8e6c-d0eb01618ed1",
+  "path": "plugins/aasb-aas-marketing-seo-growth/skills/content-strategy",
+  "path_key": "plugins/aasb-aas-marketing-seo-growth/skills/content-strategy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

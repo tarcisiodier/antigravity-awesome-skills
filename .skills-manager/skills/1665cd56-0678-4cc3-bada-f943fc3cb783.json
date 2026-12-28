@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1665cd56-0678-4cc3-bada-f943fc3cb783",
+  "path": "skills/rea-video",
+  "path_key": "skills/rea-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

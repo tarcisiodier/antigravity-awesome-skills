@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "725674a2-e074-4b0c-9afa-491512fda389",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-genre-narrative-vn",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-genre-narrative-vn",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

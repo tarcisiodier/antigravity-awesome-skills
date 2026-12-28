@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "58c45d98-c7d9-46c9-9da5-cf7d67263a64",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ralph-loop-yylo",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ralph-loop-yylo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

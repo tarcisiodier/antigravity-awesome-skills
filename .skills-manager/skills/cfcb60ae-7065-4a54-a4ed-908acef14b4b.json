@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cfcb60ae-7065-4a54-a4ed-908acef14b4b",
+  "path": "skills/agent-squad/aria",
+  "path_key": "skills/agent-squad/aria",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5089915f-009a-453a-8937-95be1f6dadb1",
+  "path": "skills/pixeltable",
+  "path_key": "skills/pixeltable",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

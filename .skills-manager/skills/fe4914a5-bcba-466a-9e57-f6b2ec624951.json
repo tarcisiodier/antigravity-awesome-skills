@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fe4914a5-bcba-466a-9e57-f6b2ec624951",
+  "path": "plugins/agentic-bundle-odoo-erp/skills/odoo-ecommerce-configurator",
+  "path_key": "plugins/agentic-bundle-odoo-erp/skills/odoo-ecommerce-configurator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

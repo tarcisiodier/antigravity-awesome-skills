@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6c097b21-a68f-48fa-a0d5-ab9728bbcd11",
+  "path": "plugins/aasb-aas-agent-mcp-builder/skills/mcp-builder",
+  "path_key": "plugins/aasb-aas-agent-mcp-builder/skills/mcp-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

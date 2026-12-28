@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c930ed2f-3a64-40d6-ae7f-955bc1a89234",
+  "path": "skills/color-motion",
+  "path_key": "skills/color-motion",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

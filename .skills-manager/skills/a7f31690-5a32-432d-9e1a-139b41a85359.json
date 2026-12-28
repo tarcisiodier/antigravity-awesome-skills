@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a7f31690-5a32-432d-9e1a-139b41a85359",
+  "path": "skills/unslop-commit",
+  "path_key": "skills/unslop-commit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

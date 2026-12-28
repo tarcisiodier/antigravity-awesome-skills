@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ea8021f0-eb67-4ee6-9d6f-f73c086962f4",
+  "path": "skills/container-registries",
+  "path_key": "skills/container-registries",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

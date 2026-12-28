@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8cce0885-1182-49bb-b0d3-73c19011c481",
+  "path": "skills/docker-management",
+  "path_key": "skills/docker-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5b7d62ca-0c2d-4361-be72-96f7b539c5a9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/new-rails-project",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/new-rails-project",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

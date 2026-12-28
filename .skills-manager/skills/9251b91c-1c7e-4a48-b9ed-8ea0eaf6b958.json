@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9251b91c-1c7e-4a48-b9ed-8ea0eaf6b958",
+  "path": "plugins/agentic-awesome-skills-claude/skills/extract-taste",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/extract-taste",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

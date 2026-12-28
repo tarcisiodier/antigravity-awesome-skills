@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "313d39a3-308e-42fe-8a02-29d256316ca8",
+  "path": "skills/api-analyzer",
+  "path_key": "skills/api-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c336da9f-61b8-4f55-af94-76991bbc6d97",
+  "path": "skills/billing-automation",
+  "path_key": "skills/billing-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

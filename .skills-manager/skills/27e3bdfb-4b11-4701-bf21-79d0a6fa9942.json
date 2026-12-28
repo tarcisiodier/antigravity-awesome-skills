@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "27e3bdfb-4b11-4701-bf21-79d0a6fa9942",
+  "path": "skills/ai-chat-export-to-obsidian",
+  "path_key": "skills/ai-chat-export-to-obsidian",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

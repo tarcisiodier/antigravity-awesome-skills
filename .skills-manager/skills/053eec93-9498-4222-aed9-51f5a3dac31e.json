@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "053eec93-9498-4222-aed9-51f5a3dac31e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/agent-evals",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/agent-evals",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

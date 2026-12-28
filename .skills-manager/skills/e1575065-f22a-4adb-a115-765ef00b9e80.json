@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e1575065-f22a-4adb-a115-765ef00b9e80",
+  "path": "plugins/agentic-awesome-skills/skills/buywhere-product-catalog",
+  "path_key": "plugins/agentic-awesome-skills/skills/buywhere-product-catalog",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

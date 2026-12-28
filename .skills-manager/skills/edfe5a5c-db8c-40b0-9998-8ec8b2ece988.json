@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "edfe5a5c-db8c-40b0-9998-8ec8b2ece988",
+  "path": "plugins/agentic-bundle-aas-observability-ir/skills/postmortem-writing",
+  "path_key": "plugins/agentic-bundle-aas-observability-ir/skills/postmortem-writing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

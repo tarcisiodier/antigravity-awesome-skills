@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1185a939-b692-4688-9495-07cf36c31a30",
+  "path": "skills/platform-engineering",
+  "path_key": "skills/platform-engineering",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

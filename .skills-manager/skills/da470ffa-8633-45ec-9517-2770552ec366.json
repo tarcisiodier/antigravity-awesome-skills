@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "da470ffa-8633-45ec-9517-2770552ec366",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hunt-cors",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hunt-cors",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

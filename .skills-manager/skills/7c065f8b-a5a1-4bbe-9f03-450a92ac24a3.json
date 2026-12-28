@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7c065f8b-a5a1-4bbe-9f03-450a92ac24a3",
+  "path": "plugins/agentic-awesome-skills/skills/postman-openapi-converter",
+  "path_key": "plugins/agentic-awesome-skills/skills/postman-openapi-converter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "23767a89-d306-44df-b8e3-01ee9b466310",
+  "path": "skills/podcast-generation",
+  "path_key": "skills/podcast-generation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

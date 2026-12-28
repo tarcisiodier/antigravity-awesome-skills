@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "96073e18-123f-4ac7-a5ce-6b5294069a14",
+  "path": "plugins/agentic-awesome-skills-claude/skills/tanstack-query-expert",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/tanstack-query-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

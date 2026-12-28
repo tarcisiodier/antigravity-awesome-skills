@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b9a8ed67-ffbd-456d-9efa-d1cb64835846",
+  "path": "skills/orca-replay",
+  "path_key": "skills/orca-replay",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

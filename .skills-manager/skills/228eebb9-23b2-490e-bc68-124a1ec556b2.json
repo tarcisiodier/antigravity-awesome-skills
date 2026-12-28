@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "228eebb9-23b2-490e-bc68-124a1ec556b2",
+  "path": "skills/anti-slop-design",
+  "path_key": "skills/anti-slop-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

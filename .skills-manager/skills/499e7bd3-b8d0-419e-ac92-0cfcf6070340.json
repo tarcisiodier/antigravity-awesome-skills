@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "499e7bd3-b8d0-419e-ac92-0cfcf6070340",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-ai-projects-py",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-ai-projects-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

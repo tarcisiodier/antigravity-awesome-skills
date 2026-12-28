@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2c2cd053-ed8f-46a4-bec7-c76184b9a9d0",
+  "path": "skills/mcd-secret-menu-lab",
+  "path_key": "skills/mcd-secret-menu-lab",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

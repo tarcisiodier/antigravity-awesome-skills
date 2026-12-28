@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c34b1dbf-2eb0-4b0e-9bdf-5efed1c2c161",
+  "path": "plugins/agentic-awesome-skills-claude/skills/browser-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/browser-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

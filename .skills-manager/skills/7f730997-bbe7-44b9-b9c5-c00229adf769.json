@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7f730997-bbe7-44b9-b9c5-c00229adf769",
+  "path": "plugins/aasb-systems-programming/skills/cpp-pro",
+  "path_key": "plugins/aasb-systems-programming/skills/cpp-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

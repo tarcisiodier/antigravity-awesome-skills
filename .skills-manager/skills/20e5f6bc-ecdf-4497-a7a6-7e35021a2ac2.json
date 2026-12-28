@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "20e5f6bc-ecdf-4497-a7a6-7e35021a2ac2",
+  "path": "plugins/agentic-awesome-skills/skills/upstash-qstash",
+  "path_key": "plugins/agentic-awesome-skills/skills/upstash-qstash",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

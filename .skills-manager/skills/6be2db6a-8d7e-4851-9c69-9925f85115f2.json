@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6be2db6a-8d7e-4851-9c69-9925f85115f2",
+  "path": "plugins/agentic-awesome-skills-claude/skills/server-management",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/server-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

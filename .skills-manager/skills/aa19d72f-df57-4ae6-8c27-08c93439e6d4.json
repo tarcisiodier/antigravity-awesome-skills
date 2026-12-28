@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aa19d72f-df57-4ae6-8c27-08c93439e6d4",
+  "path": "skills/mailtrap-sending-emails",
+  "path_key": "skills/mailtrap-sending-emails",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

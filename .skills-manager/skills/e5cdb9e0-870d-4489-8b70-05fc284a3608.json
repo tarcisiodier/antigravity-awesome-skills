@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e5cdb9e0-870d-4489-8b70-05fc284a3608",
+  "path": "plugins/agentic-awesome-skills-claude/skills/nameio-ai-visibility",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/nameio-ai-visibility",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

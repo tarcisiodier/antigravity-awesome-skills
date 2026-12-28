@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3cbc2537-7027-462a-bc79-8065b28c1c15",
+  "path": "skills/nidooffice",
+  "path_key": "skills/nidooffice",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

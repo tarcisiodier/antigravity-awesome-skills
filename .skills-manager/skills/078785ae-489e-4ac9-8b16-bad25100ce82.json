@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "078785ae-489e-4ac9-8b16-bad25100ce82",
+  "path": "skills/modern-java-guidance",
+  "path_key": "skills/modern-java-guidance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

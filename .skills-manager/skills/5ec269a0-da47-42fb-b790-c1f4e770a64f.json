@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5ec269a0-da47-42fb-b790-c1f4e770a64f",
+  "path": "skills/design-it/ai-native-ui",
+  "path_key": "skills/design-it/ai-native-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

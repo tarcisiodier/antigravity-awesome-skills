@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "825c4f1e-72f4-44d8-86be-45f51030126a",
+  "path": "plugins/agentic-awesome-skills/skills/playwright-java",
+  "path_key": "plugins/agentic-awesome-skills/skills/playwright-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

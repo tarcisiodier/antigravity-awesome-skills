@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bd54a575-dfdc-4e17-b3f3-bb21e6cb58ec",
+  "path": "plugins/agentic-awesome-skills/skills/wp-site-health-auditor",
+  "path_key": "plugins/agentic-awesome-skills/skills/wp-site-health-auditor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

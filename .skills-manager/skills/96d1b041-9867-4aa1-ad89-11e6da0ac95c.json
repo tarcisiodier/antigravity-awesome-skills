@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "96d1b041-9867-4aa1-ad89-11e6da0ac95c",
+  "path": "skills/nitrosend-shopify-email-marketing",
+  "path_key": "skills/nitrosend-shopify-email-marketing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

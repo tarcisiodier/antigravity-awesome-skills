@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c46cc065-0e9b-4bea-95ab-1462a0aca1a0",
+  "path": "skills/rpg",
+  "path_key": "skills/rpg",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

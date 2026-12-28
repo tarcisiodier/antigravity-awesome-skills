@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d13beeb9-cf64-4374-aab0-778af66805e5",
+  "path": "plugins/agentic-bundle-indie-game-dev/skills/2d-games",
+  "path_key": "plugins/agentic-bundle-indie-game-dev/skills/2d-games",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

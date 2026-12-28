@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "93d2d5d7-be12-433c-a375-0f79f7f3261a",
+  "path": "skills/terraform-skill",
+  "path_key": "skills/terraform-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

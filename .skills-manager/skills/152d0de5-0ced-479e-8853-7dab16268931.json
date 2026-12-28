@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "152d0de5-0ced-479e-8853-7dab16268931",
+  "path": "skills/remotion-docs",
+  "path_key": "skills/remotion-docs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

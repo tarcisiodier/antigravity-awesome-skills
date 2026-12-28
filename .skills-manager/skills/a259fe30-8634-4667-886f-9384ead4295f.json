@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a259fe30-8634-4667-886f-9384ead4295f",
+  "path": "plugins/agentic-awesome-skills/skills/product-engineering-propose",
+  "path_key": "plugins/agentic-awesome-skills/skills/product-engineering-propose",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

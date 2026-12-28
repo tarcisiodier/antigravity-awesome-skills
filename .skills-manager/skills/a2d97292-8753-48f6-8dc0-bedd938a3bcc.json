@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a2d97292-8753-48f6-8dc0-bedd938a3bcc",
+  "path": "skills/godot-ui-control",
+  "path_key": "skills/godot-ui-control",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1708ef6d-96dc-423e-8860-f5bbae986ace",
+  "path": "skills/acp-feed-lint",
+  "path_key": "skills/acp-feed-lint",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

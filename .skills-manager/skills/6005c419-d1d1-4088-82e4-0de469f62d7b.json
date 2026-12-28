@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6005c419-d1d1-4088-82e4-0de469f62d7b",
+  "path": "plugins/aasb-indie-game-dev/skills/algorithmic-art",
+  "path_key": "plugins/aasb-indie-game-dev/skills/algorithmic-art",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

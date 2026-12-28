@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1d765954-2f48-4d38-8404-ad96b6431d44",
+  "path": "skills/aws-rds",
+  "path_key": "skills/aws-rds",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

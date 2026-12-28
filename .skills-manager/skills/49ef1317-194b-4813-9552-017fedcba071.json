@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "49ef1317-194b-4813-9552-017fedcba071",
+  "path": "plugins/agentic-awesome-skills/skills/observability-monitoring-monitor-setup",
+  "path_key": "plugins/agentic-awesome-skills/skills/observability-monitoring-monitor-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

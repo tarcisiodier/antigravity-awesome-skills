@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f0a5d7b6-6331-4d93-a909-e728fd63a636",
+  "path": "plugins/agentic-bundle-aas-automation-builder/skills/sendgrid-automation",
+  "path_key": "plugins/agentic-bundle-aas-automation-builder/skills/sendgrid-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

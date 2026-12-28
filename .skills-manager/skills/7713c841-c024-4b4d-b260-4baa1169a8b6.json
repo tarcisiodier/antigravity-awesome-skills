@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7713c841-c024-4b4d-b260-4baa1169a8b6",
+  "path": "skills/gpu-rental-budget",
+  "path_key": "skills/gpu-rental-budget",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

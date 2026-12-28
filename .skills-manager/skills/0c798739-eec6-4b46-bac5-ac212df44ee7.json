@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0c798739-eec6-4b46-bac5-ac212df44ee7",
+  "path": "skills/saas-security-posture",
+  "path_key": "skills/saas-security-posture",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

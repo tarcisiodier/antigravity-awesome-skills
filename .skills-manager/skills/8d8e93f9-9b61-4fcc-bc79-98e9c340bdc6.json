@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8d8e93f9-9b61-4fcc-bc79-98e9c340bdc6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/content-marketer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/content-marketer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

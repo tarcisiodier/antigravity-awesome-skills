@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2c9dc873-da50-4c96-b3d0-08040f50b737",
+  "path": "plugins/agentic-awesome-skills-claude/skills/docker-compose",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/docker-compose",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "257c88b3-5479-4532-a7da-0d842f99c15f",
+  "path": "plugins/agentic-awesome-skills/skills/sqlite-versioned-write-conflicts",
+  "path_key": "plugins/agentic-awesome-skills/skills/sqlite-versioned-write-conflicts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

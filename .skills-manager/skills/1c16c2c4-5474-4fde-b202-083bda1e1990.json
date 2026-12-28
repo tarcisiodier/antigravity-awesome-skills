@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1c16c2c4-5474-4fde-b202-083bda1e1990",
+  "path": "plugins/agentic-awesome-skills/skills/boring-marketing-newsletter",
+  "path_key": "plugins/agentic-awesome-skills/skills/boring-marketing-newsletter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

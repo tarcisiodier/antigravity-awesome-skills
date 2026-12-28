@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ac7c9a29-f8f5-4827-a42f-f36a0a73efcf",
+  "path": "skills/azure-ai-translation-text-py",
+  "path_key": "skills/azure-ai-translation-text-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

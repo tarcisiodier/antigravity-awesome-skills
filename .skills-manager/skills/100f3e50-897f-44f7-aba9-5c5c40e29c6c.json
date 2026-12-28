@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "100f3e50-897f-44f7-aba9-5c5c40e29c6c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/purchase-accounting",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/purchase-accounting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

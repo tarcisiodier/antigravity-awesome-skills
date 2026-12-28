@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "084a47a7-4d7c-4d3d-9aa1-f643e8842ec9",
+  "path": "plugins/agentic-awesome-skills/skills/mdpr-skill",
+  "path_key": "plugins/agentic-awesome-skills/skills/mdpr-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

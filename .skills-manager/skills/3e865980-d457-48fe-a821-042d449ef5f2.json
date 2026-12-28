@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3e865980-d457-48fe-a821-042d449ef5f2",
+  "path": "skills/huggingface-spaces",
+  "path_key": "skills/huggingface-spaces",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

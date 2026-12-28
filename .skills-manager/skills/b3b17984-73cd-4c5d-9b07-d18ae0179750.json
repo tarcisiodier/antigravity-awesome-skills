@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b3b17984-73cd-4c5d-9b07-d18ae0179750",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ocfl-object-root-declaration-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ocfl-object-root-declaration-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "092692f7-0c6d-4d04-aa22-629474326604",
+  "path": "plugins/aasb-aas-automation-builder/skills/slack-automation",
+  "path_key": "plugins/aasb-aas-automation-builder/skills/slack-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

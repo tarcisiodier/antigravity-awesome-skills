@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6e8906de-d520-4332-ad76-c454a7d306ed",
+  "path": "plugins/agentic-awesome-skills/skills/local-business-demo-pitch",
+  "path_key": "plugins/agentic-awesome-skills/skills/local-business-demo-pitch",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

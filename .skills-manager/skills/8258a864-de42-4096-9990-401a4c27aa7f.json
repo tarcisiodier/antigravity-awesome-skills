@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8258a864-de42-4096-9990-401a4c27aa7f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-vms",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-vms",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

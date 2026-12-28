@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0b7b5910-bbe4-4af4-bc87-5006ed10b429",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hf-mcp",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hf-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

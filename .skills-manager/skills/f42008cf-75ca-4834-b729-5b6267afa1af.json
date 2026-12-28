@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f42008cf-75ca-4834-b729-5b6267afa1af",
+  "path": "skills/guest-post-price-check",
+  "path_key": "skills/guest-post-price-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

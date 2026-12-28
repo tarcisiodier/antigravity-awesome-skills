@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "477a685e-6c20-410e-811b-d3a6638f6074",
+  "path": "skills/better-writing",
+  "path_key": "skills/better-writing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

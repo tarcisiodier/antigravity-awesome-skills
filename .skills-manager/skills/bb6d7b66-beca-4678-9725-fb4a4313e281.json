@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bb6d7b66-beca-4678-9725-fb4a4313e281",
+  "path": "skills/brooks-sweep",
+  "path_key": "skills/brooks-sweep",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

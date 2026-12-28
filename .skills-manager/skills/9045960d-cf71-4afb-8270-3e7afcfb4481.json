@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9045960d-cf71-4afb-8270-3e7afcfb4481",
+  "path": "skills/faf-wizard",
+  "path_key": "skills/faf-wizard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

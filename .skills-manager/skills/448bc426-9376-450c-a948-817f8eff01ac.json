@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "448bc426-9376-450c-a948-817f8eff01ac",
+  "path": "skills/state-machine",
+  "path_key": "skills/state-machine",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

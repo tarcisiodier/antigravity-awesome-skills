@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fcfb1519-ae46-4cbd-8d9e-e85128775333",
+  "path": "skills/ppl-personal-crm",
+  "path_key": "skills/ppl-personal-crm",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

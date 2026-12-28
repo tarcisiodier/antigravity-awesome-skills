@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2d1cd7ea-4d96-4850-95a6-bdb7f9db8009",
+  "path": "skills/hotapi",
+  "path_key": "skills/hotapi",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

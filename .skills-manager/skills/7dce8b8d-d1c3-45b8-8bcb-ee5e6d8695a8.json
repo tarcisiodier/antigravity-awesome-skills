@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7dce8b8d-d1c3-45b8-8bcb-ee5e6d8695a8",
+  "path": "plugins/agentic-awesome-skills/skills/prompt-library",
+  "path_key": "plugins/agentic-awesome-skills/skills/prompt-library",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

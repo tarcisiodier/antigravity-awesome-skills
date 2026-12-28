@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4242fb7d-314d-46c9-a061-84d0c6a67731",
+  "path": "plugins/agentic-awesome-skills-claude/skills/cc-skill-coding-standards",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/cc-skill-coding-standards",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

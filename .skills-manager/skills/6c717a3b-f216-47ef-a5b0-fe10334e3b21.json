@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6c717a3b-f216-47ef-a5b0-fe10334e3b21",
+  "path": "plugins/aasb-aas-python-api-builder/skills/openapi-spec-generation",
+  "path_key": "plugins/aasb-aas-python-api-builder/skills/openapi-spec-generation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b21723b3-d4b2-49e3-ae55-789fc9939ea3",
+  "path": "plugins/agentic-bundle-aas-devops-cloud/skills/azure-ai-openai-dotnet",
+  "path_key": "plugins/agentic-bundle-aas-devops-cloud/skills/azure-ai-openai-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

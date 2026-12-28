@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d41ccf2a-c276-4587-bfb0-13ed43d3ae98",
+  "path": "plugins/agentic-awesome-skills-claude/skills/seo-content-planner",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/seo-content-planner",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9d4cda26-cf5d-472e-9b26-ab177121b042",
+  "path": "skills/nerdzao-elite",
+  "path_key": "skills/nerdzao-elite",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

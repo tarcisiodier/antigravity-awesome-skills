@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "092990ed-3a0f-421c-9f03-79acd60d334f",
+  "path": "skills/markstream-angular",
+  "path_key": "skills/markstream-angular",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "895abbce-6518-432c-a28b-1b46f839da8b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/marketing-psychology",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/marketing-psychology",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

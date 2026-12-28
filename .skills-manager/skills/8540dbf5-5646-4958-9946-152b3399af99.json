@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8540dbf5-5646-4958-9946-152b3399af99",
+  "path": "skills/s3-multipart-checksum-audit",
+  "path_key": "skills/s3-multipart-checksum-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3bd5a466-3581-4224-a6fe-b98805fd51d2",
+  "path": "skills/3d-web-experience",
+  "path_key": "skills/3d-web-experience",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

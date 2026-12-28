@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9089842e-9fb1-4146-803f-306a9c4c1c31",
+  "path": "skills/nitrosend-mailchimp-migration",
+  "path_key": "skills/nitrosend-mailchimp-migration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

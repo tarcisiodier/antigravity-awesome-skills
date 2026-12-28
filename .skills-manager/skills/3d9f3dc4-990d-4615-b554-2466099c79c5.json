@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3d9f3dc4-990d-4615-b554-2466099c79c5",
+  "path": "plugins/aasb-indie-game-dev/skills/3d-games",
+  "path_key": "plugins/aasb-indie-game-dev/skills/3d-games",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

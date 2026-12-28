@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d30cf021-4b5c-4092-b719-533d9119d4f9",
+  "path": "skills/android-ui-journey-testing",
+  "path_key": "skills/android-ui-journey-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

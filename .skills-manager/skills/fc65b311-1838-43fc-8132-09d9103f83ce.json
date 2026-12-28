@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fc65b311-1838-43fc-8132-09d9103f83ce",
+  "path": "skills/humanize-chinese",
+  "path_key": "skills/humanize-chinese",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

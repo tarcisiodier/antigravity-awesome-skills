@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c9aeb16e-d9ef-47ec-8999-144b4b42d081",
+  "path": "plugins/agentic-awesome-skills-claude/skills/repo-launch-video",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/repo-launch-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

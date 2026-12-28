@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef03c14e-301e-4cf7-a10e-9d527a5b966e",
+  "path": "plugins/aasb-oss-maintainer/skills/commit",
+  "path_key": "plugins/aasb-oss-maintainer/skills/commit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

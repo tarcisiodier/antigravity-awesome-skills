@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5c663b9e-ee5f-4f78-9143-edbcfe86375c",
+  "path": "skills/og-social-card-audit",
+  "path_key": "skills/og-social-card-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

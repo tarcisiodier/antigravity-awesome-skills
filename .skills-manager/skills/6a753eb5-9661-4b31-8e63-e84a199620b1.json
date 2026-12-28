@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6a753eb5-9661-4b31-8e63-e84a199620b1",
+  "path": "skills/datacircle",
+  "path_key": "skills/datacircle",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

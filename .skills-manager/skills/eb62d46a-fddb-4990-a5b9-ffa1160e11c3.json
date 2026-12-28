@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eb62d46a-fddb-4990-a5b9-ffa1160e11c3",
+  "path": "skills/sea-legal-citation-research",
+  "path_key": "skills/sea-legal-citation-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

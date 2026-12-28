@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6bef5d3f-0f6f-4604-9d10-2b343b4a222e",
+  "path": "plugins/aasb-aas-localization-international-growth/skills/seo-hreflang",
+  "path_key": "plugins/aasb-aas-localization-international-growth/skills/seo-hreflang",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

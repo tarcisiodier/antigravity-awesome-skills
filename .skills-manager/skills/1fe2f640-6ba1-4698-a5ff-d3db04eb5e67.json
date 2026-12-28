@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1fe2f640-6ba1-4698-a5ff-d3db04eb5e67",
+  "path": "skills/rag-implementation",
+  "path_key": "skills/rag-implementation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

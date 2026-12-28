@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "89f1ed59-4206-484a-96fe-6a6e4edba777",
+  "path": "plugins/aasb-aas-saas-launch-revenue/skills/product-manager-toolkit",
+  "path_key": "plugins/aasb-aas-saas-launch-revenue/skills/product-manager-toolkit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

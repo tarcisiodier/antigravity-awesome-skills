@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8149bfc2-5f15-4abf-a490-5981f22f0222",
+  "path": "plugins/agentic-awesome-skills/skills/marketing-mindset",
+  "path_key": "plugins/agentic-awesome-skills/skills/marketing-mindset",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

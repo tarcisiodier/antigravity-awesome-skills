@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e14bd73-960b-4ff5-87d2-a07f7fd8922c",
+  "path": "skills/backend-dev-guidelines",
+  "path_key": "skills/backend-dev-guidelines",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f221b23a-48b6-4544-b2ac-39ffa8d9a756",
+  "path": "plugins/aasb-systems-programming/skills/rust-pro",
+  "path_key": "plugins/aasb-systems-programming/skills/rust-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

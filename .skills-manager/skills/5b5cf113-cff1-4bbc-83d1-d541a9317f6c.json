@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5b5cf113-cff1-4bbc-83d1-d541a9317f6c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ai-sre-incident-response",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ai-sre-incident-response",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

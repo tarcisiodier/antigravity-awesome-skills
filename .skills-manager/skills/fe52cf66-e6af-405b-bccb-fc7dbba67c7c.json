@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fe52cf66-e6af-405b-bccb-fc7dbba67c7c",
+  "path": "plugins/agentic-bundle-aas-data-analytics/skills/sql-pro",
+  "path_key": "plugins/agentic-bundle-aas-data-analytics/skills/sql-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

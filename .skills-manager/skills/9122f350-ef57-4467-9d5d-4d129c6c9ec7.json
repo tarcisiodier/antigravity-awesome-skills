@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9122f350-ef57-4467-9d5d-4d129c6c9ec7",
+  "path": "plugins/agentic-bundle-aas-documents-presentations/skills/google-sheets-automation",
+  "path_key": "plugins/agentic-bundle-aas-documents-presentations/skills/google-sheets-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

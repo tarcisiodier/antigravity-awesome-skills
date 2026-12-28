@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5e34bd6b-edcb-4bc1-b0b2-e70fa901f303",
+  "path": "skills/keyword-extractor",
+  "path_key": "skills/keyword-extractor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

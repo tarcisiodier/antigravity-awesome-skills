@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d74f8a24-a315-4edc-82ba-090b06dd35a0",
+  "path": "skills/chord-market-calendar",
+  "path_key": "skills/chord-market-calendar",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

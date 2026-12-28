@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "304d0ad4-f6d9-4b4c-8f82-e4c39f20ce0d",
+  "path": "skills/red-team-tactics",
+  "path_key": "skills/red-team-tactics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

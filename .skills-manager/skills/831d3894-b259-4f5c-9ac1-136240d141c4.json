@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "831d3894-b259-4f5c-9ac1-136240d141c4",
+  "path": "plugins/agentic-awesome-skills/skills/design-it/3d-ui",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-it/3d-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

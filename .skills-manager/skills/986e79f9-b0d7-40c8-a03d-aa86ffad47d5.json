@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "986e79f9-b0d7-40c8-a03d-aa86ffad47d5",
+  "path": "skills/etsy-search-listings",
+  "path_key": "skills/etsy-search-listings",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

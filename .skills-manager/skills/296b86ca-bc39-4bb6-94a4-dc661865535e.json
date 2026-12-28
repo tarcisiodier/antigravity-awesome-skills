@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "296b86ca-bc39-4bb6-94a4-dc661865535e",
+  "path": "skills/blender-genre-puzzle-platformer",
+  "path_key": "skills/blender-genre-puzzle-platformer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

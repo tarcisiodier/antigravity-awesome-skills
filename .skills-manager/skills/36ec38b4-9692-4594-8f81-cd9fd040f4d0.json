@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "36ec38b4-9692-4594-8f81-cd9fd040f4d0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/opentype-avar-segment-map-validation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/opentype-avar-segment-map-validation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "00af070a-2aa3-497c-9219-47f5fffaf50b",
+  "path": "plugins/aasb-architecture-design/skills/microservices-patterns",
+  "path_key": "plugins/aasb-architecture-design/skills/microservices-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

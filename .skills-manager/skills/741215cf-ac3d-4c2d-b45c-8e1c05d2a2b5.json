@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "741215cf-ac3d-4c2d-b45c-8e1c05d2a2b5",
+  "path": "skills/elixir-pro",
+  "path_key": "skills/elixir-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "53ce515e-a6ee-47c0-b058-5ae6166f9983",
+  "path": "skills/tutorial-engineer",
+  "path_key": "skills/tutorial-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

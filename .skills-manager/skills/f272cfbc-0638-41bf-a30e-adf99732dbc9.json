@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f272cfbc-0638-41bf-a30e-adf99732dbc9",
+  "path": "plugins/agentic-bundle-aas-security-engineer/skills/api-security-testing",
+  "path_key": "plugins/agentic-bundle-aas-security-engineer/skills/api-security-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

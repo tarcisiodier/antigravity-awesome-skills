@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fe1f123b-6ec6-4ab1-ae3d-bda44f5376bc",
+  "path": "skills/tweenjs",
+  "path_key": "skills/tweenjs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3dce4e5f-6b0e-4a89-8b4d-3c9f926d2e70",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-functions-devsec",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-functions-devsec",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

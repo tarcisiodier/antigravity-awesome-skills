@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cd76a17c-f61e-4f7a-8786-256447601f41",
+  "path": "plugins/agentic-awesome-skills-claude/skills/internal-communication",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/internal-communication",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

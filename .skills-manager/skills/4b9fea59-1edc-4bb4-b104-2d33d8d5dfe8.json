@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4b9fea59-1edc-4bb4-b104-2d33d8d5dfe8",
+  "path": "skills/analyze-project",
+  "path_key": "skills/analyze-project",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

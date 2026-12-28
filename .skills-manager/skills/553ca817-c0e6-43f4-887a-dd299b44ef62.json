@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "553ca817-c0e6-43f4-887a-dd299b44ef62",
+  "path": "plugins/agentic-awesome-skills/skills/ux-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/ux-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "328549ff-2bc1-4436-a504-5cb7333346ca",
+  "path": "plugins/agentic-awesome-skills-claude/skills/keyword-share-estimator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/keyword-share-estimator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

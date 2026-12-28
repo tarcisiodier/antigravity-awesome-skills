@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "759daf08-d376-49f1-88c8-86787ff11ff2",
+  "path": "skills/goal-analyzer",
+  "path_key": "skills/goal-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

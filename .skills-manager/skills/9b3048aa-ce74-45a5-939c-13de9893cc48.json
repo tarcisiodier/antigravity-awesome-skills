@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9b3048aa-ce74-45a5-939c-13de9893cc48",
+  "path": "plugins/agentic-awesome-skills/skills/autonomous-agent-patterns",
+  "path_key": "plugins/agentic-awesome-skills/skills/autonomous-agent-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

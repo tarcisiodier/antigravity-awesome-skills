@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "44ba6c2b-3d01-46d9-9233-1c6a7b7ba5f5",
+  "path": "skills/opentype-name-platform-record-audit",
+  "path_key": "skills/opentype-name-platform-record-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

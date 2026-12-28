@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ffa9f493-aee1-4f32-a9df-793f35e6b37a",
+  "path": "skills/food-database-query",
+  "path_key": "skills/food-database-query",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

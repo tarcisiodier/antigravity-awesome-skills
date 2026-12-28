@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "45acc6be-b193-4b99-8a65-623a99dc3d53",
+  "path": "plugins/agentic-awesome-skills-claude/skills/design-it/sci-fi-interface",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/design-it/sci-fi-interface",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

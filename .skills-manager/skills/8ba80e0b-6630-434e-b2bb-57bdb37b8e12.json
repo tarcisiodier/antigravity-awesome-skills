@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ba80e0b-6630-434e-b2bb-57bdb37b8e12",
+  "path": "skills/rust-serde-partial-updates",
+  "path_key": "skills/rust-serde-partial-updates",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

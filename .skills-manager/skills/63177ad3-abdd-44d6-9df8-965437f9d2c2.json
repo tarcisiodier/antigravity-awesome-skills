@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "63177ad3-abdd-44d6-9df8-965437f9d2c2",
+  "path": "plugins/agentic-bundle-aas-data-engineering-platform/skills/warehouse",
+  "path_key": "plugins/agentic-bundle-aas-data-engineering-platform/skills/warehouse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

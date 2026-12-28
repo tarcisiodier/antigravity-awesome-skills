@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "76dfd3ab-f5d4-4eb7-aa11-a0995c4bde96",
+  "path": "plugins/agentic-awesome-skills/skills/avro-schema-evolution-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/avro-schema-evolution-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

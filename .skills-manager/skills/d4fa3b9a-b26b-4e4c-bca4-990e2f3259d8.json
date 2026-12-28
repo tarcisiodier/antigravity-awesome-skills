@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d4fa3b9a-b26b-4e4c-bca4-990e2f3259d8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/geo-fundamentals",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/geo-fundamentals",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b862e60d-5cab-4f96-93c5-3e4aafc85270",
+  "path": "plugins/agentic-awesome-skills-claude/skills/robots-txt-creator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/robots-txt-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

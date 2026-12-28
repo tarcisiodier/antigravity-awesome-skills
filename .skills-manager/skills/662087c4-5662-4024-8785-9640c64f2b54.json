@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "662087c4-5662-4024-8785-9640c64f2b54",
+  "path": "plugins/agentic-bundle-aas-mobile-app-builder/skills/react-native-architecture",
+  "path_key": "plugins/agentic-bundle-aas-mobile-app-builder/skills/react-native-architecture",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

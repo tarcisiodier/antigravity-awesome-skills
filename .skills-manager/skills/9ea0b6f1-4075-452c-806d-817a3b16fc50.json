@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9ea0b6f1-4075-452c-806d-817a3b16fc50",
+  "path": "plugins/agentic-awesome-skills-claude/skills/database-security",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/database-security",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

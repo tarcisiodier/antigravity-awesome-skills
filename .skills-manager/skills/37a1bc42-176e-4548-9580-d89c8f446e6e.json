@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "37a1bc42-176e-4548-9580-d89c8f446e6e",
+  "path": "skills/etsy-review-research",
+  "path_key": "skills/etsy-review-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

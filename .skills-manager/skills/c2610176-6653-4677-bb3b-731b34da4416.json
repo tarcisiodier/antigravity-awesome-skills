@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c2610176-6653-4677-bb3b-731b34da4416",
+  "path": "skills/face-search",
+  "path_key": "skills/face-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

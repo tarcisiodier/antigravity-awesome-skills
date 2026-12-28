@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "caea4d34-0b33-4055-b285-70e92b38e3df",
+  "path": "plugins/agentic-awesome-skills/skills/motion-background",
+  "path_key": "plugins/agentic-awesome-skills/skills/motion-background",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c061ef74-29de-41b2-9591-d499a777083b",
+  "path": "skills/biopython",
+  "path_key": "skills/biopython",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

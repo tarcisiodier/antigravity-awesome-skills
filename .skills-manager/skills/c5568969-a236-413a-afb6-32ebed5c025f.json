@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c5568969-a236-413a-afb6-32ebed5c025f",
+  "path": "skills/monopoly/patterns",
+  "path_key": "skills/monopoly/patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

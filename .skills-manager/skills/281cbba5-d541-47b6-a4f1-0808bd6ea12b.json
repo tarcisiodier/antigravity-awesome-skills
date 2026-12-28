@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "281cbba5-d541-47b6-a4f1-0808bd6ea12b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/fda-food-safety-auditor",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/fda-food-safety-auditor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

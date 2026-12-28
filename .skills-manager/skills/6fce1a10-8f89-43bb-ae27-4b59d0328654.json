@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6fce1a10-8f89-43bb-ae27-4b59d0328654",
+  "path": "skills/nfs-storage",
+  "path_key": "skills/nfs-storage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

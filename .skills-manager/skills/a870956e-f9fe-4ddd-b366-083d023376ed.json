@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a870956e-f9fe-4ddd-b366-083d023376ed",
+  "path": "plugins/agentic-awesome-skills/skills/photographing-software",
+  "path_key": "plugins/agentic-awesome-skills/skills/photographing-software",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

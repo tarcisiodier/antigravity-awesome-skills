@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a40134da-e15f-4a20-8785-9dee2dcc9b7d",
+  "path": "skills/azure-storage-blob-py",
+  "path_key": "skills/azure-storage-blob-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

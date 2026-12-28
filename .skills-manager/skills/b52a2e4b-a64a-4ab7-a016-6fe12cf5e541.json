@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b52a2e4b-a64a-4ab7-a016-6fe12cf5e541",
+  "path": "skills/soc2-compliance",
+  "path_key": "skills/soc2-compliance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

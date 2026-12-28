@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e27afe4-7544-488e-8eab-3aacc9574f45",
+  "path": "skills/pg-incident",
+  "path_key": "skills/pg-incident",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

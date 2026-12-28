@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6f236c9b-6e2d-4ef0-b25e-724206df5f90",
+  "path": "skills/super-code/rust",
+  "path_key": "skills/super-code/rust",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

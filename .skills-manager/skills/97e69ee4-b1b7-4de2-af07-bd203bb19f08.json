@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "97e69ee4-b1b7-4de2-af07-bd203bb19f08",
+  "path": "plugins/agentic-awesome-skills-claude/skills/salary-benchmarking",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/salary-benchmarking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

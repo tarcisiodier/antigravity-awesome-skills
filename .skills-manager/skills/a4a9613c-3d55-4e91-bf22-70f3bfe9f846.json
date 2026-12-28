@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a4a9613c-3d55-4e91-bf22-70f3bfe9f846",
+  "path": "skills/context-engineering",
+  "path_key": "skills/context-engineering",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

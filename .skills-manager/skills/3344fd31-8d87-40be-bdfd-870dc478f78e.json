@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3344fd31-8d87-40be-bdfd-870dc478f78e",
+  "path": "plugins/agentic-awesome-skills/skills/bug-hunter",
+  "path_key": "plugins/agentic-awesome-skills/skills/bug-hunter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

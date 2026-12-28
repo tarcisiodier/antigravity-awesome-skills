@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "631bd75a-c46a-4a78-ba7a-420259d38908",
+  "path": "plugins/agentic-awesome-skills/skills/godot-gdscript-patterns",
+  "path_key": "plugins/agentic-awesome-skills/skills/godot-gdscript-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

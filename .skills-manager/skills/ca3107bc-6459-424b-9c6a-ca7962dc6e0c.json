@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ca3107bc-6459-424b-9c6a-ca7962dc6e0c",
+  "path": "skills/sandbase-mcp",
+  "path_key": "skills/sandbase-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

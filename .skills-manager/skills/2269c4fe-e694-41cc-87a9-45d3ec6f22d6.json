@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2269c4fe-e694-41cc-87a9-45d3ec6f22d6",
+  "path": "plugins/agentic-awesome-skills/skills/design-how-token-mapping",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-how-token-mapping",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

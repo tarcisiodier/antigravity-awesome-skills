@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1eeedf81-316d-4311-83d9-907dbb89ea43",
+  "path": "plugins/agentic-awesome-skills/skills/keyword-intent-identifier",
+  "path_key": "plugins/agentic-awesome-skills/skills/keyword-intent-identifier",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

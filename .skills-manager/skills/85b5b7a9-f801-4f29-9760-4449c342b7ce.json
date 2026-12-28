@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "85b5b7a9-f801-4f29-9760-4449c342b7ce",
+  "path": "plugins/agentic-awesome-skills/skills/yann-lecun",
+  "path_key": "plugins/agentic-awesome-skills/skills/yann-lecun",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fba0901e-45b8-4ba7-a1d1-c3f1b8293dce",
+  "path": "skills/todoist-automation",
+  "path_key": "skills/todoist-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

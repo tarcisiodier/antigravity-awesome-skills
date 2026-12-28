@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "90961f5a-9039-4200-aea4-41753c660b02",
+  "path": "skills/boring-marketing-ads-incrementality-check",
+  "path_key": "skills/boring-marketing-ads-incrementality-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

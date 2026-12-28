@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "95201c40-11e6-46df-9c1b-e960ff73df00",
+  "path": "skills/typescript-isolated-declaration-exports",
+  "path_key": "skills/typescript-isolated-declaration-exports",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

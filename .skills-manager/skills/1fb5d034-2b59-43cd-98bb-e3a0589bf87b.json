@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1fb5d034-2b59-43cd-98bb-e3a0589bf87b",
+  "path": "plugins/aasb-aas-ai-product-evaluation-ops/skills/analytics-product",
+  "path_key": "plugins/aasb-aas-ai-product-evaluation-ops/skills/analytics-product",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b6448874-453b-4d60-946e-40e02a0e8b03",
+  "path": "skills/remotion-studio",
+  "path_key": "skills/remotion-studio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

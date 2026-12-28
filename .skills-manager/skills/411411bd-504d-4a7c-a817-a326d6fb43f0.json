@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "411411bd-504d-4a7c-a817-a326d6fb43f0",
+  "path": "skills/ai-search-visibility-check",
+  "path_key": "skills/ai-search-visibility-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

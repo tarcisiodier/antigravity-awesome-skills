@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e20f1bf4-0d79-4fa5-af97-609aff1f6802",
+  "path": "skills/azure-ai-document-intelligence-ts",
+  "path_key": "skills/azure-ai-document-intelligence-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

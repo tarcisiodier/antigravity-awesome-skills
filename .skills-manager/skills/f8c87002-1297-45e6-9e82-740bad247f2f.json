@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f8c87002-1297-45e6-9e82-740bad247f2f",
+  "path": "plugins/aasb-sybil-solutions/skills/sybil-local-studio-test-t3-mobile",
+  "path_key": "plugins/aasb-sybil-solutions/skills/sybil-local-studio-test-t3-mobile",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

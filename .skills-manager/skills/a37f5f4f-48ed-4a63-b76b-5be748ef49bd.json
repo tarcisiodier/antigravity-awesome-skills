@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a37f5f4f-48ed-4a63-b76b-5be748ef49bd",
+  "path": "skills/axonx",
+  "path_key": "skills/axonx",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

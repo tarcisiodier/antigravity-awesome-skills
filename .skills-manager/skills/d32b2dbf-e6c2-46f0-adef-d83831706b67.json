@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d32b2dbf-e6c2-46f0-adef-d83831706b67",
+  "path": "plugins/agentic-awesome-skills-claude/skills/github-actions-advanced",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/github-actions-advanced",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

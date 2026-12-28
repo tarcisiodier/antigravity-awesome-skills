@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5e87fd5b-190b-441e-80a3-2e4f2dc64ffc",
+  "path": "skills/test-framework-migration-skill",
+  "path_key": "skills/test-framework-migration-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

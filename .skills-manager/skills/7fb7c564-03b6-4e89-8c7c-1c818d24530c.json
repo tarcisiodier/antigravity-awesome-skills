@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7fb7c564-03b6-4e89-8c7c-1c818d24530c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/gemini-omni-flash-api",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/gemini-omni-flash-api",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

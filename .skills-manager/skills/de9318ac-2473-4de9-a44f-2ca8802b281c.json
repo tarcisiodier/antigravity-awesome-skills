@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "de9318ac-2473-4de9-a44f-2ca8802b281c",
+  "path": "plugins/agentic-bundle-aas-automation-builder/skills/slack-automation",
+  "path_key": "plugins/agentic-bundle-aas-automation-builder/skills/slack-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

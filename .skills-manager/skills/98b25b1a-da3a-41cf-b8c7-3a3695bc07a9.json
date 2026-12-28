@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "98b25b1a-da3a-41cf-b8c7-3a3695bc07a9",
+  "path": "plugins/agentic-awesome-skills/skills/aident-loadout",
+  "path_key": "plugins/agentic-awesome-skills/skills/aident-loadout",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

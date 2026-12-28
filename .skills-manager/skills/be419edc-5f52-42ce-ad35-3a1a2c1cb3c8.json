@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "be419edc-5f52-42ce-ad35-3a1a2c1cb3c8",
+  "path": "skills/ai-dev-jobs-mcp",
+  "path_key": "skills/ai-dev-jobs-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "56fc2b0f-fd5c-4eb2-a40c-e7444ceaf51c",
+  "path": "skills/clarity-gate",
+  "path_key": "skills/clarity-gate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dd93b52b-9b36-4b39-9ebd-9a98e1900c29",
+  "path": "plugins/agentic-awesome-skills/skills/agents-v2-py",
+  "path_key": "plugins/agentic-awesome-skills/skills/agents-v2-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

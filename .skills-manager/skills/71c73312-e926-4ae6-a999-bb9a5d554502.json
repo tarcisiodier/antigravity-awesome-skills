@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "71c73312-e926-4ae6-a999-bb9a5d554502",
+  "path": "skills/accounting-software-selection",
+  "path_key": "skills/accounting-software-selection",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

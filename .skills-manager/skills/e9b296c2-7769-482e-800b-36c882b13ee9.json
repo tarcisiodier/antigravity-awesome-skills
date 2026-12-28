@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e9b296c2-7769-482e-800b-36c882b13ee9",
+  "path": "skills/editorial-academic-slides",
+  "path_key": "skills/editorial-academic-slides",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

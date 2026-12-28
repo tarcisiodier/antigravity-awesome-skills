@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "58c211d0-d0ed-4c8e-8950-a3a9f8272bf2",
+  "path": "skills/document-app",
+  "path_key": "skills/document-app",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

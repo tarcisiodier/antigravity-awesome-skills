@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ba27ae16-b796-4eb0-b213-8bf62c5ebfd3",
+  "path": "skills/tokenwise",
+  "path_key": "skills/tokenwise",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

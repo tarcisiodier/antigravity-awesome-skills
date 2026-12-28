@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0863e46b-befe-4eec-ac7f-228d825470cd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/llm-app-patterns",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/llm-app-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

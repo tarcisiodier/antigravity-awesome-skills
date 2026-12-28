@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "15d8f8de-7f60-41e0-be78-059b6b3f1c41",
+  "path": "plugins/agentic-bundle-design-studio/skills/ui-states",
+  "path_key": "plugins/agentic-bundle-design-studio/skills/ui-states",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

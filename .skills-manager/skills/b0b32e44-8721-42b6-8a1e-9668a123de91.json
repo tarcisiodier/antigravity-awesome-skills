@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b0b32e44-8721-42b6-8a1e-9668a123de91",
+  "path": "plugins/agentic-awesome-skills/skills/terraform-gcp",
+  "path_key": "plugins/agentic-awesome-skills/skills/terraform-gcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

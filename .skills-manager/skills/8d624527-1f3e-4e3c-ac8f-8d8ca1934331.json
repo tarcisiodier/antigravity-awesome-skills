@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8d624527-1f3e-4e3c-ac8f-8d8ca1934331",
+  "path": "plugins/agentic-awesome-skills-claude/skills/n8n-binary-and-data",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/n8n-binary-and-data",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

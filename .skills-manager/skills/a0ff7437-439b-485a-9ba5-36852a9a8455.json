@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a0ff7437-439b-485a-9ba5-36852a9a8455",
+  "path": "plugins/agentic-awesome-skills/skills/asha-arena",
+  "path_key": "plugins/agentic-awesome-skills/skills/asha-arena",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

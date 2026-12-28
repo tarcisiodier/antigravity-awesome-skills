@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "657a8a1c-4bc2-4465-a38a-ac3f9d9ab9b0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/linkedin-profile-optimizer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/linkedin-profile-optimizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

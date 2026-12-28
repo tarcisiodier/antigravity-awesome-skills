@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "305693ba-e68e-4174-9bc4-e879505c6c2d",
+  "path": "plugins/agentic-awesome-skills/skills/html-dialog-confirmation-result",
+  "path_key": "plugins/agentic-awesome-skills/skills/html-dialog-confirmation-result",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6cd77715-a7c3-4735-9e40-b5fd881ab444",
+  "path": "skills/repo-maintainer",
+  "path_key": "skills/repo-maintainer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

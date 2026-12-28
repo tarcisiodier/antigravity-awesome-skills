@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c0d09be3-d030-4ddb-bd67-aab2ea62fac6",
+  "path": "skills/rich-elicitation",
+  "path_key": "skills/rich-elicitation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "81755967-79e7-4291-917b-abb15ca3eb64",
+  "path": "skills/boring-marketing-keyword-research",
+  "path_key": "skills/boring-marketing-keyword-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

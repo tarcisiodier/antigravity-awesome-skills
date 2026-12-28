@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "abd5d9f3-1dff-44a8-82dc-085157ea33bb",
+  "path": "skills/blender-neon-retrofuturism",
+  "path_key": "skills/blender-neon-retrofuturism",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "904cd591-5ea9-40d3-a07c-0bc187575ece",
+  "path": "plugins/agentic-awesome-skills-claude/skills/product-engineering-start-here",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/product-engineering-start-here",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

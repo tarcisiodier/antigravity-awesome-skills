@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0a3e25a9-8fb3-410b-abaf-dc1905619c84",
+  "path": "plugins/agentic-awesome-skills/skills/anti-deception",
+  "path_key": "plugins/agentic-awesome-skills/skills/anti-deception",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

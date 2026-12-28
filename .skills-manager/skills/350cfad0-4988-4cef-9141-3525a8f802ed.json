@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "350cfad0-4988-4cef-9141-3525a8f802ed",
+  "path": "skills/azure-postgres-ts",
+  "path_key": "skills/azure-postgres-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "67559525-f356-429d-a57c-9698651c2dd4",
+  "path": "skills/scroll-3d-world",
+  "path_key": "skills/scroll-3d-world",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

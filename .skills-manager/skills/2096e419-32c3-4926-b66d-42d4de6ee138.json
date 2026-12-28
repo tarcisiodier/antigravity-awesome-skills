@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2096e419-32c3-4926-b66d-42d4de6ee138",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ai-product",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ai-product",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

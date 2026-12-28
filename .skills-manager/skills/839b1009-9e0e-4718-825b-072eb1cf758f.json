@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "839b1009-9e0e-4718-825b-072eb1cf758f",
+  "path": "skills/text-translator",
+  "path_key": "skills/text-translator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

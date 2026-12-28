@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ad029459-177e-4ec1-b81c-4194915e00b4",
+  "path": "plugins/agentic-awesome-skills/skills/worktable-mcp",
+  "path_key": "plugins/agentic-awesome-skills/skills/worktable-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

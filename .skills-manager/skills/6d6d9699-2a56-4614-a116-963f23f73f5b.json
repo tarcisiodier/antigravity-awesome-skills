@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6d6d9699-2a56-4614-a116-963f23f73f5b",
+  "path": "skills/hunt-sqli",
+  "path_key": "skills/hunt-sqli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

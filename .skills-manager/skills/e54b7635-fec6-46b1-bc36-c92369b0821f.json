@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e54b7635-fec6-46b1-bc36-c92369b0821f",
+  "path": "skills/inspo-to-design",
+  "path_key": "skills/inspo-to-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

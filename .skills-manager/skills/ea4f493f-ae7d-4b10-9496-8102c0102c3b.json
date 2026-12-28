@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ea4f493f-ae7d-4b10-9496-8102c0102c3b",
+  "path": "skills/llm-council",
+  "path_key": "skills/llm-council",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

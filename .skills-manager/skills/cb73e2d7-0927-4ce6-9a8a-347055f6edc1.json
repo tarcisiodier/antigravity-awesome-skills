@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cb73e2d7-0927-4ce6-9a8a-347055f6edc1",
+  "path": "skills/logic-fix-all",
+  "path_key": "skills/logic-fix-all",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

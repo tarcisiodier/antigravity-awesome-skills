@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "61d93cdf-1d7b-4228-9021-3820a1ca307e",
+  "path": "skills/llm-cost-optimization",
+  "path_key": "skills/llm-cost-optimization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

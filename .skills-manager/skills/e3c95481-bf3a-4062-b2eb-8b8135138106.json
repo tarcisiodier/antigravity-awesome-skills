@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e3c95481-bf3a-4062-b2eb-8b8135138106",
+  "path": "plugins/agentic-awesome-skills/skills/webmcp-lint",
+  "path_key": "plugins/agentic-awesome-skills/skills/webmcp-lint",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bfbf13f4-137f-4787-9121-efd614d8e2f7",
+  "path": "plugins/agentic-awesome-skills/skills/billing-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/billing-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

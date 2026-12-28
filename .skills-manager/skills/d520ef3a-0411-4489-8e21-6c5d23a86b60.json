@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d520ef3a-0411-4489-8e21-6c5d23a86b60",
+  "path": "skills/cron-doctor",
+  "path_key": "skills/cron-doctor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1254800f-0a04-438f-b651-ad20ff576d8c",
+  "path": "skills/heading-analyzer",
+  "path_key": "skills/heading-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

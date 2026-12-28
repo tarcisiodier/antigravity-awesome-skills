@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3b8f0363-a899-4ece-980b-d5096238644b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/squirrel",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/squirrel",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

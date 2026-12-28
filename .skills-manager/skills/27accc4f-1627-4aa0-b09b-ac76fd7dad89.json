@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "27accc4f-1627-4aa0-b09b-ac76fd7dad89",
+  "path": "plugins/agentic-awesome-skills/skills/rust-loom-atomic-publication",
+  "path_key": "plugins/agentic-awesome-skills/skills/rust-loom-atomic-publication",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

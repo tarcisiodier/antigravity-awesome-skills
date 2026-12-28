@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4c89c58c-f637-45e4-9c90-19587bd9b1fa",
+  "path": "plugins/agentic-awesome-skills/skills/kustomize",
+  "path_key": "plugins/agentic-awesome-skills/skills/kustomize",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

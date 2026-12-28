@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "12dd5d2e-236a-4e31-9565-8a40f6f83980",
+  "path": "plugins/agentic-awesome-skills-claude/skills/claude-delegate",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/claude-delegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

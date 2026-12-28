@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "491a2276-0589-4b53-a27c-5fa95c3191e1",
+  "path": "plugins/agentic-awesome-skills/skills/close-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/close-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

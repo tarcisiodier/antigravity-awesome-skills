@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "14560d9f-e71a-41ce-987e-5b2992c995a6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-painterly-style",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-painterly-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "61758fd8-237c-43d7-ba6d-28a6464b3d05",
+  "path": "plugins/agentic-awesome-skills-claude/skills/performance-engineer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/performance-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

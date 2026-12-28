@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6c1fbab8-105f-4114-8024-ee0849ee3606",
+  "path": "plugins/agentic-awesome-skills/skills/rust-csv-logical-records",
+  "path_key": "plugins/agentic-awesome-skills/skills/rust-csv-logical-records",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

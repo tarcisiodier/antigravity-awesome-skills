@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e135b191-4f18-49a8-a463-e3bb416cc872",
+  "path": "plugins/aasb-aas-ai-product-evaluation-ops/skills/hugging-face-evaluation",
+  "path_key": "plugins/aasb-aas-ai-product-evaluation-ops/skills/hugging-face-evaluation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

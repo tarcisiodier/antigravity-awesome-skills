@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "59443c02-74fc-4f48-810d-e8f8d972ad59",
+  "path": "skills/rust-async-patterns",
+  "path_key": "skills/rust-async-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

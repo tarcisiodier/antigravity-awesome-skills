@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a060533f-6c2e-48b6-a957-335795e969b5",
+  "path": "plugins/agentic-bundle-aas-accessibility-inclusive-ux/skills/webapp-testing",
+  "path_key": "plugins/agentic-bundle-aas-accessibility-inclusive-ux/skills/webapp-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "34d508d2-ea4e-43b0-aae2-3cbb6f8aacac",
+  "path": "plugins/agentic-awesome-skills-claude/skills/darpa-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/darpa-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

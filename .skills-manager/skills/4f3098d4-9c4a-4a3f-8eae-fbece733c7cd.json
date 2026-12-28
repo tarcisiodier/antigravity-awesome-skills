@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4f3098d4-9c4a-4a3f-8eae-fbece733c7cd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-dream-surreal-mood",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-dream-surreal-mood",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

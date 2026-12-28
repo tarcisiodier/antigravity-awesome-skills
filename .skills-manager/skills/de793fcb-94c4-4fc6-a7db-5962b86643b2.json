@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "de793fcb-94c4-4fc6-a7db-5962b86643b2",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-storage-queue-py",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-storage-queue-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "580fce74-9728-41d7-bf96-744ab9539610",
+  "path": "skills/game-jam",
+  "path_key": "skills/game-jam",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

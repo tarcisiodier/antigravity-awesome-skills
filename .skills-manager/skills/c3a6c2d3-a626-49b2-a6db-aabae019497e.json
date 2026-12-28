@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c3a6c2d3-a626-49b2-a6db-aabae019497e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/async-python-patterns",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/async-python-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

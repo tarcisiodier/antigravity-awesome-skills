@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0a618f9f-5d73-4e87-b493-b20ba4c883f1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/deploy-to-vercel",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/deploy-to-vercel",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

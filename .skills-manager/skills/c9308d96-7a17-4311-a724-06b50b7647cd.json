@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c9308d96-7a17-4311-a724-06b50b7647cd",
+  "path": "plugins/agentic-awesome-skills/skills/frontend-lighthouse",
+  "path_key": "plugins/agentic-awesome-skills/skills/frontend-lighthouse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

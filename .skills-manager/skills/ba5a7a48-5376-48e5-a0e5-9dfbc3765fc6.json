@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ba5a7a48-5376-48e5-a0e5-9dfbc3765fc6",
+  "path": "plugins/agentic-awesome-skills/skills/codebase-design",
+  "path_key": "plugins/agentic-awesome-skills/skills/codebase-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

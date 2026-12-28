@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6034bf9d-a27c-423b-bcde-bad34ba05be6",
+  "path": "plugins/aasb-aas-data-analytics/skills/business-analyst",
+  "path_key": "plugins/aasb-aas-data-analytics/skills/business-analyst",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

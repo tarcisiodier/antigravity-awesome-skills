@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "50669779-7bee-4840-9a80-8d83ad21869d",
+  "path": "plugins/agentic-awesome-skills/skills/blender-manga-style",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-manga-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

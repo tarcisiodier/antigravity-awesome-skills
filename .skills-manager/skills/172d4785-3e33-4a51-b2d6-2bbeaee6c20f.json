@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "172d4785-3e33-4a51-b2d6-2bbeaee6c20f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/local-keyword-generator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/local-keyword-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

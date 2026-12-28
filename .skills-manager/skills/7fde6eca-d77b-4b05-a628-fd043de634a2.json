@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7fde6eca-d77b-4b05-a628-fd043de634a2",
+  "path": "skills/kernel-prompt",
+  "path_key": "skills/kernel-prompt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

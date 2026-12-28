@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ca788968-d95e-4798-8fcc-8707628fd3f1",
+  "path": "plugins/agentic-awesome-skills/skills/flash-compare",
+  "path_key": "plugins/agentic-awesome-skills/skills/flash-compare",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

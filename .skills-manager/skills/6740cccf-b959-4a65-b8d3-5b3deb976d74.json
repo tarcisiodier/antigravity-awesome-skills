@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6740cccf-b959-4a65-b8d3-5b3deb976d74",
+  "path": "plugins/agentic-awesome-skills/skills/ai-dev-jobs-mcp",
+  "path_key": "plugins/agentic-awesome-skills/skills/ai-dev-jobs-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

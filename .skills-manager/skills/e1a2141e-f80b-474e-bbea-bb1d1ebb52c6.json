@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e1a2141e-f80b-474e-bbea-bb1d1ebb52c6",
+  "path": "skills/cloud-penetration-testing",
+  "path_key": "skills/cloud-penetration-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

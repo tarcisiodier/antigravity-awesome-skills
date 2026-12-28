@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "edafa493-77c0-41e9-91df-f78d8a8cc9ae",
+  "path": "plugins/agentic-awesome-skills-claude/skills/latex-paper-conversion",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/latex-paper-conversion",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

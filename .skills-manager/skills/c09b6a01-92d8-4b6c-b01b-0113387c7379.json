@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c09b6a01-92d8-4b6c-b01b-0113387c7379",
+  "path": "plugins/agentic-awesome-skills-claude/skills/eas-observe",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/eas-observe",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

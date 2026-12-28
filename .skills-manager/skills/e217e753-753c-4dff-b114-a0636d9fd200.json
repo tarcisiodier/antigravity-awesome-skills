@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e217e753-753c-4dff-b114-a0636d9fd200",
+  "path": "skills/clients-accounts",
+  "path_key": "skills/clients-accounts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

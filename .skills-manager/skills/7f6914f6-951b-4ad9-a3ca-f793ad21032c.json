@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7f6914f6-951b-4ad9-a3ca-f793ad21032c",
+  "path": "skills/connection-auth-rules",
+  "path_key": "skills/connection-auth-rules",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

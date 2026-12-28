@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e7a19ed5-c87f-4107-a527-cd2eb71f2773",
+  "path": "skills/footval-stats-and-transfer-news",
+  "path_key": "skills/footval-stats-and-transfer-news",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

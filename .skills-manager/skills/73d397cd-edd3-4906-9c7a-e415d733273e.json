@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "73d397cd-edd3-4906-9c7a-e415d733273e",
+  "path": "skills/llm-application-dev-prompt-optimize",
+  "path_key": "skills/llm-application-dev-prompt-optimize",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

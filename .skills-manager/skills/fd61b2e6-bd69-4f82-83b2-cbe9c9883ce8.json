@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fd61b2e6-bd69-4f82-83b2-cbe9c9883ce8",
+  "path": "skills/ai-product",
+  "path_key": "skills/ai-product",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fa2b6d1c-954c-4c0d-b6a2-deb456387116",
+  "path": "skills/invokely-statistics",
+  "path_key": "skills/invokely-statistics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

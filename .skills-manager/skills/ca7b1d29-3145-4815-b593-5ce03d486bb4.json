@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ca7b1d29-3145-4815-b593-5ce03d486bb4",
+  "path": "skills/boring-marketing-programmatic-seo",
+  "path_key": "skills/boring-marketing-programmatic-seo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

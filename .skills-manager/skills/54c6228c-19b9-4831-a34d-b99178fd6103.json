@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "54c6228c-19b9-4831-a34d-b99178fd6103",
+  "path": "plugins/agentic-awesome-skills/skills/appstream-desktop-launchable-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/appstream-desktop-launchable-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

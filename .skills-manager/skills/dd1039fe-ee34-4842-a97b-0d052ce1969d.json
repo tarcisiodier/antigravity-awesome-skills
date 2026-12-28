@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dd1039fe-ee34-4842-a97b-0d052ce1969d",
+  "path": "skills/unreal-packaging",
+  "path_key": "skills/unreal-packaging",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

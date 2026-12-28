@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f3639f49-b11c-4df7-8d89-39df6fe74ae3",
+  "path": "skills/aws-serverless-eda",
+  "path_key": "skills/aws-serverless-eda",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

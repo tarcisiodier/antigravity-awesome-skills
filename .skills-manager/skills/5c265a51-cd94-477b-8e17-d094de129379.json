@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5c265a51-cd94-477b-8e17-d094de129379",
+  "path": "plugins/agentic-awesome-skills/skills/deja-reflect",
+  "path_key": "plugins/agentic-awesome-skills/skills/deja-reflect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

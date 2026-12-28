@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "12a0a9c1-fa76-4f16-b1a3-235bda7e6a0e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/business-continuity",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/business-continuity",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

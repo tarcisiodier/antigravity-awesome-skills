@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1e4727f1-9c69-4db3-9ab2-ac796dc37fec",
+  "path": "plugins/agentic-bundle-aas-api-platform-builder/skills/frontend-developer",
+  "path_key": "plugins/agentic-bundle-aas-api-platform-builder/skills/frontend-developer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "175f17b2-9ec5-4da4-a8db-293db2e83b21",
+  "path": "plugins/agentic-awesome-skills-claude/skills/email-crm-contact-scorer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/email-crm-contact-scorer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

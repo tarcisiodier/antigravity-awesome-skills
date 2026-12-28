@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "918333e4-f64c-4bd2-9c4a-f8b21f387c17",
+  "path": "skills/odoo-inventory-optimizer",
+  "path_key": "skills/odoo-inventory-optimizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

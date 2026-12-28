@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d621bba3-c57a-4fc7-bfe1-3c625d6e9517",
+  "path": "plugins/agentic-awesome-skills-claude/skills/json-canvas",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/json-canvas",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

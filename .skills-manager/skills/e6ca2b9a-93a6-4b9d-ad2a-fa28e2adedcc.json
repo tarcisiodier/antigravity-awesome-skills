@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e6ca2b9a-93a6-4b9d-ad2a-fa28e2adedcc",
+  "path": "plugins/agentic-awesome-skills-claude/skills/romania-supplier-due-diligence",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/romania-supplier-due-diligence",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

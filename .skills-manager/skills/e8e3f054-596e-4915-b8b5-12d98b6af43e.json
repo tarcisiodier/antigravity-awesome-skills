@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e8e3f054-596e-4915-b8b5-12d98b6af43e",
+  "path": "skills/monopoly/scale-benchmarks",
+  "path_key": "skills/monopoly/scale-benchmarks",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

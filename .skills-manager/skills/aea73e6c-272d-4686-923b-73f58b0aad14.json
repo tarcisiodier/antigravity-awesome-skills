@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aea73e6c-272d-4686-923b-73f58b0aad14",
+  "path": "plugins/agentic-awesome-skills-claude/skills/redirect-301-generator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/redirect-301-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

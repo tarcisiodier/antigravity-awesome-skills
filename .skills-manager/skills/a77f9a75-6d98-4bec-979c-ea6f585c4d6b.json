@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a77f9a75-6d98-4bec-979c-ea6f585c4d6b",
+  "path": "skills/devcontainer-setup",
+  "path_key": "skills/devcontainer-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

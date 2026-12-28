@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "13aaf8de-ddbe-4936-ab99-9547a95f5782",
+  "path": "skills/daily-news-report",
+  "path_key": "skills/daily-news-report",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

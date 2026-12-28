@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0fb1a3f1-ff09-480b-8d18-c75ff719f5df",
+  "path": "plugins/aasb-aas-observability-ir/skills/postmortem-writing",
+  "path_key": "plugins/aasb-aas-observability-ir/skills/postmortem-writing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

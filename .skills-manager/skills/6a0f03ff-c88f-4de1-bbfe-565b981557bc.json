@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6a0f03ff-c88f-4de1-bbfe-565b981557bc",
+  "path": "plugins/agentic-awesome-skills/skills/javascript-testing-patterns",
+  "path_key": "plugins/agentic-awesome-skills/skills/javascript-testing-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

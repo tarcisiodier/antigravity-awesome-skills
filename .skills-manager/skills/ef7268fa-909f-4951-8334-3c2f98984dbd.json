@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef7268fa-909f-4951-8334-3c2f98984dbd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/textured-gradients",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/textured-gradients",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

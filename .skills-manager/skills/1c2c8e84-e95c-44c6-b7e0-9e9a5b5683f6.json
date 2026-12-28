@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1c2c8e84-e95c-44c6-b7e0-9e9a5b5683f6",
+  "path": "skills/geo-report-pdf",
+  "path_key": "skills/geo-report-pdf",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cd52bec1-5d8a-47eb-9325-0e4aa897cb9b",
+  "path": "skills/azure-servicebus-py",
+  "path_key": "skills/azure-servicebus-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

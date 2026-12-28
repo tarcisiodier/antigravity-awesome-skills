@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ce38c5a-4ecc-417e-95ee-01dd8162ba26",
+  "path": "plugins/agentic-awesome-skills/skills/binary-analysis-patterns",
+  "path_key": "plugins/agentic-awesome-skills/skills/binary-analysis-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

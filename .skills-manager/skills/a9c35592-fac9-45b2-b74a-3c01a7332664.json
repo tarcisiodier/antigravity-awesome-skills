@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a9c35592-fac9-45b2-b74a-3c01a7332664",
+  "path": "skills/copy-editing",
+  "path_key": "skills/copy-editing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

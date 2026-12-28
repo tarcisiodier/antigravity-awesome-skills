@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4de7fc60-495b-4011-9898-ae7e0bc11fa7",
+  "path": "plugins/agentic-awesome-skills/skills/project-memory-log",
+  "path_key": "plugins/agentic-awesome-skills/skills/project-memory-log",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

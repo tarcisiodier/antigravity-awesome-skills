@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2029a54e-0c40-4d9f-bdb9-78dbfa794362",
+  "path": "plugins/agentic-awesome-skills/skills/effect-smol-ci-maintenance",
+  "path_key": "plugins/agentic-awesome-skills/skills/effect-smol-ci-maintenance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

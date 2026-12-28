@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8343a498-e315-437f-b41f-d6d2e8472109",
+  "path": "skills/mobile-design",
+  "path_key": "skills/mobile-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "03fbd963-2c20-41dd-afab-1a078a8867ee",
+  "path": "plugins/agentic-awesome-skills-claude/skills/exa-search",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/exa-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

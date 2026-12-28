@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d20d605f-5b85-423b-a114-ca703b7f249f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/reference-builder",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/reference-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "43db71f5-59c7-47c2-a22d-ac2b6d7193c0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/photographing-software",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/photographing-software",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

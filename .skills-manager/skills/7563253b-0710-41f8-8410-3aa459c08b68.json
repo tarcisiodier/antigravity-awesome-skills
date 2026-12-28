@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7563253b-0710-41f8-8410-3aa459c08b68",
+  "path": "plugins/agentic-awesome-skills/skills/project-brief",
+  "path_key": "plugins/agentic-awesome-skills/skills/project-brief",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

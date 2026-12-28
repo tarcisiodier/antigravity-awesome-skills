@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "504bceb6-f027-4196-ad13-a11f153bbcb2",
+  "path": "skills/ocfl-object-root-declaration-audit",
+  "path_key": "skills/ocfl-object-root-declaration-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

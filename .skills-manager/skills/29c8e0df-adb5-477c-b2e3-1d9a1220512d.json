@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "29c8e0df-adb5-477c-b2e3-1d9a1220512d",
+  "path": "skills/cline-pilot",
+  "path_key": "skills/cline-pilot",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

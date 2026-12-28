@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "82a60bfd-6ed9-479e-9a96-c77cc1e8e258",
+  "path": "skills/mid-engagement-ir-detection",
+  "path_key": "skills/mid-engagement-ir-detection",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

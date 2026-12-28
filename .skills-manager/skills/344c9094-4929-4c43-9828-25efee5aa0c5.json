@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "344c9094-4929-4c43-9828-25efee5aa0c5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/pentest-tools/src-hunter",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/pentest-tools/src-hunter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

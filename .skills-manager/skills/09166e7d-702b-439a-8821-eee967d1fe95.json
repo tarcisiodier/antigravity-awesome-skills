@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "09166e7d-702b-439a-8821-eee967d1fe95",
+  "path": "plugins/aasb-aas-api-platform-builder/skills/k6-load-testing",
+  "path_key": "plugins/aasb-aas-api-platform-builder/skills/k6-load-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

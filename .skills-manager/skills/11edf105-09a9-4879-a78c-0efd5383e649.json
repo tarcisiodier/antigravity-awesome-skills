@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "11edf105-09a9-4879-a78c-0efd5383e649",
+  "path": "skills/blender-cloth-sim",
+  "path_key": "skills/blender-cloth-sim",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

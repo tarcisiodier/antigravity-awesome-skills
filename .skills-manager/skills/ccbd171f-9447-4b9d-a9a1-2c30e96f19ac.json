@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ccbd171f-9447-4b9d-a9a1-2c30e96f19ac",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ai-logo-maker",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ai-logo-maker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

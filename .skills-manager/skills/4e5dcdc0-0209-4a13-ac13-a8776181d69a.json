@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4e5dcdc0-0209-4a13-ac13-a8776181d69a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/leiloeiro-juridico",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/leiloeiro-juridico",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

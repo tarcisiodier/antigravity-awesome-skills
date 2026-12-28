@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "09e44d2c-fd7f-4330-af34-70ad888351b4",
+  "path": "skills/tiktok-shop-creator-research",
+  "path_key": "skills/tiktok-shop-creator-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

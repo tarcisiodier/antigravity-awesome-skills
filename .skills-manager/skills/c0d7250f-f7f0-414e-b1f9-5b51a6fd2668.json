@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c0d7250f-f7f0-414e-b1f9-5b51a6fd2668",
+  "path": "skills/design-philosophy",
+  "path_key": "skills/design-philosophy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

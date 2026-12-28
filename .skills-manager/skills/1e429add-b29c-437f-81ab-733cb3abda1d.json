@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1e429add-b29c-437f-81ab-733cb3abda1d",
+  "path": "plugins/agentic-awesome-skills/skills/multi-agent-architect",
+  "path_key": "plugins/agentic-awesome-skills/skills/multi-agent-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

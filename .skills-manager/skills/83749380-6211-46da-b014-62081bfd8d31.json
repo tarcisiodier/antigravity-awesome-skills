@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "83749380-6211-46da-b014-62081bfd8d31",
+  "path": "skills/xdg-icon-theme-fallback-testing",
+  "path_key": "skills/xdg-icon-theme-fallback-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

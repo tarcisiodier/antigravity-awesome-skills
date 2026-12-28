@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "df90947e-78e0-43a8-bdaf-bebb22eb90e6",
+  "path": "skills/subject-line-psychologist",
+  "path_key": "skills/subject-line-psychologist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

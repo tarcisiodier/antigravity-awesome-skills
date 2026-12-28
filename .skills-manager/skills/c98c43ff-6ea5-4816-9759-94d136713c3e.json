@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c98c43ff-6ea5-4816-9759-94d136713c3e",
+  "path": "plugins/agentic-awesome-skills/skills/pre-release-review",
+  "path_key": "plugins/agentic-awesome-skills/skills/pre-release-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

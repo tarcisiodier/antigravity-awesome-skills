@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "40b8b5ce-25b7-4ab9-9dd4-57e24dcce675",
+  "path": "plugins/agentic-awesome-skills-claude/skills/unity-ai-game-creator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/unity-ai-game-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

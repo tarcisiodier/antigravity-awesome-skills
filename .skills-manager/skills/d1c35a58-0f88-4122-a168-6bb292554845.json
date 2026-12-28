@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d1c35a58-0f88-4122-a168-6bb292554845",
+  "path": "skills/rust-petgraph-node-index-lifetimes",
+  "path_key": "skills/rust-petgraph-node-index-lifetimes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

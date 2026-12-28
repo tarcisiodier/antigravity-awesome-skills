@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a5cffac3-c2cd-4a39-b757-b312c27e3da8",
+  "path": "plugins/agentic-awesome-skills/skills/agents-md",
+  "path_key": "plugins/agentic-awesome-skills/skills/agents-md",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

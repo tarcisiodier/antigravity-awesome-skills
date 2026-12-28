@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3576f727-1a23-42ac-b4eb-c0e443ac6f20",
+  "path": "plugins/agentic-awesome-skills/skills/vercel-optimize",
+  "path_key": "plugins/agentic-awesome-skills/skills/vercel-optimize",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

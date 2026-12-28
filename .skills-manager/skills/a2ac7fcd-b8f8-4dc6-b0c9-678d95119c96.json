@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a2ac7fcd-b8f8-4dc6-b0c9-678d95119c96",
+  "path": "skills/hunt-graphql",
+  "path_key": "skills/hunt-graphql",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

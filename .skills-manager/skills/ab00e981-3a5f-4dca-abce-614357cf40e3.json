@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ab00e981-3a5f-4dca-abce-614357cf40e3",
+  "path": "skills/marketplace-rbac-audit",
+  "path_key": "skills/marketplace-rbac-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "92fa7e7e-056c-4d4b-9bf5-24ed870064f6",
+  "path": "skills/review-swarm",
+  "path_key": "skills/review-swarm",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

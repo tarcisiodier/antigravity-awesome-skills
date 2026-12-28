@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "60a4824e-8467-4047-a140-fee3bf617769",
+  "path": "plugins/agentic-awesome-skills/skills/eu-uk-gmp-inspection-readiness",
+  "path_key": "plugins/agentic-awesome-skills/skills/eu-uk-gmp-inspection-readiness",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a0112aa2-d237-41cc-ad07-373101d9b747",
+  "path": "skills/bump-tools-mcp",
+  "path_key": "skills/bump-tools-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

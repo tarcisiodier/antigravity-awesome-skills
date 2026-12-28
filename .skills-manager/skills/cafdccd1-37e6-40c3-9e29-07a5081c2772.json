@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cafdccd1-37e6-40c3-9e29-07a5081c2772",
+  "path": "plugins/agentic-awesome-skills/skills/blender-camera-cinematography",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-camera-cinematography",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

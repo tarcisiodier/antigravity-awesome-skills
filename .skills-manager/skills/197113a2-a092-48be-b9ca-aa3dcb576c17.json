@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "197113a2-a092-48be-b9ca-aa3dcb576c17",
+  "path": "plugins/agentic-awesome-skills/skills/access-review",
+  "path_key": "plugins/agentic-awesome-skills/skills/access-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

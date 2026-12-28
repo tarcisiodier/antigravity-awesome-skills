@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9524e362-ec47-4a40-9fcb-5076c16b3469",
+  "path": "skills/wifi-wireless",
+  "path_key": "skills/wifi-wireless",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

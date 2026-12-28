@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0ed34fdc-2bd3-4478-8513-c3319c9cfc74",
+  "path": "skills/claude-in-chrome-troubleshooting",
+  "path_key": "skills/claude-in-chrome-troubleshooting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

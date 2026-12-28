@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2890c9a8-ccd1-472b-9a0a-5f56de08840c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/zendesk-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/zendesk-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d6069b2e-d9cb-4919-9a5b-413636549473",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ai-podcast-voiceover",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ai-podcast-voiceover",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

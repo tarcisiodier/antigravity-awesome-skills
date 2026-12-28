@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a8e311f9-4392-4ffa-ba4c-8bf3a4666201",
+  "path": "plugins/agentic-awesome-skills-claude/skills/specstream-browser-sessions",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/specstream-browser-sessions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

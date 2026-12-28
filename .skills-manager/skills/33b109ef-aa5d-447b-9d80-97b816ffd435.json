@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "33b109ef-aa5d-447b-9d80-97b816ffd435",
+  "path": "skills/llm-prompt-optimizer",
+  "path_key": "skills/llm-prompt-optimizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

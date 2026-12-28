@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4e84f8f2-ce01-4a35-a646-ac1293fefba4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/nika",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/nika",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

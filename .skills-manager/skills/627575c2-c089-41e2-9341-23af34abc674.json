@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "627575c2-c089-41e2-9341-23af34abc674",
+  "path": "skills/check-identity-pack",
+  "path_key": "skills/check-identity-pack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

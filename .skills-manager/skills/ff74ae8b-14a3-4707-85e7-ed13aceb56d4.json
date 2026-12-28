@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ff74ae8b-14a3-4707-85e7-ed13aceb56d4",
+  "path": "plugins/agentic-awesome-skills/skills/cinetic",
+  "path_key": "plugins/agentic-awesome-skills/skills/cinetic",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

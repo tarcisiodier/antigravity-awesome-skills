@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "459654f4-93d2-46d3-be34-e559c9f69c1b",
+  "path": "plugins/agentic-awesome-skills/skills/hybrid-cloud-networking",
+  "path_key": "plugins/agentic-awesome-skills/skills/hybrid-cloud-networking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

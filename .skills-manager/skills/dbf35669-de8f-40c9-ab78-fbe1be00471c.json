@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dbf35669-de8f-40c9-ab78-fbe1be00471c",
+  "path": "plugins/agentic-awesome-skills/skills/saascity-launch-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/saascity-launch-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

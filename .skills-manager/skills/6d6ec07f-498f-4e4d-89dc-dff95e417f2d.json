@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6d6ec07f-498f-4e4d-89dc-dff95e417f2d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/wiki-vitepress",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/wiki-vitepress",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

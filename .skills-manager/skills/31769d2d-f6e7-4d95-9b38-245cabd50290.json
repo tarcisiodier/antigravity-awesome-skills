@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "31769d2d-f6e7-4d95-9b38-245cabd50290",
+  "path": "skills/react-patterns",
+  "path_key": "skills/react-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

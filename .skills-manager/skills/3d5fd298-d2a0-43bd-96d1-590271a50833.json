@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3d5fd298-d2a0-43bd-96d1-590271a50833",
+  "path": "skills/product-marketing-context",
+  "path_key": "skills/product-marketing-context",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

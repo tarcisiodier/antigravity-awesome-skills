@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "510392d9-ff28-4c40-b108-74d9e3ef4ebc",
+  "path": "plugins/agentic-awesome-skills/skills/master-pitcher",
+  "path_key": "plugins/agentic-awesome-skills/skills/master-pitcher",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

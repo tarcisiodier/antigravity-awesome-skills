@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8033dc9f-487c-48dc-835d-f239155a565c",
+  "path": "skills/blender-genre-survival",
+  "path_key": "skills/blender-genre-survival",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

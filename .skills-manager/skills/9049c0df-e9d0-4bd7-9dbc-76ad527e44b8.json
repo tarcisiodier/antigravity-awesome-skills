@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9049c0df-e9d0-4bd7-9dbc-76ad527e44b8",
+  "path": "skills/doomsday-escrow",
+  "path_key": "skills/doomsday-escrow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

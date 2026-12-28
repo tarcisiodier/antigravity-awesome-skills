@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5c6c8c9f-ccf0-446a-9700-b94f63a87213",
+  "path": "skills/gltf-skin-inverse-bind-alignment-audit",
+  "path_key": "skills/gltf-skin-inverse-bind-alignment-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

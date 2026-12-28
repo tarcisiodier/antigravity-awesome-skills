@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0408b8ca-8559-474e-ae03-d74c1651d7e1",
+  "path": "plugins/agentic-awesome-skills/skills/receiving-code-review",
+  "path_key": "plugins/agentic-awesome-skills/skills/receiving-code-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "132b5239-25a4-409b-b24a-ed2e63c7360a",
+  "path": "skills/keyword-share-estimator",
+  "path_key": "skills/keyword-share-estimator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

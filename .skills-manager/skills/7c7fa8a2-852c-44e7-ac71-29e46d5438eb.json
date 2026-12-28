@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7c7fa8a2-852c-44e7-ac71-29e46d5438eb",
+  "path": "skills/godot-csharp",
+  "path_key": "skills/godot-csharp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

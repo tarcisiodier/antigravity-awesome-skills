@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ba89582e-ab6b-4898-832c-6f8294623213",
+  "path": "skills/reddit-rules-first",
+  "path_key": "skills/reddit-rules-first",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

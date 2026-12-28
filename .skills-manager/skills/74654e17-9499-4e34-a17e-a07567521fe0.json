@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "74654e17-9499-4e34-a17e-a07567521fe0",
+  "path": "plugins/agentic-awesome-skills/skills/code-polish",
+  "path_key": "plugins/agentic-awesome-skills/skills/code-polish",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

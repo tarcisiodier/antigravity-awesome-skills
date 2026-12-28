@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "504f5ddc-8bc0-434d-9fc7-48717fb6b5a2",
+  "path": "skills/manifest",
+  "path_key": "skills/manifest",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

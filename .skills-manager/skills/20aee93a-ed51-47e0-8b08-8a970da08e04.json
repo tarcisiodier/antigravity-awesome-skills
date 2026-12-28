@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "20aee93a-ed51-47e0-8b08-8a970da08e04",
+  "path": "skills/behavioral-modes",
+  "path_key": "skills/behavioral-modes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

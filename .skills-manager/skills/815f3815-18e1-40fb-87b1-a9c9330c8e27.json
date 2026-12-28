@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "815f3815-18e1-40fb-87b1-a9c9330c8e27",
+  "path": "plugins/agentic-awesome-skills/skills/security/aws-security-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/security/aws-security-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

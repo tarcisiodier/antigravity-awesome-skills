@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "43d119c7-0d28-4cfc-98cf-1f449691f99c",
+  "path": "skills/quant-analyst",
+  "path_key": "skills/quant-analyst",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

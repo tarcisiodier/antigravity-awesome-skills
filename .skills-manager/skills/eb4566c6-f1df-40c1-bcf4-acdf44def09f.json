@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eb4566c6-f1df-40c1-bcf4-acdf44def09f",
+  "path": "plugins/agentic-awesome-skills/skills/supabase-edge-function-caller-auth",
+  "path_key": "plugins/agentic-awesome-skills/skills/supabase-edge-function-caller-auth",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

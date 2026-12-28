@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e80d4b3c-d157-4fbf-a833-922fba627793",
+  "path": "plugins/agentic-awesome-skills-claude/skills/robius-app-architecture",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/robius-app-architecture",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "80eec502-3859-4d5c-beb7-9859a564a8ae",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hunt-host-header",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hunt-host-header",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

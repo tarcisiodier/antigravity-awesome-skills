@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a6c452a1-1266-4ef4-a201-2a0a29e7c257",
+  "path": "skills/trtc-ai-oral-coach",
+  "path_key": "skills/trtc-ai-oral-coach",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

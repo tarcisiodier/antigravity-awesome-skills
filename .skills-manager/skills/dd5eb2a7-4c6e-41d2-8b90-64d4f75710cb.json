@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dd5eb2a7-4c6e-41d2-8b90-64d4f75710cb",
+  "path": "plugins/agentic-awesome-skills/skills/soul-check",
+  "path_key": "plugins/agentic-awesome-skills/skills/soul-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

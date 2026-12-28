@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "50652d27-8ffc-454f-90a7-2f30bacf586c",
+  "path": "plugins/agentic-bundle-aas-privacy-compliance-engineering/skills/data-privacy-controls",
+  "path_key": "plugins/agentic-bundle-aas-privacy-compliance-engineering/skills/data-privacy-controls",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

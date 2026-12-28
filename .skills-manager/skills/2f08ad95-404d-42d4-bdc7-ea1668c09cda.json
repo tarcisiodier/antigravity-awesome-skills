@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2f08ad95-404d-42d4-bdc7-ea1668c09cda",
+  "path": "plugins/agentic-awesome-skills/skills/azure-storage-blob-py",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-storage-blob-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

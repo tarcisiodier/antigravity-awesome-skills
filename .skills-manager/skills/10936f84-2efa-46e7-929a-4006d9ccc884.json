@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "10936f84-2efa-46e7-929a-4006d9ccc884",
+  "path": "skills/hig-components-menus",
+  "path_key": "skills/hig-components-menus",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

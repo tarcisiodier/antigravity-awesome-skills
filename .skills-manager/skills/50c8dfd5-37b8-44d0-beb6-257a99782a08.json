@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "50c8dfd5-37b8-44d0-beb6-257a99782a08",
+  "path": "plugins/agentic-awesome-skills-claude/skills/business-analyst",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/business-analyst",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

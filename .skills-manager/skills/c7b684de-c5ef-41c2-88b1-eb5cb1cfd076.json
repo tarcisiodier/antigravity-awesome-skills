@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c7b684de-c5ef-41c2-88b1-eb5cb1cfd076",
+  "path": "plugins/agentic-awesome-skills/skills/azure-monitor-opentelemetry-exporter-py",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-monitor-opentelemetry-exporter-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

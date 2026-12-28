@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e9366452-8513-4703-aab5-01b411e61ba9",
+  "path": "skills/n8n-expression-syntax",
+  "path_key": "skills/n8n-expression-syntax",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

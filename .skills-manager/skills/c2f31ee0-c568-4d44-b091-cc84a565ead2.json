@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c2f31ee0-c568-4d44-b091-cc84a565ead2",
+  "path": "plugins/agentic-awesome-skills-claude/skills/performance-testing-review-ai-review",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/performance-testing-review-ai-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

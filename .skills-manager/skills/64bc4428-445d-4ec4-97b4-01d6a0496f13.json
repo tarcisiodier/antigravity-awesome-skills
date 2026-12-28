@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "64bc4428-445d-4ec4-97b4-01d6a0496f13",
+  "path": "plugins/agentic-awesome-skills/skills/penetration-testing",
+  "path_key": "plugins/agentic-awesome-skills/skills/penetration-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

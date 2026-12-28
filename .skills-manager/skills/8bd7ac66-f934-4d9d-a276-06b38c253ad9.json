@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8bd7ac66-f934-4d9d-a276-06b38c253ad9",
+  "path": "plugins/agentic-awesome-skills/skills/ai-agents-architect",
+  "path_key": "plugins/agentic-awesome-skills/skills/ai-agents-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

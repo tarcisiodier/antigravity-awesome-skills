@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "00e1f048-6169-4907-b836-820e76b0cfce",
+  "path": "skills/warehouse",
+  "path_key": "skills/warehouse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

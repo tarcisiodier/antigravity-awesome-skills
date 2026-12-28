@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c5908d48-25f5-4663-9a91-dfa3ec2f052a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/julia-pro",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/julia-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8da3b31e-03f4-4e07-af43-30e3fa1a2fa7",
+  "path": "skills/vercel-ai-sdk-expert",
+  "path_key": "skills/vercel-ai-sdk-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

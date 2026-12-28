@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f64098a6-3079-456e-a647-1d25f842421e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/cis-benchmarks",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/cis-benchmarks",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

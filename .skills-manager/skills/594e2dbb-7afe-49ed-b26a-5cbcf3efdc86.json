@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "594e2dbb-7afe-49ed-b26a-5cbcf3efdc86",
+  "path": "skills/yao-meta-skill",
+  "path_key": "skills/yao-meta-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8cd76d41-b59d-4eab-b088-e46c63ceeecc",
+  "path": "skills/saas-multi-tenant",
+  "path_key": "skills/saas-multi-tenant",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

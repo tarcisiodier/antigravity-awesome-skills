@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6fb951f0-5863-49f4-a391-3110f164319a",
+  "path": "skills/trtc-push",
+  "path_key": "skills/trtc-push",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

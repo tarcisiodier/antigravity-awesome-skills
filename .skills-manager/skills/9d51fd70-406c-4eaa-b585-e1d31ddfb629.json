@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9d51fd70-406c-4eaa-b585-e1d31ddfb629",
+  "path": "plugins/agentic-awesome-skills/skills/android-split-install-coverage-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/android-split-install-coverage-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

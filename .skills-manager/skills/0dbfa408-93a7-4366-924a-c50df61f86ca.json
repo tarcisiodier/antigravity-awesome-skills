@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0dbfa408-93a7-4366-924a-c50df61f86ca",
+  "path": "plugins/agentic-awesome-skills/skills/datadog-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/datadog-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

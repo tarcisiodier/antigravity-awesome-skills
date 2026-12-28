@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5703c754-a241-4f0c-986d-c34b8493570e",
+  "path": "plugins/aasb-design-studio/skills/scroll-experience",
+  "path_key": "plugins/aasb-design-studio/skills/scroll-experience",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "386b02a9-cdf5-416b-b132-c400ff7f6a00",
+  "path": "plugins/aasb-aas-agent-mcp-builder/skills/rag-engineer",
+  "path_key": "plugins/aasb-aas-agent-mcp-builder/skills/rag-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "89b5ab0c-4239-4fee-9dff-7c3ae64c69c7",
+  "path": "skills/redteam-mindset",
+  "path_key": "skills/redteam-mindset",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

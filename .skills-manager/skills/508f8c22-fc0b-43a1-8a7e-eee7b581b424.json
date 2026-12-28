@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "508f8c22-fc0b-43a1-8a7e-eee7b581b424",
+  "path": "plugins/agentic-awesome-skills/skills/tune-monitor",
+  "path_key": "plugins/agentic-awesome-skills/skills/tune-monitor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

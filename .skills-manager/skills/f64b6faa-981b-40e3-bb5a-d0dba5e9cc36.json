@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f64b6faa-981b-40e3-bb5a-d0dba5e9cc36",
+  "path": "plugins/agentic-awesome-skills-claude/skills/noosphere",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/noosphere",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

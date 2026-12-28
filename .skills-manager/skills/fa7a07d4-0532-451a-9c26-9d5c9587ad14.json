@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fa7a07d4-0532-451a-9c26-9d5c9587ad14",
+  "path": "plugins/agentic-awesome-skills/skills/commit",
+  "path_key": "plugins/agentic-awesome-skills/skills/commit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

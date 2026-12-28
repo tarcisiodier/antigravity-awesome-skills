@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cd8a22a1-d195-46f3-b636-163f4a68386d",
+  "path": "skills/native-data-fetching",
+  "path_key": "skills/native-data-fetching",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

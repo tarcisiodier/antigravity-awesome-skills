@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b6c815b2-106a-45fd-8935-be1cce101745",
+  "path": "plugins/agentic-awesome-skills-claude/skills/agent-orchestrator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/agent-orchestrator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

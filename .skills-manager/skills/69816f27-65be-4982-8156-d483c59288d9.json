@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "69816f27-65be-4982-8156-d483c59288d9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/audit-preparation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/audit-preparation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7ae2b6f2-7d4d-47c7-8266-75a2c700635d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/file-path-traversal",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/file-path-traversal",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

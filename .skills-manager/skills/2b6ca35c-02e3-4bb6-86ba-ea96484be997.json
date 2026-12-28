@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2b6ca35c-02e3-4bb6-86ba-ea96484be997",
+  "path": "skills/unity-build-size",
+  "path_key": "skills/unity-build-size",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

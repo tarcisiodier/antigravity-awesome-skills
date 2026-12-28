@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "da6a787a-3901-4ada-bfb3-2330611fa002",
+  "path": "plugins/agentic-awesome-skills/skills/redis",
+  "path_key": "plugins/agentic-awesome-skills/skills/redis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

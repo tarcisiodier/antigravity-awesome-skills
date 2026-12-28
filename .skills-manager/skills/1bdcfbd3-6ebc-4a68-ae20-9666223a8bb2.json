@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1bdcfbd3-6ebc-4a68-ae20-9666223a8bb2",
+  "path": "skills/yes-md",
+  "path_key": "skills/yes-md",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

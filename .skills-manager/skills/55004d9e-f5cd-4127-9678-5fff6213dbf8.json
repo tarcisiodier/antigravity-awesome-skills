@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "55004d9e-f5cd-4127-9678-5fff6213dbf8",
+  "path": "plugins/agentic-bundle-aas-mobile-app-builder/skills/flutter-expert",
+  "path_key": "plugins/agentic-bundle-aas-mobile-app-builder/skills/flutter-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

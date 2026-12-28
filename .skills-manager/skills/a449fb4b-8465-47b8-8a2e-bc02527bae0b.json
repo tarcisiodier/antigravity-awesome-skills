@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a449fb4b-8465-47b8-8a2e-bc02527bae0b",
+  "path": "plugins/agentic-awesome-skills/skills/projects-work-management",
+  "path_key": "plugins/agentic-awesome-skills/skills/projects-work-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ac4db7ce-7693-402f-bff1-c53268871ef5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/docker-management",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/docker-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

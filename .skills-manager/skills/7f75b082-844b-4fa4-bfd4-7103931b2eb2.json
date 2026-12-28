@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7f75b082-844b-4fa4-bfd4-7103931b2eb2",
+  "path": "plugins/agentic-awesome-skills-claude/skills/odoo-upgrade-advisor",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/odoo-upgrade-advisor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

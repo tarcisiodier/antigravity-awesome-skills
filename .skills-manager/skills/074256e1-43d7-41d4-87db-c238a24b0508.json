@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "074256e1-43d7-41d4-87db-c238a24b0508",
+  "path": "skills/source-document-filing",
+  "path_key": "skills/source-document-filing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

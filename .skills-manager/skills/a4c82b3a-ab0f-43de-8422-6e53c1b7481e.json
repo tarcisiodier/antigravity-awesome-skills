@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a4c82b3a-ab0f-43de-8422-6e53c1b7481e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/reverse-image-search",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/reverse-image-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

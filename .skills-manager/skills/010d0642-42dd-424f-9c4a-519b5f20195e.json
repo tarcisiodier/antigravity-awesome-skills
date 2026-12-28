@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "010d0642-42dd-424f-9c4a-519b5f20195e",
+  "path": "skills/on-call-handoff-patterns",
+  "path_key": "skills/on-call-handoff-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

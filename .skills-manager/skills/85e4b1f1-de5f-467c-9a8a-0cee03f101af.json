@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "85e4b1f1-de5f-467c-9a8a-0cee03f101af",
+  "path": "plugins/agentic-awesome-skills-claude/skills/movekit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/movekit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c8cf8d94-5e5a-4e7e-8504-1dc70d65720c",
+  "path": "plugins/aasb-aas-agent-mcp-builder/skills/langgraph",
+  "path_key": "plugins/aasb-aas-agent-mcp-builder/skills/langgraph",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9cc7dba6-e6eb-489c-8c50-5ad202919d3f",
+  "path": "skills/design-it/material-design",
+  "path_key": "skills/design-it/material-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "65a2fa43-db2e-41f5-8aea-1d8dca916f90",
+  "path": "plugins/aasb-aas-security-engineer/skills/sast-configuration",
+  "path_key": "plugins/aasb-aas-security-engineer/skills/sast-configuration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

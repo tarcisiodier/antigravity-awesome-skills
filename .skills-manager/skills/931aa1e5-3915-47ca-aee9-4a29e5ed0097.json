@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "931aa1e5-3915-47ca-aee9-4a29e5ed0097",
+  "path": "skills/ask-sonner",
+  "path_key": "skills/ask-sonner",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

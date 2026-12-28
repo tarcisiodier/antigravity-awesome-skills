@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b76632fc-8c41-4730-962c-fec2a2e02b49",
+  "path": "skills/snowflake-development",
+  "path_key": "skills/snowflake-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

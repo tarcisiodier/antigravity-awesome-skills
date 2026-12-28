@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cabe5e47-85d1-4991-a68f-4b60344bf7da",
+  "path": "plugins/agentic-awesome-skills/skills/react-modernization",
+  "path_key": "plugins/agentic-awesome-skills/skills/react-modernization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

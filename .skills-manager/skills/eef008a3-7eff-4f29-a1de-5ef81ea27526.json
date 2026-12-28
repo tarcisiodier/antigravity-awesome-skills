@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eef008a3-7eff-4f29-a1de-5ef81ea27526",
+  "path": "skills/project-state-governor",
+  "path_key": "skills/project-state-governor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

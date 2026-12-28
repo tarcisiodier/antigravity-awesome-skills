@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9df83ad7-2b83-40c0-9335-52d388f6f7a5",
+  "path": "skills/design-it/claymorphism",
+  "path_key": "skills/design-it/claymorphism",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

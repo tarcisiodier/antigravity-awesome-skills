@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b914017b-0d59-471b-a5c1-73c1067ae97f",
+  "path": "skills/projection-patterns",
+  "path_key": "skills/projection-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

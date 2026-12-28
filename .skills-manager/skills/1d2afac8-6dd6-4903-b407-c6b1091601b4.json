@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1d2afac8-6dd6-4903-b407-c6b1091601b4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/cinematic-ui-ux",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/cinematic-ui-ux",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

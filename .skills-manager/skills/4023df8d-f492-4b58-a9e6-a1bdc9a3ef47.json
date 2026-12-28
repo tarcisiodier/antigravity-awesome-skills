@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4023df8d-f492-4b58-a9e6-a1bdc9a3ef47",
+  "path": "plugins/agentic-awesome-skills/skills/60fps-animation",
+  "path_key": "plugins/agentic-awesome-skills/skills/60fps-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

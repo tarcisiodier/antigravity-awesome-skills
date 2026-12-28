@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b1af73ca-a272-4e8a-a8e6-693cfadf2e21",
+  "path": "plugins/agentic-awesome-skills/skills/reverse-engineering/dsl-vm-reverse",
+  "path_key": "plugins/agentic-awesome-skills/skills/reverse-engineering/dsl-vm-reverse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e168bf43-7b29-4068-bd8c-f9805db09b71",
+  "path": "skills/gmail-automation",
+  "path_key": "skills/gmail-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

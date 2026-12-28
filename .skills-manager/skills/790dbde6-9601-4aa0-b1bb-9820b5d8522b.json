@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "790dbde6-9601-4aa0-b1bb-9820b5d8522b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/n8n-expression-syntax",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/n8n-expression-syntax",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

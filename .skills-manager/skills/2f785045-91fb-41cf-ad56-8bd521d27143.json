@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2f785045-91fb-41cf-ad56-8bd521d27143",
+  "path": "plugins/agentic-awesome-skills/skills/footval-follow-matches-and-tables",
+  "path_key": "plugins/agentic-awesome-skills/skills/footval-follow-matches-and-tables",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

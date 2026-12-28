@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9eaca047-e7b5-43f3-a821-3b782816fbf5",
+  "path": "skills/alternatives-pages",
+  "path_key": "skills/alternatives-pages",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

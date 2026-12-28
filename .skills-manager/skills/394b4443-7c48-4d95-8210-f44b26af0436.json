@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "394b4443-7c48-4d95-8210-f44b26af0436",
+  "path": "plugins/agentic-awesome-skills/skills/footval-value-and-compare-players",
+  "path_key": "plugins/agentic-awesome-skills/skills/footval-value-and-compare-players",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

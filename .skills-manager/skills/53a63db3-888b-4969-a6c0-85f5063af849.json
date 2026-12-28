@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "53a63db3-888b-4969-a6c0-85f5063af849",
+  "path": "skills/movekit",
+  "path_key": "skills/movekit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "362bfe1f-4e1e-49a3-9693-295654398860",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-mgmt-arizeaiobservabilityeval-dotnet",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-mgmt-arizeaiobservabilityeval-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

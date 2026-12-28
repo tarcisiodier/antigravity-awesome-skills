@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b9ddd644-07d1-45fa-bfbd-27cff0ca9974",
+  "path": "skills/ux-flow",
+  "path_key": "skills/ux-flow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c12f861f-4750-40bf-9851-cb45a3017c92",
+  "path": "plugins/agentic-bundle-aas-automation-builder/skills/zendesk-automation",
+  "path_key": "plugins/agentic-bundle-aas-automation-builder/skills/zendesk-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

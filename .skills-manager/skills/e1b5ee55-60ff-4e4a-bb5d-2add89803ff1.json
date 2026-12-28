@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e1b5ee55-60ff-4e4a-bb5d-2add89803ff1",
+  "path": "plugins/agentic-bundle-aas-secure-app-builder/skills/threat-modeling-expert",
+  "path_key": "plugins/agentic-bundle-aas-secure-app-builder/skills/threat-modeling-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

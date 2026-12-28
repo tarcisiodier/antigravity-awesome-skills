@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e3c3df32-7e6a-4ab5-b70a-12b3335cc776",
+  "path": "skills/azure-communication-chat-java",
+  "path_key": "skills/azure-communication-chat-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

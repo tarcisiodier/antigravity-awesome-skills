@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7dd9744d-ee77-43fa-b3f5-67ba228b896f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/accint-commitments",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/accint-commitments",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

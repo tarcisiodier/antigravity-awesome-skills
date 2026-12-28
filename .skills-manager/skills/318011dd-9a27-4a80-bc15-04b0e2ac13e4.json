@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "318011dd-9a27-4a80-bc15-04b0e2ac13e4",
+  "path": "skills/blender-qa-review",
+  "path_key": "skills/blender-qa-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

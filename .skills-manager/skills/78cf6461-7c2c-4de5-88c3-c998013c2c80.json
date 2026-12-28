@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "78cf6461-7c2c-4de5-88c3-c998013c2c80",
+  "path": "plugins/agentic-bundle-aas-automation-builder/skills/n8n-workflow-patterns",
+  "path_key": "plugins/agentic-bundle-aas-automation-builder/skills/n8n-workflow-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

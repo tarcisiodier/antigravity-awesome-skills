@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "035752d5-30bf-463e-ada7-0693b0be7797",
+  "path": "plugins/agentic-awesome-skills/skills/agent-squad/aria",
+  "path_key": "plugins/agentic-awesome-skills/skills/agent-squad/aria",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

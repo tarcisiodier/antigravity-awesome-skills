@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "80b4c1f4-9dae-42ff-9a40-6534c0a14a9c",
+  "path": "skills/repo-launch-video",
+  "path_key": "skills/repo-launch-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d4ea2604-5109-4f4c-aacc-d53b4f5e03d5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ai-headshot-studio",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ai-headshot-studio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

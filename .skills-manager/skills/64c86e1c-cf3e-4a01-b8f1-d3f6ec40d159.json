@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "64c86e1c-cf3e-4a01-b8f1-d3f6ec40d159",
+  "path": "plugins/agentic-bundle-sybil-solutions/skills/effect-smol-dependency-maintenance",
+  "path_key": "plugins/agentic-bundle-sybil-solutions/skills/effect-smol-dependency-maintenance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

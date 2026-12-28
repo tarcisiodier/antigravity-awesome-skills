@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3f0a5799-929c-4fe7-bb6e-563dd7485f2f",
+  "path": "skills/waf-setup",
+  "path_key": "skills/waf-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "edf4294b-468d-4ba8-9a06-8ce3f8ff96fb",
+  "path": "plugins/agentic-awesome-skills-claude/skills/gdb-cli",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/gdb-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

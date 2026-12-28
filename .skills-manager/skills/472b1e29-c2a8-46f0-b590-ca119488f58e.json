@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "472b1e29-c2a8-46f0-b590-ca119488f58e",
+  "path": "skills/aident-loadout",
+  "path_key": "skills/aident-loadout",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "68477863-88cc-4694-a12e-1d1f2cf7db25",
+  "path": "skills/git-hooks-automation",
+  "path_key": "skills/git-hooks-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

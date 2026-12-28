@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "14fc2643-3a9f-4723-ab96-97d3af9776fe",
+  "path": "skills/hunt-xss",
+  "path_key": "skills/hunt-xss",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2c822021-c867-450c-ad52-b6f62db2b5c1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ai-multilingual-dubbing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ai-multilingual-dubbing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

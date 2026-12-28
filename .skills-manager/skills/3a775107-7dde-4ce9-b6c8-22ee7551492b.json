@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3a775107-7dde-4ce9-b6c8-22ee7551492b",
+  "path": "skills/geo-content",
+  "path_key": "skills/geo-content",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

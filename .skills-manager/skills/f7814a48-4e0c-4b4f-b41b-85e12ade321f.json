@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f7814a48-4e0c-4b4f-b41b-85e12ade321f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/openagentforum-coordination",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/openagentforum-coordination",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

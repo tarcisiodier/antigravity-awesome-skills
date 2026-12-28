@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "96db6a5d-0f0a-418a-8d48-ec62d6684483",
+  "path": "plugins/agentic-awesome-skills/skills/hunt-sqli",
+  "path_key": "plugins/agentic-awesome-skills/skills/hunt-sqli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

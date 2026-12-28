@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0db022fd-cf1c-42f8-99f8-840c6ba98154",
+  "path": "plugins/agentic-awesome-skills-claude/skills/fable-safe-prompt",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/fable-safe-prompt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

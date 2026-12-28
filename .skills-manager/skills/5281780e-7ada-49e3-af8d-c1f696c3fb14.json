@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5281780e-7ada-49e3-af8d-c1f696c3fb14",
+  "path": "skills/hasdata-cli",
+  "path_key": "skills/hasdata-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

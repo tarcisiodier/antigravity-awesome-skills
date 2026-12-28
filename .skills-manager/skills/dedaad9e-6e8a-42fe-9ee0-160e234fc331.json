@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dedaad9e-6e8a-42fe-9ee0-160e234fc331",
+  "path": "skills/paywall-upgrade-cro",
+  "path_key": "skills/paywall-upgrade-cro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

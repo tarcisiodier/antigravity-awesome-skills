@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9ac63432-aa35-4576-81cb-9394fa312f55",
+  "path": "skills/api-sdk-generator",
+  "path_key": "skills/api-sdk-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

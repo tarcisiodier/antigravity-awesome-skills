@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2b522a80-7428-47c3-8b30-f948587f00b6",
+  "path": "skills/linux-privilege-escalation",
+  "path_key": "skills/linux-privilege-escalation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

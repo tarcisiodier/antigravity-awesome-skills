@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c3bc09fb-34b9-4040-a470-452cfb4ed93f",
+  "path": "plugins/agentic-awesome-skills/skills/ios-review",
+  "path_key": "plugins/agentic-awesome-skills/skills/ios-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

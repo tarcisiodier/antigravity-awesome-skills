@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "be3c99c9-715e-47f7-ba68-c3522e260463",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hunt-graphql",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hunt-graphql",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

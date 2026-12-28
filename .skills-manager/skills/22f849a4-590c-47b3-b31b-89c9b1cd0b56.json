@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "22f849a4-590c-47b3-b31b-89c9b1cd0b56",
+  "path": "plugins/agentic-awesome-skills/skills/typescript-isolated-declaration-exports",
+  "path_key": "plugins/agentic-awesome-skills/skills/typescript-isolated-declaration-exports",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

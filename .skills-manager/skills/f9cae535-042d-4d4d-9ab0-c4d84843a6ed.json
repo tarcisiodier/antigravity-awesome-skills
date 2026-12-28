@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f9cae535-042d-4d4d-9ab0-c4d84843a6ed",
+  "path": "skills/evaluation",
+  "path_key": "skills/evaluation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

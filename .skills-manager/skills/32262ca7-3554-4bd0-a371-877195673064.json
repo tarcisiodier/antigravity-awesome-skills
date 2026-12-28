@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "32262ca7-3554-4bd0-a371-877195673064",
+  "path": "plugins/agentic-awesome-skills/skills/projection-patterns",
+  "path_key": "plugins/agentic-awesome-skills/skills/projection-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

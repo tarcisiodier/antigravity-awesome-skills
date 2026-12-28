@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "452220f0-c884-49dc-b9a5-c7ee0b818319",
+  "path": "plugins/agentic-awesome-skills-claude/skills/portable-writing-profile",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/portable-writing-profile",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

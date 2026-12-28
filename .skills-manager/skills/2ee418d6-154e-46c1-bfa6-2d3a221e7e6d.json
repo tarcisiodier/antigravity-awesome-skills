@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2ee418d6-154e-46c1-bfa6-2d3a221e7e6d",
+  "path": "skills/seo-forensic-incident-response",
+  "path_key": "skills/seo-forensic-incident-response",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

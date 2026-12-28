@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e525ff4d-5a85-44a7-b9ae-000431a53755",
+  "path": "skills/hunt-websocket",
+  "path_key": "skills/hunt-websocket",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

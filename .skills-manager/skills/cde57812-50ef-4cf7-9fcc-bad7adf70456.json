@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cde57812-50ef-4cf7-9fcc-bad7adf70456",
+  "path": "plugins/agentic-bundle-aas-devops-cloud/skills/azure-functions",
+  "path_key": "plugins/agentic-bundle-aas-devops-cloud/skills/azure-functions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

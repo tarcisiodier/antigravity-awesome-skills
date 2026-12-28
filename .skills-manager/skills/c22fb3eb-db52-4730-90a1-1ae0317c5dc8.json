@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c22fb3eb-db52-4730-90a1-1ae0317c5dc8",
+  "path": "skills/loki-mode",
+  "path_key": "skills/loki-mode",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

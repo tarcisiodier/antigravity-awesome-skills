@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e8eb2ee0-9a8f-4192-8d0a-af67666cbfb5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/network-engineer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/network-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

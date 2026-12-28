@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a610223d-bd9d-4970-93ef-99323b63ce4b",
+  "path": "plugins/agentic-awesome-skills/skills/puppeteer-skill",
+  "path_key": "plugins/agentic-awesome-skills/skills/puppeteer-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

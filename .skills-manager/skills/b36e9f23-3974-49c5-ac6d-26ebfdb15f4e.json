@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b36e9f23-3974-49c5-ac6d-26ebfdb15f4e",
+  "path": "skills/goal-loop",
+  "path_key": "skills/goal-loop",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

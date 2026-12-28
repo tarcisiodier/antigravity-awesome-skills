@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "49d44aa6-c773-4efc-b262-e54c43747557",
+  "path": "skills/azure-monitor-ingestion-java",
+  "path_key": "skills/azure-monitor-ingestion-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

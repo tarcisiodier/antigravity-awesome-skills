@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "49c64078-f478-473c-a92b-4a670807c0c1",
+  "path": "skills/animation-principles",
+  "path_key": "skills/animation-principles",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

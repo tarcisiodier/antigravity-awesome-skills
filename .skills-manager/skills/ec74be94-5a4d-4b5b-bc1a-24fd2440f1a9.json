@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ec74be94-5a4d-4b5b-bc1a-24fd2440f1a9",
+  "path": "skills/stageshow",
+  "path_key": "skills/stageshow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

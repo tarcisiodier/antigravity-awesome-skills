@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "30244a38-bf81-4ffb-88dd-aea56e10a093",
+  "path": "plugins/agentic-awesome-skills-claude/skills/experimental-thesis-supreme",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/experimental-thesis-supreme",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

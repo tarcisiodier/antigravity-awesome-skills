@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3489b864-cebf-4315-b54d-b05b29287f70",
+  "path": "skills/hig-patterns",
+  "path_key": "skills/hig-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d3f6f86d-52b5-4690-ab46-d3464605187a",
+  "path": "skills/hunt-spa-api",
+  "path_key": "skills/hunt-spa-api",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f4672f95-7d54-4fe5-ae21-7c589d0cb644",
+  "path": "skills/experimental-thesis-supreme",
+  "path_key": "skills/experimental-thesis-supreme",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

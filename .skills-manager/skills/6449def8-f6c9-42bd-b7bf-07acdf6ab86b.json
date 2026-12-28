@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6449def8-f6c9-42bd-b7bf-07acdf6ab86b",
+  "path": "skills/sales-automator",
+  "path_key": "skills/sales-automator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

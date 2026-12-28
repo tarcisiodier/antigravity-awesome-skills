@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "598b1e0c-38c2-401a-9728-860810257db4",
+  "path": "plugins/agentic-awesome-skills/skills/component-canvas",
+  "path_key": "plugins/agentic-awesome-skills/skills/component-canvas",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

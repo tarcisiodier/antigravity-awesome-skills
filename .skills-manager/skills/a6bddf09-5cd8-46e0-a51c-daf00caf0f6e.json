@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a6bddf09-5cd8-46e0-a51c-daf00caf0f6e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/game-jam",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/game-jam",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

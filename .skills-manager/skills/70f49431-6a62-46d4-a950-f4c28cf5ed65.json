@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70f49431-6a62-46d4-a950-f4c28cf5ed65",
+  "path": "plugins/agentic-awesome-skills/skills/short-form-video",
+  "path_key": "plugins/agentic-awesome-skills/skills/short-form-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

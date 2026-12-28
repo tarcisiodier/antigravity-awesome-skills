@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bfa01160-e870-4c6a-b226-762ad8e9eb99",
+  "path": "skills/azure-monitor-ingestion-py",
+  "path_key": "skills/azure-monitor-ingestion-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

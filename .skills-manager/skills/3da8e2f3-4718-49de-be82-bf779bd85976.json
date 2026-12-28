@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3da8e2f3-4718-49de-be82-bf779bd85976",
+  "path": "skills/aws-mcp-setup",
+  "path_key": "skills/aws-mcp-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

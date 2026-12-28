@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1a129ee5-5e00-4807-b820-805ea7eb8353",
+  "path": "plugins/agentic-awesome-skills-claude/skills/lookdev-auto",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/lookdev-auto",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

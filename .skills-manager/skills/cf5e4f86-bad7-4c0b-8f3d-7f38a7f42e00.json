@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cf5e4f86-bad7-4c0b-8f3d-7f38a7f42e00",
+  "path": "plugins/agentic-awesome-skills-claude/skills/fp-data-transforms",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/fp-data-transforms",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

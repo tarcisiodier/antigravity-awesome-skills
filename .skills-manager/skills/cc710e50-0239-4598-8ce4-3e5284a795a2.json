@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cc710e50-0239-4598-8ce4-3e5284a795a2",
+  "path": "plugins/agentic-awesome-skills/skills/roblox-characters",
+  "path_key": "plugins/agentic-awesome-skills/skills/roblox-characters",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

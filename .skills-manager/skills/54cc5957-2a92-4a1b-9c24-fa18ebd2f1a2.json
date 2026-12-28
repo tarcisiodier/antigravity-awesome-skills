@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "54cc5957-2a92-4a1b-9c24-fa18ebd2f1a2",
+  "path": "plugins/agentic-awesome-skills/skills/crossframe-notebook",
+  "path_key": "plugins/agentic-awesome-skills/skills/crossframe-notebook",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

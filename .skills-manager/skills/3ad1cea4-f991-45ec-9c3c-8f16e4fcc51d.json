@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3ad1cea4-f991-45ec-9c3c-8f16e4fcc51d",
+  "path": "plugins/agentic-bundle-aas-documents-presentations/skills/google-slides-automation",
+  "path_key": "plugins/agentic-bundle-aas-documents-presentations/skills/google-slides-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

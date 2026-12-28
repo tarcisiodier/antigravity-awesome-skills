@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8169dc09-3d5a-41ef-8002-03fed4b6c874",
+  "path": "skills/code-refactoring-context-restore",
+  "path_key": "skills/code-refactoring-context-restore",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

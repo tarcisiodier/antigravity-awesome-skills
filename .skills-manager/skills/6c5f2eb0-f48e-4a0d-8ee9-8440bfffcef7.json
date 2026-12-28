@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6c5f2eb0-f48e-4a0d-8ee9-8440bfffcef7",
+  "path": "skills/gridpin-offline-geocoding",
+  "path_key": "skills/gridpin-offline-geocoding",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

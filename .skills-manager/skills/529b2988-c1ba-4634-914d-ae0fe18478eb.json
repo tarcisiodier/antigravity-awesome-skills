@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "529b2988-c1ba-4634-914d-ae0fe18478eb",
+  "path": "plugins/agentic-awesome-skills/skills/astra-video-rough-cut-budget-guard",
+  "path_key": "plugins/agentic-awesome-skills/skills/astra-video-rough-cut-budget-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

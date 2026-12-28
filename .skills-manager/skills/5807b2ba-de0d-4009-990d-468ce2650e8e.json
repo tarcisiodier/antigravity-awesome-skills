@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5807b2ba-de0d-4009-990d-468ce2650e8e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/page-speed-score-simulator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/page-speed-score-simulator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

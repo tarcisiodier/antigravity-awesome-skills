@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dcf0a75b-9c84-447f-b7ff-87c2634d018b",
+  "path": "plugins/agentic-awesome-skills/skills/shodan-reconnaissance",
+  "path_key": "plugins/agentic-awesome-skills/skills/shodan-reconnaissance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9b825632-ec90-458d-bc13-18f864a65046",
+  "path": "skills/k8s-security-policies",
+  "path_key": "skills/k8s-security-policies",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

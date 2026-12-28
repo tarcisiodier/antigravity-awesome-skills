@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "23909c4f-8216-4bf5-a3dc-60fd293d1c8e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/get-seen-in-replies",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/get-seen-in-replies",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

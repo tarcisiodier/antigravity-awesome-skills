@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "920b27cd-7272-44e4-9c31-459a3a78eede",
+  "path": "plugins/agentic-awesome-skills/skills/daily",
+  "path_key": "plugins/agentic-awesome-skills/skills/daily",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

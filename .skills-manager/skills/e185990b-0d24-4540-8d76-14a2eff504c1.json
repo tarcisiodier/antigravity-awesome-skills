@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e185990b-0d24-4540-8d76-14a2eff504c1",
+  "path": "skills/location-based-content-idea-generator",
+  "path_key": "skills/location-based-content-idea-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

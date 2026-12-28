@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f494d4b0-d913-412b-b714-386294898ae3",
+  "path": "skills/gcp-cloud-functions",
+  "path_key": "skills/gcp-cloud-functions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

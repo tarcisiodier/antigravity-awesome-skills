@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0f5a97bf-eada-490f-9f63-36ff2f646be9",
+  "path": "plugins/agentic-awesome-skills/skills/code-showcase-testing-patterns",
+  "path_key": "plugins/agentic-awesome-skills/skills/code-showcase-testing-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

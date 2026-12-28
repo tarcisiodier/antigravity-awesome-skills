@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1f699553-7d35-4eea-baad-74c5791c5a8a",
+  "path": "plugins/agentic-awesome-skills/skills/docs-guard",
+  "path_key": "plugins/agentic-awesome-skills/skills/docs-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

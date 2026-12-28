@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c2f540d3-3126-4239-ada9-944d4e175b1a",
+  "path": "plugins/agentic-awesome-skills/skills/city2graph",
+  "path_key": "plugins/agentic-awesome-skills/skills/city2graph",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

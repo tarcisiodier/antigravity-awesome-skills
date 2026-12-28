@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d50cd76c-d82a-4ca5-8a08-191a295eab8d",
+  "path": "plugins/aasb-aas-secure-app-builder/skills/django-access-review",
+  "path_key": "plugins/aasb-aas-secure-app-builder/skills/django-access-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

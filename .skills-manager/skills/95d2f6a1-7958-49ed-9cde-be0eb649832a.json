@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "95d2f6a1-7958-49ed-9cde-be0eb649832a",
+  "path": "skills/blender-unity-export",
+  "path_key": "skills/blender-unity-export",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "778f5d95-9042-4ef5-a39a-987e88c9eece",
+  "path": "plugins/agentic-awesome-skills/skills/faf-go",
+  "path_key": "plugins/agentic-awesome-skills/skills/faf-go",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

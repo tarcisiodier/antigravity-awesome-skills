@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "416ba6a7-118c-4b75-873f-de5fc6ec61c4",
+  "path": "skills/avalonia-zafiro-development",
+  "path_key": "skills/avalonia-zafiro-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

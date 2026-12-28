@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e54a5ea-812b-4670-adc8-0ede47cd4997",
+  "path": "plugins/aasb-design-studio/skills/ui-states",
+  "path_key": "plugins/aasb-design-studio/skills/ui-states",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

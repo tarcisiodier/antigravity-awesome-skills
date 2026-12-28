@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dc56829b-a79d-459d-a54b-d719ef232252",
+  "path": "skills/blender-lod-pipeline",
+  "path_key": "skills/blender-lod-pipeline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

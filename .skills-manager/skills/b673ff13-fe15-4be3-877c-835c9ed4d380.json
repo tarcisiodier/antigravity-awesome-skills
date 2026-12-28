@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b673ff13-fe15-4be3-877c-835c9ed4d380",
+  "path": "skills/ai-studio-image",
+  "path_key": "skills/ai-studio-image",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dfb0f7b2-24b0-4ba5-9ff1-04067ba56530",
+  "path": "plugins/agentic-awesome-skills/skills/audio-transcriber",
+  "path_key": "plugins/agentic-awesome-skills/skills/audio-transcriber",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

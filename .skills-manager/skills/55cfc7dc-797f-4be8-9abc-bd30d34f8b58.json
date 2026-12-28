@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "55cfc7dc-797f-4be8-9abc-bd30d34f8b58",
+  "path": "skills/security-compliance-compliance-check",
+  "path_key": "skills/security-compliance-compliance-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

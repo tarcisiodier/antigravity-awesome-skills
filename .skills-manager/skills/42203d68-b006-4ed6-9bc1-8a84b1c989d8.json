@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "42203d68-b006-4ed6-9bc1-8a84b1c989d8",
+  "path": "plugins/aasb-odoo-erp/skills/odoo-ecommerce-configurator",
+  "path_key": "plugins/aasb-odoo-erp/skills/odoo-ecommerce-configurator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

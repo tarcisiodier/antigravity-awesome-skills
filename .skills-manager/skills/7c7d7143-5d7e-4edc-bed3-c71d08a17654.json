@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7c7d7143-5d7e-4edc-bed3-c71d08a17654",
+  "path": "skills/game-development/game-design",
+  "path_key": "skills/game-development/game-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

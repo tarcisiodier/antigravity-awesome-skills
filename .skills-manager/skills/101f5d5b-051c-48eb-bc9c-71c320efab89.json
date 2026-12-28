@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "101f5d5b-051c-48eb-bc9c-71c320efab89",
+  "path": "skills/scanpy",
+  "path_key": "skills/scanpy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

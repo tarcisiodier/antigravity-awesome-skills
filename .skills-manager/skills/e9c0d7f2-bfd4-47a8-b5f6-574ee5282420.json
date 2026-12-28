@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e9c0d7f2-bfd4-47a8-b5f6-574ee5282420",
+  "path": "skills/shacl-core-validation-regression-testing",
+  "path_key": "skills/shacl-core-validation-regression-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

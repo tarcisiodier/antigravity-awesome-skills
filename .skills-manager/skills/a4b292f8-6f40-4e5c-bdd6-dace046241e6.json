@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a4b292f8-6f40-4e5c-bdd6-dace046241e6",
+  "path": "plugins/agentic-awesome-skills/skills/azure-data-tables-py",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-data-tables-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

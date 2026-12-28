@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3ee0210f-dfd2-4329-a9ae-c8a61c21e9a2",
+  "path": "plugins/agentic-awesome-skills/skills/k6-load-testing",
+  "path_key": "plugins/agentic-awesome-skills/skills/k6-load-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8f528210-84e1-4c02-a81c-b957acc7b91b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/poka-yoke",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/poka-yoke",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

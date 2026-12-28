@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b53375ae-6ee1-4dff-8a12-c9183af42c0b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ssh-penetration-testing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ssh-penetration-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

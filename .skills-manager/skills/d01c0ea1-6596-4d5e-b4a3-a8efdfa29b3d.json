@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d01c0ea1-6596-4d5e-b4a3-a8efdfa29b3d",
+  "path": "skills/competitor-backlink-idea-generator",
+  "path_key": "skills/competitor-backlink-idea-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

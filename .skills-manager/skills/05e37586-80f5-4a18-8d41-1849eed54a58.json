@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "05e37586-80f5-4a18-8d41-1849eed54a58",
+  "path": "skills/axum-development",
+  "path_key": "skills/axum-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

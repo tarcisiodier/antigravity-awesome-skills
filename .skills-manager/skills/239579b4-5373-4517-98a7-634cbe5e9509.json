@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "239579b4-5373-4517-98a7-634cbe5e9509",
+  "path": "skills/omentir-linkedin-outreach",
+  "path_key": "skills/omentir-linkedin-outreach",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

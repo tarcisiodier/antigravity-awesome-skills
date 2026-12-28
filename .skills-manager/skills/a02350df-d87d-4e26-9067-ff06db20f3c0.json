@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a02350df-d87d-4e26-9067-ff06db20f3c0",
+  "path": "skills/supply-chain-security",
+  "path_key": "skills/supply-chain-security",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

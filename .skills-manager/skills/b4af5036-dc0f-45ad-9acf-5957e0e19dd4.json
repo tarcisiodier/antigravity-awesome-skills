@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b4af5036-dc0f-45ad-9acf-5957e0e19dd4",
+  "path": "plugins/aasb-aas-data-engineering-platform/skills/data-engineer",
+  "path_key": "plugins/aasb-aas-data-engineering-platform/skills/data-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

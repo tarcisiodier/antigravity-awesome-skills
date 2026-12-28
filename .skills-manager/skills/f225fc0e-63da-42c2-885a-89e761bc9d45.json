@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f225fc0e-63da-42c2-885a-89e761bc9d45",
+  "path": "skills/rust-bufwriter-finalization",
+  "path_key": "skills/rust-bufwriter-finalization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

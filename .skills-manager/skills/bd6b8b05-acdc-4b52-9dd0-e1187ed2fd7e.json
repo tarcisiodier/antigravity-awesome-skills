@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bd6b8b05-acdc-4b52-9dd0-e1187ed2fd7e",
+  "path": "skills/monorepo-architect",
+  "path_key": "skills/monorepo-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

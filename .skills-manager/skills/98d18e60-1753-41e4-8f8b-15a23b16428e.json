@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "98d18e60-1753-41e4-8f8b-15a23b16428e",
+  "path": "plugins/agentic-awesome-skills/skills/azure-devops",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-devops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

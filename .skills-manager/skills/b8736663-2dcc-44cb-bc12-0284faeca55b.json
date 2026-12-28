@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b8736663-2dcc-44cb-bc12-0284faeca55b",
+  "path": "skills/linux-hardening",
+  "path_key": "skills/linux-hardening",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

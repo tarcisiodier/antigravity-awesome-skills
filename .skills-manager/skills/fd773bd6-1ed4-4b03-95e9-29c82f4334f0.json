@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fd773bd6-1ed4-4b03-95e9-29c82f4334f0",
+  "path": "skills/fedora-hyprland-installer",
+  "path_key": "skills/fedora-hyprland-installer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

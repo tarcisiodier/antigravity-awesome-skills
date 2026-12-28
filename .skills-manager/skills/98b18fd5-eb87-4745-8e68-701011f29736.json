@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "98b18fd5-eb87-4745-8e68-701011f29736",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hunt-file-upload",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hunt-file-upload",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

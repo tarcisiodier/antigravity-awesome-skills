@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "511b8e9f-c8f4-4892-a938-80a98c5d4459",
+  "path": "skills/js-reverse",
+  "path_key": "skills/js-reverse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

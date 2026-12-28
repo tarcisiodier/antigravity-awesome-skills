@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "52bbd92e-4b4d-4967-a59e-471df29a9b95",
+  "path": "plugins/agentic-awesome-skills/skills/neon-postgres",
+  "path_key": "plugins/agentic-awesome-skills/skills/neon-postgres",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4eef850a-44d0-44f6-aa3b-b44d6654ebcc",
+  "path": "plugins/agentic-awesome-skills/skills/markstream-nuxt",
+  "path_key": "plugins/agentic-awesome-skills/skills/markstream-nuxt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f7981b53-1356-4658-9988-e0fe5062a23b",
+  "path": "plugins/agentic-awesome-skills/skills/supabase",
+  "path_key": "plugins/agentic-awesome-skills/skills/supabase",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

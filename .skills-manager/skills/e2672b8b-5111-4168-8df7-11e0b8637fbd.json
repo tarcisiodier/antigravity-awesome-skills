@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e2672b8b-5111-4168-8df7-11e0b8637fbd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/file-write-crash-testing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/file-write-crash-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

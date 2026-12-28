@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fc913a0f-659a-4549-bdd0-a6027f931d42",
+  "path": "skills/godot-animation",
+  "path_key": "skills/godot-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

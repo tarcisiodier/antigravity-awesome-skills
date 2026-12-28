@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "38984381-9053-4e0a-ba51-e5911cba963d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/git-tree-path-portability-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/git-tree-path-portability-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

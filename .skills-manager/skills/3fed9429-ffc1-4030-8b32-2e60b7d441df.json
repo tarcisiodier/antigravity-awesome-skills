@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3fed9429-ffc1-4030-8b32-2e60b7d441df",
+  "path": "plugins/agentic-awesome-skills/skills/smartui-skill",
+  "path_key": "plugins/agentic-awesome-skills/skills/smartui-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

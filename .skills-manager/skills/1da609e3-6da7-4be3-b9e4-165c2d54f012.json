@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1da609e3-6da7-4be3-b9e4-165c2d54f012",
+  "path": "skills/git-pr-workflows-onboard",
+  "path_key": "skills/git-pr-workflows-onboard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

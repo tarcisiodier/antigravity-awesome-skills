@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6785c4da-036e-4da3-bd54-e72d45e47c2a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-cozy-wholesome-mood",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-cozy-wholesome-mood",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

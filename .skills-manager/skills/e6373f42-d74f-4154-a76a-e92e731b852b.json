@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e6373f42-d74f-4154-a76a-e92e731b852b",
+  "path": "skills/mcp-builder",
+  "path_key": "skills/mcp-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

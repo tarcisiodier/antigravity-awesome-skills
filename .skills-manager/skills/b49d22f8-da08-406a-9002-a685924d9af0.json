@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b49d22f8-da08-406a-9002-a685924d9af0",
+  "path": "plugins/agentic-awesome-skills/skills/agentmail",
+  "path_key": "plugins/agentic-awesome-skills/skills/agentmail",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9cb967cb-b62e-43f1-93ac-5428688f4c3c",
+  "path": "skills/geoparquet-metadata-validation",
+  "path_key": "skills/geoparquet-metadata-validation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a2d9d403-1521-4272-b13e-f62c5f69e82b",
+  "path": "skills/track-management",
+  "path_key": "skills/track-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

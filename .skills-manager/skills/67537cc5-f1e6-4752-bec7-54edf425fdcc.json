@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "67537cc5-f1e6-4752-bec7-54edf425fdcc",
+  "path": "plugins/agentic-awesome-skills-claude/skills/co-marketing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/co-marketing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7fb56c3c-a5af-49ce-9519-2707c1a2d50e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/better-ui",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/better-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

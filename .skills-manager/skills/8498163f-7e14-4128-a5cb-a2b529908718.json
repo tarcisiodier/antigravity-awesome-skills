@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8498163f-7e14-4128-a5cb-a2b529908718",
+  "path": "plugins/agentic-bundle-aas-secure-app-builder/skills/frontend-security-coder",
+  "path_key": "plugins/agentic-bundle-aas-secure-app-builder/skills/frontend-security-coder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

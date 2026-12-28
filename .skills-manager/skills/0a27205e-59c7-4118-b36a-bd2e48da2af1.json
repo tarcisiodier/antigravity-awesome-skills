@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0a27205e-59c7-4118-b36a-bd2e48da2af1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/fp-errors",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/fp-errors",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

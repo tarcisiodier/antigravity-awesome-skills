@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5e3c7876-f1f6-4135-a5dd-6133b31d354e",
+  "path": "skills/azure-appconfiguration-ts",
+  "path_key": "skills/azure-appconfiguration-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

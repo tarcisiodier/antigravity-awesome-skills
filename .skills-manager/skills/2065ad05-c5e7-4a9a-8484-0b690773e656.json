@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2065ad05-c5e7-4a9a-8484-0b690773e656",
+  "path": "skills/cowork-to-code-bridge",
+  "path_key": "skills/cowork-to-code-bridge",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

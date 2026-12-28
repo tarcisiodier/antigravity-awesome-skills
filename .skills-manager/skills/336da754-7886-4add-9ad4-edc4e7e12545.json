@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "336da754-7886-4add-9ad4-edc4e7e12545",
+  "path": "plugins/agentic-awesome-skills/skills/tmux",
+  "path_key": "plugins/agentic-awesome-skills/skills/tmux",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

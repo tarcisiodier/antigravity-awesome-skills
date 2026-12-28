@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c5c12d9f-9d33-4ddb-a15f-ae164a31d365",
+  "path": "plugins/agentic-awesome-skills/skills/emil-design-eng",
+  "path_key": "plugins/agentic-awesome-skills/skills/emil-design-eng",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

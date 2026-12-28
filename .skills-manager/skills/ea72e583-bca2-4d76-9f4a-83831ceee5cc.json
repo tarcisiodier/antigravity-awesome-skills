@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ea72e583-bca2-4d76-9f4a-83831ceee5cc",
+  "path": "skills/autonomous-agent-patterns",
+  "path_key": "skills/autonomous-agent-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

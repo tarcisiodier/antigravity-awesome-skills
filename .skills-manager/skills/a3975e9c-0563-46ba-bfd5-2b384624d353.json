@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a3975e9c-0563-46ba-bfd5-2b384624d353",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ui-design",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ui-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

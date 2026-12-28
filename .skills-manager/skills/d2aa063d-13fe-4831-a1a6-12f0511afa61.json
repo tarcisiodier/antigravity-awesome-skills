@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d2aa063d-13fe-4831-a1a6-12f0511afa61",
+  "path": "plugins/agentic-awesome-skills/skills/leadsets-decision-makers",
+  "path_key": "plugins/agentic-awesome-skills/skills/leadsets-decision-makers",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

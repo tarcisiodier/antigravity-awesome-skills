@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dc043d40-723f-4f0c-a727-2f911faa8a11",
+  "path": "plugins/agentic-awesome-skills/skills/rizamo-social-publishing",
+  "path_key": "plugins/agentic-awesome-skills/skills/rizamo-social-publishing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "adf1aecc-8577-4800-befe-e2ece3f40063",
+  "path": "plugins/agentic-awesome-skills-claude/skills/git-workflow-and-versioning",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/git-workflow-and-versioning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

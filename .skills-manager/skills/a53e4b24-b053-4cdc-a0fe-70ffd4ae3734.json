@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a53e4b24-b053-4cdc-a0fe-70ffd4ae3734",
+  "path": "skills/threejs-lighting",
+  "path_key": "skills/threejs-lighting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

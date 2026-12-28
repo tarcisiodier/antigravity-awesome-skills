@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c318f025-ac7f-4114-9252-0a150b400054",
+  "path": "plugins/agentic-awesome-skills-claude/skills/jq",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/jq",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "51cbca61-ce89-47d9-b744-996a403aabde",
+  "path": "plugins/agentic-awesome-skills/skills/opentype-composite-glyph-reference-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/opentype-composite-glyph-reference-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

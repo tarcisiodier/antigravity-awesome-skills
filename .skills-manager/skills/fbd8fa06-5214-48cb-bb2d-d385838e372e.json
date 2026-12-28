@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fbd8fa06-5214-48cb-bb2d-d385838e372e",
+  "path": "plugins/agentic-awesome-skills/skills/azure-eventhub-ts",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-eventhub-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

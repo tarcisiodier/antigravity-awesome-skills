@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "49b46e76-f6b6-401c-af6c-5b01b591bbcb",
+  "path": "skills/ad-campaign-analyzer",
+  "path_key": "skills/ad-campaign-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

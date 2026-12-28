@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "853a244e-0fdd-41e9-8fbb-4a7071581af9",
+  "path": "plugins/agentic-awesome-skills/skills/parasite-and-pr",
+  "path_key": "plugins/agentic-awesome-skills/skills/parasite-and-pr",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

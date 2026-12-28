@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3ad21429-80ed-47bb-aaf7-08f0902fc671",
+  "path": "skills/building-native-ui",
+  "path_key": "skills/building-native-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

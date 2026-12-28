@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2b0c6e6a-2fe0-4c65-a68d-2fa7c843112c",
+  "path": "skills/intended-vs-implemented",
+  "path_key": "skills/intended-vs-implemented",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

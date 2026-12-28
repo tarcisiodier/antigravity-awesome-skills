@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8a4e6362-24fb-4511-98a6-d16c1858e0c2",
+  "path": "skills/go-rod-master",
+  "path_key": "skills/go-rod-master",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

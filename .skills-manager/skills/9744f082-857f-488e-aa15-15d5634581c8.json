@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9744f082-857f-488e-aa15-15d5634581c8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/rea-video",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/rea-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

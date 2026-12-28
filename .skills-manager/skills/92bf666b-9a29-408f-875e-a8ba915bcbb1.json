@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "92bf666b-9a29-408f-875e-a8ba915bcbb1",
+  "path": "skills/google-sheets-automation",
+  "path_key": "skills/google-sheets-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

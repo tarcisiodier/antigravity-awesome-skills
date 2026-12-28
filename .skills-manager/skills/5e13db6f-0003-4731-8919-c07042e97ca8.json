@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5e13db6f-0003-4731-8919-c07042e97ca8",
+  "path": "skills/reel-stick-figure",
+  "path_key": "skills/reel-stick-figure",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

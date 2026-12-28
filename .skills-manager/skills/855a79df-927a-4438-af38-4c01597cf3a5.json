@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "855a79df-927a-4438-af38-4c01597cf3a5",
+  "path": "skills/security/aws-compliance-checker",
+  "path_key": "skills/security/aws-compliance-checker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

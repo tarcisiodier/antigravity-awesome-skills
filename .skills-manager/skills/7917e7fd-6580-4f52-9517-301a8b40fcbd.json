@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7917e7fd-6580-4f52-9517-301a8b40fcbd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-ai-textanalytics-py",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-ai-textanalytics-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "47737f1a-8c60-4f6a-b392-abdb6ec162db",
+  "path": "skills/elon-musk",
+  "path_key": "skills/elon-musk",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

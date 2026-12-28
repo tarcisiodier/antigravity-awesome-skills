@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "33458060-ae42-4f22-b730-eead6d87208f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/brain-to-docs",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/brain-to-docs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

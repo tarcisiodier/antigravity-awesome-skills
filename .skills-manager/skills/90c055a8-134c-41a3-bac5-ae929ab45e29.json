@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "90c055a8-134c-41a3-bac5-ae929ab45e29",
+  "path": "skills/klaviyo-automation",
+  "path_key": "skills/klaviyo-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

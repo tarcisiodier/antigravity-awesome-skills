@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "01f65f64-3385-44d0-b7cd-c2d6b8db3c2f",
+  "path": "skills/computer-use-mini",
+  "path_key": "skills/computer-use-mini",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

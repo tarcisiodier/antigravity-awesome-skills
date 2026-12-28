@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bf69b874-9c8c-4d17-a225-789aacc7aee9",
+  "path": "skills/activecampaign-automation",
+  "path_key": "skills/activecampaign-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

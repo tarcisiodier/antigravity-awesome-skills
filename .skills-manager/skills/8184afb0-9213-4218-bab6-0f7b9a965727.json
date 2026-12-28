@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8184afb0-9213-4218-bab6-0f7b9a965727",
+  "path": "plugins/agentic-awesome-skills-claude/skills/youtube-transcript",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/youtube-transcript",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

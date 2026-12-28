@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e415a40a-5ff3-402f-9218-22f22b342798",
+  "path": "skills/ahrefs-research",
+  "path_key": "skills/ahrefs-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

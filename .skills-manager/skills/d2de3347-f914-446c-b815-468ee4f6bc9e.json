@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d2de3347-f914-446c-b815-468ee4f6bc9e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/differential-review",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/differential-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

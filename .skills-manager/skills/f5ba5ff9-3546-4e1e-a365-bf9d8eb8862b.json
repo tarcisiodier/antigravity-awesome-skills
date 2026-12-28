@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f5ba5ff9-3546-4e1e-a365-bf9d8eb8862b",
+  "path": "skills/bug-bounty",
+  "path_key": "skills/bug-bounty",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

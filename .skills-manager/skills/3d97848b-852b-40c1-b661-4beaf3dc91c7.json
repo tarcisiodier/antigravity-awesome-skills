@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3d97848b-852b-40c1-b661-4beaf3dc91c7",
+  "path": "plugins/agentic-awesome-skills/skills/uv-package-manager",
+  "path_key": "plugins/agentic-awesome-skills/skills/uv-package-manager",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

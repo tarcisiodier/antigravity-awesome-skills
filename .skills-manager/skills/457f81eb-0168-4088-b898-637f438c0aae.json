@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "457f81eb-0168-4088-b898-637f438c0aae",
+  "path": "skills/ai-podcast-voiceover",
+  "path_key": "skills/ai-podcast-voiceover",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9e517342-be8f-4610-9855-1c8075f2ea75",
+  "path": "skills/deterministic-design",
+  "path_key": "skills/deterministic-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

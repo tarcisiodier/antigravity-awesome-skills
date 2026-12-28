@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e0973350-d1f0-464f-a44b-0571c8a848a2",
+  "path": "skills/reports-analytics",
+  "path_key": "skills/reports-analytics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

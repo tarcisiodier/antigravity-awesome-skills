@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "41d447fc-0d59-46b1-9d67-bb34218da6c0",
+  "path": "plugins/agentic-awesome-skills/skills/2slides-ppt-generator",
+  "path_key": "plugins/agentic-awesome-skills/skills/2slides-ppt-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

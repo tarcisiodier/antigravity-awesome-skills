@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4e31fbf3-fd86-40c7-bda6-feb5f97e5f07",
+  "path": "skills/floo",
+  "path_key": "skills/floo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

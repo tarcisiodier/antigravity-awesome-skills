@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7c3652bb-7022-4144-9375-684170bf8f6f",
+  "path": "plugins/agentic-awesome-skills/skills/ios-flows",
+  "path_key": "plugins/agentic-awesome-skills/skills/ios-flows",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

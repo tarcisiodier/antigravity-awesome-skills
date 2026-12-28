@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b6807114-103e-4bbc-a60d-4ab46afe35cd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/agenttrace-session-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/agenttrace-session-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

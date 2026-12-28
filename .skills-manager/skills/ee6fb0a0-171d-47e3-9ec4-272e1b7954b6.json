@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ee6fb0a0-171d-47e3-9ec4-272e1b7954b6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hunt-cache-poison",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hunt-cache-poison",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

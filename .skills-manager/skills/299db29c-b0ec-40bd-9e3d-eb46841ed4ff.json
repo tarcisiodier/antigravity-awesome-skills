@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "299db29c-b0ec-40bd-9e3d-eb46841ed4ff",
+  "path": "plugins/agentic-awesome-skills/skills/wjttc-tester",
+  "path_key": "plugins/agentic-awesome-skills/skills/wjttc-tester",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

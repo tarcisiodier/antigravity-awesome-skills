@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "582b3f43-a038-487b-bd16-8b69fb18d9c8",
+  "path": "plugins/agentic-awesome-skills/skills/ffmpeg-bgm-auto-duck-loop",
+  "path_key": "plugins/agentic-awesome-skills/skills/ffmpeg-bgm-auto-duck-loop",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

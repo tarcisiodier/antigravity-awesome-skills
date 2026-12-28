@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "adeea7fa-457f-47ac-bf32-542f435f9e9e",
+  "path": "skills/rust-clap-config-precedence",
+  "path_key": "skills/rust-clap-config-precedence",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

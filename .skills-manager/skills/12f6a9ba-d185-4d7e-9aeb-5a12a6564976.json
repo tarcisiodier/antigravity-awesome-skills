@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "12f6a9ba-d185-4d7e-9aeb-5a12a6564976",
+  "path": "skills/llm-application-dev-ai-assistant",
+  "path_key": "skills/llm-application-dev-ai-assistant",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

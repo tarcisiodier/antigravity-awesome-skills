@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "14d805bb-ca27-455c-a3f9-cc5d1bd94fc3",
+  "path": "plugins/agentic-bundle-aas-mobile-app-builder/skills/expo-api-routes",
+  "path_key": "plugins/agentic-bundle-aas-mobile-app-builder/skills/expo-api-routes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

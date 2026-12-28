@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7a75e2ee-e185-4bbb-aef8-60a89bfa0d4b",
+  "path": "skills/au-privacy-adm-compliance",
+  "path_key": "skills/au-privacy-adm-compliance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

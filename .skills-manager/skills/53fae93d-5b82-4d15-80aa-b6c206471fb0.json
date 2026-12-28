@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "53fae93d-5b82-4d15-80aa-b6c206471fb0",
+  "path": "skills/security-arsenal",
+  "path_key": "skills/security-arsenal",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

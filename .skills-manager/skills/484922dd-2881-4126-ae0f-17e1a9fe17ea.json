@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "484922dd-2881-4126-ae0f-17e1a9fe17ea",
+  "path": "skills/ai-content-detector",
+  "path_key": "skills/ai-content-detector",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

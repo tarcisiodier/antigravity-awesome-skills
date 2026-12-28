@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "493d22f7-d62d-4771-908a-298f97c2f67d",
+  "path": "plugins/agentic-awesome-skills/skills/semgrep-rule-variant-creator",
+  "path_key": "plugins/agentic-awesome-skills/skills/semgrep-rule-variant-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

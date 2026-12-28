@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "adcc0304-eecc-41ef-af01-498ce2a6e797",
+  "path": "plugins/agentic-awesome-skills-claude/skills/longbridge-derivatives",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/longbridge-derivatives",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

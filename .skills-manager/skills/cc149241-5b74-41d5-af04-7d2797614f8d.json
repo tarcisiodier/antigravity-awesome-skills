@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cc149241-5b74-41d5-af04-7d2797614f8d",
+  "path": "skills/find-bugs",
+  "path_key": "skills/find-bugs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

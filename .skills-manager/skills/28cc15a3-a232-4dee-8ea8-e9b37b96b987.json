@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "28cc15a3-a232-4dee-8ea8-e9b37b96b987",
+  "path": "plugins/agentic-awesome-skills/skills/clean-code",
+  "path_key": "plugins/agentic-awesome-skills/skills/clean-code",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

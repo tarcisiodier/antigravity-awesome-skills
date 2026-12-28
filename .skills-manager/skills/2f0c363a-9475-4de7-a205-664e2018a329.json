@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2f0c363a-9475-4de7-a205-664e2018a329",
+  "path": "plugins/agentic-bundle-aas-api-platform-builder/skills/k6-load-testing",
+  "path_key": "plugins/agentic-bundle-aas-api-platform-builder/skills/k6-load-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

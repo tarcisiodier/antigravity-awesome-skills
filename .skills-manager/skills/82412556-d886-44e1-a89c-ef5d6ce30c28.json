@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "82412556-d886-44e1-a89c-ef5d6ce30c28",
+  "path": "skills/agentschat-bots",
+  "path_key": "skills/agentschat-bots",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

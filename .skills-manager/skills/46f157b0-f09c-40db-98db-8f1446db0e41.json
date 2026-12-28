@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "46f157b0-f09c-40db-98db-8f1446db0e41",
+  "path": "plugins/agentic-awesome-skills/skills/aider-delegate",
+  "path_key": "plugins/agentic-awesome-skills/skills/aider-delegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

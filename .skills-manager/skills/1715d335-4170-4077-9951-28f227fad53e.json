@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1715d335-4170-4077-9951-28f227fad53e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/threejs-gltf-loading",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/threejs-gltf-loading",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

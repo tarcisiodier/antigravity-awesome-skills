@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9c52f6f2-63e3-45e3-8c19-5a508b3a270b",
+  "path": "plugins/agentic-awesome-skills/skills/tdd-workflows-tdd-green",
+  "path_key": "plugins/agentic-awesome-skills/skills/tdd-workflows-tdd-green",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "52df5af4-98f4-4a1a-bc5b-665be62aa3e2",
+  "path": "plugins/agentic-awesome-skills/skills/gltf-morph-target-order-compatibility",
+  "path_key": "plugins/agentic-awesome-skills/skills/gltf-morph-target-order-compatibility",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

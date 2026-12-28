@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "380fcda2-6b2e-42b3-8686-800a99d6ae66",
+  "path": "skills/infinity",
+  "path_key": "skills/infinity",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

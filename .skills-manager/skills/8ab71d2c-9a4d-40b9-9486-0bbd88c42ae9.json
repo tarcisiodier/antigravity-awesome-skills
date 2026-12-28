@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ab71d2c-9a4d-40b9-9486-0bbd88c42ae9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/axiom",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/axiom",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

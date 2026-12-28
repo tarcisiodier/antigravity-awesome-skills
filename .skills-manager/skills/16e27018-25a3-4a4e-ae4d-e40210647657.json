@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "16e27018-25a3-4a4e-ae4d-e40210647657",
+  "path": "skills/error-diagnostics-error-analysis",
+  "path_key": "skills/error-diagnostics-error-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

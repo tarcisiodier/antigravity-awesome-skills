@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "22bb5c53-698b-418c-ad75-94227e84278b",
+  "path": "skills/gcp-gke",
+  "path_key": "skills/gcp-gke",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

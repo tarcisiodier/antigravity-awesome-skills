@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f2e586b4-2cff-449e-b871-fd663111719f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/a2a-card-lint",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/a2a-card-lint",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8c5fa508-58e6-4745-883a-4cfb856762ee",
+  "path": "skills/syncbook-discovery",
+  "path_key": "skills/syncbook-discovery",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

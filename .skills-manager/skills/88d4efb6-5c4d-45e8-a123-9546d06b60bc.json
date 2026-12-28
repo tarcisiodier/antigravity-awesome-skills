@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "88d4efb6-5c4d-45e8-a123-9546d06b60bc",
+  "path": "plugins/agentic-awesome-skills-claude/skills/seo-aeo-content-quality-auditor",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/seo-aeo-content-quality-auditor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

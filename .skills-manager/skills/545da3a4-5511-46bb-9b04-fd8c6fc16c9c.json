@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "545da3a4-5511-46bb-9b04-fd8c6fc16c9c",
+  "path": "skills/logic-lens",
+  "path_key": "skills/logic-lens",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

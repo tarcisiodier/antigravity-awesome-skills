@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fba2c7da-e585-4e80-ba7f-136cc1b81d76",
+  "path": "plugins/agentic-awesome-skills/skills/red-team-tactics",
+  "path_key": "plugins/agentic-awesome-skills/skills/red-team-tactics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

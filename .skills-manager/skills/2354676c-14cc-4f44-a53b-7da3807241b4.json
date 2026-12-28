@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2354676c-14cc-4f44-a53b-7da3807241b4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-resource-manager-redis-dotnet",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-resource-manager-redis-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

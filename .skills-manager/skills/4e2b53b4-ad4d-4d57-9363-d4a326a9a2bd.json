@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4e2b53b4-ad4d-4d57-9363-d4a326a9a2bd",
+  "path": "skills/sympy",
+  "path_key": "skills/sympy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

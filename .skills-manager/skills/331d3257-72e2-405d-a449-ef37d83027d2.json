@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "331d3257-72e2-405d-a449-ef37d83027d2",
+  "path": "plugins/agentic-awesome-skills-claude/skills/mobilebox-cloud-phones",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/mobilebox-cloud-phones",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

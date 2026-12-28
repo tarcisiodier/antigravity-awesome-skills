@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d31cf478-c5ae-4a76-ab21-c881c19576c4",
+  "path": "skills/documentation-generation-doc-generate",
+  "path_key": "skills/documentation-generation-doc-generate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

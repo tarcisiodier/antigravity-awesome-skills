@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b36ba726-ce4d-4f44-857a-ee85832fd1bf",
+  "path": "plugins/agentic-awesome-skills-claude/skills/motion-pricing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/motion-pricing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f92b8ac9-4b5e-4fc9-98d8-efac20a6e542",
+  "path": "skills/top-web-vulnerabilities",
+  "path_key": "skills/top-web-vulnerabilities",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

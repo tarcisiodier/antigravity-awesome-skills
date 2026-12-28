@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b88332f9-4663-468f-8b25-6927c22ada7c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/humanize-chinese",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/humanize-chinese",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

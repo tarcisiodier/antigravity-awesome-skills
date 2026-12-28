@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "193a602c-08bd-401b-af63-376a1dd96c57",
+  "path": "skills/stellar-multisig-threshold-coordinator",
+  "path_key": "skills/stellar-multisig-threshold-coordinator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

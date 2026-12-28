@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c84f53b5-890c-417a-9022-385acf83a4ce",
+  "path": "skills/wiki-vitepress",
+  "path_key": "skills/wiki-vitepress",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

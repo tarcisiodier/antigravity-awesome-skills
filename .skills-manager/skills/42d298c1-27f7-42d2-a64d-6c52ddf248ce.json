@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "42d298c1-27f7-42d2-a64d-6c52ddf248ce",
+  "path": "plugins/agentic-awesome-skills/skills/skipcalls-receptionist",
+  "path_key": "plugins/agentic-awesome-skills/skills/skipcalls-receptionist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

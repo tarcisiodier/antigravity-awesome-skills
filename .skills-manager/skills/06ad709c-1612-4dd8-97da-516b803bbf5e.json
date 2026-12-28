@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "06ad709c-1612-4dd8-97da-516b803bbf5e",
+  "path": "skills/faster-whisper-karaoke-silence-cutter",
+  "path_key": "skills/faster-whisper-karaoke-silence-cutter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

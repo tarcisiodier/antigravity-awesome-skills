@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "efb140e8-4186-46b1-beee-8e0dbf9c68aa",
+  "path": "skills/outlier-research",
+  "path_key": "skills/outlier-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

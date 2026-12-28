@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e0998d9b-2757-480a-8f3b-58d9f6422ddd",
+  "path": "plugins/agentic-bundle-aas-observability-ir/skills/slo-implementation",
+  "path_key": "plugins/agentic-bundle-aas-observability-ir/skills/slo-implementation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "00fd9a63-860a-4446-8109-87d032f46529",
+  "path": "plugins/agentic-awesome-skills-claude/skills/find-complementary-founders",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/find-complementary-founders",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

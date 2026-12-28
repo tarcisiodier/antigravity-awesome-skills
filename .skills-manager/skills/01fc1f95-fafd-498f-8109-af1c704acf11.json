@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "01fc1f95-fafd-498f-8109-af1c704acf11",
+  "path": "skills/ux-persuasion-engineer",
+  "path_key": "skills/ux-persuasion-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

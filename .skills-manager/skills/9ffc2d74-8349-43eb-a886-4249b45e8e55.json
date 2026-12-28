@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9ffc2d74-8349-43eb-a886-4249b45e8e55",
+  "path": "skills/blender-retro-16bit-style",
+  "path_key": "skills/blender-retro-16bit-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

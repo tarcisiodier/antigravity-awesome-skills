@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4955074b-8af0-4d8f-a909-a7a81b1b2ba5",
+  "path": "skills/sequenzy-email-marketing",
+  "path_key": "skills/sequenzy-email-marketing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

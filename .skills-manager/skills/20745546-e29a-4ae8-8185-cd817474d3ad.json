@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "20745546-e29a-4ae8-8185-cd817474d3ad",
+  "path": "plugins/agentic-awesome-skills/skills/ffmpeg-lufs-voiceover-mastering",
+  "path_key": "plugins/agentic-awesome-skills/skills/ffmpeg-lufs-voiceover-mastering",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

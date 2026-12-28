@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c1f83cd9-adf0-4bbf-8b4b-cfecf227e05a",
+  "path": "plugins/agentic-awesome-skills/skills/conductor-new-track",
+  "path_key": "plugins/agentic-awesome-skills/skills/conductor-new-track",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5aabce67-15c0-4cca-af35-c3f912d993f4",
+  "path": "plugins/agentic-awesome-skills/skills/design-it/maximalism",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-it/maximalism",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

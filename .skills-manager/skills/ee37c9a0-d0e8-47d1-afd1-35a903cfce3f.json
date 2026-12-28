@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ee37c9a0-d0e8-47d1-afd1-35a903cfce3f",
+  "path": "skills/shuffle-social-calendar",
+  "path_key": "skills/shuffle-social-calendar",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

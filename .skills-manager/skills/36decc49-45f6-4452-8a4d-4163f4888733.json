@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "36decc49-45f6-4452-8a4d-4163f4888733",
+  "path": "plugins/agentic-awesome-skills-claude/skills/notion-template-business",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/notion-template-business",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

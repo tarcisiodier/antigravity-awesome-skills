@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b4d24f76-0207-47c6-b158-b138835e972b",
+  "path": "plugins/agentic-awesome-skills/skills/project-state-governor",
+  "path_key": "plugins/agentic-awesome-skills/skills/project-state-governor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

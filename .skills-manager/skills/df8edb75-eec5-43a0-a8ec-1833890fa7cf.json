@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "df8edb75-eec5-43a0-a8ec-1833890fa7cf",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-genre-racing-sports",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-genre-racing-sports",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

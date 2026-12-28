@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4ee45fbb-a301-4f3d-82b7-7474c3f3566a",
+  "path": "skills/mobile-friendly-test",
+  "path_key": "skills/mobile-friendly-test",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

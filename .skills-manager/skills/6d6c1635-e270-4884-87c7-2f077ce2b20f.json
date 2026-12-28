@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6d6c1635-e270-4884-87c7-2f077ce2b20f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/better-writing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/better-writing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

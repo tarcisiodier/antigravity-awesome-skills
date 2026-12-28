@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4bb704be-012b-4996-a286-dc55c1bc69f1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/global-hiring-eor-cost-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/global-hiring-eor-cost-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

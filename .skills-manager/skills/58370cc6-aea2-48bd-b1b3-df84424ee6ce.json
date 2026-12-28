@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "58370cc6-aea2-48bd-b1b3-df84424ee6ce",
+  "path": "plugins/agentic-awesome-skills-claude/skills/offensive-osint",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/offensive-osint",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "24281186-efa5-452b-9acf-d358d31026d4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/bill-gates",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/bill-gates",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

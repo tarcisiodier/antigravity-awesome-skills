@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "327a3b78-bb7e-4112-b786-412ce9512684",
+  "path": "plugins/agentic-awesome-skills-claude/skills/stripe-supabase-billing-guard",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/stripe-supabase-billing-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

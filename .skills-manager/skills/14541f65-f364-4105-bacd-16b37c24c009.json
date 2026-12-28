@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "14541f65-f364-4105-bacd-16b37c24c009",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ai-image-realism",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ai-image-realism",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

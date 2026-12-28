@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a2abfe4a-faa4-4a5c-98e4-0a1abed476fc",
+  "path": "skills/podman",
+  "path_key": "skills/podman",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

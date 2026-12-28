@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ac13dcfb-30af-4147-9f2a-9e07a27178d1",
+  "path": "plugins/agentic-awesome-skills/skills/hunt-race-condition",
+  "path_key": "plugins/agentic-awesome-skills/skills/hunt-race-condition",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

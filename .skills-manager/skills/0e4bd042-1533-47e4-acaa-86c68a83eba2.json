@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e4bd042-1533-47e4-acaa-86c68a83eba2",
+  "path": "plugins/agentic-awesome-skills/skills/rust-vectored-short-writes",
+  "path_key": "plugins/agentic-awesome-skills/skills/rust-vectored-short-writes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

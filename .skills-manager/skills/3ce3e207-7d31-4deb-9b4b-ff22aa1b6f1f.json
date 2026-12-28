@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3ce3e207-7d31-4deb-9b4b-ff22aa1b6f1f",
+  "path": "plugins/agentic-awesome-skills/skills/traderspy-technical-analysis",
+  "path_key": "plugins/agentic-awesome-skills/skills/traderspy-technical-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

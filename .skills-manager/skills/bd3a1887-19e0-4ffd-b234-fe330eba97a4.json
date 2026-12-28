@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bd3a1887-19e0-4ffd-b234-fe330eba97a4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/neon-object-storage",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/neon-object-storage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

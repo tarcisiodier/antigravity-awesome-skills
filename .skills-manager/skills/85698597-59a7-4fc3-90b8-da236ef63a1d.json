@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "85698597-59a7-4fc3-90b8-da236ef63a1d",
+  "path": "skills/ad-creative",
+  "path_key": "skills/ad-creative",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

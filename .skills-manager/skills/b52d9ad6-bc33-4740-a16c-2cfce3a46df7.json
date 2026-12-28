@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b52d9ad6-bc33-4740-a16c-2cfce3a46df7",
+  "path": "skills/projects-work-management",
+  "path_key": "skills/projects-work-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "983285ae-2918-427e-88eb-f786d25861b8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/gridpin-offline-geocoding",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/gridpin-offline-geocoding",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

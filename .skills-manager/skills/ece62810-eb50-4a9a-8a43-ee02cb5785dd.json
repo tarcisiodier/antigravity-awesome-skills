@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ece62810-eb50-4a9a-8a43-ee02cb5785dd",
+  "path": "plugins/aasb-aas-api-platform-builder/skills/frontend-developer",
+  "path_key": "plugins/aasb-aas-api-platform-builder/skills/frontend-developer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8549b491-97b8-465c-9927-3f02caf34241",
+  "path": "plugins/agentic-awesome-skills-claude/skills/dast-scanning",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/dast-scanning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

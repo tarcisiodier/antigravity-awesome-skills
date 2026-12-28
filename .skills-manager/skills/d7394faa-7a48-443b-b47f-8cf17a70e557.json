@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d7394faa-7a48-443b-b47f-8cf17a70e557",
+  "path": "skills/azure-mgmt-botservice-py",
+  "path_key": "skills/azure-mgmt-botservice-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

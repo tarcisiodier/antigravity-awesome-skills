@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8f3e39b0-18d8-40ec-b129-69d8b37c0e72",
+  "path": "skills/five-axis-code-review",
+  "path_key": "skills/five-axis-code-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

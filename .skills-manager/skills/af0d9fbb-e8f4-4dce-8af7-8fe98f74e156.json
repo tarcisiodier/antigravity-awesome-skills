@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "af0d9fbb-e8f4-4dce-8af7-8fe98f74e156",
+  "path": "plugins/agentic-awesome-skills/skills/daily-gift",
+  "path_key": "plugins/agentic-awesome-skills/skills/daily-gift",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

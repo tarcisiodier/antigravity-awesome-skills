@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7c0f7ea8-8fa5-40cd-9d31-1be5f7fe4e5c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/linkdr",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/linkdr",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

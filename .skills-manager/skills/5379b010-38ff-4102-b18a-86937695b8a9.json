@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5379b010-38ff-4102-b18a-86937695b8a9",
+  "path": "plugins/agentic-awesome-skills/skills/apify-market-research",
+  "path_key": "plugins/agentic-awesome-skills/skills/apify-market-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

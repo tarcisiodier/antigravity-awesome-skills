@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "615fa3d6-b76b-4c30-9cfc-6fb89ac6a45f",
+  "path": "plugins/aasb-aas-secure-app-builder/skills/backend-security-coder",
+  "path_key": "plugins/aasb-aas-secure-app-builder/skills/backend-security-coder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bc075bb3-7ee3-477a-9232-364c57711740",
+  "path": "skills/markstream-react",
+  "path_key": "skills/markstream-react",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

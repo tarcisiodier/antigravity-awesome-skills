@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "308e2d46-17f2-4118-aebb-e8e0eb273797",
+  "path": "skills/monopoly/security-checklist",
+  "path_key": "skills/monopoly/security-checklist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

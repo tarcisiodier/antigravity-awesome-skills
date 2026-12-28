@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4d8d4cc9-1045-4a7d-9846-52535f27b6f2",
+  "path": "plugins/agentic-bundle-design-how/skills/design-how-design-system-boss",
+  "path_key": "plugins/agentic-bundle-design-how/skills/design-how-design-system-boss",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e2e07809-16ad-4a9e-a0f7-d3dee087f403",
+  "path": "skills/ontoly-software-graph",
+  "path_key": "skills/ontoly-software-graph",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

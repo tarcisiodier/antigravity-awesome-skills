@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2af87a48-b3ed-4a55-bb67-cffcc4c9bf9b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/energy-procurement",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/energy-procurement",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

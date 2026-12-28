@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d4793ce0-b2a2-4b13-87f9-079f165839e4",
+  "path": "plugins/agentic-awesome-skills/skills/threat-hunting",
+  "path_key": "plugins/agentic-awesome-skills/skills/threat-hunting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

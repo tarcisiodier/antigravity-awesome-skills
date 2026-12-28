@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6fb985b8-dbde-4823-9fa0-3a252f9d6e80",
+  "path": "skills/ask-human-expert",
+  "path_key": "skills/ask-human-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

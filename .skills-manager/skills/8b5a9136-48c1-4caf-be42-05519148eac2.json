@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8b5a9136-48c1-4caf-be42-05519148eac2",
+  "path": "skills/soundtrack",
+  "path_key": "skills/soundtrack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

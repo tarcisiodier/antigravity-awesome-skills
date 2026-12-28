@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6f1321c5-3cdb-473c-af56-313ddc1e892c",
+  "path": "skills/saas-pricing-strategist",
+  "path_key": "skills/saas-pricing-strategist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

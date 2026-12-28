@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7dcd5927-f7bb-455a-a484-e97080bb53bf",
+  "path": "skills/bill-gates",
+  "path_key": "skills/bill-gates",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

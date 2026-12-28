@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d84faafb-4ffc-452b-be9f-c3949ceface6",
+  "path": "skills/payment-accounting",
+  "path_key": "skills/payment-accounting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

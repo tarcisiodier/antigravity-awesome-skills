@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c3343cb5-b18d-4b3b-8f82-9fa404bffcd1",
+  "path": "skills/postgresql",
+  "path_key": "skills/postgresql",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

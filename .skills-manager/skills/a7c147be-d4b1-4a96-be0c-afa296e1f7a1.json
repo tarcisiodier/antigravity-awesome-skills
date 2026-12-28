@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a7c147be-d4b1-4a96-be0c-afa296e1f7a1",
+  "path": "plugins/agentic-awesome-skills/skills/wasp-add-feature",
+  "path_key": "plugins/agentic-awesome-skills/skills/wasp-add-feature",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

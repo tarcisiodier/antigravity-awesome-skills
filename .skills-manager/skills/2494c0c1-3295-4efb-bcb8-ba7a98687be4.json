@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2494c0c1-3295-4efb-bcb8-ba7a98687be4",
+  "path": "skills/address-github-comments",
+  "path_key": "skills/address-github-comments",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

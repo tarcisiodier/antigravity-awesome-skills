@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a08c4223-e692-4c36-b32b-3f22494a6ba2",
+  "path": "plugins/agentic-awesome-skills-claude/skills/write-design-md",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/write-design-md",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

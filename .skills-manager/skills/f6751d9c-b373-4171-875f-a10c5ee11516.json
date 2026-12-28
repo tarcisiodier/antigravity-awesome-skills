@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f6751d9c-b373-4171-875f-a10c5ee11516",
+  "path": "skills/azure-ai-textanalytics-py",
+  "path_key": "skills/azure-ai-textanalytics-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

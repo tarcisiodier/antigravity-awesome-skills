@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3e1994c3-9a5d-418b-ad97-8aff5f2861f8",
+  "path": "skills/shorts-safezone-ass-caption-engine",
+  "path_key": "skills/shorts-safezone-ass-caption-engine",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

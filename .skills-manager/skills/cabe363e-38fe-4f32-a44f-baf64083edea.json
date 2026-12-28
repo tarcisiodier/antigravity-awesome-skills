@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cabe363e-38fe-4f32-a44f-baf64083edea",
+  "path": "skills/azure-identity-py",
+  "path_key": "skills/azure-identity-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

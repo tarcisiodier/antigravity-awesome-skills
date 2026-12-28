@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9ca62811-dfb0-4bee-8dc4-9ba84cf9e270",
+  "path": "plugins/agentic-awesome-skills-claude/skills/reddit-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/reddit-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

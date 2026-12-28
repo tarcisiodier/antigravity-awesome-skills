@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "af14ef8b-a459-4544-a586-ea3b316eb4be",
+  "path": "plugins/agentic-bundle-aas-marketing-seo-growth/skills/seo-content-writer",
+  "path_key": "plugins/agentic-bundle-aas-marketing-seo-growth/skills/seo-content-writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

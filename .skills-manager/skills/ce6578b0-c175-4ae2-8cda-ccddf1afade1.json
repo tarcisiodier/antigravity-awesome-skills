@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ce6578b0-c175-4ae2-8cda-ccddf1afade1",
+  "path": "skills/ios-appstore-preflight",
+  "path_key": "skills/ios-appstore-preflight",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

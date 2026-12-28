@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "047e537d-a8f1-483d-ac97-88735bd4773a",
+  "path": "plugins/agentic-awesome-skills/skills/twitter-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/twitter-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

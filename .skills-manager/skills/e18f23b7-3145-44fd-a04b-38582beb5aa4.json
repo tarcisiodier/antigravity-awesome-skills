@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e18f23b7-3145-44fd-a04b-38582beb5aa4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/design-it/cyber-y2k",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/design-it/cyber-y2k",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

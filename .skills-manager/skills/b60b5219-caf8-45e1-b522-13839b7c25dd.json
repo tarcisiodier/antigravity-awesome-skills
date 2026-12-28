@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b60b5219-caf8-45e1-b522-13839b7c25dd",
+  "path": "skills/design-it/isometric-design",
+  "path_key": "skills/design-it/isometric-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

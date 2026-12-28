@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2a76ddc8-7524-43cc-b4e6-39e28b9aad06",
+  "path": "skills/bun-development",
+  "path_key": "skills/bun-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

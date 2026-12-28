@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "78e8d9e3-a90a-41f4-a8cb-d022796eae05",
+  "path": "plugins/agentic-awesome-skills/skills/openclaw-github-repo-commander",
+  "path_key": "plugins/agentic-awesome-skills/skills/openclaw-github-repo-commander",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

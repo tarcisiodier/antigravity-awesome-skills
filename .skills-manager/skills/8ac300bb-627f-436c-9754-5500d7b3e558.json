@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ac300bb-627f-436c-9754-5500d7b3e558",
+  "path": "skills/software-architecture",
+  "path_key": "skills/software-architecture",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

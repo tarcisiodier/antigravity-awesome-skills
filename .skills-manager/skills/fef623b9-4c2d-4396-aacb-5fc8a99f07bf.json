@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fef623b9-4c2d-4396-aacb-5fc8a99f07bf",
+  "path": "skills/ml-engineer",
+  "path_key": "skills/ml-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

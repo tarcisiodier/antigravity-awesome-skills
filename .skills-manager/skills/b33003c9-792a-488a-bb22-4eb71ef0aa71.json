@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b33003c9-792a-488a-bb22-4eb71ef0aa71",
+  "path": "plugins/agentic-awesome-skills-claude/skills/minimalist-ui",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/minimalist-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

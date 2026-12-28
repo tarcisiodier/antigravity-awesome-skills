@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "622d62eb-da0e-4434-a661-38aa7ab0f399",
+  "path": "skills/fp-taskeither-ref",
+  "path_key": "skills/fp-taskeither-ref",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

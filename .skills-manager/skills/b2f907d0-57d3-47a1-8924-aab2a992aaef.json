@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b2f907d0-57d3-47a1-8924-aab2a992aaef",
+  "path": "skills/azure-microsoft-playwright-testing-ts",
+  "path_key": "skills/azure-microsoft-playwright-testing-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

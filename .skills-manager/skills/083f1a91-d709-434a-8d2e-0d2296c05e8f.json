@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "083f1a91-d709-434a-8d2e-0d2296c05e8f",
+  "path": "plugins/agentic-bundle-aas-data-analytics/skills/analytics-tracking",
+  "path_key": "plugins/agentic-bundle-aas-data-analytics/skills/analytics-tracking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

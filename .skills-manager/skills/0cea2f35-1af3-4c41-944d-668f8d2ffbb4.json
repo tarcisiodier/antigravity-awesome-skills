@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0cea2f35-1af3-4c41-944d-668f8d2ffbb4",
+  "path": "plugins/agentic-awesome-skills/skills/prompt-injection-defense",
+  "path_key": "plugins/agentic-awesome-skills/skills/prompt-injection-defense",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

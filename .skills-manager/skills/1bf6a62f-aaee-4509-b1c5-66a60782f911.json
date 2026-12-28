@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1bf6a62f-aaee-4509-b1c5-66a60782f911",
+  "path": "skills/formik-patterns",
+  "path_key": "skills/formik-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

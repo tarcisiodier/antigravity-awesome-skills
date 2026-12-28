@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "52b56bbb-147c-4c1f-af4d-7689b41a88b5",
+  "path": "skills/azure-messaging-webpubsub-java",
+  "path_key": "skills/azure-messaging-webpubsub-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

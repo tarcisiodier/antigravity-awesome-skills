@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d62eb514-f8b2-46cc-9a01-465a86c0ad9d",
+  "path": "skills/web3-audit",
+  "path_key": "skills/web3-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

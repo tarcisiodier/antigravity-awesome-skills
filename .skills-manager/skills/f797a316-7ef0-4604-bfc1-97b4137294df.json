@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f797a316-7ef0-4604-bfc1-97b4137294df",
+  "path": "plugins/agentic-awesome-skills/skills/anyapp-to-personalagents",
+  "path_key": "plugins/agentic-awesome-skills/skills/anyapp-to-personalagents",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

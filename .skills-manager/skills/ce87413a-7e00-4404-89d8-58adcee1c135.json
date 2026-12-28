@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ce87413a-7e00-4404-89d8-58adcee1c135",
+  "path": "plugins/agentic-awesome-skills/skills/hasdata",
+  "path_key": "plugins/agentic-awesome-skills/skills/hasdata",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

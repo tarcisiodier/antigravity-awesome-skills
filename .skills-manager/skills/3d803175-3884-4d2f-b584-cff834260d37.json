@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3d803175-3884-4d2f-b584-cff834260d37",
+  "path": "plugins/agentic-bundle-aas-automation-builder/skills/api-rate-limit-handler",
+  "path_key": "plugins/agentic-bundle-aas-automation-builder/skills/api-rate-limit-handler",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

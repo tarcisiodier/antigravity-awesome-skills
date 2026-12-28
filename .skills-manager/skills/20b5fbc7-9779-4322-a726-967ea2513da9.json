@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "20b5fbc7-9779-4322-a726-967ea2513da9",
+  "path": "skills/capacity-workload-planner",
+  "path_key": "skills/capacity-workload-planner",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

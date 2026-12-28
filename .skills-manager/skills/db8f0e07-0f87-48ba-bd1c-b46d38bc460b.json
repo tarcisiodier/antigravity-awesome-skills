@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "db8f0e07-0f87-48ba-bd1c-b46d38bc460b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/observability-engineer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/observability-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

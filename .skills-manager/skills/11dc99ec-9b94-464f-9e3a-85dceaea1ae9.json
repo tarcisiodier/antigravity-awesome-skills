@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "11dc99ec-9b94-464f-9e3a-85dceaea1ae9",
+  "path": "plugins/aasb-aas-saas-launch-revenue/skills/product-marketing-context",
+  "path_key": "plugins/aasb-aas-saas-launch-revenue/skills/product-marketing-context",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

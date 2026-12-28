@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "38a7ab56-3fc8-45c2-b7b9-924286824685",
+  "path": "skills/x-apikey",
+  "path_key": "skills/x-apikey",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9e99e59b-6bc8-4caa-94a0-b6614c96e252",
+  "path": "skills/azure-keyvault-secrets-rust",
+  "path_key": "skills/azure-keyvault-secrets-rust",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

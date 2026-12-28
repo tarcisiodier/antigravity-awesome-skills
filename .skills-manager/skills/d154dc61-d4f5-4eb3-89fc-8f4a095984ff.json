@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d154dc61-d4f5-4eb3-89fc-8f4a095984ff",
+  "path": "plugins/agentic-awesome-skills/skills/ask-copilot",
+  "path_key": "plugins/agentic-awesome-skills/skills/ask-copilot",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

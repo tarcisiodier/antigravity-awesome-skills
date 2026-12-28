@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f87f431b-50a2-45fd-96ef-315c84884df1",
+  "path": "skills/boring-marketing-reviews",
+  "path_key": "skills/boring-marketing-reviews",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

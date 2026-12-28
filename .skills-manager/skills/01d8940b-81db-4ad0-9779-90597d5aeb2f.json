@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "01d8940b-81db-4ad0-9779-90597d5aeb2f",
+  "path": "plugins/aasb-aas-data-engineering-platform/skills/rag-engineer",
+  "path_key": "plugins/aasb-aas-data-engineering-platform/skills/rag-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

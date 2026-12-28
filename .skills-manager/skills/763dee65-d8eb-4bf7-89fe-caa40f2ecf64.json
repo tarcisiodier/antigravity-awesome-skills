@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "763dee65-d8eb-4bf7-89fe-caa40f2ecf64",
+  "path": "skills/skill-developer",
+  "path_key": "skills/skill-developer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

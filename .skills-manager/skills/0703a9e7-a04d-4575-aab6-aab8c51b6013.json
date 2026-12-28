@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0703a9e7-a04d-4575-aab6-aab8c51b6013",
+  "path": "plugins/agentic-awesome-skills-claude/skills/unity-csharp-scripting",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/unity-csharp-scripting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c49c5632-af98-45a0-99fa-0f70d893fda6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/asyncapi-v3-operation-contract-testing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/asyncapi-v3-operation-contract-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

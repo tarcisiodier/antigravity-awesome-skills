@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8c39a582-49b9-43e0-9989-d7b51d223ddb",
+  "path": "plugins/agentic-bundle-aas-saas-launch-revenue/skills/competitor-alternatives",
+  "path_key": "plugins/agentic-bundle-aas-saas-launch-revenue/skills/competitor-alternatives",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

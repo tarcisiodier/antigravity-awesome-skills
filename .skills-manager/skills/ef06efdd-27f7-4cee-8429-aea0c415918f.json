@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef06efdd-27f7-4cee-8429-aea0c415918f",
+  "path": "skills/makepad-event-action",
+  "path_key": "skills/makepad-event-action",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fab29449-d05b-40bf-a181-fce919e58e42",
+  "path": "skills/reverse-browser-automation",
+  "path_key": "skills/reverse-browser-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

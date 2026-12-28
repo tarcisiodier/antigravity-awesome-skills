@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d00f854e-7e52-4365-83ec-98be18a446ab",
+  "path": "skills/web3-rate-limiting-circuit-breaker",
+  "path_key": "skills/web3-rate-limiting-circuit-breaker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

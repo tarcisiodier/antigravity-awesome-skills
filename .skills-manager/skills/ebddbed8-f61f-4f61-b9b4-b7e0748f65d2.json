@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ebddbed8-f61f-4f61-b9b4-b7e0748f65d2",
+  "path": "skills/windows-shell-reliability",
+  "path_key": "skills/windows-shell-reliability",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0556e238-5426-4ddb-b57f-24d13d8e8c3a",
+  "path": "plugins/agentic-awesome-skills/skills/blender-medical-animation",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-medical-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3ba55738-a33b-45dc-8afe-7880bb082381",
+  "path": "skills/aider-delegate",
+  "path_key": "skills/aider-delegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

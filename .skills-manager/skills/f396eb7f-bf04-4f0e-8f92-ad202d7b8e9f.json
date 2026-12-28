@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f396eb7f-bf04-4f0e-8f92-ad202d7b8e9f",
+  "path": "plugins/agentic-awesome-skills/skills/leave-management",
+  "path_key": "plugins/agentic-awesome-skills/skills/leave-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

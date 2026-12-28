@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "84ee1d59-3867-4398-b2f8-04d917a47414",
+  "path": "plugins/agentic-awesome-skills-claude/skills/legal-pages",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/legal-pages",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

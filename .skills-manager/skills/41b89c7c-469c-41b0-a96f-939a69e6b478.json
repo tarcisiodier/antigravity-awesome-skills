@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "41b89c7c-469c-41b0-a96f-939a69e6b478",
+  "path": "plugins/agentic-awesome-skills-claude/skills/performance-audit-static",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/performance-audit-static",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

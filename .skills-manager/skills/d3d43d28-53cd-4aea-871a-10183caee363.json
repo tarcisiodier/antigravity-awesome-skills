@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d3d43d28-53cd-4aea-871a-10183caee363",
+  "path": "skills/logic-review",
+  "path_key": "skills/logic-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

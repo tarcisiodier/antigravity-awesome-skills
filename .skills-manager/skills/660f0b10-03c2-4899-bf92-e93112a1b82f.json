@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "660f0b10-03c2-4899-bf92-e93112a1b82f",
+  "path": "skills/organic-growth-forecast-tool",
+  "path_key": "skills/organic-growth-forecast-tool",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

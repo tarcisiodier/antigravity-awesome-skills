@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4e99d6c7-75e4-4b28-8568-76389da190a1",
+  "path": "plugins/agentic-awesome-skills/skills/bebee-jobs-salaries",
+  "path_key": "plugins/agentic-awesome-skills/skills/bebee-jobs-salaries",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

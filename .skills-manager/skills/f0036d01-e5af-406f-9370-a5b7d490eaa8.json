@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f0036d01-e5af-406f-9370-a5b7d490eaa8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/wrapped-video",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/wrapped-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

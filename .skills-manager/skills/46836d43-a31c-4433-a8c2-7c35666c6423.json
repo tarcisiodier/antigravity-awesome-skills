@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "46836d43-a31c-4433-a8c2-7c35666c6423",
+  "path": "skills/supabase-production",
+  "path_key": "skills/supabase-production",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

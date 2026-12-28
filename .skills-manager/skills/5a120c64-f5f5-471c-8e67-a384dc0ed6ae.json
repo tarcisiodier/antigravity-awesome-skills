@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5a120c64-f5f5-471c-8e67-a384dc0ed6ae",
+  "path": "plugins/agentic-awesome-skills/skills/remotion-interactivity",
+  "path_key": "plugins/agentic-awesome-skills/skills/remotion-interactivity",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

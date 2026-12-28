@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8e5ab6ba-41dc-4298-b6f8-d74967772c90",
+  "path": "skills/robius-event-action",
+  "path_key": "skills/robius-event-action",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

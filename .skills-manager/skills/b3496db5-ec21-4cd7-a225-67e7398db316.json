@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b3496db5-ec21-4cd7-a225-67e7398db316",
+  "path": "plugins/agentic-awesome-skills-claude/skills/native-data-fetching",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/native-data-fetching",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

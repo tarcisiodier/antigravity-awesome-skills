@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "efbdfd1e-4e21-4637-afb8-581a9276e76b",
+  "path": "plugins/aasb-aas-localization-international-growth/skills/seo-fundamentals",
+  "path_key": "plugins/aasb-aas-localization-international-growth/skills/seo-fundamentals",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ead3d8f4-02c6-4707-8cf1-a838db182ccd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/design-it/flat-design-2",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/design-it/flat-design-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

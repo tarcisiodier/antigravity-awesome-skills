@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "09d29398-ecb0-4448-b777-9c1ecb6bba1f",
+  "path": "skills/privilege-escalation-methods",
+  "path_key": "skills/privilege-escalation-methods",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

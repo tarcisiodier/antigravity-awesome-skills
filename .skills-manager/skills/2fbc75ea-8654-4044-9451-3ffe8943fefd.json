@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2fbc75ea-8654-4044-9451-3ffe8943fefd",
+  "path": "skills/receipt-accounting",
+  "path_key": "skills/receipt-accounting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

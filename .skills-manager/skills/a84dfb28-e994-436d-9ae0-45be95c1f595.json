@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a84dfb28-e994-436d-9ae0-45be95c1f595",
+  "path": "plugins/agentic-awesome-skills-claude/skills/reel-map-route",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/reel-map-route",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

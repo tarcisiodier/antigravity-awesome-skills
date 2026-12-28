@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2c8a5fd5-467d-4936-9626-40a0febab282",
+  "path": "skills/wjttc-builder",
+  "path_key": "skills/wjttc-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

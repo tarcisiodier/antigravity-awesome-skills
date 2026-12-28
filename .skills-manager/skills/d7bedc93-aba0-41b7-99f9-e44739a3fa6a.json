@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d7bedc93-aba0-41b7-99f9-e44739a3fa6a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/model-serving-kubernetes",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/model-serving-kubernetes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

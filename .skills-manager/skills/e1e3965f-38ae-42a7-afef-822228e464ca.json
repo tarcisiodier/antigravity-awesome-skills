@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e1e3965f-38ae-42a7-afef-822228e464ca",
+  "path": "plugins/agentic-awesome-skills/skills/blender-lod-pipeline",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-lod-pipeline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

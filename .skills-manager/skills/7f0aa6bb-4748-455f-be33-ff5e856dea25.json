@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7f0aa6bb-4748-455f-be33-ff5e856dea25",
+  "path": "plugins/agentic-awesome-skills-claude/skills/subject-line-psychologist",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/subject-line-psychologist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

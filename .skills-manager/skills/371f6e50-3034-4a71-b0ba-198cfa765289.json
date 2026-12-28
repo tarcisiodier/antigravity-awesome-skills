@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "371f6e50-3034-4a71-b0ba-198cfa765289",
+  "path": "plugins/agentic-awesome-skills/skills/blender-stylized-style",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-stylized-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

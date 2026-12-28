@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f3c61884-3b57-4cb0-8b4d-98afbaed863a",
+  "path": "skills/enhance-prompt",
+  "path_key": "skills/enhance-prompt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

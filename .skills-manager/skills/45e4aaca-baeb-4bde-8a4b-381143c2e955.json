@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "45e4aaca-baeb-4bde-8a4b-381143c2e955",
+  "path": "skills/movie-coupon",
+  "path_key": "skills/movie-coupon",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

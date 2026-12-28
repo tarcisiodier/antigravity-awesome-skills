@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef8f7485-673c-43b1-a68e-2e0debec46ee",
+  "path": "skills/after-effects",
+  "path_key": "skills/after-effects",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2aee8afc-2e52-4eaa-a9f7-c280f41e8b2e",
+  "path": "skills/gitlab-ci-patterns",
+  "path_key": "skills/gitlab-ci-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

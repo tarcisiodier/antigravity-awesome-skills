@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ec66c1b-7348-4b13-9390-c41e77de5676",
+  "path": "skills/hunt-ldap",
+  "path_key": "skills/hunt-ldap",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

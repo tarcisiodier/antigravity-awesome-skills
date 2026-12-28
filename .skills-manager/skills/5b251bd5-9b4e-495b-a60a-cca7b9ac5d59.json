@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5b251bd5-9b4e-495b-a60a-cca7b9ac5d59",
+  "path": "skills/godot-physics",
+  "path_key": "skills/godot-physics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d671eea9-b141-4629-bf9b-c134301b90b3",
+  "path": "skills/kotler-macro-analyzer",
+  "path_key": "skills/kotler-macro-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

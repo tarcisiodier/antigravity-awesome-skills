@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2d4b10e6-e0cd-4dc0-acca-7cde36c88e4b",
+  "path": "skills/exploded-view",
+  "path_key": "skills/exploded-view",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

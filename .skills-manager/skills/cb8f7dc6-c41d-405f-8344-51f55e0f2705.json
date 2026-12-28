@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cb8f7dc6-c41d-405f-8344-51f55e0f2705",
+  "path": "plugins/agentic-awesome-skills-claude/skills/devrel-content",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/devrel-content",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e6b82d71-0758-4a3d-9303-4c433c755b81",
+  "path": "plugins/aasb-aas-data-analytics/skills/dbt-transformation-patterns",
+  "path_key": "plugins/aasb-aas-data-analytics/skills/dbt-transformation-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

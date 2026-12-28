@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ab9e449f-cba0-4042-b670-c2234be5265e",
+  "path": "plugins/agentic-awesome-skills/skills/gcp-cloud-functions",
+  "path_key": "plugins/agentic-awesome-skills/skills/gcp-cloud-functions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "00f3ca53-e374-42d0-b46d-444f3f06faf8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/rankinpublic-submit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/rankinpublic-submit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

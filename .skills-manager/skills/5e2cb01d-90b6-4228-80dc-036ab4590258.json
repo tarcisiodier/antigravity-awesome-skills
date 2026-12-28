@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5e2cb01d-90b6-4228-80dc-036ab4590258",
+  "path": "plugins/agentic-awesome-skills/skills/hugo-to-markdown",
+  "path_key": "plugins/agentic-awesome-skills/skills/hugo-to-markdown",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

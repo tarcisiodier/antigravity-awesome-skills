@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0096a22e-de45-4ac1-95fd-82b196645e70",
+  "path": "skills/brave-man",
+  "path_key": "skills/brave-man",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

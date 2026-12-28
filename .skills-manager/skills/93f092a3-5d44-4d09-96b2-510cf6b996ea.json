@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "93f092a3-5d44-4d09-96b2-510cf6b996ea",
+  "path": "plugins/agentic-awesome-skills/skills/kling-ai-generate-image",
+  "path_key": "plugins/agentic-awesome-skills/skills/kling-ai-generate-image",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

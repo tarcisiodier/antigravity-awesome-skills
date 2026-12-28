@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ddfe45f1-04be-46ab-9e63-bba8624e6247",
+  "path": "plugins/agentic-awesome-skills/skills/odoo-automated-tests",
+  "path_key": "plugins/agentic-awesome-skills/skills/odoo-automated-tests",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

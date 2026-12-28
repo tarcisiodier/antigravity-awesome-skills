@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ed01028d-d108-46a5-9ba2-7df3d4446b4d",
+  "path": "skills/design-it/vibrant-maximalism",
+  "path_key": "skills/design-it/vibrant-maximalism",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

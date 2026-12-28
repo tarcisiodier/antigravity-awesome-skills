@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "04da2268-81ba-4358-90ce-809c0897cd3e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/events-activities",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/events-activities",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

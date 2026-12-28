@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "840950db-bdfa-4c8f-a5a0-3e44b3fb9c55",
+  "path": "skills/ai-text-check",
+  "path_key": "skills/ai-text-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

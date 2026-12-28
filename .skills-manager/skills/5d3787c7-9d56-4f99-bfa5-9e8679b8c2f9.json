@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5d3787c7-9d56-4f99-bfa5-9e8679b8c2f9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/vidnavigator-watch",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/vidnavigator-watch",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

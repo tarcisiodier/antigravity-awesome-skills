@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "565151b4-858b-439a-ad5c-049fdbb4fad1",
+  "path": "skills/news-sentiment-engine",
+  "path_key": "skills/news-sentiment-engine",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6604eaf4-3dfb-4dc4-b34d-b979b117ba4c",
+  "path": "skills/fable-safe-prompt",
+  "path_key": "skills/fable-safe-prompt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

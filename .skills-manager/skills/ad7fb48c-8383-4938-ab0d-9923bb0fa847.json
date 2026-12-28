@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ad7fb48c-8383-4938-ab0d-9923bb0fa847",
+  "path": "plugins/agentic-awesome-skills-claude/skills/reelcue",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/reelcue",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

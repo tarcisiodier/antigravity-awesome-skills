@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ad7c7378-6a1a-442b-b890-e085f45600de",
+  "path": "skills/inventory-stock-reconciliation",
+  "path_key": "skills/inventory-stock-reconciliation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

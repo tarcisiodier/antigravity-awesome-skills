@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9d2de3ff-736f-4e6a-80a7-783ece8261e4",
+  "path": "plugins/agentic-awesome-skills/skills/steam-publish",
+  "path_key": "plugins/agentic-awesome-skills/skills/steam-publish",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

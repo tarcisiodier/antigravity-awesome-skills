@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "72450ef9-27fd-4511-9110-babd42d8cef3",
+  "path": "skills/redteam-report-template",
+  "path_key": "skills/redteam-report-template",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b0166774-4f62-4b4e-a892-1a91dde35388",
+  "path": "skills/pressplot",
+  "path_key": "skills/pressplot",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d6d74793-64b7-436a-9887-7b3e2d893ee9",
+  "path": "plugins/agentic-bundle-aas-security-engineer/skills/sast-configuration",
+  "path_key": "plugins/agentic-bundle-aas-security-engineer/skills/sast-configuration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

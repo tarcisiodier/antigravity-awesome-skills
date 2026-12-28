@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8e616f83-d9ca-42fc-bc71-67cd35ecfb85",
+  "path": "plugins/agentic-awesome-skills-claude/skills/react-state-management",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/react-state-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

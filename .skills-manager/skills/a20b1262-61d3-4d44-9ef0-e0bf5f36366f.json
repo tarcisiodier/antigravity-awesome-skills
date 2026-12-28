@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a20b1262-61d3-4d44-9ef0-e0bf5f36366f",
+  "path": "plugins/agentic-awesome-skills/skills/bug-hunt-swarm",
+  "path_key": "plugins/agentic-awesome-skills/skills/bug-hunt-swarm",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

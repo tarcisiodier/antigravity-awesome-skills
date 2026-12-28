@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "26a53b75-863e-4251-bdc7-64c6a8af5ff0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/radare2",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/radare2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b9424f78-3444-4871-9f8f-0e8bb32fd47e",
+  "path": "skills/unslop-file",
+  "path_key": "skills/unslop-file",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

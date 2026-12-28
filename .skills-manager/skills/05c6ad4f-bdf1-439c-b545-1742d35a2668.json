@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "05c6ad4f-bdf1-439c-b545-1742d35a2668",
+  "path": "plugins/agentic-awesome-skills/skills/qoder-delegate",
+  "path_key": "plugins/agentic-awesome-skills/skills/qoder-delegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

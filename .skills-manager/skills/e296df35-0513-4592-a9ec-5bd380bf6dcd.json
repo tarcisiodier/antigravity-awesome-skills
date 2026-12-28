@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e296df35-0513-4592-a9ec-5bd380bf6dcd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/huggingface-zerogpu",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/huggingface-zerogpu",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "012e1e99-05a5-4ec2-aa9f-e777ba35087a",
+  "path": "plugins/agentic-awesome-skills/skills/dataforseo-serp",
+  "path_key": "plugins/agentic-awesome-skills/skills/dataforseo-serp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

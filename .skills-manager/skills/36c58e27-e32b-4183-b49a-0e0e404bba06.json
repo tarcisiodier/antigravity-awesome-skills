@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "36c58e27-e32b-4183-b49a-0e0e404bba06",
+  "path": "plugins/agentic-awesome-skills-claude/skills/nano-settlement-verify",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/nano-settlement-verify",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

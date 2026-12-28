@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "def877d1-58d6-4478-8d3d-f6b2110bdb20",
+  "path": "skills/webmcp-lint",
+  "path_key": "skills/webmcp-lint",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

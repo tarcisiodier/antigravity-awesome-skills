@@ -67,3 +67,7 @@ plugins/.antigravity-awesome-skills.staging-*/
 # Local Turborepo artifacts (never publication inputs)
 .turbo/
 apps/web-app/.ci-cache/
+Thumbs.db
+*.tmp
+.skills-manager.lock
+*.pyc

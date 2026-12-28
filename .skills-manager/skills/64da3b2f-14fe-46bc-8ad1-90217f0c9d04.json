@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "64da3b2f-14fe-46bc-8ad1-90217f0c9d04",
+  "path": "plugins/agentic-awesome-skills-claude/skills/paragraph-keyword-optimizer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/paragraph-keyword-optimizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "933fcc61-a810-434a-a93c-dcc37aec6b29",
+  "path": "plugins/agentic-awesome-skills/skills/expo-dev-client",
+  "path_key": "plugins/agentic-awesome-skills/skills/expo-dev-client",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ea1de5d4-587c-4484-b109-be93fde18808",
+  "path": "skills/ai-headshot-studio",
+  "path_key": "skills/ai-headshot-studio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

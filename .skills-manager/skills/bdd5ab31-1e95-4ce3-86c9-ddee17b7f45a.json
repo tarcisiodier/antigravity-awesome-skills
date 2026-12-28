@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bdd5ab31-1e95-4ce3-86c9-ddee17b7f45a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/boring-marketing-local-seo-plan",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/boring-marketing-local-seo-plan",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "15ade3e1-2898-4668-8f02-fbf2dede1dfd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/effect-smol-changesets",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/effect-smol-changesets",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

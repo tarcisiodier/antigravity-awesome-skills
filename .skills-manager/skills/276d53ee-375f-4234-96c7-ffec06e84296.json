@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "276d53ee-375f-4234-96c7-ffec06e84296",
+  "path": "plugins/agentic-awesome-skills/skills/data-scientist",
+  "path_key": "plugins/agentic-awesome-skills/skills/data-scientist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b81aed23-9685-40de-918c-fed724be4920",
+  "path": "plugins/agentic-awesome-skills/skills/uspto-trademark-screening",
+  "path_key": "plugins/agentic-awesome-skills/skills/uspto-trademark-screening",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

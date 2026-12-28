@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "512abd6e-cbd6-449d-bb1c-3785147a9079",
+  "path": "skills/rust-roxmltree-expanded-names",
+  "path_key": "skills/rust-roxmltree-expanded-names",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

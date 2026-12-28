@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b64364b0-c751-4d4a-9e7f-b5bd356937c6",
+  "path": "plugins/agentic-awesome-skills/skills/makepad-layout",
+  "path_key": "plugins/agentic-awesome-skills/skills/makepad-layout",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

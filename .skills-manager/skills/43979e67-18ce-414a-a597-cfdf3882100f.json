@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "43979e67-18ce-414a-a597-cfdf3882100f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/marlin-bed-leveling",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/marlin-bed-leveling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

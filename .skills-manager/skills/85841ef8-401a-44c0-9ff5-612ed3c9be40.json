@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "85841ef8-401a-44c0-9ff5-612ed3c9be40",
+  "path": "skills/soroban-storage-ttl-lifecycle",
+  "path_key": "skills/soroban-storage-ttl-lifecycle",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

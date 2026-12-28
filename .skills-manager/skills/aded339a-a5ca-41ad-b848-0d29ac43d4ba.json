@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aded339a-a5ca-41ad-b848-0d29ac43d4ba",
+  "path": "skills/hugging-face-community-evals",
+  "path_key": "skills/hugging-face-community-evals",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

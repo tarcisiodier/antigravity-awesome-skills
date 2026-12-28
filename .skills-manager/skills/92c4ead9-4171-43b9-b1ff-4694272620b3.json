@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "92c4ead9-4171-43b9-b1ff-4694272620b3",
+  "path": "plugins/agentic-bundle-aas-accessibility-inclusive-ux/skills/accesslint-scan",
+  "path_key": "plugins/agentic-bundle-aas-accessibility-inclusive-ux/skills/accesslint-scan",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

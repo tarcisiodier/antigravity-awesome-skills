@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5b057b43-d08f-4330-8331-ddceae8bdb6c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/posttab-mcp",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/posttab-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

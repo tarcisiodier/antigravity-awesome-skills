@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7074ccaf-46ad-4026-b0b9-0eaa01561856",
+  "path": "skills/redis",
+  "path_key": "skills/redis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

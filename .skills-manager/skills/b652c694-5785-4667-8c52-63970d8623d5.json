@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b652c694-5785-4667-8c52-63970d8623d5",
+  "path": "plugins/agentic-awesome-skills/skills/state-machine",
+  "path_key": "plugins/agentic-awesome-skills/skills/state-machine",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

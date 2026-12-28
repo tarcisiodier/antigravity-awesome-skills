@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "194dee3d-0915-4a2d-ad79-81f45bda000d",
+  "path": "skills/api-integration-architect",
+  "path_key": "skills/api-integration-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

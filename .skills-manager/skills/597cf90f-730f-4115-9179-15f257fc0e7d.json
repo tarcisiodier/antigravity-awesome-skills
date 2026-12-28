@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "597cf90f-730f-4115-9179-15f257fc0e7d",
+  "path": "skills/dependency-scanning",
+  "path_key": "skills/dependency-scanning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

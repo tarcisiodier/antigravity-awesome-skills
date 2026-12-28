@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "729574d1-3716-40a9-9b1f-4938b309fe8a",
+  "path": "skills/tdd-orchestrator",
+  "path_key": "skills/tdd-orchestrator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

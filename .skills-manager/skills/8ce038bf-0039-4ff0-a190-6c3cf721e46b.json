@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ce038bf-0039-4ff0-a190-6c3cf721e46b",
+  "path": "plugins/agentic-awesome-skills/skills/risk-manager",
+  "path_key": "plugins/agentic-awesome-skills/skills/risk-manager",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

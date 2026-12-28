@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f04dab8d-ed91-4d8e-85e6-b8f72a37e955",
+  "path": "skills/performance-management",
+  "path_key": "skills/performance-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

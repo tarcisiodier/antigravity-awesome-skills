@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f3dc50a7-6fe2-4e13-ad8e-c94b37949eb9",
+  "path": "plugins/agentic-awesome-skills/skills/super-code/typescript",
+  "path_key": "plugins/agentic-awesome-skills/skills/super-code/typescript",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

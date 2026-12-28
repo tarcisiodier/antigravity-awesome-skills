@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1d81b681-0bf9-40bb-9685-62a3119762d5",
+  "path": "skills/gxp-validation-csa",
+  "path_key": "skills/gxp-validation-csa",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

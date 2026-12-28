@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6937dd39-f663-49ef-ac34-8d1573ed7e9b",
+  "path": "skills/better-accessibility",
+  "path_key": "skills/better-accessibility",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

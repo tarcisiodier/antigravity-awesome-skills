@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "893f8b07-d3bb-4d0e-a23f-5940cde43fa2",
+  "path": "skills/hunt-cloud-misconfig",
+  "path_key": "skills/hunt-cloud-misconfig",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

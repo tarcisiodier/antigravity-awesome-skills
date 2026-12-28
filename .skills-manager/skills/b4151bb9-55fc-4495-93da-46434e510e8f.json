@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b4151bb9-55fc-4495-93da-46434e510e8f",
+  "path": "skills/huntapi-mcp",
+  "path_key": "skills/huntapi-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

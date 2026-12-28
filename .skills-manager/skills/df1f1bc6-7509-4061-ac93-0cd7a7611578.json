@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "df1f1bc6-7509-4061-ac93-0cd7a7611578",
+  "path": "plugins/agentic-awesome-skills-claude/skills/unity-physics",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/unity-physics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

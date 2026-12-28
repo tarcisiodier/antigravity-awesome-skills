@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c66bf986-23a1-4d40-b86a-9e22f5ee7b6f",
+  "path": "plugins/agentic-awesome-skills/skills/inngest",
+  "path_key": "plugins/agentic-awesome-skills/skills/inngest",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

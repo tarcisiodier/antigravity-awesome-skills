@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e2f3a4ef-ac6b-453d-a90c-55bee646ac48",
+  "path": "skills/agentic-verify",
+  "path_key": "skills/agentic-verify",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

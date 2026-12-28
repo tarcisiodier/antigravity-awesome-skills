@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "648670a0-d873-4479-a299-c1891cc5e26c",
+  "path": "skills/seo-keyword-strategist",
+  "path_key": "skills/seo-keyword-strategist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

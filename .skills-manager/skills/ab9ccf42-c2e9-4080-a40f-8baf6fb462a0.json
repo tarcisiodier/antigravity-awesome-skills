@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ab9ccf42-c2e9-4080-a40f-8baf6fb462a0",
+  "path": "plugins/aasb-aas-localization-international-growth/skills/schema-markup",
+  "path_key": "plugins/aasb-aas-localization-international-growth/skills/schema-markup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

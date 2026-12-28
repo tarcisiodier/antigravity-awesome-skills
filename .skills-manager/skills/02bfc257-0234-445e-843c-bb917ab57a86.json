@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "02bfc257-0234-445e-843c-bb917ab57a86",
+  "path": "plugins/agentic-awesome-skills/skills/to-prd",
+  "path_key": "plugins/agentic-awesome-skills/skills/to-prd",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

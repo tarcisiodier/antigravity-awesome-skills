@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dc4d67c7-306d-4435-aa8a-e1bd569d1266",
+  "path": "plugins/agentic-awesome-skills/skills/webrouter-browser",
+  "path_key": "plugins/agentic-awesome-skills/skills/webrouter-browser",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

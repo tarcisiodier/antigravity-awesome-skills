@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "68c179f2-f8dd-4314-b2df-3650a4c0a04b",
+  "path": "plugins/agentic-awesome-skills/skills/unity-build-pipeline",
+  "path_key": "plugins/agentic-awesome-skills/skills/unity-build-pipeline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

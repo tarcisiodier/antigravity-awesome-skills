@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "39f85388-df62-40d3-aee4-b9e385729bbc",
+  "path": "plugins/agentic-bundle-aas-documents-presentations/skills/pdf-conversion-router",
+  "path_key": "plugins/agentic-bundle-aas-documents-presentations/skills/pdf-conversion-router",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

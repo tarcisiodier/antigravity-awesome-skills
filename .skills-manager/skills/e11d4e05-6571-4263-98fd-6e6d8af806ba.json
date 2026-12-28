@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e11d4e05-6571-4263-98fd-6e6d8af806ba",
+  "path": "plugins/agentic-awesome-skills/skills/llm-security",
+  "path_key": "plugins/agentic-awesome-skills/skills/llm-security",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

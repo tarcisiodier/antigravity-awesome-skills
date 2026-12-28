@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3d9b20ef-5b7a-49fa-8774-aa929199cb0d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/shipvela-publish",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/shipvela-publish",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

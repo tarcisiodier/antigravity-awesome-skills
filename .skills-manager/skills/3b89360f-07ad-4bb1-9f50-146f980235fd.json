@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3b89360f-07ad-4bb1-9f50-146f980235fd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/redteam-report-template",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/redteam-report-template",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

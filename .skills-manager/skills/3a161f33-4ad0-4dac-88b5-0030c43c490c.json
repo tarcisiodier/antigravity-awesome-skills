@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3a161f33-4ad0-4dac-88b5-0030c43c490c",
+  "path": "plugins/agentic-awesome-skills/skills/game-development/multiplayer",
+  "path_key": "plugins/agentic-awesome-skills/skills/game-development/multiplayer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

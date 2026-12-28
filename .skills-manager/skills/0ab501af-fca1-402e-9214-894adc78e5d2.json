@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0ab501af-fca1-402e-9214-894adc78e5d2",
+  "path": "plugins/agentic-awesome-skills/skills/rehabilitation-analyzer",
+  "path_key": "plugins/agentic-awesome-skills/skills/rehabilitation-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "774444a8-f83b-4369-980b-63e87da89fc5",
+  "path": "skills/using-lwc",
+  "path_key": "skills/using-lwc",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

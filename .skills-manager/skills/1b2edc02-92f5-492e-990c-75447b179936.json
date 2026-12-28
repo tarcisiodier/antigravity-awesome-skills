@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1b2edc02-92f5-492e-990c-75447b179936",
+  "path": "plugins/agentic-bundle-aas-privacy-compliance-engineering/skills/fsi-compliance-checker",
+  "path_key": "plugins/agentic-bundle-aas-privacy-compliance-engineering/skills/fsi-compliance-checker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

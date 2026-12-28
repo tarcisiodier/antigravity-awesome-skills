@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c3c773e6-077c-4830-8a2c-965176ceae49",
+  "path": "plugins/agentic-awesome-skills-claude/skills/gmail-privacy-shield",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/gmail-privacy-shield",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

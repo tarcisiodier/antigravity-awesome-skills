@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d25e007f-110a-492d-b120-44f7a2e353b8",
+  "path": "plugins/agentic-awesome-skills/skills/azure-ai-document-intelligence-ts",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-ai-document-intelligence-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

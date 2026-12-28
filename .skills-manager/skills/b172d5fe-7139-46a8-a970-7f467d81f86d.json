@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b172d5fe-7139-46a8-a970-7f467d81f86d",
+  "path": "skills/dependency-upgrade",
+  "path_key": "skills/dependency-upgrade",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

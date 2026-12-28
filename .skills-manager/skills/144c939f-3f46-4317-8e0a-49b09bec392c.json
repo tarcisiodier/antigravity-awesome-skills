@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "144c939f-3f46-4317-8e0a-49b09bec392c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-genre-strategy-sim",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-genre-strategy-sim",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

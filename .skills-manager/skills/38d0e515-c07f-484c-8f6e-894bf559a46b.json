@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "38d0e515-c07f-484c-8f6e-894bf559a46b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/mary4beauty",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/mary4beauty",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

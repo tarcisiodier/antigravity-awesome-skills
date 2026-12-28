@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d27cc156-d792-4867-b1e8-ef3e79a7df72",
+  "path": "plugins/agentic-awesome-skills/skills/figma-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/figma-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

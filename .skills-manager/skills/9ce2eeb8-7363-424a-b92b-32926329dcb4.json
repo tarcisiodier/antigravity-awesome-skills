@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9ce2eeb8-7363-424a-b92b-32926329dcb4",
+  "path": "skills/site-check",
+  "path_key": "skills/site-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

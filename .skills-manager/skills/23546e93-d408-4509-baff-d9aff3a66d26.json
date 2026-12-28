@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "23546e93-d408-4509-baff-d9aff3a66d26",
+  "path": "skills/startup-business-analyst-market-opportunity",
+  "path_key": "skills/startup-business-analyst-market-opportunity",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

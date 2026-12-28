@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "85af5b5c-7976-405b-832b-a06058ba9537",
+  "path": "skills/cloudflare-zero-trust",
+  "path_key": "skills/cloudflare-zero-trust",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

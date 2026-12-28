@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8face7d7-05be-4270-8f1a-0c38bcef2340",
+  "path": "skills/busabase",
+  "path_key": "skills/busabase",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

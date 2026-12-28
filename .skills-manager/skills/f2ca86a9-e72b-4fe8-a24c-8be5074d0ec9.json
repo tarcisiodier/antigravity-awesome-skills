@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f2ca86a9-e72b-4fe8-a24c-8be5074d0ec9",
+  "path": "skills/lottie-animation",
+  "path_key": "skills/lottie-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

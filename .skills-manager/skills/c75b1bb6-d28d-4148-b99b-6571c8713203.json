@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c75b1bb6-d28d-4148-b99b-6571c8713203",
+  "path": "plugins/agentic-bundle-design-studio/skills/3d-web-experience",
+  "path_key": "plugins/agentic-bundle-design-studio/skills/3d-web-experience",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

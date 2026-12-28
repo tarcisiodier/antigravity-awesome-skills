@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e7a99efe-5840-4c6d-9711-0a83ec6e2b70",
+  "path": "plugins/agentic-awesome-skills/skills/it-manager-hospital",
+  "path_key": "plugins/agentic-awesome-skills/skills/it-manager-hospital",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "028b6a49-9eb7-4e5e-a33d-1bcbcc58c1b4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/competitor-backlink-idea-generator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/competitor-backlink-idea-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

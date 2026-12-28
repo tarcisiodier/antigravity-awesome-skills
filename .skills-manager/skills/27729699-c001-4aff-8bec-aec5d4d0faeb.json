@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "27729699-c001-4aff-8bec-aec5d4d0faeb",
+  "path": "plugins/agentic-awesome-skills-claude/skills/shellcheck-configuration",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/shellcheck-configuration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

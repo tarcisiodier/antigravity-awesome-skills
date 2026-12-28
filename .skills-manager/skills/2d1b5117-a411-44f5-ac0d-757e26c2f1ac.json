@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2d1b5117-a411-44f5-ac0d-757e26c2f1ac",
+  "path": "plugins/aasb-aas-api-platform-builder/skills/backend-dev-guidelines",
+  "path_key": "plugins/aasb-aas-api-platform-builder/skills/backend-dev-guidelines",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

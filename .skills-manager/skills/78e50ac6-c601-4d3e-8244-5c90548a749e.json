@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "78e50ac6-c601-4d3e-8244-5c90548a749e",
+  "path": "plugins/agentic-bundle-aas-saas-launch-revenue/skills/copywriting",
+  "path_key": "plugins/agentic-bundle-aas-saas-launch-revenue/skills/copywriting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

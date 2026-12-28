@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "01f16046-4796-4f92-9b1f-8beb41e7e3db",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-identity-java",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-identity-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

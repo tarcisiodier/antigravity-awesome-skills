@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6e1dda0f-337e-4fda-999e-49d079a1942b",
+  "path": "plugins/agentic-awesome-skills/skills/modern-java-guidance",
+  "path_key": "plugins/agentic-awesome-skills/skills/modern-java-guidance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

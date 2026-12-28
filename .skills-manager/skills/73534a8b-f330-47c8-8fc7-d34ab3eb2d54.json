@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "73534a8b-f330-47c8-8fc7-d34ab3eb2d54",
+  "path": "skills/agent-orchestrator",
+  "path_key": "skills/agent-orchestrator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

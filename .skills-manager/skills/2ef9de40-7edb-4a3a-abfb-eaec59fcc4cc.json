@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2ef9de40-7edb-4a3a-abfb-eaec59fcc4cc",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-mgmt-mongodbatlas-dotnet",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-mgmt-mongodbatlas-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

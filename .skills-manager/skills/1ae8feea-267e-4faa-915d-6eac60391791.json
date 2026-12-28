@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1ae8feea-267e-4faa-915d-6eac60391791",
+  "path": "plugins/agentic-awesome-skills/skills/apify-trend-analysis",
+  "path_key": "plugins/agentic-awesome-skills/skills/apify-trend-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

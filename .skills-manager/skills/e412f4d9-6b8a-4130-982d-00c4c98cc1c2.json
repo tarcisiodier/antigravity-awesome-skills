@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e412f4d9-6b8a-4130-982d-00c4c98cc1c2",
+  "path": "skills/debate-review",
+  "path_key": "skills/debate-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

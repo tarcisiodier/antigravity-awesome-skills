@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7e4f512e-b3ee-405d-bde3-c8374707fcf3",
+  "path": "skills/local-llm-expert",
+  "path_key": "skills/local-llm-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

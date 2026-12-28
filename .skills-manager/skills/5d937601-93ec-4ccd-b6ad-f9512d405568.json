@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5d937601-93ec-4ccd-b6ad-f9512d405568",
+  "path": "skills/super-code/csharp",
+  "path_key": "skills/super-code/csharp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

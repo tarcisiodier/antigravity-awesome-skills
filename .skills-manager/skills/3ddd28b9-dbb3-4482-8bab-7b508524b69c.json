@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3ddd28b9-dbb3-4482-8bab-7b508524b69c",
+  "path": "plugins/agentic-awesome-skills/skills/lesson-generator",
+  "path_key": "plugins/agentic-awesome-skills/skills/lesson-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

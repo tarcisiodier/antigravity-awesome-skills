@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dfce4476-8da4-4b85-bb01-800259b4cd1f",
+  "path": "skills/voiceover-narration-studio",
+  "path_key": "skills/voiceover-narration-studio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

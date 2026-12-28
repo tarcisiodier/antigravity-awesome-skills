@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a571c477-02b1-4a3d-857a-b57a5a338dbd",
+  "path": "skills/effect-smol-vendored-assets",
+  "path_key": "skills/effect-smol-vendored-assets",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

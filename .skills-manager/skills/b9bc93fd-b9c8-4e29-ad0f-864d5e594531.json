@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b9bc93fd-b9c8-4e29-ad0f-864d5e594531",
+  "path": "skills/wordpress",
+  "path_key": "skills/wordpress",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

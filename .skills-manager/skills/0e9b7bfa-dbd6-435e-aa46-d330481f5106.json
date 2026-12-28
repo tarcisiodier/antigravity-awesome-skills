@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e9b7bfa-dbd6-435e-aa46-d330481f5106",
+  "path": "plugins/agentic-awesome-skills/skills/ot-ics",
+  "path_key": "plugins/agentic-awesome-skills/skills/ot-ics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

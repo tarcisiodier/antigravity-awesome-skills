@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6f682ab7-62e9-47b8-b791-9b4d3b2c91d3",
+  "path": "plugins/aasb-aas-secure-app-builder/skills/pci-compliance",
+  "path_key": "plugins/aasb-aas-secure-app-builder/skills/pci-compliance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

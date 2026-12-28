@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c48264b9-1443-4fc7-a50d-8cdebbb47fc8",
+  "path": "skills/examprep-ai",
+  "path_key": "skills/examprep-ai",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

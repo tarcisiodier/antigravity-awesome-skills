@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6a6a620b-bd0a-45af-bb16-af6f3f2298b9",
+  "path": "skills/hunt-springboot",
+  "path_key": "skills/hunt-springboot",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

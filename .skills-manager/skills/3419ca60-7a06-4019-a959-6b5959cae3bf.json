@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3419ca60-7a06-4019-a959-6b5959cae3bf",
+  "path": "plugins/aasb-aas-python-api-builder/skills/api-security-best-practices",
+  "path_key": "plugins/aasb-aas-python-api-builder/skills/api-security-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

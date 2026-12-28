@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "91df9910-9b02-4dde-bd4b-56c6fab921b2",
+  "path": "skills/docs-guard",
+  "path_key": "skills/docs-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

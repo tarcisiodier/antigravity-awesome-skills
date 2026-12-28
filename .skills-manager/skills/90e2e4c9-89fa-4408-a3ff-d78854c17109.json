@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "90e2e4c9-89fa-4408-a3ff-d78854c17109",
+  "path": "skills/audit-context-building",
+  "path_key": "skills/audit-context-building",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

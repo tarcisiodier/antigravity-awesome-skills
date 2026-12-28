@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a1cc5f35-b15f-4898-951c-51fdf5597d75",
+  "path": "plugins/agentic-awesome-skills/skills/design-it/holographic-ui",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-it/holographic-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

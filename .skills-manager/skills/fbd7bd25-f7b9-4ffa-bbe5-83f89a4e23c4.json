@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fbd7bd25-f7b9-4ffa-bbe5-83f89a4e23c4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/developer-advocacy",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/developer-advocacy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

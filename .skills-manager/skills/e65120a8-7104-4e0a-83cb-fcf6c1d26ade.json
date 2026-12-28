@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e65120a8-7104-4e0a-83cb-fcf6c1d26ade",
+  "path": "plugins/agentic-awesome-skills-claude/skills/fsi-compliance-checker",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/fsi-compliance-checker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

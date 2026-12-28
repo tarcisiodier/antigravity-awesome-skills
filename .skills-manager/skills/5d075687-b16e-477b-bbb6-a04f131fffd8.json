@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5d075687-b16e-477b-bbb6-a04f131fffd8",
+  "path": "skills/azure-appconfiguration-py",
+  "path_key": "skills/azure-appconfiguration-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

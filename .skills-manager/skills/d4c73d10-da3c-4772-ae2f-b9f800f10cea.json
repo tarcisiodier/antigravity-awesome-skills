@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d4c73d10-da3c-4772-ae2f-b9f800f10cea",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ai-schema-generator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ai-schema-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

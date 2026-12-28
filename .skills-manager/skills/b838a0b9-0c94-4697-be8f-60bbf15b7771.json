@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b838a0b9-0c94-4697-be8f-60bbf15b7771",
+  "path": "plugins/agentic-awesome-skills-claude/skills/pdf-redaction-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/pdf-redaction-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

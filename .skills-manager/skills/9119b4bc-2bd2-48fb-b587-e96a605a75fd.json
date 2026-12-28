@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9119b4bc-2bd2-48fb-b587-e96a605a75fd",
+  "path": "plugins/agentic-bundle-aas-api-platform-builder/skills/api-patterns",
+  "path_key": "plugins/agentic-bundle-aas-api-platform-builder/skills/api-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

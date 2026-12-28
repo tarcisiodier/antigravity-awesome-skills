@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4d10398a-6846-4e67-ac07-1a83826eff33",
+  "path": "skills/mailtrap-testing-with-sandbox",
+  "path_key": "skills/mailtrap-testing-with-sandbox",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

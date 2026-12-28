@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "699499eb-418e-4d67-ba1e-5b26a54ae977",
+  "path": "plugins/agentic-awesome-skills/skills/threejs-scene",
+  "path_key": "plugins/agentic-awesome-skills/skills/threejs-scene",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

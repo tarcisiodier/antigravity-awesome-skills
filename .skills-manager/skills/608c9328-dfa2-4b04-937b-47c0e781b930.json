@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "608c9328-dfa2-4b04-937b-47c0e781b930",
+  "path": "plugins/agentic-awesome-skills-claude/skills/vercel-ai-sdk-expert",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/vercel-ai-sdk-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

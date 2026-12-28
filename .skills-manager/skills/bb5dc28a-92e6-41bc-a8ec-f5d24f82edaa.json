@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bb5dc28a-92e6-41bc-a8ec-f5d24f82edaa",
+  "path": "skills/recognition-rewards",
+  "path_key": "skills/recognition-rewards",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c5eb3ddd-e835-4d34-9fca-b27efdd84606",
+  "path": "skills/vmware-vcenter-attack",
+  "path_key": "skills/vmware-vcenter-attack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

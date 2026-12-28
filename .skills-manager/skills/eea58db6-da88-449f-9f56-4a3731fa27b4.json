@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eea58db6-da88-449f-9f56-4a3731fa27b4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-vegetation-artist",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-vegetation-artist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

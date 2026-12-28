@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "52138c21-13c1-4c96-902a-c6f03bc3c90b",
+  "path": "plugins/agentic-awesome-skills/skills/trtc-voice-ai-starter",
+  "path_key": "plugins/agentic-awesome-skills/skills/trtc-voice-ai-starter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

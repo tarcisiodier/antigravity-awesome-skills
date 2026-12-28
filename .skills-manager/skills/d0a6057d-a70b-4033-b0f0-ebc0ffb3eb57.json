@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d0a6057d-a70b-4033-b0f0-ebc0ffb3eb57",
+  "path": "plugins/agentic-awesome-skills/skills/transactional-email",
+  "path_key": "plugins/agentic-awesome-skills/skills/transactional-email",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "badc3941-5edc-44b2-b047-085b725c1ed0",
+  "path": "skills/multi-cloud-architecture",
+  "path_key": "skills/multi-cloud-architecture",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

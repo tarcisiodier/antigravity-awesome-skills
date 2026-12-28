@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6efbc3ff-3b5e-40ad-9c78-6f8eb5acfb45",
+  "path": "skills/facial-anthropometry-norms",
+  "path_key": "skills/facial-anthropometry-norms",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

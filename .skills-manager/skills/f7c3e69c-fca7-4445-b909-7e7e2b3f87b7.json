@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f7c3e69c-fca7-4445-b909-7e7e2b3f87b7",
+  "path": "plugins/agentic-awesome-skills/skills/popup-cro",
+  "path_key": "plugins/agentic-awesome-skills/skills/popup-cro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

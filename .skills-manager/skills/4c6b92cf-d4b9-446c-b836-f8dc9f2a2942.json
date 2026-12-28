@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4c6b92cf-d4b9-446c-b836-f8dc9f2a2942",
+  "path": "plugins/agentic-awesome-skills/skills/scikit-learn",
+  "path_key": "plugins/agentic-awesome-skills/skills/scikit-learn",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

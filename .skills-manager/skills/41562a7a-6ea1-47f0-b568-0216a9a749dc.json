@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "41562a7a-6ea1-47f0-b568-0216a9a749dc",
+  "path": "plugins/agentic-awesome-skills-claude/skills/cohesivity",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/cohesivity",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

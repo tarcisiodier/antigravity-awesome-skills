@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "011c861d-2a83-4bc1-8684-71b463d01f80",
+  "path": "plugins/agentic-awesome-skills-claude/skills/debugging-strategies",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/debugging-strategies",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

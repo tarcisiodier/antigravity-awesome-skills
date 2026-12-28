@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d02eb338-3439-4273-9cc4-7f7e9492b062",
+  "path": "skills/context-optimization",
+  "path_key": "skills/context-optimization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

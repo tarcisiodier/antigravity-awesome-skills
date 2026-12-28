@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1e51170e-a129-4da2-9873-42ab3defc503",
+  "path": "skills/viral-video-teardown-remake",
+  "path_key": "skills/viral-video-teardown-remake",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

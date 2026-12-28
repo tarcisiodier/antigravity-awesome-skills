@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e170361b-f4e0-4f6e-80c2-e89777b6d98e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/announcement-board",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/announcement-board",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

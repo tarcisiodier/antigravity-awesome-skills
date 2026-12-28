@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9d3c5561-19fb-4461-9a67-228488ebb00f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/webgl-animation-threejs-animation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/webgl-animation-threejs-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

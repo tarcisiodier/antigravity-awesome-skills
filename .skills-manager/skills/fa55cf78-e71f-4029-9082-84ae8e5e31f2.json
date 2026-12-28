@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fa55cf78-e71f-4029-9082-84ae8e5e31f2",
+  "path": "skills/ffmpeg-bgm-auto-duck-loop",
+  "path_key": "skills/ffmpeg-bgm-auto-duck-loop",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9ddfc941-fe62-4bfb-a978-8480b23c05da",
+  "path": "skills/godot-signals-groups",
+  "path_key": "skills/godot-signals-groups",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

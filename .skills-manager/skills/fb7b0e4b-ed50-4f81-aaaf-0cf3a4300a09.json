@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fb7b0e4b-ed50-4f81-aaaf-0cf3a4300a09",
+  "path": "skills/yir-media",
+  "path_key": "skills/yir-media",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

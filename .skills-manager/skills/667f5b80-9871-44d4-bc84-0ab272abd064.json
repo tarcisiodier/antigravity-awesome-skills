@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "667f5b80-9871-44d4-bc84-0ab272abd064",
+  "path": "skills/eu-einvoicing-en16931-compliance",
+  "path_key": "skills/eu-einvoicing-en16931-compliance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7b1ac6e0-9637-4517-889f-9510a7a70b50",
+  "path": "skills/backend-architect",
+  "path_key": "skills/backend-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

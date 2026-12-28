@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fa742929-721b-4051-87aa-b0471d1f41d6",
+  "path": "skills/gdocs-agent-memory",
+  "path_key": "skills/gdocs-agent-memory",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

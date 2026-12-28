@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5ac6b896-c192-4091-afed-ceab58dc43bb",
+  "path": "plugins/agentic-awesome-skills-claude/skills/weather-model-run-discovery",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/weather-model-run-discovery",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a53bcd03-48be-454a-beaf-d7595ddd0dc4",
+  "path": "skills/short-form-video",
+  "path_key": "skills/short-form-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

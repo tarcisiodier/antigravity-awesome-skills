@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5f7ed86c-cd0d-48e5-bb30-7a1228014968",
+  "path": "plugins/agentic-awesome-skills-claude/skills/unslop-commit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/unslop-commit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

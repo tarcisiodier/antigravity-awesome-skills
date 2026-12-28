@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6d8a8230-75f7-4ba8-b838-d63ad3aaad8e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/netapi",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/netapi",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

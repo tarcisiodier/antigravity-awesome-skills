@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dc62756e-0cc7-40bf-9f2a-af13b839f6ca",
+  "path": "skills/blender-modeler",
+  "path_key": "skills/blender-modeler",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

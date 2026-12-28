@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b884a1b7-e555-45f8-b318-8f55a14f4619",
+  "path": "plugins/agentic-awesome-skills-claude/skills/expo-ui-jetpack-compose",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/expo-ui-jetpack-compose",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

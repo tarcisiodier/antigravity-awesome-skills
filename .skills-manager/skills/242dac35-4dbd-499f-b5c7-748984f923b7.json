@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "242dac35-4dbd-499f-b5c7-748984f923b7",
+  "path": "skills/givagent",
+  "path_key": "skills/givagent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

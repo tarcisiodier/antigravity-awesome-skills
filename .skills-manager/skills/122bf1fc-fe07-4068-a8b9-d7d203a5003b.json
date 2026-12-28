@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "122bf1fc-fe07-4068-a8b9-d7d203a5003b",
+  "path": "skills/copilot-sdk",
+  "path_key": "skills/copilot-sdk",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

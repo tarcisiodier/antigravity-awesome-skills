@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "95a19186-1335-4803-91d2-a89233c169dc",
+  "path": "plugins/agentic-bundle-aas-python-api-builder/skills/python-pro",
+  "path_key": "plugins/agentic-bundle-aas-python-api-builder/skills/python-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0625c4b1-c9a2-40c3-8c36-6ffc718266c9",
+  "path": "plugins/agentic-awesome-skills/skills/web-security-testing",
+  "path_key": "plugins/agentic-awesome-skills/skills/web-security-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

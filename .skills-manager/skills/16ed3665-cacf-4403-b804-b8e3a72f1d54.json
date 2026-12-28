@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "16ed3665-cacf-4403-b804-b8e3a72f1d54",
+  "path": "skills/ldraw-ports-and-contracts",
+  "path_key": "skills/ldraw-ports-and-contracts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

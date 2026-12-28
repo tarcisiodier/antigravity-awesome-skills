@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5fa713d9-8db1-40b3-8cad-1de2b5b531e2",
+  "path": "plugins/agentic-awesome-skills-claude/skills/etsy-shop-sales-history",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/etsy-shop-sales-history",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

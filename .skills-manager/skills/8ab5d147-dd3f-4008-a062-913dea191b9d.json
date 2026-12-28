@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ab5d147-dd3f-4008-a062-913dea191b9d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/skill-rails-upgrade",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/skill-rails-upgrade",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

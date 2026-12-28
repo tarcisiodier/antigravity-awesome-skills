@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5f0a3151-dd53-46f0-8be1-3ad6abed2025",
+  "path": "skills/loop-library",
+  "path_key": "skills/loop-library",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

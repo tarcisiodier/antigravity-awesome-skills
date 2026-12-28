@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c23be429-312c-4b31-8d2b-f6f0c89c5b2c",
+  "path": "skills/azure-communication-sms-java",
+  "path_key": "skills/azure-communication-sms-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

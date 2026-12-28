@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f9795399-1289-4682-8563-2da75d6b0407",
+  "path": "skills/design-how-make-motion",
+  "path_key": "skills/design-how-make-motion",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

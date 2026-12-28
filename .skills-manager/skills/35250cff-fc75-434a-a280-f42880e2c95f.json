@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "35250cff-fc75-434a-a280-f42880e2c95f",
+  "path": "skills/instagram-reels-45-loop-packaging",
+  "path_key": "skills/instagram-reels-45-loop-packaging",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

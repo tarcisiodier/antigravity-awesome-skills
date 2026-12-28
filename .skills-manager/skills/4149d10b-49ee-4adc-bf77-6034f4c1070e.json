@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4149d10b-49ee-4adc-bf77-6034f4c1070e",
+  "path": "plugins/agentic-awesome-skills/skills/textured-gradients",
+  "path_key": "plugins/agentic-awesome-skills/skills/textured-gradients",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

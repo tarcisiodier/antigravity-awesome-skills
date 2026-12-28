@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "04d4bda3-062e-4a58-9758-641a9779654f",
+  "path": "plugins/aasb-architecture-design/skills/senior-architect",
+  "path_key": "plugins/aasb-architecture-design/skills/senior-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "31fbc113-8050-4fff-9f5c-4774650b11b0",
+  "path": "skills/multi-agent-brainstorming",
+  "path_key": "skills/multi-agent-brainstorming",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b533a499-d4fe-45fd-92f2-dbcfc1ed8559",
+  "path": "skills/macos-menubar-tuist-app",
+  "path_key": "skills/macos-menubar-tuist-app",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

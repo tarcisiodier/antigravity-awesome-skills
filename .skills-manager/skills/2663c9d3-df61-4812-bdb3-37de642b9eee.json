@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2663c9d3-df61-4812-bdb3-37de642b9eee",
+  "path": "skills/claude-agents",
+  "path_key": "skills/claude-agents",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

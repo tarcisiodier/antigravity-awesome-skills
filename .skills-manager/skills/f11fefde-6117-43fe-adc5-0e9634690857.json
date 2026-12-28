@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f11fefde-6117-43fe-adc5-0e9634690857",
+  "path": "plugins/agentic-awesome-skills/skills/inline-svg-fragment-ids",
+  "path_key": "plugins/agentic-awesome-skills/skills/inline-svg-fragment-ids",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

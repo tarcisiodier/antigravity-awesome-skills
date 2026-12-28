@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "53c577fe-9c8a-45dc-b8da-286e7a153754",
+  "path": "skills/code-showcase-testing-patterns",
+  "path_key": "skills/code-showcase-testing-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

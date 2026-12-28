@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "059c5405-50d8-4e46-8b3e-621162d60640",
+  "path": "plugins/agentic-awesome-skills-claude/skills/reverse-proxy",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/reverse-proxy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

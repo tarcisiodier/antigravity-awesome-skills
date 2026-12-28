@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e48615ef-8064-4246-b303-b5f44725fd36",
+  "path": "plugins/agentic-awesome-skills/skills/frontend-data-contracts",
+  "path_key": "plugins/agentic-awesome-skills/skills/frontend-data-contracts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

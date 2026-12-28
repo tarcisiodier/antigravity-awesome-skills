@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "60a38a77-981a-4b74-80df-d55dd08f943e",
+  "path": "skills/flash-compare",
+  "path_key": "skills/flash-compare",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bc4c5d8c-1649-4e56-9ae2-01e2295d6725",
+  "path": "skills/i-have-adhd",
+  "path_key": "skills/i-have-adhd",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

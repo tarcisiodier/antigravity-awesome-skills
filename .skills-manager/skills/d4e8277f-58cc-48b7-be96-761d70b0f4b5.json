@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d4e8277f-58cc-48b7-be96-761d70b0f4b5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/design-token-contrast",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/design-token-contrast",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

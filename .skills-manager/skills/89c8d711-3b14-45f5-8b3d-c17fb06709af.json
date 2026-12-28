@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "89c8d711-3b14-45f5-8b3d-c17fb06709af",
+  "path": "plugins/aasb-aas-ai-product-evaluation-ops/skills/skill-security-audit",
+  "path_key": "plugins/aasb-aas-ai-product-evaluation-ops/skills/skill-security-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

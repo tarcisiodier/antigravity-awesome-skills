@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ca433c0d-f08f-4f12-9472-c5f4ab29240d",
+  "path": "plugins/agentic-awesome-skills/skills/weather-observation-fetching",
+  "path_key": "plugins/agentic-awesome-skills/skills/weather-observation-fetching",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

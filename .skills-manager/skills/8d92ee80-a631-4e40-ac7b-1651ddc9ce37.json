@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8d92ee80-a631-4e40-ac7b-1651ddc9ce37",
+  "path": "plugins/agentic-awesome-skills/skills/esop-equity-tracker",
+  "path_key": "plugins/agentic-awesome-skills/skills/esop-equity-tracker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2b11726f-2eed-4a46-9f1e-958860be5a19",
+  "path": "skills/docusign-automation",
+  "path_key": "skills/docusign-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

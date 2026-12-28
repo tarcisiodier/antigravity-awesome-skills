@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6b779e03-79b4-4ae2-95d0-805fffe01f25",
+  "path": "plugins/agentic-bundle-oss-maintainer/skills/receiving-code-review",
+  "path_key": "plugins/agentic-bundle-oss-maintainer/skills/receiving-code-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

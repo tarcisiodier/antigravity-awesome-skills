@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "42ccc9fe-56f4-4446-9e85-0eabf78c327f",
+  "path": "skills/schema-markup-generator",
+  "path_key": "skills/schema-markup-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

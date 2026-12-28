@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4e5cd231-f37c-4bb6-98df-b75710e383bb",
+  "path": "plugins/agentic-awesome-skills/skills/skill-suggester",
+  "path_key": "plugins/agentic-awesome-skills/skills/skill-suggester",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

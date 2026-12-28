@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7c20bd6c-42cf-4680-b321-e84ad3ebfa2a",
+  "path": "skills/code-audit",
+  "path_key": "skills/code-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

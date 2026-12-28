@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ab404bf3-d146-4b42-9474-8e3afffb652a",
+  "path": "plugins/agentic-awesome-skills/skills/review-multi-agent-orchestration",
+  "path_key": "plugins/agentic-awesome-skills/skills/review-multi-agent-orchestration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

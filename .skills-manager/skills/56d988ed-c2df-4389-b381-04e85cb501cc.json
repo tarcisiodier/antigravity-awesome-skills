@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "56d988ed-c2df-4389-b381-04e85cb501cc",
+  "path": "skills/pptx-deck-creation",
+  "path_key": "skills/pptx-deck-creation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

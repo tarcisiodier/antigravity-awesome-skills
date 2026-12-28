@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "169bfdab-c431-4664-8861-c41bbf47bccf",
+  "path": "skills/brand-templates",
+  "path_key": "skills/brand-templates",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

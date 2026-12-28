@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "94b6f91e-3e0e-44c1-80fb-46ac8707f188",
+  "path": "plugins/agentic-awesome-skills/skills/rust-serde-field-alias-conflicts",
+  "path_key": "plugins/agentic-awesome-skills/skills/rust-serde-field-alias-conflicts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

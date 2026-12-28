@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a6df25ea-f662-468b-9cf2-6954a66fd9eb",
+  "path": "plugins/agentic-awesome-skills/skills/broken-authentication",
+  "path_key": "plugins/agentic-awesome-skills/skills/broken-authentication",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

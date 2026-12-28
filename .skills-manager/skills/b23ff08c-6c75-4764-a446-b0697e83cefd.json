@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b23ff08c-6c75-4764-a446-b0697e83cefd",
+  "path": "skills/pagerduty-automation",
+  "path_key": "skills/pagerduty-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

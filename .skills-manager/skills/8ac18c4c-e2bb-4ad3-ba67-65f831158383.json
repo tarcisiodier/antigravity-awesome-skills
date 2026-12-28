@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ac18c4c-e2bb-4ad3-ba67-65f831158383",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-eventgrid-dotnet",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-eventgrid-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

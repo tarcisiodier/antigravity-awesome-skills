@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9f906f45-ec20-41fa-bfc9-27b3a92c6e68",
+  "path": "plugins/agentic-awesome-skills/skills/grill-with-docs",
+  "path_key": "plugins/agentic-awesome-skills/skills/grill-with-docs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

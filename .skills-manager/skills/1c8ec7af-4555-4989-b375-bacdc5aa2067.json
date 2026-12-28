@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1c8ec7af-4555-4989-b375-bacdc5aa2067",
+  "path": "plugins/agentic-awesome-skills-claude/skills/llm-application-dev-langchain-agent",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/llm-application-dev-langchain-agent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a997f8ee-9894-4995-a646-9429c32d00cd",
+  "path": "plugins/agentic-awesome-skills/skills/mobile-security-coder",
+  "path_key": "plugins/agentic-awesome-skills/skills/mobile-security-coder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

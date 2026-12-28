@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7a7d9787-243f-4e9b-b370-c809830f11f6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/motion-art-direction",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/motion-art-direction",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

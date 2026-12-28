@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6e9c9f89-3184-4a4f-9a7c-e31e4f7f3c69",
+  "path": "skills/repurpose-into-a-post",
+  "path_key": "skills/repurpose-into-a-post",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

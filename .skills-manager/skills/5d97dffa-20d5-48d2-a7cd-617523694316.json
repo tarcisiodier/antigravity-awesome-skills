@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5d97dffa-20d5-48d2-a7cd-617523694316",
+  "path": "plugins/agentic-awesome-skills-claude/skills/dealport-us-company-filings",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/dealport-us-company-filings",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c795aa80-4d68-4715-a26f-e37739f955c6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/apify-ecommerce",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/apify-ecommerce",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

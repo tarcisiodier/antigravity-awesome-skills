@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3ac4da3d-e92a-408d-91eb-5f5d5e6b1ec4",
+  "path": "plugins/aasb-essentials/skills/git-pushing",
+  "path_key": "plugins/aasb-essentials/skills/git-pushing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

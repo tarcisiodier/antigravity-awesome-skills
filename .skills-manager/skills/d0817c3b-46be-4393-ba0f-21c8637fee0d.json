@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d0817c3b-46be-4393-ba0f-21c8637fee0d",
+  "path": "skills/boring-marketing-lead-magnet",
+  "path_key": "skills/boring-marketing-lead-magnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

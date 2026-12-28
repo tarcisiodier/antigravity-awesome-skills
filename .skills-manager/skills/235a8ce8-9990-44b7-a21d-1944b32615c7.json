@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "235a8ce8-9990-44b7-a21d-1944b32615c7",
+  "path": "plugins/aasb-aas-automation-builder/skills/zendesk-automation",
+  "path_key": "plugins/aasb-aas-automation-builder/skills/zendesk-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

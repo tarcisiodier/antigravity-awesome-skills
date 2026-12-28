@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "187dc0c2-d647-4ab0-bfe2-793f894d235c",
+  "path": "skills/ai-prompt-regression-testing",
+  "path_key": "skills/ai-prompt-regression-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

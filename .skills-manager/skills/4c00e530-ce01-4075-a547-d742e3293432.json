@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4c00e530-ce01-4075-a547-d742e3293432",
+  "path": "skills/azure-web-pubsub-ts",
+  "path_key": "skills/azure-web-pubsub-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

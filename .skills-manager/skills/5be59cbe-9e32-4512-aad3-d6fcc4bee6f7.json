@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5be59cbe-9e32-4512-aad3-d6fcc4bee6f7",
+  "path": "plugins/agentic-awesome-skills/skills/ai-red-teaming",
+  "path_key": "plugins/agentic-awesome-skills/skills/ai-red-teaming",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

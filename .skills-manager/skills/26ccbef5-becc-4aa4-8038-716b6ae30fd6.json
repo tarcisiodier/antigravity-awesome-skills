@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "26ccbef5-becc-4aa4-8038-716b6ae30fd6",
+  "path": "skills/social-orchestrator",
+  "path_key": "skills/social-orchestrator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

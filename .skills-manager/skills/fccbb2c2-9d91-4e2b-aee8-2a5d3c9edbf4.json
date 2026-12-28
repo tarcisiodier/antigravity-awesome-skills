@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fccbb2c2-9d91-4e2b-aee8-2a5d3c9edbf4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/wiki-page-writer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/wiki-page-writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

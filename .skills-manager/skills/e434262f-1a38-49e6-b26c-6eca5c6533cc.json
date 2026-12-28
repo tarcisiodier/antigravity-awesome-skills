@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e434262f-1a38-49e6-b26c-6eca5c6533cc",
+  "path": "skills/radar-satellite-analysis",
+  "path_key": "skills/radar-satellite-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

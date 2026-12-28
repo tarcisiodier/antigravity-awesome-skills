@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "98fe3530-4ce5-4bfd-bc53-8c9cb2c6b5f6",
+  "path": "plugins/agentic-awesome-skills/skills/roguelike",
+  "path_key": "plugins/agentic-awesome-skills/skills/roguelike",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

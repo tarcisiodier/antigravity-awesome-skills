@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "37dc08ef-ef81-4e39-bf3c-8423fe0f27a3",
+  "path": "skills/product-design",
+  "path_key": "skills/product-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

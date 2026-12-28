@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8db4584c-908b-4e72-8fbd-14e84b64fdb4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/monte-carlo-monitoring-advisor",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/monte-carlo-monitoring-advisor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "23c934b6-3521-4ecc-bfd1-dc29b4b338fe",
+  "path": "plugins/agentic-awesome-skills/skills/warehouse",
+  "path_key": "plugins/agentic-awesome-skills/skills/warehouse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

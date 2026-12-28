@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "120cfe1a-e43c-45e0-926d-9d8f2ae420af",
+  "path": "skills/testdriver-e2e-testing",
+  "path_key": "skills/testdriver-e2e-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

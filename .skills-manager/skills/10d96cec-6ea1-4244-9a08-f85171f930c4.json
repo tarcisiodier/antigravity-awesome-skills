@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "10d96cec-6ea1-4244-9a08-f85171f930c4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-prop-artist",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-prop-artist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

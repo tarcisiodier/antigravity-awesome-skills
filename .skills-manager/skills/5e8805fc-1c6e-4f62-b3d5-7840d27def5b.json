@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5e8805fc-1c6e-4f62-b3d5-7840d27def5b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/e2e-testing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/e2e-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

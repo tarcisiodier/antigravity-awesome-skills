@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "07cfd3e2-293e-42c0-b24f-9dcd7334bd77",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-monitor-opentelemetry-exporter-java",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-monitor-opentelemetry-exporter-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

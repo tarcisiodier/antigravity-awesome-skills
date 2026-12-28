@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3e704c5a-a0bb-4459-8bd9-ca0141040072",
+  "path": "plugins/agentic-awesome-skills/skills/silent-exchange-swap",
+  "path_key": "plugins/agentic-awesome-skills/skills/silent-exchange-swap",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "08301c85-8d93-44cc-a40a-798be895a118",
+  "path": "plugins/agentic-awesome-skills-claude/skills/product-marketing-context",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/product-marketing-context",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

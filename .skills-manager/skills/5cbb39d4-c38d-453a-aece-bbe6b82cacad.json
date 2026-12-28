@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5cbb39d4-c38d-453a-aece-bbe6b82cacad",
+  "path": "skills/cro",
+  "path_key": "skills/cro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

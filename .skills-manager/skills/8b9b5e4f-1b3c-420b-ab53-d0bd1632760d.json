@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8b9b5e4f-1b3c-420b-ab53-d0bd1632760d",
+  "path": "skills/train-sentence-transformers",
+  "path_key": "skills/train-sentence-transformers",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

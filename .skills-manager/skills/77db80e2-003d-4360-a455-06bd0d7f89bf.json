@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "77db80e2-003d-4360-a455-06bd0d7f89bf",
+  "path": "plugins/agentic-awesome-skills/skills/brevo-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/brevo-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

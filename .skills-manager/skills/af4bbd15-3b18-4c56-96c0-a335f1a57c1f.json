@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "af4bbd15-3b18-4c56-96c0-a335f1a57c1f",
+  "path": "skills/wasm-component-wit-compatibility",
+  "path_key": "skills/wasm-component-wit-compatibility",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

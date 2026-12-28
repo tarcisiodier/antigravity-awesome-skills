@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "36e8ff9f-d2fe-4e06-8d7f-f85d29c0a851",
+  "path": "plugins/agentic-awesome-skills/skills/keyword-placement-highlighter",
+  "path_key": "plugins/agentic-awesome-skills/skills/keyword-placement-highlighter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

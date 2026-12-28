@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "59d2760a-6450-4342-bc06-b6a140f643bd",
+  "path": "skills/astropy",
+  "path_key": "skills/astropy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

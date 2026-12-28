@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "51798d53-b3ac-4e59-b821-534bf92592bf",
+  "path": "skills/prototype-fast",
+  "path_key": "skills/prototype-fast",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

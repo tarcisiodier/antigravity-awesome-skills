@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bdc7daf5-b132-4f33-8eee-aa75a37bbd77",
+  "path": "skills/krexa",
+  "path_key": "skills/krexa",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

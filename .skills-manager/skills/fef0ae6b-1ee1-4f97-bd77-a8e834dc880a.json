@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fef0ae6b-1ee1-4f97-bd77-a8e834dc880a",
+  "path": "skills/xiaohongshu-content-strategist",
+  "path_key": "skills/xiaohongshu-content-strategist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3edd9834-9ad3-4dad-bd16-f7013a10de49",
+  "path": "skills/doc-coauthoring",
+  "path_key": "skills/doc-coauthoring",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

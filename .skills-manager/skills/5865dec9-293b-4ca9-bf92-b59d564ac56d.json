@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5865dec9-293b-4ca9-bf92-b59d564ac56d",
+  "path": "plugins/agentic-awesome-skills/skills/monte-carlo-prevent",
+  "path_key": "plugins/agentic-awesome-skills/skills/monte-carlo-prevent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

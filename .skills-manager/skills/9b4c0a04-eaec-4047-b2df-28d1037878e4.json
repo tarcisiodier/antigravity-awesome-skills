@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9b4c0a04-eaec-4047-b2df-28d1037878e4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-cosmic-eldritch-horror",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-cosmic-eldritch-horror",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "be4b33bf-841d-4833-b7bc-d1fc6b80bea8",
+  "path": "plugins/aasb-aas-security-engineer/skills/linux-privilege-escalation",
+  "path_key": "plugins/aasb-aas-security-engineer/skills/linux-privilege-escalation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

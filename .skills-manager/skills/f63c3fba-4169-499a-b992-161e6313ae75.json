@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f63c3fba-4169-499a-b992-161e6313ae75",
+  "path": "skills/react-doctor-verified-cleanup",
+  "path_key": "skills/react-doctor-verified-cleanup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

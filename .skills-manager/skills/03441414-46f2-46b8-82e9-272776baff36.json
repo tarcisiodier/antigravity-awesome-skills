@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "03441414-46f2-46b8-82e9-272776baff36",
+  "path": "skills/second-deposit-igaming",
+  "path_key": "skills/second-deposit-igaming",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

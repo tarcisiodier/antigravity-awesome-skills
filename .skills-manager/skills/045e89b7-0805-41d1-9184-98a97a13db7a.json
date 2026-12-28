@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "045e89b7-0805-41d1-9184-98a97a13db7a",
+  "path": "skills/turborepo-caching",
+  "path_key": "skills/turborepo-caching",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

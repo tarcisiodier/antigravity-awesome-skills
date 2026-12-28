@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5a5b2684-b0de-4fcc-a971-542490d6c228",
+  "path": "plugins/agentic-awesome-skills-claude/skills/gcp-networking",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/gcp-networking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

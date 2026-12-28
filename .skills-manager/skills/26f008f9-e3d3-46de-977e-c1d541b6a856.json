@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "26f008f9-e3d3-46de-977e-c1d541b6a856",
+  "path": "plugins/agentic-awesome-skills/skills/grafana-dashboards",
+  "path_key": "plugins/agentic-awesome-skills/skills/grafana-dashboards",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

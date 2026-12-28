@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "921c4924-2dfb-4a26-a1fe-7e4b14b81c95",
+  "path": "skills/antigravity-workflows",
+  "path_key": "skills/antigravity-workflows",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

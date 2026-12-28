@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0f91b307-0f1f-43ac-820f-429991409f67",
+  "path": "skills/ldraw-spacecraft",
+  "path_key": "skills/ldraw-spacecraft",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

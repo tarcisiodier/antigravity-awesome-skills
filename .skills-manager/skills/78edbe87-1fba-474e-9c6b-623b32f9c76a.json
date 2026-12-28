@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "78edbe87-1fba-474e-9c6b-623b32f9c76a",
+  "path": "skills/vector-database-engineer",
+  "path_key": "skills/vector-database-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

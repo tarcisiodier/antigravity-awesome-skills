@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ba3b80d5-fa3e-4538-807a-8025f1dbb29c",
+  "path": "skills/chrome-extension-developer",
+  "path_key": "skills/chrome-extension-developer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

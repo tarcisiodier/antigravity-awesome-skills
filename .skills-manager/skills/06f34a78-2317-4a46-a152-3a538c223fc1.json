@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "06f34a78-2317-4a46-a152-3a538c223fc1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/footval-stats-and-transfer-news",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/footval-stats-and-transfer-news",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

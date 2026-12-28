@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1845448c-6fcb-41fd-902b-0f6dd1246ba7",
+  "path": "plugins/agentic-awesome-skills-claude/skills/improve-animations",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/improve-animations",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

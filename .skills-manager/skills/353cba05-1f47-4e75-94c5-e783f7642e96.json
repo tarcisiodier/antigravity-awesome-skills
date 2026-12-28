@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "353cba05-1f47-4e75-94c5-e783f7642e96",
+  "path": "plugins/agentic-awesome-skills/skills/form-cro",
+  "path_key": "plugins/agentic-awesome-skills/skills/form-cro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

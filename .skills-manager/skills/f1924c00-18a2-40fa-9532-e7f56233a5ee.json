@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f1924c00-18a2-40fa-9532-e7f56233a5ee",
+  "path": "skills/footval-value-and-compare-players",
+  "path_key": "skills/footval-value-and-compare-players",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

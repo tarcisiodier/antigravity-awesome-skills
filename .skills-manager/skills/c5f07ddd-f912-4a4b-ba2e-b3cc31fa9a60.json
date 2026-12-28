@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c5f07ddd-f912-4a4b-ba2e-b3cc31fa9a60",
+  "path": "skills/rizamo-social-publishing",
+  "path_key": "skills/rizamo-social-publishing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6a738e2d-8a5b-45d1-bb7d-f54ac0cebf45",
+  "path": "skills/godogen-engine-guide",
+  "path_key": "skills/godogen-engine-guide",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

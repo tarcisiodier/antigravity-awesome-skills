@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6634c584-4f60-4347-bbfd-e235c5b06fe4",
+  "path": "plugins/agentic-awesome-skills/skills/computer-use-mini",
+  "path_key": "plugins/agentic-awesome-skills/skills/computer-use-mini",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ce8577c4-1945-4124-8f16-09b95fb41a21",
+  "path": "skills/blender-manga-style",
+  "path_key": "skills/blender-manga-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

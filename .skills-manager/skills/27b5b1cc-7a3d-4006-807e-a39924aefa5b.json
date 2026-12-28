@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "27b5b1cc-7a3d-4006-807e-a39924aefa5b",
+  "path": "skills/burpsuite-project-parser",
+  "path_key": "skills/burpsuite-project-parser",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

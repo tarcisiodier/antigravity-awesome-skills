@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "12be5f2d-ff2e-4ad0-9814-80c27d51d162",
+  "path": "skills/radare2",
+  "path_key": "skills/radare2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

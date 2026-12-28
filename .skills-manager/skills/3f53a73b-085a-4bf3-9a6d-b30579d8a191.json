@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3f53a73b-085a-4bf3-9a6d-b30579d8a191",
+  "path": "skills/nextjs-best-practices",
+  "path_key": "skills/nextjs-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

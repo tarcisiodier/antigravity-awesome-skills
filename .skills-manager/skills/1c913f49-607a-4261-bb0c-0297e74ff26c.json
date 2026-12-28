@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1c913f49-607a-4261-bb0c-0297e74ff26c",
+  "path": "skills/spec-to-code-compliance",
+  "path_key": "skills/spec-to-code-compliance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "97542639-cfae-4633-b5f6-2b609af45204",
+  "path": "plugins/agentic-awesome-skills-claude/skills/cirq",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/cirq",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

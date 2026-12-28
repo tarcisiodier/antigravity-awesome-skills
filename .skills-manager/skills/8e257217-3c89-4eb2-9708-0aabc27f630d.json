@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8e257217-3c89-4eb2-9708-0aabc27f630d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/loopy",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/loopy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

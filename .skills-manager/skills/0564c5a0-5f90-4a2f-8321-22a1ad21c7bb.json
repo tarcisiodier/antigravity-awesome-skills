@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0564c5a0-5f90-4a2f-8321-22a1ad21c7bb",
+  "path": "skills/azure-containerregistry-py",
+  "path_key": "skills/azure-containerregistry-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

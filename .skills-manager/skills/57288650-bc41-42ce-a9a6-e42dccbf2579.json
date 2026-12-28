@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "57288650-bc41-42ce-a9a6-e42dccbf2579",
+  "path": "plugins/agentic-awesome-skills-claude/skills/aws-cloudtrail",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/aws-cloudtrail",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

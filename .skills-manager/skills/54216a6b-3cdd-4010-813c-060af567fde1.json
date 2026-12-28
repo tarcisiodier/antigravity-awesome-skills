@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "54216a6b-3cdd-4010-813c-060af567fde1",
+  "path": "skills/image-ocr",
+  "path_key": "skills/image-ocr",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

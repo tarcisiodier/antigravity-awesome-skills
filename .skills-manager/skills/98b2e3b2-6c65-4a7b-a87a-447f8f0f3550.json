@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "98b2e3b2-6c65-4a7b-a87a-447f8f0f3550",
+  "path": "plugins/agentic-awesome-skills/skills/invokely-statistics",
+  "path_key": "plugins/agentic-awesome-skills/skills/invokely-statistics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

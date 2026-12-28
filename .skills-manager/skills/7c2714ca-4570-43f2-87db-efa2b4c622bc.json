@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7c2714ca-4570-43f2-87db-efa2b4c622bc",
+  "path": "skills/linkedin-profile-optimizer",
+  "path_key": "skills/linkedin-profile-optimizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

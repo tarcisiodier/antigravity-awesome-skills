@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0749e64f-c5c1-4594-9ca2-b8f1d1ad92f5",
+  "path": "skills/hubspot-integration",
+  "path_key": "skills/hubspot-integration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

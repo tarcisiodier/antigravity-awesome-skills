@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "582e137c-7974-427d-9e67-61d38bfc98c8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ikea-style-manual",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ikea-style-manual",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

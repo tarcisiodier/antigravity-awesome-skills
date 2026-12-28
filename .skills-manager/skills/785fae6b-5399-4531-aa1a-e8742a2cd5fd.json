@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "785fae6b-5399-4531-aa1a-e8742a2cd5fd",
+  "path": "skills/ui-motion",
+  "path_key": "skills/ui-motion",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

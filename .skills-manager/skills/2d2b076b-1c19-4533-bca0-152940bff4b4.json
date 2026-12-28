@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2d2b076b-1c19-4533-bca0-152940bff4b4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/check-identity-pack",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/check-identity-pack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

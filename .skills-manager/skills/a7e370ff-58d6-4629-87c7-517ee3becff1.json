@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a7e370ff-58d6-4629-87c7-517ee3becff1",
+  "path": "plugins/agentic-awesome-skills/skills/emotional-arc-designer",
+  "path_key": "plugins/agentic-awesome-skills/skills/emotional-arc-designer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

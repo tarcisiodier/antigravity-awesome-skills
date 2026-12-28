@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a4b19ac8-ed60-44fd-8f2c-8c39fb4e2ef5",
+  "path": "skills/architect-review",
+  "path_key": "skills/architect-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

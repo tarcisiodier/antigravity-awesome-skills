@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5a933ff7-1f54-4099-8940-4b66547fd27d",
+  "path": "plugins/aasb-aas-marketing-seo-growth/skills/analytics-tracking",
+  "path_key": "plugins/aasb-aas-marketing-seo-growth/skills/analytics-tracking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

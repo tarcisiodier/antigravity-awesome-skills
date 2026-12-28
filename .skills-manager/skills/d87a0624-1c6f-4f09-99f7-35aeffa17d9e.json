@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d87a0624-1c6f-4f09-99f7-35aeffa17d9e",
+  "path": "plugins/agentic-awesome-skills/skills/weaviate",
+  "path_key": "plugins/agentic-awesome-skills/skills/weaviate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

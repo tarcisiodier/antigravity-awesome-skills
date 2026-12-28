@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f8654acd-6d3e-4984-9873-d3b162d1287e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/security-compliance-compliance-check",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/security-compliance-compliance-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9306031d-374f-472e-a10e-8776f7046cae",
+  "path": "plugins/agentic-awesome-skills/skills/c4-architecture-c4-architecture",
+  "path_key": "plugins/agentic-awesome-skills/skills/c4-architecture-c4-architecture",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

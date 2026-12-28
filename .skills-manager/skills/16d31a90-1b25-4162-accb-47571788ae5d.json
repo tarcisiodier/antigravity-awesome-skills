@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "16d31a90-1b25-4162-accb-47571788ae5d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/pptx-deck-creation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/pptx-deck-creation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

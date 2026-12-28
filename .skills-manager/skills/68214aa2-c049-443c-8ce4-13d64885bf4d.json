@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "68214aa2-c049-443c-8ce4-13d64885bf4d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/wiki-architect",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/wiki-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

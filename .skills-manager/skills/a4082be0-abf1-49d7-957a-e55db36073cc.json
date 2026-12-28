@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a4082be0-abf1-49d7-957a-e55db36073cc",
+  "path": "skills/threejs-materials-lighting",
+  "path_key": "skills/threejs-materials-lighting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

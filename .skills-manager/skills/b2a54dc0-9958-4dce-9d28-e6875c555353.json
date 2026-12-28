@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b2a54dc0-9958-4dce-9d28-e6875c555353",
+  "path": "skills/ai-behavior-trees-utility-ai",
+  "path_key": "skills/ai-behavior-trees-utility-ai",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

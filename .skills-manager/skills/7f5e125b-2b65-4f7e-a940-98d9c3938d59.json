@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7f5e125b-2b65-4f7e-a940-98d9c3938d59",
+  "path": "plugins/agentic-awesome-skills-claude/skills/skill-seekers",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/skill-seekers",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

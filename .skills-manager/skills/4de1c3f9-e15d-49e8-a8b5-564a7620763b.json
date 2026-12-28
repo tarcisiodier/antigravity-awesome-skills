@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4de1c3f9-e15d-49e8-a8b5-564a7620763b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/meeting-notes",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/meeting-notes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

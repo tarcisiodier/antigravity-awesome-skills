@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9b33b3b0-3a91-4a92-bddf-b15fc51409e9",
+  "path": "plugins/agentic-bundle-aas-ai-product-evaluation-ops/skills/langfuse",
+  "path_key": "plugins/agentic-bundle-aas-ai-product-evaluation-ops/skills/langfuse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

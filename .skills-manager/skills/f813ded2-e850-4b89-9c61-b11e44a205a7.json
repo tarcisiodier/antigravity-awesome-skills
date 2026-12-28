@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f813ded2-e850-4b89-9c61-b11e44a205a7",
+  "path": "plugins/agentic-awesome-skills/skills/redirect-checker",
+  "path_key": "plugins/agentic-awesome-skills/skills/redirect-checker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

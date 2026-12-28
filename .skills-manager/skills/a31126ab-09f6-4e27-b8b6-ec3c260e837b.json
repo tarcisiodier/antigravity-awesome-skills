@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a31126ab-09f6-4e27-b8b6-ec3c260e837b",
+  "path": "plugins/agentic-awesome-skills/skills/network-101",
+  "path_key": "plugins/agentic-awesome-skills/skills/network-101",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

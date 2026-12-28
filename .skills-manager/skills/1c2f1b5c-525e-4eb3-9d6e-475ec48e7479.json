@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1c2f1b5c-525e-4eb3-9d6e-475ec48e7479",
+  "path": "plugins/agentic-awesome-skills/skills/kaizen",
+  "path_key": "plugins/agentic-awesome-skills/skills/kaizen",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

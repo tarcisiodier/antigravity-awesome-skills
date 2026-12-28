@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "188c6cea-d100-4dc5-82dc-c4dfc5cd9a09",
+  "path": "plugins/agentic-awesome-skills-claude/skills/payment-integration",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/payment-integration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "71676d6a-16b0-48c3-85b4-f3e9512fdc95",
+  "path": "skills/azure-storage-file-share-ts",
+  "path_key": "skills/azure-storage-file-share-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

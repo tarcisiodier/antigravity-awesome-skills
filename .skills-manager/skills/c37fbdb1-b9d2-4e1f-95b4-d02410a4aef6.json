@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c37fbdb1-b9d2-4e1f-95b4-d02410a4aef6",
+  "path": "skills/workflow-yylo",
+  "path_key": "skills/workflow-yylo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

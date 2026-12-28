@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "66b73a86-395d-489b-8262-5d6986c13b98",
+  "path": "skills/crossframe-casebook",
+  "path_key": "skills/crossframe-casebook",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

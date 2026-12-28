@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "05768361-0097-4735-9afb-63693495e761",
+  "path": "skills/ai-md",
+  "path_key": "skills/ai-md",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

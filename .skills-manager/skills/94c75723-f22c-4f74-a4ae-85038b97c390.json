@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "94c75723-f22c-4f74-a4ae-85038b97c390",
+  "path": "plugins/agentic-awesome-skills/skills/faq-generator",
+  "path_key": "plugins/agentic-awesome-skills/skills/faq-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

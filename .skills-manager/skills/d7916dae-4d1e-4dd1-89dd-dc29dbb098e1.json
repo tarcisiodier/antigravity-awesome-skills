@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d7916dae-4d1e-4dd1-89dd-dc29dbb098e1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/make-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/make-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

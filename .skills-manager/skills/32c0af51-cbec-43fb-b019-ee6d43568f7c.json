@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "32c0af51-cbec-43fb-b019-ee6d43568f7c",
+  "path": "plugins/aasb-aas-python-api-builder/skills/sql-optimization-patterns",
+  "path_key": "plugins/aasb-aas-python-api-builder/skills/sql-optimization-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

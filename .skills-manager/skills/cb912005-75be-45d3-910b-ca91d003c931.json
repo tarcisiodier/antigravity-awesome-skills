@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cb912005-75be-45d3-910b-ca91d003c931",
+  "path": "skills/reverse-image-search",
+  "path_key": "skills/reverse-image-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

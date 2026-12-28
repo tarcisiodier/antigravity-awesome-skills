@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "92f76c97-0ec3-4a5b-8ed3-ba8fa667d084",
+  "path": "skills/odoo-rpc-api",
+  "path_key": "skills/odoo-rpc-api",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

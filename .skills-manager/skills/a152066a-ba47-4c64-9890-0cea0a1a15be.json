@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a152066a-ba47-4c64-9890-0cea0a1a15be",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-godot-export",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-godot-export",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

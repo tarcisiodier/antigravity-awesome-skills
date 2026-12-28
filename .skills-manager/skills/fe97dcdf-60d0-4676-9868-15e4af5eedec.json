@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fe97dcdf-60d0-4676-9868-15e4af5eedec",
+  "path": "skills/kubernetes-pdb-eviction-feasibility-review",
+  "path_key": "skills/kubernetes-pdb-eviction-feasibility-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

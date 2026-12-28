@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "244ab4c4-b249-4f0c-ae8a-301b18853c91",
+  "path": "skills/huggingface-local-models",
+  "path_key": "skills/huggingface-local-models",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

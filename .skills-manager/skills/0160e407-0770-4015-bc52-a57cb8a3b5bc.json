@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0160e407-0770-4015-bc52-a57cb8a3b5bc",
+  "path": "skills/freshservice-automation",
+  "path_key": "skills/freshservice-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b7b0f6a6-93f1-4e99-8739-7655375855d9",
+  "path": "skills/php-pro",
+  "path_key": "skills/php-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

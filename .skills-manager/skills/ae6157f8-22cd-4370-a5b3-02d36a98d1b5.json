@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ae6157f8-22cd-4370-a5b3-02d36a98d1b5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/dropthehassle-publish",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/dropthehassle-publish",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

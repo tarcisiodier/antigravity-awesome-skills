@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "37b3eda5-9d2f-4bc1-9207-4da2f38a428e",
+  "path": "plugins/agentic-awesome-skills/skills/shadcn",
+  "path_key": "plugins/agentic-awesome-skills/skills/shadcn",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

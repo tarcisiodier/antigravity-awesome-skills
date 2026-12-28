@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2ba32499-4df0-4e58-b63c-793eb04643e5",
+  "path": "plugins/agentic-awesome-skills/skills/tenderline-uk-procurement",
+  "path_key": "plugins/agentic-awesome-skills/skills/tenderline-uk-procurement",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

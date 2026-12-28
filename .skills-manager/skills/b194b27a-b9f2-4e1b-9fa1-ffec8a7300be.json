@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b194b27a-b9f2-4e1b-9fa1-ffec8a7300be",
+  "path": "plugins/agentic-awesome-skills/skills/sybil-local-studio-contribution-triage",
+  "path_key": "plugins/agentic-awesome-skills/skills/sybil-local-studio-contribution-triage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

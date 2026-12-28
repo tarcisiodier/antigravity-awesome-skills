@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "80fb5a90-49bf-4394-8fae-df6cecaf2256",
+  "path": "plugins/agentic-awesome-skills-claude/skills/firebase",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/firebase",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

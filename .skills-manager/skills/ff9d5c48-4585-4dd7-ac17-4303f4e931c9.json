@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ff9d5c48-4585-4dd7-ac17-4303f4e931c9",
+  "path": "plugins/agentic-awesome-skills/skills/systematic-debugging",
+  "path_key": "plugins/agentic-awesome-skills/skills/systematic-debugging",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

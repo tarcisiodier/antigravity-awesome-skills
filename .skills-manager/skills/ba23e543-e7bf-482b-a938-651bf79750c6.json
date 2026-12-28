@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ba23e543-e7bf-482b-a938-651bf79750c6",
+  "path": "plugins/agentic-awesome-skills/skills/face-search",
+  "path_key": "plugins/agentic-awesome-skills/skills/face-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

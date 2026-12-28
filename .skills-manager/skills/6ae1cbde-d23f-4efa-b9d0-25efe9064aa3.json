@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6ae1cbde-d23f-4efa-b9d0-25efe9064aa3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/unit-testing-test-generate",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/unit-testing-test-generate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

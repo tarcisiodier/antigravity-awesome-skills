@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e3e4a10f-1386-41c6-a09d-d34a23717912",
+  "path": "skills/geo-platform-optimizer",
+  "path_key": "skills/geo-platform-optimizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "93281c86-37ee-472c-a8ab-aeaab7afb5ba",
+  "path": "plugins/agentic-awesome-skills/skills/pr-writer",
+  "path_key": "plugins/agentic-awesome-skills/skills/pr-writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

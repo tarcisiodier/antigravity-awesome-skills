@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aaff7595-3d16-449a-8467-66df9a19ae4e",
+  "path": "plugins/agentic-awesome-skills/skills/atelier-ui",
+  "path_key": "plugins/agentic-awesome-skills/skills/atelier-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f2a04841-cfdc-4fef-a303-0299dc4bc8aa",
+  "path": "skills/feature-tracking",
+  "path_key": "skills/feature-tracking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

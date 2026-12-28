@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "804a3955-bea4-43af-87b6-36cce1624b5f",
+  "path": "skills/super-code/python",
+  "path_key": "skills/super-code/python",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

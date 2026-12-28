@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a3b3c472-b026-4210-aeaa-6344d3f1bc4a",
+  "path": "plugins/agentic-awesome-skills/skills/postey-social-media-manager",
+  "path_key": "plugins/agentic-awesome-skills/skills/postey-social-media-manager",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

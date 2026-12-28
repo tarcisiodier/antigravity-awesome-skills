@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "18f49089-8569-469b-acfd-0a72653fd238",
+  "path": "plugins/agentic-awesome-skills/skills/hls-subtitle-rendition-group-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/hls-subtitle-rendition-group-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

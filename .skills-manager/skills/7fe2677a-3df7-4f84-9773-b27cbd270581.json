@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7fe2677a-3df7-4f84-9773-b27cbd270581",
+  "path": "plugins/agentic-bundle-aas-agent-mcp-builder/skills/llm-evaluation",
+  "path_key": "plugins/agentic-bundle-aas-agent-mcp-builder/skills/llm-evaluation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

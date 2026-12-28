@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "81b2bdbc-8611-4c74-a9fd-f6fc2c324a82",
+  "path": "plugins/agentic-awesome-skills/skills/logic-explain",
+  "path_key": "plugins/agentic-awesome-skills/skills/logic-explain",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "699d0344-169c-4993-a07a-5b925317ea1f",
+  "path": "plugins/agentic-awesome-skills/skills/ola-animation",
+  "path_key": "plugins/agentic-awesome-skills/skills/ola-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

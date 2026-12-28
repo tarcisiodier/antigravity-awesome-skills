@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4f4492b6-d30d-4fd8-a0ed-673f96141442",
+  "path": "plugins/agentic-awesome-skills/skills/occupational-health-analyzer",
+  "path_key": "plugins/agentic-awesome-skills/skills/occupational-health-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

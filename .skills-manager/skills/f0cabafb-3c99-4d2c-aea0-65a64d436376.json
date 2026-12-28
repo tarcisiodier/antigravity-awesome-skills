@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f0cabafb-3c99-4d2c-aea0-65a64d436376",
+  "path": "plugins/agentic-awesome-skills/skills/pr-merge-champion",
+  "path_key": "plugins/agentic-awesome-skills/skills/pr-merge-champion",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

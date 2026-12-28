@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "de59af19-fc9b-4212-af0a-99ea91a7222e",
+  "path": "skills/networkx",
+  "path_key": "skills/networkx",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

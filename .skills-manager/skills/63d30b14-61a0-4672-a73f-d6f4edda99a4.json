@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "63d30b14-61a0-4672-a73f-d6f4edda99a4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-genre-stealth",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-genre-stealth",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

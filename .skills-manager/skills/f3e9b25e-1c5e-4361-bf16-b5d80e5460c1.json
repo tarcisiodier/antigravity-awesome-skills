@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f3e9b25e-1c5e-4361-bf16-b5d80e5460c1",
+  "path": "skills/azure-ai-agents-persistent-dotnet",
+  "path_key": "skills/azure-ai-agents-persistent-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

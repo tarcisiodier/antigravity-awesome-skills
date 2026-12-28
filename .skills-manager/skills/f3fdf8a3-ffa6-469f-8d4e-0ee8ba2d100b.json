@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f3fdf8a3-ffa6-469f-8d4e-0ee8ba2d100b",
+  "path": "skills/azure-security-keyvault-secrets-java",
+  "path_key": "skills/azure-security-keyvault-secrets-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5188cef0-3d17-4e07-9b83-66197b9615bc",
+  "path": "skills/kubernetes-node-drain-inventory-review",
+  "path_key": "skills/kubernetes-node-drain-inventory-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

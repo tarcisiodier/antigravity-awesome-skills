@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d91fc30a-f38c-4a7e-ae90-d1b2fb9b046a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-sculpting",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-sculpting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

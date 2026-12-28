@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "482c9821-adb6-4d48-85c2-5c92014c2319",
+  "path": "skills/pentest-checklist",
+  "path_key": "skills/pentest-checklist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

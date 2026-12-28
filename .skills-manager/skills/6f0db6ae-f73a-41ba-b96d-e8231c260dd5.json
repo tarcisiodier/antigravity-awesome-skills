@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6f0db6ae-f73a-41ba-b96d-e8231c260dd5",
+  "path": "skills/zcode-delegate",
+  "path_key": "skills/zcode-delegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

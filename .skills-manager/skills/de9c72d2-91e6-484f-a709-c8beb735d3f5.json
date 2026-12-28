@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "de9c72d2-91e6-484f-a709-c8beb735d3f5",
+  "path": "plugins/aasb-aas-data-analytics/skills/postgres-best-practices",
+  "path_key": "plugins/aasb-aas-data-analytics/skills/postgres-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

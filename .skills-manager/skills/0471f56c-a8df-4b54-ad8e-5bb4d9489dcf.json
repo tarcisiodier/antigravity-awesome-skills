@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0471f56c-a8df-4b54-ad8e-5bb4d9489dcf",
+  "path": "plugins/agentic-awesome-skills-claude/skills/makepad-animation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/makepad-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

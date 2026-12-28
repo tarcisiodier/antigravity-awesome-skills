@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "349c94df-4b87-4620-ab58-c324a541fedc",
+  "path": "skills/learning-career-development",
+  "path_key": "skills/learning-career-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

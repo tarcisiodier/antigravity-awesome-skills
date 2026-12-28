@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a872efed-253f-444c-bab3-d98a70aa4a1d",
+  "path": "skills/postman-openapi-converter",
+  "path_key": "skills/postman-openapi-converter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

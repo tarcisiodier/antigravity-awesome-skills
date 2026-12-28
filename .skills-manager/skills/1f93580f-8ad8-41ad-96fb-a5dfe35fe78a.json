@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1f93580f-8ad8-41ad-96fb-a5dfe35fe78a",
+  "path": "plugins/agentic-awesome-skills/skills/falsify",
+  "path_key": "plugins/agentic-awesome-skills/skills/falsify",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

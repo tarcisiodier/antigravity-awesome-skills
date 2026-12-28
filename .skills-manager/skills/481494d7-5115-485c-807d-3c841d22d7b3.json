@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "481494d7-5115-485c-807d-3c841d22d7b3",
+  "path": "skills/openshift",
+  "path_key": "skills/openshift",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

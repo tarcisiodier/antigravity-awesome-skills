@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c70c342c-0099-4c9d-b63b-7fd3af3097c1",
+  "path": "skills/ejentum-reasoning-harness",
+  "path_key": "skills/ejentum-reasoning-harness",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

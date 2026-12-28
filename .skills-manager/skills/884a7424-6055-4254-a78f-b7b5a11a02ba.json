@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "884a7424-6055-4254-a78f-b7b5a11a02ba",
+  "path": "skills/conductor-manage",
+  "path_key": "skills/conductor-manage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

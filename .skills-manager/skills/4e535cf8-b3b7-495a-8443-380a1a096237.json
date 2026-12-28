@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4e535cf8-b3b7-495a-8443-380a1a096237",
+  "path": "plugins/agentic-awesome-skills-claude/skills/database-design",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/database-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

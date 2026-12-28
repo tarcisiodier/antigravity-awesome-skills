@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5d3b9622-8a3f-4ba8-a747-34076c92a64d",
+  "path": "skills/startup-business-analyst-financial-projections",
+  "path_key": "skills/startup-business-analyst-financial-projections",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

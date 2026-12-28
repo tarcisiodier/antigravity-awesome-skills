@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7875dd54-5228-485a-a24a-9fd4af60dc71",
+  "path": "skills/weightloss-analyzer",
+  "path_key": "skills/weightloss-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

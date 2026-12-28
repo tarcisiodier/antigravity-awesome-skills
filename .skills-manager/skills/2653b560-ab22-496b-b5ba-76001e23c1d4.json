@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2653b560-ab22-496b-b5ba-76001e23c1d4",
+  "path": "skills/rust-tokio-child-timeout-cleanup",
+  "path_key": "skills/rust-tokio-child-timeout-cleanup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6761de5c-e26f-4cc1-8d42-30104171dd7c",
+  "path": "plugins/agentic-awesome-skills/skills/design-taste-frontend",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-taste-frontend",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

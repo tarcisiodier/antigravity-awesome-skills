@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "88011252-821f-41c0-b57c-748676072b3d",
+  "path": "skills/radio-sdr",
+  "path_key": "skills/radio-sdr",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

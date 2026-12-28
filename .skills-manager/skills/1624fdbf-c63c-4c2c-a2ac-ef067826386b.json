@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1624fdbf-c63c-4c2c-a2ac-ef067826386b",
+  "path": "skills/unpaid-intern",
+  "path_key": "skills/unpaid-intern",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

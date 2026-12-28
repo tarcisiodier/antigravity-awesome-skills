@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b0af9bd3-b19b-4d54-9188-de8c06fc07be",
+  "path": "plugins/agentic-awesome-skills-claude/skills/android-ui-journey-testing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/android-ui-journey-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

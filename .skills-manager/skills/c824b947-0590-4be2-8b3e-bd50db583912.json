@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c824b947-0590-4be2-8b3e-bd50db583912",
+  "path": "plugins/agentic-awesome-skills/skills/pick-ui-library",
+  "path_key": "plugins/agentic-awesome-skills/skills/pick-ui-library",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

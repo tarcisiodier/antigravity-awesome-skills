@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dc00647d-7758-4e0a-b238-88223e2e2c0f",
+  "path": "skills/shellcheck-configuration",
+  "path_key": "skills/shellcheck-configuration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

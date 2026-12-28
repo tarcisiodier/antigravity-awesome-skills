@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "51130bda-2375-46af-a471-6a50d220b79b",
+  "path": "skills/rust-tokio-watch-updates",
+  "path_key": "skills/rust-tokio-watch-updates",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

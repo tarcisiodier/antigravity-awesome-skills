@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "87fbf0aa-1d0b-45b7-aa20-d97b0fa41c76",
+  "path": "plugins/agentic-awesome-skills/skills/ghost-record",
+  "path_key": "plugins/agentic-awesome-skills/skills/ghost-record",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

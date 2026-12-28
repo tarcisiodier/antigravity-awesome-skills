@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "423cd85d-40d3-4ea9-a19a-a3391e23c953",
+  "path": "skills/cinematic-ui-ux",
+  "path_key": "skills/cinematic-ui-ux",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

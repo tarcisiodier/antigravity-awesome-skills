@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2939c403-c36a-47b5-8242-c680708d53c2",
+  "path": "plugins/agentic-awesome-skills-claude/skills/documentation-and-adrs",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/documentation-and-adrs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

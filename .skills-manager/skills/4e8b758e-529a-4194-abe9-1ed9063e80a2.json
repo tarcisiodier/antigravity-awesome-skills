@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4e8b758e-529a-4194-abe9-1ed9063e80a2",
+  "path": "plugins/agentic-awesome-skills/skills/whiteboard-animation",
+  "path_key": "plugins/agentic-awesome-skills/skills/whiteboard-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

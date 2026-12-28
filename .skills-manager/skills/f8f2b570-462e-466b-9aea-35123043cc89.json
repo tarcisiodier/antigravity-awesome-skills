@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f8f2b570-462e-466b-9aea-35123043cc89",
+  "path": "plugins/agentic-awesome-skills-claude/skills/claude-code-guide",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/claude-code-guide",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

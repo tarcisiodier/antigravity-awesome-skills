@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9fc9dab6-7aa8-4647-9142-ba501d617d5e",
+  "path": "skills/test-fixing",
+  "path_key": "skills/test-fixing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

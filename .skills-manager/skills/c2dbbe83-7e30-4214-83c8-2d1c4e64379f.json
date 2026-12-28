@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c2dbbe83-7e30-4214-83c8-2d1c4e64379f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/super-code/swift",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/super-code/swift",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

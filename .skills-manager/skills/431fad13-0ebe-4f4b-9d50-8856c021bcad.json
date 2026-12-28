@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "431fad13-0ebe-4f4b-9d50-8856c021bcad",
+  "path": "skills/socialmediascraper-request-planning",
+  "path_key": "skills/socialmediascraper-request-planning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9c1bf741-2ad0-46e4-b0ff-d9e3e86729d9",
+  "path": "skills/godot-gdscript-patterns",
+  "path_key": "skills/godot-gdscript-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

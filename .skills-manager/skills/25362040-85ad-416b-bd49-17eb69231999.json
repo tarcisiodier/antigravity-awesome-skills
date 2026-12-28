@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "25362040-85ad-416b-bd49-17eb69231999",
+  "path": "plugins/aasb-skill-author/skills/lint-and-validate",
+  "path_key": "plugins/aasb-skill-author/skills/lint-and-validate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

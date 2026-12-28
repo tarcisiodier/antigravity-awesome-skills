@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "21cfe052-037f-4a2a-86d3-ed2fa3ae7d12",
+  "path": "skills/leave-management",
+  "path_key": "skills/leave-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

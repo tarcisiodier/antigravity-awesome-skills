@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e0b7fa40-e31e-4d66-aa13-9bbaf2fb8b17",
+  "path": "skills/btai",
+  "path_key": "skills/btai",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "286d7659-0cf0-4dd4-a78f-84506430f483",
+  "path": "skills/boring-marketing-landing-page",
+  "path_key": "skills/boring-marketing-landing-page",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

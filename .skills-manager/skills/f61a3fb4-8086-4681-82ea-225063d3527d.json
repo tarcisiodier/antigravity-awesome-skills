@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f61a3fb4-8086-4681-82ea-225063d3527d",
+  "path": "skills/pipedrive-automation",
+  "path_key": "skills/pipedrive-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e5e5464a-d1aa-48b3-80c1-3dea7819540c",
+  "path": "skills/api-integration",
+  "path_key": "skills/api-integration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

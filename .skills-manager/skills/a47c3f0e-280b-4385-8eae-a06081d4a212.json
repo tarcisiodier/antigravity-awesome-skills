@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a47c3f0e-280b-4385-8eae-a06081d4a212",
+  "path": "plugins/agentic-awesome-skills-claude/skills/design-how-make-font",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/design-how-make-font",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

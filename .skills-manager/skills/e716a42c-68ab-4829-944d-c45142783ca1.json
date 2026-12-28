@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e716a42c-68ab-4829-944d-c45142783ca1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/variant",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/variant",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "df825eda-943b-41c2-adfc-cb9eb84566c9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/python-packaging",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/python-packaging",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

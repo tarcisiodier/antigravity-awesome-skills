@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c243ad63-e634-4599-a49c-26a2d8a1679d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/konva",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/konva",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

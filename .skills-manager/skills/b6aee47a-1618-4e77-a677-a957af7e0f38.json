@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b6aee47a-1618-4e77-a677-a957af7e0f38",
+  "path": "plugins/agentic-awesome-skills-claude/skills/procedural-gen",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/procedural-gen",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

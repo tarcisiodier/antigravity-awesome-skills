@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "22266cf6-8007-4e55-9bfb-3a7fbad08449",
+  "path": "plugins/agentic-awesome-skills-claude/skills/swiftui-view-refactor",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/swiftui-view-refactor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

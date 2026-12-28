@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4ef1141d-f435-40ff-96b2-105a5e07d28b",
+  "path": "skills/azure-ai-vision-imageanalysis-java",
+  "path_key": "skills/azure-ai-vision-imageanalysis-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

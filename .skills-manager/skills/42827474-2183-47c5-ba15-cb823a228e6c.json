@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "42827474-2183-47c5-ba15-cb823a228e6c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/reel-minecraft",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/reel-minecraft",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

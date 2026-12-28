@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b5ad4ba9-8157-4de4-b073-a6c83116c32c",
+  "path": "plugins/agentic-awesome-skills/skills/ilya-sutskever",
+  "path_key": "plugins/agentic-awesome-skills/skills/ilya-sutskever",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

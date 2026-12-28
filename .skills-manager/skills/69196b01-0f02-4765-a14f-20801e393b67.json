@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "69196b01-0f02-4765-a14f-20801e393b67",
+  "path": "skills/lookdev",
+  "path_key": "skills/lookdev",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

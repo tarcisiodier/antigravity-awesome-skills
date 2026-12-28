@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9f701370-8922-4894-a429-098d407d2e88",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ui-ux-pro-max",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ui-ux-pro-max",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

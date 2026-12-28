@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7e4f8a6a-6324-414b-a92e-91cb3408860b",
+  "path": "plugins/agentic-awesome-skills/skills/microservices-patterns",
+  "path_key": "plugins/agentic-awesome-skills/skills/microservices-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

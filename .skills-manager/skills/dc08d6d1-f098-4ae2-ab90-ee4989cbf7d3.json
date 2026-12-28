@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dc08d6d1-f098-4ae2-ab90-ee4989cbf7d3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/google-no-code",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/google-no-code",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

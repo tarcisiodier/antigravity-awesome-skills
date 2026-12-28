@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fff8c2d9-c847-49b1-aaf1-85574285755c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/gdpr-compliance",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/gdpr-compliance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

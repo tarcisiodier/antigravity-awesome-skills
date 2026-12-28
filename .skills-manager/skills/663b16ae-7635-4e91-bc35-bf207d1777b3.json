@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "663b16ae-7635-4e91-bc35-bf207d1777b3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/odoo-performance-tuner",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/odoo-performance-tuner",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

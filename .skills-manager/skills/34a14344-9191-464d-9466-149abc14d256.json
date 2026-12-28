@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "34a14344-9191-464d-9466-149abc14d256",
+  "path": "skills/two-js",
+  "path_key": "skills/two-js",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

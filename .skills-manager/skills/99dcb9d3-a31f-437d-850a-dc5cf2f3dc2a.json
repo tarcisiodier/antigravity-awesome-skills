@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "99dcb9d3-a31f-437d-850a-dc5cf2f3dc2a",
+  "path": "skills/monte-carlo-analyze-root-cause",
+  "path_key": "skills/monte-carlo-analyze-root-cause",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4457b197-4707-45da-83a4-3383710e9e0a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/competitor-analysis",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/competitor-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

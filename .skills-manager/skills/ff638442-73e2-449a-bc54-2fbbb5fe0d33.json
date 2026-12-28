@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ff638442-73e2-449a-bc54-2fbbb5fe0d33",
+  "path": "plugins/agentic-awesome-skills-claude/skills/soroban-liquidity-pool",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/soroban-liquidity-pool",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

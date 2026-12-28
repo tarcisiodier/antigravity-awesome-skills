@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1ae9f008-f788-4f8a-9004-20f95247163b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/qiskit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/qiskit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

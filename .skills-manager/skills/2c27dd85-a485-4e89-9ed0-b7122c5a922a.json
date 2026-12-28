@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2c27dd85-a485-4e89-9ed0-b7122c5a922a",
+  "path": "plugins/aasb-design-how/skills/design-how-make-logo",
+  "path_key": "plugins/aasb-design-how/skills/design-how-make-logo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c90083ed-fedb-4638-9585-59d7121eebc9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hf-cli",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hf-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8d3d2bf0-69c0-47e9-8637-47b24e9510c5",
+  "path": "plugins/aasb-aas-saas-launch-revenue/skills/competitive-landscape",
+  "path_key": "plugins/aasb-aas-saas-launch-revenue/skills/competitive-landscape",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

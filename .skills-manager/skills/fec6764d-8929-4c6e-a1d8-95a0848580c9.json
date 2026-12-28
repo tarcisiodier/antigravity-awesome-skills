@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fec6764d-8929-4c6e-a1d8-95a0848580c9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/editorial-academic-slides",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/editorial-academic-slides",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

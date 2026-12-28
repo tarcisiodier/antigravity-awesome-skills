@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "78f8bd8a-26a0-4cef-9b97-a0b2adc3608f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/team-collaboration-issue",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/team-collaboration-issue",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

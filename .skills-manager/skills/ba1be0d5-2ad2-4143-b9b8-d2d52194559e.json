@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ba1be0d5-2ad2-4143-b9b8-d2d52194559e",
+  "path": "skills/asset-it-management",
+  "path_key": "skills/asset-it-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

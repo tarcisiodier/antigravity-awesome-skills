@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0d126b68-c716-4be2-95d4-8274d04892fe",
+  "path": "plugins/agentic-awesome-skills/skills/gamedev-router",
+  "path_key": "plugins/agentic-awesome-skills/skills/gamedev-router",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c14e1062-f423-48af-bfb8-07b810e7d9b9",
+  "path": "skills/find-animation-opportunities",
+  "path_key": "skills/find-animation-opportunities",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

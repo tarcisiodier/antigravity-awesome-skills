@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "86b4f7ab-2884-4959-990e-8753519f1f74",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hugging-face-model-trainer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hugging-face-model-trainer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

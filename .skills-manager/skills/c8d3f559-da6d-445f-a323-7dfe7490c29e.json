@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c8d3f559-da6d-445f-a323-7dfe7490c29e",
+  "path": "skills/data-structure-protocol",
+  "path_key": "skills/data-structure-protocol",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

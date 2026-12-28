@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a4a47933-0e7e-4087-a868-9ba3c463a7ed",
+  "path": "plugins/agentic-awesome-skills-claude/skills/repo-native-refactor",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/repo-native-refactor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

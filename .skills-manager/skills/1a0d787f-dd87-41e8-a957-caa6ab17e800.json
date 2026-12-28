@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1a0d787f-dd87-41e8-a957-caa6ab17e800",
+  "path": "skills/gh-review-requests",
+  "path_key": "skills/gh-review-requests",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

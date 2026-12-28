@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e9237656-5841-4a53-9fd4-399cee6f7607",
+  "path": "skills/startup-analyst",
+  "path_key": "skills/startup-analyst",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

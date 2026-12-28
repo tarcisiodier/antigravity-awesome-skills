@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "64d092f0-3245-4abb-8ca5-ac0eefa63ca7",
+  "path": "skills/system-prompt-lookup",
+  "path_key": "skills/system-prompt-lookup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

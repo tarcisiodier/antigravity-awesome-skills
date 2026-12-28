@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "546543b3-2422-41c6-9006-d05c8965d342",
+  "path": "plugins/agentic-awesome-skills/skills/n8n-error-handling",
+  "path_key": "plugins/agentic-awesome-skills/skills/n8n-error-handling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

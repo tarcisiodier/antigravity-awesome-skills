@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9ff8d57c-f45f-4056-8573-5539cf2702c1",
+  "path": "skills/proof-kb",
+  "path_key": "skills/proof-kb",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

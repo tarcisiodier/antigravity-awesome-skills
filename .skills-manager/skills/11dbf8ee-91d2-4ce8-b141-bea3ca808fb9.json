@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "11dbf8ee-91d2-4ce8-b141-bea3ca808fb9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/seo-cannibalization-detector",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/seo-cannibalization-detector",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

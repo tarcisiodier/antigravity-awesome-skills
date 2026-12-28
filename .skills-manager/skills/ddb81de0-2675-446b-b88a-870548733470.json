@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ddb81de0-2675-446b-b88a-870548733470",
+  "path": "plugins/agentic-awesome-skills/skills/goal-instruction-writer",
+  "path_key": "plugins/agentic-awesome-skills/skills/goal-instruction-writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

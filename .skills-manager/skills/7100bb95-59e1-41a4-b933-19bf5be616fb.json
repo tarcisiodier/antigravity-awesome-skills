@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7100bb95-59e1-41a4-b933-19bf5be616fb",
+  "path": "plugins/agentic-awesome-skills-claude/skills/nextjs-supabase-auth",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/nextjs-supabase-auth",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

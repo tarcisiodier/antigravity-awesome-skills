@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "90319a40-f128-4146-94c5-28f050c1f6d2",
+  "path": "skills/c4-component",
+  "path_key": "skills/c4-component",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

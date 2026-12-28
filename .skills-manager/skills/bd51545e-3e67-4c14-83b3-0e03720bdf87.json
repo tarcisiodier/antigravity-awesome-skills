@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bd51545e-3e67-4c14-83b3-0e03720bdf87",
+  "path": "skills/long-tail-keyword-generator",
+  "path_key": "skills/long-tail-keyword-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

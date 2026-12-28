@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aa0a6ede-f37b-410d-8a98-f02cc6d40487",
+  "path": "plugins/agentic-awesome-skills/skills/geminiignore-finops",
+  "path_key": "plugins/agentic-awesome-skills/skills/geminiignore-finops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

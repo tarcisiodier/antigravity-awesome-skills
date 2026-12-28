@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1a6f2f46-a0e2-49fe-845b-e8ba33dcf686",
+  "path": "skills/markstream-migration",
+  "path_key": "skills/markstream-migration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

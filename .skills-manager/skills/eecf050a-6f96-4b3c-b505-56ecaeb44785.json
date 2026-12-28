@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eecf050a-6f96-4b3c-b505-56ecaeb44785",
+  "path": "plugins/agentic-awesome-skills-claude/skills/assembly-instructions",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/assembly-instructions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

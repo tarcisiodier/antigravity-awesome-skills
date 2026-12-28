@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cddb97bc-8042-4296-b752-c19f0dfb5116",
+  "path": "skills/task-intelligence",
+  "path_key": "skills/task-intelligence",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

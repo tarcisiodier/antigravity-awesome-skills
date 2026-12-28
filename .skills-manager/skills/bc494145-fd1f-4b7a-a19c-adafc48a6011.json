@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bc494145-fd1f-4b7a-a19c-adafc48a6011",
+  "path": "skills/postmark-automation",
+  "path_key": "skills/postmark-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

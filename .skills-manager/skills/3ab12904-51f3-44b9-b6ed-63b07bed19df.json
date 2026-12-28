@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3ab12904-51f3-44b9-b6ed-63b07bed19df",
+  "path": "plugins/agentic-awesome-skills-claude/skills/browser-dst-fold-check",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/browser-dst-fold-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

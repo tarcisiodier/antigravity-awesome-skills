@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "df62d07f-b1af-4b17-b8bc-25e6fd82d33f",
+  "path": "plugins/agentic-awesome-skills/skills/blender-fantasy-worlds",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-fantasy-worlds",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

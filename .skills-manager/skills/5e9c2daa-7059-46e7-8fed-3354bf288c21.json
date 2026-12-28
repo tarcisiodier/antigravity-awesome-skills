@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5e9c2daa-7059-46e7-8fed-3354bf288c21",
+  "path": "plugins/agentic-awesome-skills/skills/family-health-analyzer",
+  "path_key": "plugins/agentic-awesome-skills/skills/family-health-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

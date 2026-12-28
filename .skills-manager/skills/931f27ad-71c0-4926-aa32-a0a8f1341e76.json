@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "931f27ad-71c0-4926-aa32-a0a8f1341e76",
+  "path": "plugins/agentic-awesome-skills/skills/azure-storage-queue-rust",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-storage-queue-rust",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

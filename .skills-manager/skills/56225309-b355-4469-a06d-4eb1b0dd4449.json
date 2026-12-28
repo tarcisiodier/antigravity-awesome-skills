@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "56225309-b355-4469-a06d-4eb1b0dd4449",
+  "path": "plugins/agentic-awesome-skills/skills/dbos-golang",
+  "path_key": "plugins/agentic-awesome-skills/skills/dbos-golang",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

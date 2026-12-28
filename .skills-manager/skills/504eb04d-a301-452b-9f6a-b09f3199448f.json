@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "504eb04d-a301-452b-9f6a-b09f3199448f",
+  "path": "plugins/agentic-awesome-skills/skills/azure-microsoft-playwright-testing-ts",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-microsoft-playwright-testing-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

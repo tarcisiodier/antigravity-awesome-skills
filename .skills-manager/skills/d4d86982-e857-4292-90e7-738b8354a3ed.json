@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d4d86982-e857-4292-90e7-738b8354a3ed",
+  "path": "plugins/agentic-awesome-skills-claude/skills/taskade-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/taskade-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ae314290-39ad-4210-8592-577e1615f932",
+  "path": "skills/ledger-tasks-yylo",
+  "path_key": "skills/ledger-tasks-yylo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

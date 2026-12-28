@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1e0f9350-1f65-4446-830c-1bc07be13aa0",
+  "path": "skills/card-game",
+  "path_key": "skills/card-game",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

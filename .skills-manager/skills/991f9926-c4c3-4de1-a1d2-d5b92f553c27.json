@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "991f9926-c4c3-4de1-a1d2-d5b92f553c27",
+  "path": "plugins/agentic-bundle-aas-python-api-builder/skills/async-python-patterns",
+  "path_key": "plugins/agentic-bundle-aas-python-api-builder/skills/async-python-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

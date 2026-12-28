@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1ce5fbdd-3312-4cb5-8c4f-303b7e20ba1e",
+  "path": "skills/youtube-full",
+  "path_key": "skills/youtube-full",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

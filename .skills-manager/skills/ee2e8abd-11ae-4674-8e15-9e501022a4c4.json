@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ee2e8abd-11ae-4674-8e15-9e501022a4c4",
+  "path": "plugins/agentic-awesome-skills/skills/odoo-xml-views-builder",
+  "path_key": "plugins/agentic-awesome-skills/skills/odoo-xml-views-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

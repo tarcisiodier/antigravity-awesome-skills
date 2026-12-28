@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "64c0224e-f80a-4e2c-9ad9-2effb9915daf",
+  "path": "plugins/agentic-awesome-skills-claude/skills/web-access",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/web-access",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

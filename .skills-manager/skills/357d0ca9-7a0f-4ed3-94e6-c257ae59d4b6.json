@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "357d0ca9-7a0f-4ed3-94e6-c257ae59d4b6",
+  "path": "skills/cross-platform-contract-propagation-audit",
+  "path_key": "skills/cross-platform-contract-propagation-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

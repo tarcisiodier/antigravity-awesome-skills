@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "584c9e00-a906-4c86-bbb2-2ceb5f444dbc",
+  "path": "plugins/agentic-awesome-skills/skills/logic-locate",
+  "path_key": "plugins/agentic-awesome-skills/skills/logic-locate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

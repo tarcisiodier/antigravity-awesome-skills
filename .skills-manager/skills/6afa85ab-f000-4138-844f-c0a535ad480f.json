@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6afa85ab-f000-4138-844f-c0a535ad480f",
+  "path": "plugins/aasb-design-how/skills/design-how-make-motion",
+  "path_key": "plugins/aasb-design-how/skills/design-how-make-motion",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

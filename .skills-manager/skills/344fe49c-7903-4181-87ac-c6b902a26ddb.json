@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "344fe49c-7903-4181-87ac-c6b902a26ddb",
+  "path": "skills/blender-procedural-modeling",
+  "path_key": "skills/blender-procedural-modeling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

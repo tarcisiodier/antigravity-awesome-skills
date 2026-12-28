@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1b828f5f-4b0c-42de-8b68-af37686ba36a",
+  "path": "skills/react-flow-architect",
+  "path_key": "skills/react-flow-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

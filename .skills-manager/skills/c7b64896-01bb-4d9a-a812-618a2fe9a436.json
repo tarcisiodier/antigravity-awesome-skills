@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c7b64896-01bb-4d9a-a812-618a2fe9a436",
+  "path": "plugins/agentic-awesome-skills-claude/skills/appium-skill",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/appium-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

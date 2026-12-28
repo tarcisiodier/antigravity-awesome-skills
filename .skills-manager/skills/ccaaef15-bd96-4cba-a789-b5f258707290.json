@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ccaaef15-bd96-4cba-a789-b5f258707290",
+  "path": "skills/uiverify-triage-visual-changes",
+  "path_key": "skills/uiverify-triage-visual-changes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

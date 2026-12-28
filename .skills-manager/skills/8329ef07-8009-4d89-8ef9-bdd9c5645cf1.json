@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8329ef07-8009-4d89-8ef9-bdd9c5645cf1",
+  "path": "plugins/agentic-awesome-skills/skills/turborepo-caching",
+  "path_key": "plugins/agentic-awesome-skills/skills/turborepo-caching",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

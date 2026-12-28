@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ee141ef3-1cd8-4033-8d3a-d9eb22141c93",
+  "path": "plugins/agentic-awesome-skills-claude/skills/better-accessibility",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/better-accessibility",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

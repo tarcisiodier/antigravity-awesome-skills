@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "71498b3b-db80-4459-ab4b-ec860828920f",
+  "path": "plugins/agentic-awesome-skills/skills/twilio-communications",
+  "path_key": "plugins/agentic-awesome-skills/skills/twilio-communications",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

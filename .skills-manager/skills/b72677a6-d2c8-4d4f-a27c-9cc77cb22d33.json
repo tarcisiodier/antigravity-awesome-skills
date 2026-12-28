@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b72677a6-d2c8-4d4f-a27c-9cc77cb22d33",
+  "path": "plugins/agentic-bundle-aas-data-analytics/skills/startup-metrics-framework",
+  "path_key": "plugins/agentic-bundle-aas-data-analytics/skills/startup-metrics-framework",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

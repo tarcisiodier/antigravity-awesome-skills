@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ec605954-16b1-42e9-a120-952d69ada847",
+  "path": "plugins/aasb-aas-marketing-seo-growth/skills/programmatic-seo",
+  "path_key": "plugins/aasb-aas-marketing-seo-growth/skills/programmatic-seo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

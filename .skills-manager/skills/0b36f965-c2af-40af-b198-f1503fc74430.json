@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0b36f965-c2af-40af-b198-f1503fc74430",
+  "path": "plugins/agentic-awesome-skills-claude/skills/speckit-updater",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/speckit-updater",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

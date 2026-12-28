@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c1b25ac6-bf63-4a11-8677-f3e96c2cc0be",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ui-states",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ui-states",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

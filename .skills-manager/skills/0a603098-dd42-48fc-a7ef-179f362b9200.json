@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0a603098-dd42-48fc-a7ef-179f362b9200",
+  "path": "skills/blender-director",
+  "path_key": "skills/blender-director",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

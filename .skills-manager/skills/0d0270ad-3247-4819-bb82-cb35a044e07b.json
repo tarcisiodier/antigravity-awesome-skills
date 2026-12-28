@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0d0270ad-3247-4819-bb82-cb35a044e07b",
+  "path": "skills/manim",
+  "path_key": "skills/manim",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

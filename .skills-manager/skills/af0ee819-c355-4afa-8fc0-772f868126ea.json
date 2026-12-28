@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "af0ee819-c355-4afa-8fc0-772f868126ea",
+  "path": "plugins/agentic-awesome-skills/skills/rust-cargo-package-verification",
+  "path_key": "plugins/agentic-awesome-skills/skills/rust-cargo-package-verification",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

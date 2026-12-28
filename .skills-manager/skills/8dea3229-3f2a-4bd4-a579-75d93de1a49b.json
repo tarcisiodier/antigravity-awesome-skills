@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8dea3229-3f2a-4bd4-a579-75d93de1a49b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/nsfw-ai-spicyapi",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/nsfw-ai-spicyapi",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

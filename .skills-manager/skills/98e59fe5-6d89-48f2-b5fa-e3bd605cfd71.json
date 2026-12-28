@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "98e59fe5-6d89-48f2-b5fa-e3bd605cfd71",
+  "path": "skills/rust-tower-service-readiness",
+  "path_key": "skills/rust-tower-service-readiness",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

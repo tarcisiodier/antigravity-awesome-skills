@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "516ff6fa-28d1-4eb5-8f57-7ec214afcf13",
+  "path": "skills/clarvia-aeo-check",
+  "path_key": "skills/clarvia-aeo-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1dc635be-161f-4ce4-b62c-5470f28ac18a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/apify-linkedin-jobs-scraper",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/apify-linkedin-jobs-scraper",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

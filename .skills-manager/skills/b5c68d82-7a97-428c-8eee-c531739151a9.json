@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b5c68d82-7a97-428c-8eee-c531739151a9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/flight-deck",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/flight-deck",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

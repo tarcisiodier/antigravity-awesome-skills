@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "db350b00-a540-4813-8014-a32133610ab3",
+  "path": "plugins/agentic-awesome-skills/skills/seo-content-refresher",
+  "path_key": "plugins/agentic-awesome-skills/skills/seo-content-refresher",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

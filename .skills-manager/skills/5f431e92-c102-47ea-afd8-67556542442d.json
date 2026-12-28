@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5f431e92-c102-47ea-afd8-67556542442d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/client-revisions",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/client-revisions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

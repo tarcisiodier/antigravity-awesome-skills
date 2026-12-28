@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c67f6f3e-0c95-475b-926e-cf8f9916820c",
+  "path": "plugins/agentic-awesome-skills/skills/eu-einvoicing-en16931-compliance",
+  "path_key": "plugins/agentic-awesome-skills/skills/eu-einvoicing-en16931-compliance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "162f3a39-0fbd-4cb6-9af9-6854b021fcea",
+  "path": "plugins/aasb-aas-marketing-seo-growth/skills/seo-fundamentals",
+  "path_key": "plugins/aasb-aas-marketing-seo-growth/skills/seo-fundamentals",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

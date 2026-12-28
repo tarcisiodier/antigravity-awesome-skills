@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b2e963d2-8879-49c7-bbd7-aeb28407b3ec",
+  "path": "plugins/agentic-awesome-skills/skills/awesome-video",
+  "path_key": "plugins/agentic-awesome-skills/skills/awesome-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

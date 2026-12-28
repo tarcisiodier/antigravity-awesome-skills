@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f8d6803c-e33b-4387-bedf-2f81335db3ad",
+  "path": "plugins/agentic-awesome-skills/skills/hunt-forgot-password",
+  "path_key": "plugins/agentic-awesome-skills/skills/hunt-forgot-password",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "41ebe419-96f8-483d-922c-04f97d14b5a1",
+  "path": "plugins/agentic-awesome-skills/skills/youtube-seo",
+  "path_key": "plugins/agentic-awesome-skills/skills/youtube-seo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

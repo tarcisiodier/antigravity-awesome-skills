@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6b8f3e9f-4c4e-4e54-811c-eb1a73e1f1f1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-hd-2d-style",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-hd-2d-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

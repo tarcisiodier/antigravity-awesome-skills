@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3845e2ce-a77a-43c3-ba77-cb029a14f660",
+  "path": "skills/parrotrank",
+  "path_key": "skills/parrotrank",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

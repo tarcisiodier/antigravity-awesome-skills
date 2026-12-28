@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6365fa58-ed22-49a7-8a95-c2c182d528f7",
+  "path": "plugins/agentic-awesome-skills-claude/skills/python-development",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/python-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

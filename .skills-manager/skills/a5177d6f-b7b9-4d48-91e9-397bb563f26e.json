@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a5177d6f-b7b9-4d48-91e9-397bb563f26e",
+  "path": "plugins/agentic-awesome-skills/skills/linkdigest-social-link-reader",
+  "path_key": "plugins/agentic-awesome-skills/skills/linkdigest-social-link-reader",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

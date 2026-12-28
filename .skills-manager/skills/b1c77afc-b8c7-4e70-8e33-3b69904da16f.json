@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b1c77afc-b8c7-4e70-8e33-3b69904da16f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/vibe-security-guard",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/vibe-security-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

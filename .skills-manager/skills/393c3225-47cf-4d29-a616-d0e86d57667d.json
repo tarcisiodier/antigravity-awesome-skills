@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "393c3225-47cf-4d29-a616-d0e86d57667d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/applicationinsights-web-ts",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/applicationinsights-web-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

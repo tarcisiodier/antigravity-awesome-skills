@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6f839a8a-8cf8-441f-8402-d0ddb16f6d0c",
+  "path": "skills/access-matrix",
+  "path_key": "skills/access-matrix",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c79e68f7-2531-4f15-a652-18fa2899457c",
+  "path": "skills/senior-frontend",
+  "path_key": "skills/senior-frontend",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

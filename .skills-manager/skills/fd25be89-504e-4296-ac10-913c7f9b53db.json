@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fd25be89-504e-4296-ac10-913c7f9b53db",
+  "path": "skills/gltf-extension-consumer-compatibility-review",
+  "path_key": "skills/gltf-extension-consumer-compatibility-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8be4d1a9-bf8a-4241-98b7-57d02eff0600",
+  "path": "skills/ssh-configuration",
+  "path_key": "skills/ssh-configuration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

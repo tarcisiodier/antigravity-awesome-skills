@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "385149f2-81df-4189-8acb-52797481dd79",
+  "path": "skills/cucumber-skill",
+  "path_key": "skills/cucumber-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

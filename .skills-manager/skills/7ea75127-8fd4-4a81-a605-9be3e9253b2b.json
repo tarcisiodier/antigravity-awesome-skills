@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7ea75127-8fd4-4a81-a605-9be3e9253b2b",
+  "path": "skills/ocfl-inventory-content-manifest-audit",
+  "path_key": "skills/ocfl-inventory-content-manifest-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

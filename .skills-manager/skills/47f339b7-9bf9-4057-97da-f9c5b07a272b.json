@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "47f339b7-9bf9-4057-97da-f9c5b07a272b",
+  "path": "plugins/agentic-awesome-skills/skills/yann-lecun-filosofia",
+  "path_key": "plugins/agentic-awesome-skills/skills/yann-lecun-filosofia",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

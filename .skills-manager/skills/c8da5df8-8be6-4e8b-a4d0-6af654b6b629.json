@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c8da5df8-8be6-4e8b-a4d0-6af654b6b629",
+  "path": "plugins/agentic-awesome-skills/skills/sqlite-development",
+  "path_key": "plugins/agentic-awesome-skills/skills/sqlite-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

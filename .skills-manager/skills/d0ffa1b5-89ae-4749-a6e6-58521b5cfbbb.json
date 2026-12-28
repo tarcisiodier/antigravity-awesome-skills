@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d0ffa1b5-89ae-4749-a6e6-58521b5cfbbb",
+  "path": "skills/gh-image",
+  "path_key": "skills/gh-image",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

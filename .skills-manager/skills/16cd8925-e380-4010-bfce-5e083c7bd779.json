@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "16cd8925-e380-4010-bfce-5e083c7bd779",
+  "path": "plugins/agentic-awesome-skills-claude/skills/sexual-health-analyzer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/sexual-health-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

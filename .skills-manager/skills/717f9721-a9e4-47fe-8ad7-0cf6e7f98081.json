@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "717f9721-a9e4-47fe-8ad7-0cf6e7f98081",
+  "path": "plugins/agentic-awesome-skills/skills/remotion-studio",
+  "path_key": "plugins/agentic-awesome-skills/skills/remotion-studio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

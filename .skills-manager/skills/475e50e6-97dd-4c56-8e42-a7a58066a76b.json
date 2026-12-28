@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "475e50e6-97dd-4c56-8e42-a7a58066a76b",
+  "path": "skills/azure-eventhub-rust",
+  "path_key": "skills/azure-eventhub-rust",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "509712cc-7826-419f-9045-903a0e3b829e",
+  "path": "plugins/agentic-awesome-skills/skills/cc-skill-continuous-learning",
+  "path_key": "plugins/agentic-awesome-skills/skills/cc-skill-continuous-learning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

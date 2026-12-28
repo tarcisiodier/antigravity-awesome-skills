@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1b10fe7f-b1fb-40bf-8cc6-b4ddf1f0a774",
+  "path": "skills/clearstream-sec-edgar-xbrl",
+  "path_key": "skills/clearstream-sec-edgar-xbrl",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

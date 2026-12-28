@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "247f0a99-d50e-445f-bd85-c773ad9449fb",
+  "path": "plugins/agentic-bundle-aas-ai-product-evaluation-ops/skills/agent-evaluation",
+  "path_key": "plugins/agentic-bundle-aas-ai-product-evaluation-ops/skills/agent-evaluation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

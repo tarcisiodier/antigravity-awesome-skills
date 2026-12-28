@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f36c3b2a-75e5-438f-b1dc-ee845d839963",
+  "path": "skills/performance-optimization",
+  "path_key": "skills/performance-optimization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

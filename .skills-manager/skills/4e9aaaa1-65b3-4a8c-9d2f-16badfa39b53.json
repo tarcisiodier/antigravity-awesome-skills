@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4e9aaaa1-65b3-4a8c-9d2f-16badfa39b53",
+  "path": "plugins/agentic-bundle-essentials/skills/git-pushing",
+  "path_key": "plugins/agentic-bundle-essentials/skills/git-pushing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

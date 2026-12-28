@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dc68aaa1-e808-43ea-ac92-33c775988f92",
+  "path": "plugins/agentic-awesome-skills/skills/hyperframes-registry",
+  "path_key": "plugins/agentic-awesome-skills/skills/hyperframes-registry",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

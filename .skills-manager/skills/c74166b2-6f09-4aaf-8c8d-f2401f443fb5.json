@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c74166b2-6f09-4aaf-8c8d-f2401f443fb5",
+  "path": "plugins/agentic-awesome-skills/skills/pypict-skill",
+  "path_key": "plugins/agentic-awesome-skills/skills/pypict-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

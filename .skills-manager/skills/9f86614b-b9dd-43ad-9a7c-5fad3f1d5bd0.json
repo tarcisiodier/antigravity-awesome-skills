@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9f86614b-b9dd-43ad-9a7c-5fad3f1d5bd0",
+  "path": "skills/puzzle-activity-planner",
+  "path_key": "skills/puzzle-activity-planner",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7b09f2ba-fa29-4bbe-af78-c5490415f9e6",
+  "path": "skills/neon-ai-gateway",
+  "path_key": "skills/neon-ai-gateway",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

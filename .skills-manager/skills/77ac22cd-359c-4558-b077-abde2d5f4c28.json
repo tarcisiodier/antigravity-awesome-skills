@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "77ac22cd-359c-4558-b077-abde2d5f4c28",
+  "path": "skills/data-engineering-data-pipeline",
+  "path_key": "skills/data-engineering-data-pipeline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

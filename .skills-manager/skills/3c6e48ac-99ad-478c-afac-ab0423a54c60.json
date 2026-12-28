@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3c6e48ac-99ad-478c-afac-ab0423a54c60",
+  "path": "skills/ui-score",
+  "path_key": "skills/ui-score",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

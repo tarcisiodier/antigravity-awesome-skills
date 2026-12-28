@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0020c770-d16e-43ef-a075-12e1d59008e5",
+  "path": "plugins/agentic-awesome-skills/skills/pygame-core",
+  "path_key": "plugins/agentic-awesome-skills/skills/pygame-core",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

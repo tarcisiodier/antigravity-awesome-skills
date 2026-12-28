@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "88bb3728-5816-4a16-b3e8-175c77f2ea34",
+  "path": "plugins/aasb-skill-author/skills/verification-before-completion",
+  "path_key": "plugins/aasb-skill-author/skills/verification-before-completion",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

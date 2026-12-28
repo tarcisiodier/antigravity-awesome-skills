@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "52a43faf-ea01-4e9b-b8ea-8a12ce77751e",
+  "path": "skills/scribiz",
+  "path_key": "skills/scribiz",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

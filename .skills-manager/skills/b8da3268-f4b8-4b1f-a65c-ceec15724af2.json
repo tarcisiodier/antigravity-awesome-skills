@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b8da3268-f4b8-4b1f-a65c-ceec15724af2",
+  "path": "plugins/agentic-awesome-skills/skills/frame-capture",
+  "path_key": "plugins/agentic-awesome-skills/skills/frame-capture",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

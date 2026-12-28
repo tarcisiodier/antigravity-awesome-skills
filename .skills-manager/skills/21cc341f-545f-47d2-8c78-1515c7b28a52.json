@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "21cc341f-545f-47d2-8c78-1515c7b28a52",
+  "path": "skills/git-sync-push",
+  "path_key": "skills/git-sync-push",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

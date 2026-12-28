@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b0cb2635-0169-46d6-b108-7374631fa153",
+  "path": "plugins/aasb-aas-documents-presentations/skills/doc-coauthoring",
+  "path_key": "plugins/aasb-aas-documents-presentations/skills/doc-coauthoring",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

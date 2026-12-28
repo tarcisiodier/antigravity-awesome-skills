@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "71727f84-840d-4200-80c5-3aab0e8ad6fd",
+  "path": "skills/constant-time-analysis",
+  "path_key": "skills/constant-time-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7ea3e020-6f40-4cd9-98ee-dffdd9ce635f",
+  "path": "skills/dropthehassle-publish",
+  "path_key": "skills/dropthehassle-publish",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

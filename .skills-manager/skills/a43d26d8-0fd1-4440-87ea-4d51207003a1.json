@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a43d26d8-0fd1-4440-87ea-4d51207003a1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/terraform-azure",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/terraform-azure",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

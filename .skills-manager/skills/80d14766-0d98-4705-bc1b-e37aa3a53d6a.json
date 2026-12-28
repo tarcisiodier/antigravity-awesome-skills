@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "80d14766-0d98-4705-bc1b-e37aa3a53d6a",
+  "path": "skills/full-stack-orchestration-full-stack-feature",
+  "path_key": "skills/full-stack-orchestration-full-stack-feature",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

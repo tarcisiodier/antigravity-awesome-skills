@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ff611715-2e82-4151-adb2-f28dfb201672",
+  "path": "plugins/agentic-awesome-skills/skills/event-store-design",
+  "path_key": "plugins/agentic-awesome-skills/skills/event-store-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

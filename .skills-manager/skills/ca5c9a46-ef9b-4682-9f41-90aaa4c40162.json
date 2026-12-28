@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ca5c9a46-ef9b-4682-9f41-90aaa4c40162",
+  "path": "skills/sendgrid-automation",
+  "path_key": "skills/sendgrid-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

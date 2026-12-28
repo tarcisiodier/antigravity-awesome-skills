@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f52f1689-11d4-4624-9c13-3a9f8c56725e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/code-refactoring-refactor-clean",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/code-refactoring-refactor-clean",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

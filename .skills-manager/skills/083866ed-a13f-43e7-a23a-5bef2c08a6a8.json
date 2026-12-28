@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "083866ed-a13f-43e7-a23a-5bef2c08a6a8",
+  "path": "skills/geopackage-geometry-envelope-audit",
+  "path_key": "skills/geopackage-geometry-envelope-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

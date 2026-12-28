@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b954c133-ed50-4bce-8460-0e5a28cf51a3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-hand-painted-style",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-hand-painted-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

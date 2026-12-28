@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b149216c-ae75-4153-b90c-9df1e15becf2",
+  "path": "plugins/aasb-oss-maintainer/skills/create-branch",
+  "path_key": "plugins/aasb-oss-maintainer/skills/create-branch",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

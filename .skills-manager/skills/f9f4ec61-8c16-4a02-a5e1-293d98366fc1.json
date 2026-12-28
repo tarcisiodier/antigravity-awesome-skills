@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f9f4ec61-8c16-4a02-a5e1-293d98366fc1",
+  "path": "skills/design-it/floating-ui",
+  "path_key": "skills/design-it/floating-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

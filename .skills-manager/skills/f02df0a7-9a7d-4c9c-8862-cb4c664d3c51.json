@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f02df0a7-9a7d-4c9c-8862-cb4c664d3c51",
+  "path": "plugins/agentic-awesome-skills/skills/geo-compare",
+  "path_key": "plugins/agentic-awesome-skills/skills/geo-compare",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

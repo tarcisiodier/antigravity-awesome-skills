@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "676b2c9c-4741-4b77-98b1-3c7b9ca9d175",
+  "path": "skills/swift-concurrency-expert",
+  "path_key": "skills/swift-concurrency-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

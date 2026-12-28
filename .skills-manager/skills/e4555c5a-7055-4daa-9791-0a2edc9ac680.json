@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e4555c5a-7055-4daa-9791-0a2edc9ac680",
+  "path": "plugins/agentic-awesome-skills/skills/apify-brand-reputation-monitoring",
+  "path_key": "plugins/agentic-awesome-skills/skills/apify-brand-reputation-monitoring",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cd20ee61-470c-4d7c-b8db-6aa60c7a27de",
+  "path": "skills/xlsx-formula-cache-verification",
+  "path_key": "skills/xlsx-formula-cache-verification",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

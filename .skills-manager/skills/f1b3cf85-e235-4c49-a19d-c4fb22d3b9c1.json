@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f1b3cf85-e235-4c49-a19d-c4fb22d3b9c1",
+  "path": "plugins/aasb-aas-mobile-app-builder/skills/ios-developer",
+  "path_key": "plugins/aasb-aas-mobile-app-builder/skills/ios-developer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

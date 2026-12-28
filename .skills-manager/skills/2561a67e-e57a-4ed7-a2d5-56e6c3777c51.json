@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2561a67e-e57a-4ed7-a2d5-56e6c3777c51",
+  "path": "skills/blender-creature-artist",
+  "path_key": "skills/blender-creature-artist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5a756397-60f1-4f43-9fad-d58772df0da2",
+  "path": "plugins/agentic-bundle-aas-api-platform-builder/skills/deprecation-and-migration",
+  "path_key": "plugins/agentic-bundle-aas-api-platform-builder/skills/deprecation-and-migration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

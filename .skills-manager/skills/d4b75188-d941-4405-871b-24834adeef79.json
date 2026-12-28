@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d4b75188-d941-4405-871b-24834adeef79",
+  "path": "skills/device-frames",
+  "path_key": "skills/device-frames",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

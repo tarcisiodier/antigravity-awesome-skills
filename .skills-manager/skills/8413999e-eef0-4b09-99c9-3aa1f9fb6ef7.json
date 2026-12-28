@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8413999e-eef0-4b09-99c9-3aa1f9fb6ef7",
+  "path": "skills/ldraw-suspension-steering",
+  "path_key": "skills/ldraw-suspension-steering",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

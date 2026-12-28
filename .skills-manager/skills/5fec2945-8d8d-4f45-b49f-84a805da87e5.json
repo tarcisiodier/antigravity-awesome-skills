@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5fec2945-8d8d-4f45-b49f-84a805da87e5",
+  "path": "plugins/agentic-awesome-skills/skills/hasdata-cli",
+  "path_key": "plugins/agentic-awesome-skills/skills/hasdata-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

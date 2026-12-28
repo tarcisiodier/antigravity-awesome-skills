@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bc821128-d479-491b-a619-8f801acfc8fa",
+  "path": "skills/openclips-video-ads",
+  "path_key": "skills/openclips-video-ads",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

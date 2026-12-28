@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a80c3045-8224-48d4-9e85-8bbd378fc9ac",
+  "path": "skills/machine-learning-ops-ml-pipeline",
+  "path_key": "skills/machine-learning-ops-ml-pipeline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

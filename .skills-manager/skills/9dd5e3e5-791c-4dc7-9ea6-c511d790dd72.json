@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9dd5e3e5-791c-4dc7-9ea6-c511d790dd72",
+  "path": "skills/market-sizing-analysis",
+  "path_key": "skills/market-sizing-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

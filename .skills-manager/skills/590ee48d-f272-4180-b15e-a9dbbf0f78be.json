@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "590ee48d-f272-4180-b15e-a9dbbf0f78be",
+  "path": "plugins/agentic-awesome-skills-claude/skills/gh-prloop",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/gh-prloop",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

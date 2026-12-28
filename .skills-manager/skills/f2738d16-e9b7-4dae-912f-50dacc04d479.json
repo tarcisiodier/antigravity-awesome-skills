@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f2738d16-e9b7-4dae-912f-50dacc04d479",
+  "path": "skills/geo-citability",
+  "path_key": "skills/geo-citability",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

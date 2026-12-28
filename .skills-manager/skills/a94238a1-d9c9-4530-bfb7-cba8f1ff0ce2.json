@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a94238a1-d9c9-4530-bfb7-cba8f1ff0ce2",
+  "path": "plugins/agentic-awesome-skills-claude/skills/drizzle-orm-expert",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/drizzle-orm-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

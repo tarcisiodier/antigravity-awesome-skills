@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "69cf8ac7-ec45-4cca-855b-c81695d1e0cf",
+  "path": "skills/azure-ai-language-conversations-py",
+  "path_key": "skills/azure-ai-language-conversations-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cf354244-56e0-4566-9122-8806abd26444",
+  "path": "skills/competitor-summary-report-creator",
+  "path_key": "skills/competitor-summary-report-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

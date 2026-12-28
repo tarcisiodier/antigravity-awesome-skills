@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "daefe6e0-de25-4462-9776-18197ad299dd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/debugging-toolkit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/debugging-toolkit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

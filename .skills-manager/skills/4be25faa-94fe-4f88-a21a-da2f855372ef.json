@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4be25faa-94fe-4f88-a21a-da2f855372ef",
+  "path": "plugins/agentic-awesome-skills/skills/ask-questions-if-underspecified",
+  "path_key": "plugins/agentic-awesome-skills/skills/ask-questions-if-underspecified",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

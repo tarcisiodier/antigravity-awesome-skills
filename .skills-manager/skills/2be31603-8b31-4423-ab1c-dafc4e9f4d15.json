@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2be31603-8b31-4423-ab1c-dafc4e9f4d15",
+  "path": "plugins/agentic-awesome-skills-claude/skills/godot-tilemap",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/godot-tilemap",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "91b901f6-827b-426b-a737-f3ec45956879",
+  "path": "plugins/agentic-awesome-skills-claude/skills/pro-launch",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/pro-launch",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

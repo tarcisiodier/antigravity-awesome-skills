@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "23ca5685-8c0d-4dad-9287-ae7b8ea21e54",
+  "path": "skills/comprehensive-review-full-review",
+  "path_key": "skills/comprehensive-review-full-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

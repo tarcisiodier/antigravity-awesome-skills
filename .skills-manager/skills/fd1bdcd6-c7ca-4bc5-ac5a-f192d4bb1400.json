@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fd1bdcd6-c7ca-4bc5-ac5a-f192d4bb1400",
+  "path": "plugins/agentic-awesome-skills-claude/skills/motion-canvas",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/motion-canvas",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

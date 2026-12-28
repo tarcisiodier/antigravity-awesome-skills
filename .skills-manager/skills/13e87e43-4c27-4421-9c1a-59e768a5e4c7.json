@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "13e87e43-4c27-4421-9c1a-59e768a5e4c7",
+  "path": "plugins/agentic-awesome-skills-claude/skills/alpha-cutout",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/alpha-cutout",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

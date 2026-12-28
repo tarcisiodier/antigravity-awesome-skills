@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "33002961-658b-4b30-8a15-3212b732473a",
+  "path": "skills/hunt-k8s",
+  "path_key": "skills/hunt-k8s",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

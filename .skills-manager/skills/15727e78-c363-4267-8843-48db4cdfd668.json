@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "15727e78-c363-4267-8843-48db4cdfd668",
+  "path": "plugins/aasb-aas-devops-cloud/skills/docker-expert",
+  "path_key": "plugins/aasb-aas-devops-cloud/skills/docker-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

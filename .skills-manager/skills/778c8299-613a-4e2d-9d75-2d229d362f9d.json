@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "778c8299-613a-4e2d-9d75-2d229d362f9d",
+  "path": "skills/alpha-vantage",
+  "path_key": "skills/alpha-vantage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6f65f4b6-2cc0-4df9-8b8d-03bc75a0177a",
+  "path": "skills/incident-management",
+  "path_key": "skills/incident-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

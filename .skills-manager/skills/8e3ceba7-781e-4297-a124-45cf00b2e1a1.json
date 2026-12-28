@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8e3ceba7-781e-4297-a124-45cf00b2e1a1",
+  "path": "skills/web3-transaction-relayer-pool",
+  "path_key": "skills/web3-transaction-relayer-pool",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

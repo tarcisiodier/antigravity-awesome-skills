@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bc4c943b-463f-424a-afcd-086b9d0baddd",
+  "path": "skills/mesh-memory",
+  "path_key": "skills/mesh-memory",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

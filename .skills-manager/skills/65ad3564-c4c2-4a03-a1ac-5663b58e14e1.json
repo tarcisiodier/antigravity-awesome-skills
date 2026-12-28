@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "65ad3564-c4c2-4a03-a1ac-5663b58e14e1",
+  "path": "plugins/agentic-awesome-skills/skills/loss-aversion-designer",
+  "path_key": "plugins/agentic-awesome-skills/skills/loss-aversion-designer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

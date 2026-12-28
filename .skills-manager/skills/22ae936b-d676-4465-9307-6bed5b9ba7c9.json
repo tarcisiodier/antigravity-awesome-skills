@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "22ae936b-d676-4465-9307-6bed5b9ba7c9",
+  "path": "plugins/agentic-awesome-skills/skills/three-session-setup",
+  "path_key": "plugins/agentic-awesome-skills/skills/three-session-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

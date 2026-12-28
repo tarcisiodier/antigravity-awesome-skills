@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "65519d8f-81b0-419f-b19d-491e7f4279e3",
+  "path": "skills/ai-native-cli",
+  "path_key": "skills/ai-native-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

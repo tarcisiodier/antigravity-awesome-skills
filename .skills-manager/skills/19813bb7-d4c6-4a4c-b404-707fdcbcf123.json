@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "19813bb7-d4c6-4a4c-b404-707fdcbcf123",
+  "path": "plugins/agentic-awesome-skills/skills/azure-storage-file-share-ts",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-storage-file-share-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

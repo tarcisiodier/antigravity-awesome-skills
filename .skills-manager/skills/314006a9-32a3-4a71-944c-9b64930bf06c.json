@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "314006a9-32a3-4a71-944c-9b64930bf06c",
+  "path": "plugins/agentic-bundle-aas-mobile-app-builder/skills/frontend-api-integration-patterns",
+  "path_key": "plugins/agentic-bundle-aas-mobile-app-builder/skills/frontend-api-integration-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

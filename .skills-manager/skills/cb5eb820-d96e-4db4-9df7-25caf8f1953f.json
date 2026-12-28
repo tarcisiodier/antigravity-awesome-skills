@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cb5eb820-d96e-4db4-9df7-25caf8f1953f",
+  "path": "skills/longbridge",
+  "path_key": "skills/longbridge",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

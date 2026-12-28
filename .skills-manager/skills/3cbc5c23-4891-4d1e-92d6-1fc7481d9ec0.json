@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3cbc5c23-4891-4d1e-92d6-1fc7481d9ec0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/tdd",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/tdd",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

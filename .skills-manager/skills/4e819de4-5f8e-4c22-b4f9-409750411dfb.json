@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4e819de4-5f8e-4c22-b4f9-409750411dfb",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-eventgrid-py",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-eventgrid-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

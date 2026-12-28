@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b13da8dc-a00c-4322-923b-35d6450ddbed",
+  "path": "skills/xarray-coordinate-alignment",
+  "path_key": "skills/xarray-coordinate-alignment",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "56be2aa1-8288-45b5-9818-b2806d657ef8",
+  "path": "plugins/agentic-awesome-skills/skills/stellar-multisig-threshold-coordinator",
+  "path_key": "plugins/agentic-awesome-skills/skills/stellar-multisig-threshold-coordinator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aafb98cc-46c7-4885-95ae-e828d1c08cf2",
+  "path": "plugins/agentic-awesome-skills-claude/skills/odoo-woocommerce-bridge",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/odoo-woocommerce-bridge",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

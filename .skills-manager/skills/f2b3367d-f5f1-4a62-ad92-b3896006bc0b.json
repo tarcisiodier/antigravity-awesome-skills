@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f2b3367d-f5f1-4a62-ad92-b3896006bc0b",
+  "path": "skills/css-custom-property-invalid-values",
+  "path_key": "skills/css-custom-property-invalid-values",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

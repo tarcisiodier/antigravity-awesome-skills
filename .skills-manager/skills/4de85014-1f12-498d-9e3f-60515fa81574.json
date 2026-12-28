@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4de85014-1f12-498d-9e3f-60515fa81574",
+  "path": "skills/hunt-cache-poison",
+  "path_key": "skills/hunt-cache-poison",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

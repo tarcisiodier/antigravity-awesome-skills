@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c51ed6a2-ea26-49ac-afb2-9b42497dc46e",
+  "path": "plugins/agentic-awesome-skills/skills/hunt-misc",
+  "path_key": "plugins/agentic-awesome-skills/skills/hunt-misc",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

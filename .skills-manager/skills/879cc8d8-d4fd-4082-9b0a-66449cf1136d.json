@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "879cc8d8-d4fd-4082-9b0a-66449cf1136d",
+  "path": "skills/context-driven-development",
+  "path_key": "skills/context-driven-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

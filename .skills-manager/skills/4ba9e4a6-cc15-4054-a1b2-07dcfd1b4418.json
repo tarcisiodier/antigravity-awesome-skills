@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4ba9e4a6-cc15-4054-a1b2-07dcfd1b4418",
+  "path": "skills/hunt-api-misconfig",
+  "path_key": "skills/hunt-api-misconfig",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

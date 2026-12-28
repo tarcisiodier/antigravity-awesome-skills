@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "96a45d97-0cdd-41a7-8423-f117624fd09f",
+  "path": "plugins/aasb-aas-devops-cloud/skills/azure-functions",
+  "path_key": "plugins/aasb-aas-devops-cloud/skills/azure-functions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

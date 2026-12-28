@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9a40d74e-abbb-4363-aa07-f99847e2ea9f",
+  "path": "plugins/aasb-aas-saas-launch-revenue/skills/seo-audit",
+  "path_key": "plugins/aasb-aas-saas-launch-revenue/skills/seo-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

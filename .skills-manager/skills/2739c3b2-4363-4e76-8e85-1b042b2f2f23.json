@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2739c3b2-4363-4e76-8e85-1b042b2f2f23",
+  "path": "skills/hr-pro",
+  "path_key": "skills/hr-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

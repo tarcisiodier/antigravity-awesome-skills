@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e39c6588-e275-44cc-bc7f-c7d9bef3c985",
+  "path": "skills/microsoft-teams-automation",
+  "path_key": "skills/microsoft-teams-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

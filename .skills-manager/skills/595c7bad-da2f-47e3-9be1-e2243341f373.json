@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "595c7bad-da2f-47e3-9be1-e2243341f373",
+  "path": "plugins/aasb-aas-python-api-builder/skills/pydantic-models-py",
+  "path_key": "plugins/aasb-aas-python-api-builder/skills/pydantic-models-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

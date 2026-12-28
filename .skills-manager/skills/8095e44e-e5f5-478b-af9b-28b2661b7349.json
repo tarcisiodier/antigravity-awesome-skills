@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8095e44e-e5f5-478b-af9b-28b2661b7349",
+  "path": "skills/scenepond-media",
+  "path_key": "skills/scenepond-media",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

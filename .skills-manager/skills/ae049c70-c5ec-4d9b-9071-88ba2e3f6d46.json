@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ae049c70-c5ec-4d9b-9071-88ba2e3f6d46",
+  "path": "plugins/agentic-awesome-skills-claude/skills/logistics-exception-management",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/logistics-exception-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

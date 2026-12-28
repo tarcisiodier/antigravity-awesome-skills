@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "af48177d-2453-47ec-a503-575cf22cd231",
+  "path": "plugins/agentic-awesome-skills/skills/error-diagnostics-error-trace",
+  "path_key": "plugins/agentic-awesome-skills/skills/error-diagnostics-error-trace",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "11c8952c-a778-4051-810b-9908499fbfae",
+  "path": "skills/leadsets-decision-makers",
+  "path_key": "skills/leadsets-decision-makers",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

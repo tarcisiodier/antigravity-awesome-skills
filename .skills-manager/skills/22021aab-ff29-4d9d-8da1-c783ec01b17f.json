@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "22021aab-ff29-4d9d-8da1-c783ec01b17f",
+  "path": "plugins/agentic-awesome-skills/skills/boring-marketing-google-ads-tracking",
+  "path_key": "plugins/agentic-awesome-skills/skills/boring-marketing-google-ads-tracking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

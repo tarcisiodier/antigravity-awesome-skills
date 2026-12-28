@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "22a41c5b-35a7-4b4f-b704-73cdc9f1baa4",
+  "path": "plugins/agentic-awesome-skills/skills/hunt-ssrf",
+  "path_key": "plugins/agentic-awesome-skills/skills/hunt-ssrf",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

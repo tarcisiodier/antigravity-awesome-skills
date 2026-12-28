@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7ad4f365-0aa9-448d-9e94-c31483f9d29e",
+  "path": "skills/super-code/swift",
+  "path_key": "skills/super-code/swift",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

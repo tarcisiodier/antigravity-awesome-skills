@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fefd8b0b-598f-49bb-9658-085142539313",
+  "path": "skills/nodejs-best-practices",
+  "path_key": "skills/nodejs-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

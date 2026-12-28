@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f6ddb9e4-0a31-4306-ac0b-9924a4767df4",
+  "path": "skills/design-it/high-contrast",
+  "path_key": "skills/design-it/high-contrast",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8bc105bc-0b3a-4a02-8e6a-7e3cc880a9c3",
+  "path": "plugins/agentic-awesome-skills/skills/icalendar-recurrence-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/icalendar-recurrence-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "617a9a4a-71e8-48c8-9324-dcb2d7ff296d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/product-engineering-retro",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/product-engineering-retro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

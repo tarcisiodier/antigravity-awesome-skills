@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c7fddaeb-71d2-4a75-ae8d-4b7b74ede696",
+  "path": "plugins/agentic-awesome-skills/skills/changelog-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/changelog-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0a4d0637-bf87-4e9b-9e0f-11b1c5a9bfbd",
+  "path": "skills/chatexport-need-miner",
+  "path_key": "skills/chatexport-need-miner",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

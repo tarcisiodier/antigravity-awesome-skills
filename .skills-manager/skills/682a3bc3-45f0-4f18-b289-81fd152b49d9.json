@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "682a3bc3-45f0-4f18-b289-81fd152b49d9",
+  "path": "plugins/agentic-awesome-skills/skills/ai-code-review-triage",
+  "path_key": "plugins/agentic-awesome-skills/skills/ai-code-review-triage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

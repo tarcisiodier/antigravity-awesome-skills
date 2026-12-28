@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ec25f01b-56c4-47df-b81a-0aa3d526cb43",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-keyvault-keys-rust",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-keyvault-keys-rust",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

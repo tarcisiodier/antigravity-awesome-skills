@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "497bc6b6-7763-45cc-aa9f-540c80685219",
+  "path": "skills/terraform-azure",
+  "path_key": "skills/terraform-azure",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

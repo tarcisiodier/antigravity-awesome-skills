@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "82f92fcb-085b-4394-827d-8267fa57908c",
+  "path": "skills/hunt-sharepoint",
+  "path_key": "skills/hunt-sharepoint",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

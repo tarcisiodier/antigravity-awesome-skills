@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b2fefcf5-d8a9-4562-b98c-04f256d89d44",
+  "path": "plugins/agentic-awesome-skills-claude/skills/keyword-difficulty-estimator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/keyword-difficulty-estimator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

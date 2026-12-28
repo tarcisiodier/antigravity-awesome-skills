@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b0839da9-ac9e-4fb9-8430-fe79a5fa8a9d",
+  "path": "skills/prompt-injection-defense",
+  "path_key": "skills/prompt-injection-defense",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

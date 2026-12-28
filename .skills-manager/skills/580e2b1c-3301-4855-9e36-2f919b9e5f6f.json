@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "580e2b1c-3301-4855-9e36-2f919b9e5f6f",
+  "path": "skills/tdd-workflows-tdd-refactor",
+  "path_key": "skills/tdd-workflows-tdd-refactor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

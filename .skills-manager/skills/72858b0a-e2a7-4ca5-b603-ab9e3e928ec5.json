@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "72858b0a-e2a7-4ca5-b603-ab9e3e928ec5",
+  "path": "plugins/agentic-awesome-skills/skills/tweenjs",
+  "path_key": "plugins/agentic-awesome-skills/skills/tweenjs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

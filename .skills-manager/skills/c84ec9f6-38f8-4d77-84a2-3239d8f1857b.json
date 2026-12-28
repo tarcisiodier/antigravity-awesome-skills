@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c84ec9f6-38f8-4d77-84a2-3239d8f1857b",
+  "path": "skills/bifrost-gateway",
+  "path_key": "skills/bifrost-gateway",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

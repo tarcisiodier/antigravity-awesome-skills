@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "07b6e459-957b-431e-a09e-dbf4c0baddbd",
+  "path": "plugins/agentic-awesome-skills/skills/runapi-cli",
+  "path_key": "plugins/agentic-awesome-skills/skills/runapi-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

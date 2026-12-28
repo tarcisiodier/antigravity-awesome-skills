@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b7ff06d1-7337-4537-9f36-4b0dbd46b7d2",
+  "path": "skills/video-annotator",
+  "path_key": "skills/video-annotator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

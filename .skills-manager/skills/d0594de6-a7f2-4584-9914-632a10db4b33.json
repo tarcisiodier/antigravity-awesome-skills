@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d0594de6-a7f2-4584-9914-632a10db4b33",
+  "path": "plugins/agentic-awesome-skills-claude/skills/multi-cloud-architecture",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/multi-cloud-architecture",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

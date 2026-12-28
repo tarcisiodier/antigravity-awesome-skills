@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "94c6556e-0fc8-41a0-93d2-8c845216886b",
+  "path": "plugins/agentic-awesome-skills/skills/unity-input-system",
+  "path_key": "plugins/agentic-awesome-skills/skills/unity-input-system",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b4b795c6-ca4b-4caf-9105-dca152864566",
+  "path": "plugins/agentic-awesome-skills/skills/godogen-asset-gen",
+  "path_key": "plugins/agentic-awesome-skills/skills/godogen-asset-gen",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

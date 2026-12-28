@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "01f6eb68-6c86-4191-9359-61d1d4c65717",
+  "path": "skills/n8n-error-handling",
+  "path_key": "skills/n8n-error-handling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

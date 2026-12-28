@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c2844ac2-2dc2-4afe-a8be-278e037e755d",
+  "path": "skills/blender-biome-worlds",
+  "path_key": "skills/blender-biome-worlds",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

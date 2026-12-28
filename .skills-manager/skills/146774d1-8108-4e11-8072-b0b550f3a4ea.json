@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "146774d1-8108-4e11-8072-b0b550f3a4ea",
+  "path": "skills/hunt-subdomain",
+  "path_key": "skills/hunt-subdomain",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

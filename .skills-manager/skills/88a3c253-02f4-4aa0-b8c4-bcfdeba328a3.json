@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "88a3c253-02f4-4aa0-b8c4-bcfdeba328a3",
+  "path": "skills/defi-yield-strategy-allocator",
+  "path_key": "skills/defi-yield-strategy-allocator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

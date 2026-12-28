@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "abb49a3f-794f-4dcc-9e04-77e8354012cc",
+  "path": "skills/claude-monitor",
+  "path_key": "skills/claude-monitor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

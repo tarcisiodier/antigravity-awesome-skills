@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "36b50f4c-d279-466e-9b4d-d9c7cbfeae1d",
+  "path": "plugins/agentic-awesome-skills/skills/review-animations",
+  "path_key": "plugins/agentic-awesome-skills/skills/review-animations",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

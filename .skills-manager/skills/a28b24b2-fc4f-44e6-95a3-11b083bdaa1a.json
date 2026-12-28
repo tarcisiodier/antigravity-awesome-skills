@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a28b24b2-fc4f-44e6-95a3-11b083bdaa1a",
+  "path": "plugins/agentic-awesome-skills/skills/event-staffing-compliance",
+  "path_key": "plugins/agentic-awesome-skills/skills/event-staffing-compliance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

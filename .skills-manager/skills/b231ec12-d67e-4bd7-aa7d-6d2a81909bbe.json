@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b231ec12-d67e-4bd7-aa7d-6d2a81909bbe",
+  "path": "skills/orchestrate",
+  "path_key": "skills/orchestrate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

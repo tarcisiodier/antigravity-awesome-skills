@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "48d646fb-8e2c-44f3-9c87-2472e7ce70d0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/cro",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/cro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

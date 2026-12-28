@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dedb2b6b-907a-4d72-91c6-810c3589f7c1",
+  "path": "plugins/agentic-awesome-skills/skills/blender-analog-found-footage-horror",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-analog-found-footage-horror",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

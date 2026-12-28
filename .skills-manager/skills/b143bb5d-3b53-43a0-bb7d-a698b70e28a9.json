@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b143bb5d-3b53-43a0-bb7d-a698b70e28a9",
+  "path": "skills/aiboom-ai-studio",
+  "path_key": "skills/aiboom-ai-studio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

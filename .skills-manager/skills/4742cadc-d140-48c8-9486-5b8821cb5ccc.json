@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4742cadc-d140-48c8-9486-5b8821cb5ccc",
+  "path": "plugins/agentic-awesome-skills/skills/viral-video-teardown-remake",
+  "path_key": "plugins/agentic-awesome-skills/skills/viral-video-teardown-remake",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

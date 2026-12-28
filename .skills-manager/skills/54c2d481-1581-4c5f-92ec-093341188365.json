@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "54c2d481-1581-4c5f-92ec-093341188365",
+  "path": "plugins/agentic-awesome-skills-claude/skills/multi-agent-task-orchestrator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/multi-agent-task-orchestrator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

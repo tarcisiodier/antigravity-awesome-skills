@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7867fe5a-5182-4a6a-ab5c-be6672267901",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hunt-clickjacking",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hunt-clickjacking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

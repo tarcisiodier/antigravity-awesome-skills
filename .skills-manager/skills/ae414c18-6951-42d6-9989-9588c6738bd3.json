@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ae414c18-6951-42d6-9989-9588c6738bd3",
+  "path": "plugins/agentic-awesome-skills/skills/task-intelligence",
+  "path_key": "plugins/agentic-awesome-skills/skills/task-intelligence",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

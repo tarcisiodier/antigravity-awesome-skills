@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a51c0ed3-2213-4ea9-acf9-7d883a1694eb",
+  "path": "skills/screen-reader-testing",
+  "path_key": "skills/screen-reader-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

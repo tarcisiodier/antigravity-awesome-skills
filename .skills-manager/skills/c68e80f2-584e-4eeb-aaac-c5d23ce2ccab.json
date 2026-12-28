@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c68e80f2-584e-4eeb-aaac-c5d23ce2ccab",
+  "path": "plugins/agentic-awesome-skills/skills/i-have-adhd",
+  "path_key": "plugins/agentic-awesome-skills/skills/i-have-adhd",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

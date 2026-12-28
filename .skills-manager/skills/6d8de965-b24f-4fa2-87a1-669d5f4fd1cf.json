@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6d8de965-b24f-4fa2-87a1-669d5f4fd1cf",
+  "path": "plugins/aasb-aas-observability-ir/skills/observability-and-instrumentation",
+  "path_key": "plugins/aasb-aas-observability-ir/skills/observability-and-instrumentation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

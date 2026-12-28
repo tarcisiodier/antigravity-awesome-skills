@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7a1ea641-2fc7-4bfd-8110-22295578ba57",
+  "path": "plugins/agentic-awesome-skills/skills/optim-agent",
+  "path_key": "plugins/agentic-awesome-skills/skills/optim-agent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

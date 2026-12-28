@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ddbb6aea-1d7a-4de3-8aae-070aded53235",
+  "path": "plugins/agentic-awesome-skills-claude/skills/fal-upscale",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/fal-upscale",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

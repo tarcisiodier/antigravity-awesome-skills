@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c32e0ecc-8dee-4948-86f2-f186f519775e",
+  "path": "skills/case-review",
+  "path_key": "skills/case-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

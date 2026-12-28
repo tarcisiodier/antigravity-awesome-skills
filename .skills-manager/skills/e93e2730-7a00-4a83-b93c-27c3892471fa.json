@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e93e2730-7a00-4a83-b93c-27c3892471fa",
+  "path": "skills/adhx",
+  "path_key": "skills/adhx",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

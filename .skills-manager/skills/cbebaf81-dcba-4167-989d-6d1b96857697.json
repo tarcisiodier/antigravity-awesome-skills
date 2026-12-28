@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cbebaf81-dcba-4167-989d-6d1b96857697",
+  "path": "plugins/agentic-awesome-skills/skills/deployment-procedures",
+  "path_key": "plugins/agentic-awesome-skills/skills/deployment-procedures",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

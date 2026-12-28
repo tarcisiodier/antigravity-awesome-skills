@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5d54dd81-ac33-48c0-b476-8eb0b5ecb420",
+  "path": "plugins/agentic-awesome-skills/skills/frontend-observability",
+  "path_key": "plugins/agentic-awesome-skills/skills/frontend-observability",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

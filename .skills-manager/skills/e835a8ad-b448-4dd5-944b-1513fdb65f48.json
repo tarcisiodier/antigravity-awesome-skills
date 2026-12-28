@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e835a8ad-b448-4dd5-944b-1513fdb65f48",
+  "path": "skills/cocomem",
+  "path_key": "skills/cocomem",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

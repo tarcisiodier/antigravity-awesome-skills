@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cd106412-c7aa-4737-a1c2-7d66cc24dd43",
+  "path": "plugins/agentic-awesome-skills-claude/skills/inventory-stock-reconciliation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/inventory-stock-reconciliation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

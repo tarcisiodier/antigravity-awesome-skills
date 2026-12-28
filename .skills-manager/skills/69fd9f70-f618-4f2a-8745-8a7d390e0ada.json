@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "69fd9f70-f618-4f2a-8745-8a7d390e0ada",
+  "path": "plugins/agentic-awesome-skills-claude/skills/design-how-migrate-design-system",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/design-how-migrate-design-system",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

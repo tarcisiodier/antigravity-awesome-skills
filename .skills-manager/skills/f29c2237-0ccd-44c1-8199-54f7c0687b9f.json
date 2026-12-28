@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f29c2237-0ccd-44c1-8199-54f7c0687b9f",
+  "path": "skills/new-rails-project",
+  "path_key": "skills/new-rails-project",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

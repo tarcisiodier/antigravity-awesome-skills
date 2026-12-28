@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "03c8be3c-3c3c-419e-baff-feb4ee8cd515",
+  "path": "skills/performance-testing-review-multi-agent-review",
+  "path_key": "skills/performance-testing-review-multi-agent-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

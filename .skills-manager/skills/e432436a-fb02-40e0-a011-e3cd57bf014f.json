@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e432436a-fb02-40e0-a011-e3cd57bf014f",
+  "path": "skills/runaway-guard",
+  "path_key": "skills/runaway-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b5d27e09-49a1-4b1a-b730-bfa1e8dfba54",
+  "path": "skills/logic-explain",
+  "path_key": "skills/logic-explain",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

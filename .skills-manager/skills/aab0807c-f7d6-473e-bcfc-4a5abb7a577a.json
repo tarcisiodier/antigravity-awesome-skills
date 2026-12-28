@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aab0807c-f7d6-473e-bcfc-4a5abb7a577a",
+  "path": "skills/flowhunt-skill",
+  "path_key": "skills/flowhunt-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

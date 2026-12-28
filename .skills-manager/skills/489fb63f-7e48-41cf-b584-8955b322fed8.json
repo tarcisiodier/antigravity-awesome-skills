@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "489fb63f-7e48-41cf-b584-8955b322fed8",
+  "path": "skills/hunt-shadow-api",
+  "path_key": "skills/hunt-shadow-api",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ba3cd826-796f-400a-8fc9-856a7d287ae1",
+  "path": "skills/contract-document-renewal",
+  "path_key": "skills/contract-document-renewal",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

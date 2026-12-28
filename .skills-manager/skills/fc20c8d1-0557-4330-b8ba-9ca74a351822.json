@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fc20c8d1-0557-4330-b8ba-9ca74a351822",
+  "path": "plugins/agentic-awesome-skills-claude/skills/agentschat-bots",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/agentschat-bots",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

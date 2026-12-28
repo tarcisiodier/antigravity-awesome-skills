@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b6af9715-b6cc-4d10-b446-5a26553c3b5d",
+  "path": "plugins/agentic-awesome-skills/skills/dwarf-expert",
+  "path_key": "plugins/agentic-awesome-skills/skills/dwarf-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "76105078-84a5-4f19-ace9-aa17fe9e36de",
+  "path": "plugins/agentic-awesome-skills/skills/super-code/scala",
+  "path_key": "plugins/agentic-awesome-skills/skills/super-code/scala",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

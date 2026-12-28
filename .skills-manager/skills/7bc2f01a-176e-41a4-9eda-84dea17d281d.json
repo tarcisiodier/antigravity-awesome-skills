@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7bc2f01a-176e-41a4-9eda-84dea17d281d",
+  "path": "plugins/agentic-bundle-makepad-builder/skills/makepad-deployment",
+  "path_key": "plugins/agentic-bundle-makepad-builder/skills/makepad-deployment",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fb2ba0b0-8270-44ba-a2fe-79c003c5d601",
+  "path": "skills/opentype-fvar-axis-instance-validation",
+  "path_key": "skills/opentype-fvar-axis-instance-validation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

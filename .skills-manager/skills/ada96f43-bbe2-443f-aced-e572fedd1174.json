@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ada96f43-bbe2-443f-aced-e572fedd1174",
+  "path": "plugins/agentic-awesome-skills-claude/skills/odoo-l10n-compliance",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/odoo-l10n-compliance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

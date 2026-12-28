@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4f47aa72-6339-4f70-b443-512679f381ee",
+  "path": "plugins/agentic-awesome-skills/skills/k8s-security-policies",
+  "path_key": "plugins/agentic-awesome-skills/skills/k8s-security-policies",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

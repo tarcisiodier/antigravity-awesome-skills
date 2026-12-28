@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ca35314d-5ffa-4ac9-99bc-098e88299b25",
+  "path": "plugins/agentic-awesome-skills/skills/tailwind-patterns",
+  "path_key": "plugins/agentic-awesome-skills/skills/tailwind-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

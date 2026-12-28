@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bde44aba-dae9-444d-a7c4-bbf2a30de965",
+  "path": "plugins/agentic-awesome-skills-claude/skills/design-it/minimalism",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/design-it/minimalism",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

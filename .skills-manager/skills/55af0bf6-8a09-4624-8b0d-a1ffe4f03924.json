@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "55af0bf6-8a09-4624-8b0d-a1ffe4f03924",
+  "path": "skills/sankhya-dashboard-html-jsp-custom-best-pratices",
+  "path_key": "skills/sankhya-dashboard-html-jsp-custom-best-pratices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

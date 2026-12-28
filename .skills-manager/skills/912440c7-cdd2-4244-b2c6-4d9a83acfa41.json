@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "912440c7-cdd2-4244-b2c6-4d9a83acfa41",
+  "path": "plugins/aasb-aas-devops-cloud/skills/devops-troubleshooter",
+  "path_key": "plugins/aasb-aas-devops-cloud/skills/devops-troubleshooter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

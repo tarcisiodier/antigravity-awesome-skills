@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5bac3dac-58b5-46b7-8be1-76fa35cbf20c",
+  "path": "skills/wiki-qa",
+  "path_key": "skills/wiki-qa",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

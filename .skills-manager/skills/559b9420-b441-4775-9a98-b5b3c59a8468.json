@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "559b9420-b441-4775-9a98-b5b3c59a8468",
+  "path": "plugins/agentic-awesome-skills/skills/professional-proofreader",
+  "path_key": "plugins/agentic-awesome-skills/skills/professional-proofreader",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

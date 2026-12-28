@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b000924c-d806-4e12-b090-a243fd8d5e07",
+  "path": "skills/image-generator",
+  "path_key": "skills/image-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

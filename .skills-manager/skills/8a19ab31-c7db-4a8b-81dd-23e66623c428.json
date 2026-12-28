@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8a19ab31-c7db-4a8b-81dd-23e66623c428",
+  "path": "plugins/agentic-awesome-skills/skills/a2a-card-lint",
+  "path_key": "plugins/agentic-awesome-skills/skills/a2a-card-lint",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

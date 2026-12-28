@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "68b560e1-4fe2-4026-b208-49982564edaa",
+  "path": "skills/a7s-analytics",
+  "path_key": "skills/a7s-analytics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

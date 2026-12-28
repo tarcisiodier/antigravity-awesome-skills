@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "97d4cbb3-3d22-43ab-899b-65afc38cf087",
+  "path": "skills/powershell-native-exit-propagation",
+  "path_key": "skills/powershell-native-exit-propagation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

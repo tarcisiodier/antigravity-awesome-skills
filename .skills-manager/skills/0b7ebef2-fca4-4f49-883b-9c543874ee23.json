@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0b7ebef2-fca4-4f49-883b-9c543874ee23",
+  "path": "skills/delegation",
+  "path_key": "skills/delegation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

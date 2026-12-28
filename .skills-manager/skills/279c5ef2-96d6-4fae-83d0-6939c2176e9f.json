@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "279c5ef2-96d6-4fae-83d0-6939c2176e9f",
+  "path": "skills/premium-3d-website",
+  "path_key": "skills/premium-3d-website",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

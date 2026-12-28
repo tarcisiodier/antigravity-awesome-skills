@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "db70d665-49ab-4015-88a3-aa14fccb58a6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/effect-smol-effect-development",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/effect-smol-effect-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

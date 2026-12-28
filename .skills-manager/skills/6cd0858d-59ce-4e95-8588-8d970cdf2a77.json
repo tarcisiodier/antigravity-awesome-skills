@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6cd0858d-59ce-4e95-8588-8d970cdf2a77",
+  "path": "plugins/agentic-awesome-skills/skills/codebase-aware-ui-prompts",
+  "path_key": "plugins/agentic-awesome-skills/skills/codebase-aware-ui-prompts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8b130310-f74d-43e1-b38a-d7cfe2ffed2e",
+  "path": "plugins/agentic-awesome-skills/skills/opentype-gvar-axis-coverage-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/opentype-gvar-axis-coverage-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

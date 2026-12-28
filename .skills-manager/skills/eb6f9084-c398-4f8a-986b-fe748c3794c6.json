@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eb6f9084-c398-4f8a-986b-fe748c3794c6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/mac-mini-llm-lab",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/mac-mini-llm-lab",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

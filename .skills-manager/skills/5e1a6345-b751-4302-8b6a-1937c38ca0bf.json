@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5e1a6345-b751-4302-8b6a-1937c38ca0bf",
+  "path": "plugins/agentic-awesome-skills/skills/docusign-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/docusign-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

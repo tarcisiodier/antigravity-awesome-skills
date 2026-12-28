@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0421f7cb-5322-4361-b714-7a5a7d34b5ac",
+  "path": "skills/slack-automation",
+  "path_key": "skills/slack-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

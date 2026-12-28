@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "67071b1a-a854-4895-a5a5-5a4baee9540b",
+  "path": "plugins/agentic-awesome-skills/skills/unsloth-finetuning",
+  "path_key": "plugins/agentic-awesome-skills/skills/unsloth-finetuning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

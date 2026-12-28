@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bb84b215-f3af-400c-b36d-5d220bd723e5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/md2video-audio",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/md2video-audio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

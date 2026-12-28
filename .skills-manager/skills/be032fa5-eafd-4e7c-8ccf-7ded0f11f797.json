@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "be032fa5-eafd-4e7c-8ccf-7ded0f11f797",
+  "path": "skills/roblox-physics",
+  "path_key": "skills/roblox-physics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

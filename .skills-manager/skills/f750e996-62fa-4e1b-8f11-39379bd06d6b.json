@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f750e996-62fa-4e1b-8f11-39379bd06d6b",
+  "path": "skills/minecraft-bukkit-pro",
+  "path_key": "skills/minecraft-bukkit-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

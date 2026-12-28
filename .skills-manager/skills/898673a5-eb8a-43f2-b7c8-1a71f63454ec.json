@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "898673a5-eb8a-43f2-b7c8-1a71f63454ec",
+  "path": "plugins/aasb-commerce-payments/skills/hubspot-integration",
+  "path_key": "plugins/aasb-commerce-payments/skills/hubspot-integration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

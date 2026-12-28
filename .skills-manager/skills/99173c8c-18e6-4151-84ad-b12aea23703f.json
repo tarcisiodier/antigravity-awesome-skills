@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "99173c8c-18e6-4151-84ad-b12aea23703f",
+  "path": "skills/deployment-pipeline-design",
+  "path_key": "skills/deployment-pipeline-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

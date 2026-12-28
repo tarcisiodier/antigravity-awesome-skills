@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "85837e65-6b5e-4bdc-8c1a-03fb4c8fb4c3",
+  "path": "skills/azure-mgmt-botservice-dotnet",
+  "path_key": "skills/azure-mgmt-botservice-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

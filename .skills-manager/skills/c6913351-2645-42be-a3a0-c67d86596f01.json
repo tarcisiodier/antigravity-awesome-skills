@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c6913351-2645-42be-a3a0-c67d86596f01",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hunt-exceptional-conditions",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hunt-exceptional-conditions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

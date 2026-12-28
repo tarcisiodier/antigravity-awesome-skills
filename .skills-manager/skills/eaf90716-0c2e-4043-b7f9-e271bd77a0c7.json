@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eaf90716-0c2e-4043-b7f9-e271bd77a0c7",
+  "path": "plugins/agentic-awesome-skills-claude/skills/pi-custom-model",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/pi-custom-model",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

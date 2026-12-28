@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4b34cc21-6180-42a3-999b-eb0ee504a314",
+  "path": "skills/web-design-guidelines",
+  "path_key": "skills/web-design-guidelines",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c6aaa7db-2da1-4e89-9b31-6bdee5bbeed5",
+  "path": "plugins/agentic-awesome-skills/skills/image-ocr",
+  "path_key": "plugins/agentic-awesome-skills/skills/image-ocr",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

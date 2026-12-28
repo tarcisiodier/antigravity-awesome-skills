@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "34199919-bac4-495b-abbf-89598fb50deb",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blueprint",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blueprint",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

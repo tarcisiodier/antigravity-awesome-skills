@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "25adfd88-0837-45fc-bddb-d4da0e4d7795",
+  "path": "plugins/agentic-awesome-skills-claude/skills/markstream-custom-components",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/markstream-custom-components",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

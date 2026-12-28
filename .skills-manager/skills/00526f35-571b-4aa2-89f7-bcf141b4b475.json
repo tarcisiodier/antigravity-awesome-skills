@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "00526f35-571b-4aa2-89f7-bcf141b4b475",
+  "path": "skills/design-it/tile-design",
+  "path_key": "skills/design-it/tile-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

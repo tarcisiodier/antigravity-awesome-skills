@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3db74e2f-86f1-45d5-9bf4-2cbb3de8cc6d",
+  "path": "skills/baseline-ui",
+  "path_key": "skills/baseline-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

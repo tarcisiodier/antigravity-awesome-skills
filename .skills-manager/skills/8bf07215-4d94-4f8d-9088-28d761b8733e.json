@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8bf07215-4d94-4f8d-9088-28d761b8733e",
+  "path": "skills/github-workflow-automation",
+  "path_key": "skills/github-workflow-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

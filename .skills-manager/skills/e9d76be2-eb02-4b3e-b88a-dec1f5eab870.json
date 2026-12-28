@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e9d76be2-eb02-4b3e-b88a-dec1f5eab870",
+  "path": "plugins/agentic-awesome-skills-claude/skills/google-sheets-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/google-sheets-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2ddae577-706b-4d65-8ee2-edb3e9fa68ee",
+  "path": "plugins/agentic-awesome-skills/skills/bamboohr-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/bamboohr-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "df4fa85e-cf08-422a-9605-31f11ede1a73",
+  "path": "plugins/agentic-awesome-skills-claude/skills/budget-cash-flow",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/budget-cash-flow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

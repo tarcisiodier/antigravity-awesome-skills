@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e2ca1cb2-33a9-4b0a-afb5-10dac0dd955d",
+  "path": "plugins/aasb-essentials/skills/systematic-debugging",
+  "path_key": "plugins/aasb-essentials/skills/systematic-debugging",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "82f040bc-bec0-4f57-afd5-be3326fef345",
+  "path": "skills/x-phoenix-native-video-packager",
+  "path_key": "skills/x-phoenix-native-video-packager",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

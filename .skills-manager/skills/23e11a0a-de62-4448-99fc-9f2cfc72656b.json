@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "23e11a0a-de62-4448-99fc-9f2cfc72656b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/understand-project-yylo",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/understand-project-yylo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f3c1cd38-38f1-4041-b788-fe5c3e382a56",
+  "path": "plugins/agentic-awesome-skills-claude/skills/dx-optimizer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/dx-optimizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

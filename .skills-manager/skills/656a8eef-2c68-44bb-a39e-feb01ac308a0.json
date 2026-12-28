@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "656a8eef-2c68-44bb-a39e-feb01ac308a0",
+  "path": "skills/effect-smol-ai-docs",
+  "path_key": "skills/effect-smol-ai-docs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

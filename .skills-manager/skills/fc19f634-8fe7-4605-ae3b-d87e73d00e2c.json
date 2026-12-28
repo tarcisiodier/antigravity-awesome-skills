@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fc19f634-8fe7-4605-ae3b-d87e73d00e2c",
+  "path": "plugins/aasb-aas-security-engineer/skills/web-security-testing",
+  "path_key": "plugins/aasb-aas-security-engineer/skills/web-security-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

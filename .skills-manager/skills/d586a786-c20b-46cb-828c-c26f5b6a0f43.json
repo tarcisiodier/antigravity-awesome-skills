@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d586a786-c20b-46cb-828c-c26f5b6a0f43",
+  "path": "plugins/agentic-awesome-skills/skills/trading-overfitting-dsr-validator",
+  "path_key": "plugins/agentic-awesome-skills/skills/trading-overfitting-dsr-validator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

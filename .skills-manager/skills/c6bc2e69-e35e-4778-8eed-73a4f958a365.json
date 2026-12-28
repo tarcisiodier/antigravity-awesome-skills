@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c6bc2e69-e35e-4778-8eed-73a4f958a365",
+  "path": "skills/lurkapi-ad-research",
+  "path_key": "skills/lurkapi-ad-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

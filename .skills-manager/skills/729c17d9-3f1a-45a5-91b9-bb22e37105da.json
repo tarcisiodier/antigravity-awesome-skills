@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "729c17d9-3f1a-45a5-91b9-bb22e37105da",
+  "path": "plugins/agentic-awesome-skills/skills/azure-ai-translation-document-py",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-ai-translation-document-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

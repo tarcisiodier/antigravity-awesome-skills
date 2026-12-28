@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "07f7c482-3653-4b1c-8c44-0953194dbec0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/browser-extension-builder",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/browser-extension-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

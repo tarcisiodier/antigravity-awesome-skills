@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d8d726aa-73d9-483e-ad07-2d0d3944a32a",
+  "path": "skills/magic-animator",
+  "path_key": "skills/magic-animator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

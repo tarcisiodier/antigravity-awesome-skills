@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aedb75f9-12b5-4d6e-bac0-38fad520a7ee",
+  "path": "plugins/agentic-awesome-skills-claude/skills/telegram-mini-app",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/telegram-mini-app",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

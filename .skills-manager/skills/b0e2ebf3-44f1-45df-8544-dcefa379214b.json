@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b0e2ebf3-44f1-45df-8544-dcefa379214b",
+  "path": "skills/google-code-review",
+  "path_key": "skills/google-code-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

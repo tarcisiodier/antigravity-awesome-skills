@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2ada1665-fdff-4928-8072-a7105afec822",
+  "path": "plugins/agentic-awesome-skills/skills/performance-tuning",
+  "path_key": "plugins/agentic-awesome-skills/skills/performance-tuning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

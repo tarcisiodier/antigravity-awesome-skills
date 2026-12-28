@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b5a87dd2-c174-4c57-80ca-4e4a81901122",
+  "path": "skills/upgrading-expo",
+  "path_key": "skills/upgrading-expo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "64a26db3-a336-42d0-85f3-99486666a844",
+  "path": "plugins/agentic-awesome-skills/skills/confluence-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/confluence-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

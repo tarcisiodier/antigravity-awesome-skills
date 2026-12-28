@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1608ac8c-c784-4ab6-b952-20b4b9ea6a33",
+  "path": "plugins/agentic-awesome-skills/skills/keenable-search-mcp",
+  "path_key": "plugins/agentic-awesome-skills/skills/keenable-search-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

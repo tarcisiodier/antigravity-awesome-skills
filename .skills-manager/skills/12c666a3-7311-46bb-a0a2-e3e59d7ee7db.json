@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "12c666a3-7311-46bb-a0a2-e3e59d7ee7db",
+  "path": "plugins/agentic-awesome-skills-claude/skills/security-requirement-extraction",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/security-requirement-extraction",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

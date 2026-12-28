@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6a589b92-a84b-44c8-9701-291bb3c9de01",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-eventhub-rust",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-eventhub-rust",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "98ead4d6-d40c-4541-88e4-5f31ec66e080",
+  "path": "skills/x-twitter-scraper",
+  "path_key": "skills/x-twitter-scraper",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

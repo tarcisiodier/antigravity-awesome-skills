@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9aea9a41-1935-4344-809d-2344fbaac2cf",
+  "path": "plugins/agentic-awesome-skills/skills/sbom-supply-chain",
+  "path_key": "plugins/agentic-awesome-skills/skills/sbom-supply-chain",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

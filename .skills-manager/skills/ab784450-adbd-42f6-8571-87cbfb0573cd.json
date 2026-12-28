@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ab784450-adbd-42f6-8571-87cbfb0573cd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/crossframe-essay",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/crossframe-essay",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

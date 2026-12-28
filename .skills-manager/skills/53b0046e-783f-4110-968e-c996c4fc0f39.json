@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "53b0046e-783f-4110-968e-c996c4fc0f39",
+  "path": "skills/haryai-mcp",
+  "path_key": "skills/haryai-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

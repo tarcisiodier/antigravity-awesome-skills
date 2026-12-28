@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fc33b6f5-2ee3-406b-9e45-017a579884ed",
+  "path": "plugins/agentic-awesome-skills-claude/skills/seo-aeo-meta-description-generator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/seo-aeo-meta-description-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

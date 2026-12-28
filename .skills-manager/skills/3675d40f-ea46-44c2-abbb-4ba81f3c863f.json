@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3675d40f-ea46-44c2-abbb-4ba81f3c863f",
+  "path": "skills/aws-secrets-manager",
+  "path_key": "skills/aws-secrets-manager",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

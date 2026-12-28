@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c45f3d4e-4a4d-4de4-a631-9e268d96a838",
+  "path": "plugins/aasb-aas-localization-international-growth/skills/analytics-tracking",
+  "path_key": "plugins/aasb-aas-localization-international-growth/skills/analytics-tracking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

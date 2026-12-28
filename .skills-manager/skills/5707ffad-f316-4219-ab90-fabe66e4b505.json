@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5707ffad-f316-4219-ab90-fabe66e4b505",
+  "path": "plugins/aasb-sybil-solutions/skills/effect-smol-bundle-analysis",
+  "path_key": "plugins/aasb-sybil-solutions/skills/effect-smol-bundle-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

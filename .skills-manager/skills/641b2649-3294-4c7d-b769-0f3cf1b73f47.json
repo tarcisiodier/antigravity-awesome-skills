@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "641b2649-3294-4c7d-b769-0f3cf1b73f47",
+  "path": "plugins/agentic-awesome-skills/skills/viral-generator-builder",
+  "path_key": "plugins/agentic-awesome-skills/skills/viral-generator-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

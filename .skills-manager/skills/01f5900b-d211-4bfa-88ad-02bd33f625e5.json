@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "01f5900b-d211-4bfa-88ad-02bd33f625e5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/wireshark-analysis",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/wireshark-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cfbb2afc-af3b-4c73-8f73-969a792a6994",
+  "path": "plugins/agentic-awesome-skills/skills/omentir-linkedin-outreach",
+  "path_key": "plugins/agentic-awesome-skills/skills/omentir-linkedin-outreach",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

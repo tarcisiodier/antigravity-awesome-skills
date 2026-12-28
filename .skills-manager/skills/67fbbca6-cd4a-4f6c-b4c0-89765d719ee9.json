@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "67fbbca6-cd4a-4f6c-b4c0-89765d719ee9",
+  "path": "skills/bagit-tagmanifest-coverage-audit",
+  "path_key": "skills/bagit-tagmanifest-coverage-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

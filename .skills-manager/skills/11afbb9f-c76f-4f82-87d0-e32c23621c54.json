@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "11afbb9f-c76f-4f82-87d0-e32c23621c54",
+  "path": "skills/inspect-ai-regression-check",
+  "path_key": "skills/inspect-ai-regression-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

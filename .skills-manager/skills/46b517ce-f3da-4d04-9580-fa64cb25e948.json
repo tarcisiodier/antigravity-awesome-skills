@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "46b517ce-f3da-4d04-9580-fa64cb25e948",
+  "path": "plugins/agentic-awesome-skills-claude/skills/modern-javascript-patterns",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/modern-javascript-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

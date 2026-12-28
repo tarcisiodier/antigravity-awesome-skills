@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0325701e-e11b-4142-be25-709f5bfd1986",
+  "path": "skills/re-create",
+  "path_key": "skills/re-create",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

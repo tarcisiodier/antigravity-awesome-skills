@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ba9d2cfa-37e4-4c0c-9b5d-cb929c362f1f",
+  "path": "skills/trtc-chat",
+  "path_key": "skills/trtc-chat",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

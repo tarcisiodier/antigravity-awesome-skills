@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8db86941-7dce-4f1c-82f7-4656593fb0a1",
+  "path": "skills/geminiignore-finops",
+  "path_key": "skills/geminiignore-finops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

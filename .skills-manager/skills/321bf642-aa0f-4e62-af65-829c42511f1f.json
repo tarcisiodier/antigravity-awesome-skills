@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "321bf642-aa0f-4e62-af65-829c42511f1f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/burp-suite-testing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/burp-suite-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

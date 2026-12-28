@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "67726d89-8c50-4773-af41-1f7604d0d9f7",
+  "path": "skills/python-testing-patterns",
+  "path_key": "skills/python-testing-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

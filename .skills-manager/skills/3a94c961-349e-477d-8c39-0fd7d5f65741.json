@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3a94c961-349e-477d-8c39-0fd7d5f65741",
+  "path": "plugins/agentic-awesome-skills/skills/commandcode-delegate",
+  "path_key": "plugins/agentic-awesome-skills/skills/commandcode-delegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

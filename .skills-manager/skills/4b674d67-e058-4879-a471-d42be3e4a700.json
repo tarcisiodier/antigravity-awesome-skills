@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4b674d67-e058-4879-a471-d42be3e4a700",
+  "path": "skills/azure-ai-voicelive-java",
+  "path_key": "skills/azure-ai-voicelive-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

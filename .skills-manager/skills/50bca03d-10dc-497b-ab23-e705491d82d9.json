@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "50bca03d-10dc-497b-ab23-e705491d82d9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/mobile-reverse",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/mobile-reverse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

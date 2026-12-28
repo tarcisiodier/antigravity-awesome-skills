@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a8338a11-c6ae-4f6e-b030-1078ec838e82",
+  "path": "skills/fp-async",
+  "path_key": "skills/fp-async",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

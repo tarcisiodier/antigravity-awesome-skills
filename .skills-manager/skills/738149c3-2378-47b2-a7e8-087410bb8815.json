@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "738149c3-2378-47b2-a7e8-087410bb8815",
+  "path": "plugins/agentic-awesome-skills-claude/skills/motion-assets",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/motion-assets",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c9bc90bb-f97d-454a-b530-7268a822763f",
+  "path": "skills/reel-map-route",
+  "path_key": "skills/reel-map-route",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

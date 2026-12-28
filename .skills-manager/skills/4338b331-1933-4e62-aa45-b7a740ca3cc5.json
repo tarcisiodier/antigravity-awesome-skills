@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4338b331-1933-4e62-aa45-b7a740ca3cc5",
+  "path": "skills/seo-autopilot",
+  "path_key": "skills/seo-autopilot",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

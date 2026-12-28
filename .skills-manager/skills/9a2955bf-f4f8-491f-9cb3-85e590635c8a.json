@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9a2955bf-f4f8-491f-9cb3-85e590635c8a",
+  "path": "skills/lognorm",
+  "path_key": "skills/lognorm",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

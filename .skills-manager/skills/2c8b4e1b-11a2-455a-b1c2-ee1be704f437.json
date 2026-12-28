@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2c8b4e1b-11a2-455a-b1c2-ee1be704f437",
+  "path": "plugins/agentic-awesome-skills-claude/skills/access-matrix",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/access-matrix",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

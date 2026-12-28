@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9e1727fb-b51c-490b-a7eb-4b63797e4ea0",
+  "path": "skills/laravel-development-workflow",
+  "path_key": "skills/laravel-development-workflow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

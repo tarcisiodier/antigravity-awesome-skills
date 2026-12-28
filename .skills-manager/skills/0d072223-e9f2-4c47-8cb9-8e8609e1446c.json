@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0d072223-e9f2-4c47-8cb9-8e8609e1446c",
+  "path": "plugins/agentic-awesome-skills/skills/bugcrowd-reporting",
+  "path_key": "plugins/agentic-awesome-skills/skills/bugcrowd-reporting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d3feada0-cd8b-4e26-8761-a69c1846e338",
+  "path": "plugins/agentic-awesome-skills-claude/skills/google-drive-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/google-drive-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

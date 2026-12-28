@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7c636a66-1ba4-48e8-85a1-e71b970584a8",
+  "path": "skills/boring-marketing-competitive-intel",
+  "path_key": "skills/boring-marketing-competitive-intel",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

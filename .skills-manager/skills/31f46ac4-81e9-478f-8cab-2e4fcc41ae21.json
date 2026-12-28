@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "31f46ac4-81e9-478f-8cab-2e4fcc41ae21",
+  "path": "skills/temporal-python-testing",
+  "path_key": "skills/temporal-python-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "14a84712-2c08-4b3e-bf58-ce3a81e038ca",
+  "path": "plugins/agentic-bundle-aas-ai-product-evaluation-ops/skills/llm-app-patterns",
+  "path_key": "plugins/agentic-bundle-aas-ai-product-evaluation-ops/skills/llm-app-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

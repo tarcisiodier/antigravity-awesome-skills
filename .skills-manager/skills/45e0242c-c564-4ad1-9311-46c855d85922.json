@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "45e0242c-c564-4ad1-9311-46c855d85922",
+  "path": "plugins/agentic-awesome-skills/skills/agent-squad/quinn",
+  "path_key": "plugins/agentic-awesome-skills/skills/agent-squad/quinn",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

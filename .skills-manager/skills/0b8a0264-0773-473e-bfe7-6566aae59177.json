@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0b8a0264-0773-473e-bfe7-6566aae59177",
+  "path": "plugins/agentic-awesome-skills/skills/agentfolio",
+  "path_key": "plugins/agentic-awesome-skills/skills/agentfolio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fadd126e-88c3-4161-9708-0bde05de965b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/case-review",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/case-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

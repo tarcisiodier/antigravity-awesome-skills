@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "840ff6c2-199e-4df9-b3fb-1955bfaa3969",
+  "path": "plugins/agentic-awesome-skills/skills/testmu-embody",
+  "path_key": "plugins/agentic-awesome-skills/skills/testmu-embody",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

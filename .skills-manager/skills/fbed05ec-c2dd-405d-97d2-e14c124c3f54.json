@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fbed05ec-c2dd-405d-97d2-e14c124c3f54",
+  "path": "plugins/agentic-awesome-skills/skills/course-upskilling-requests",
+  "path_key": "plugins/agentic-awesome-skills/skills/course-upskilling-requests",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

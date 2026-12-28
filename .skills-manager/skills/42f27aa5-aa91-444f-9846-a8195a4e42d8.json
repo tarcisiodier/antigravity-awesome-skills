@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "42f27aa5-aa91-444f-9846-a8195a4e42d8",
+  "path": "skills/freshdesk-automation",
+  "path_key": "skills/freshdesk-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "34ba458b-7325-490d-a0ef-4c8af14f5929",
+  "path": "plugins/agentic-awesome-skills-claude/skills/kinetic-typography",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/kinetic-typography",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

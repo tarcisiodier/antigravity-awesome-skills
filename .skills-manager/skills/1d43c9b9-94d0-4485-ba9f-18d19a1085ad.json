@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1d43c9b9-94d0-4485-ba9f-18d19a1085ad",
+  "path": "plugins/agentic-awesome-skills-claude/skills/rpg",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/rpg",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

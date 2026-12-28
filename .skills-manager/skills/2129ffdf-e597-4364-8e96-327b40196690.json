@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2129ffdf-e597-4364-8e96-327b40196690",
+  "path": "plugins/agentic-awesome-skills/skills/gmb-optimization-helper",
+  "path_key": "plugins/agentic-awesome-skills/skills/gmb-optimization-helper",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

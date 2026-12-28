@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8b807d86-b56f-495d-bb9a-6f804fe65846",
+  "path": "skills/geopackage-related-tables-mapping-audit",
+  "path_key": "skills/geopackage-related-tables-mapping-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

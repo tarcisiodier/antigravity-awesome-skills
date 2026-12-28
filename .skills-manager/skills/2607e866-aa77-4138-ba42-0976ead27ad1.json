@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2607e866-aa77-4138-ba42-0976ead27ad1",
+  "path": "plugins/agentic-awesome-skills/skills/fp-option-ref",
+  "path_key": "plugins/agentic-awesome-skills/skills/fp-option-ref",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

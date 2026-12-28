@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "22d03a1a-373b-4fa6-8153-99be76d69966",
+  "path": "skills/code-showcase-react-ui-patterns",
+  "path_key": "skills/code-showcase-react-ui-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

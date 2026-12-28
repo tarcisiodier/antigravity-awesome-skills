@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "176a75fc-07f0-40ce-ae1f-24d474f2b1bf",
+  "path": "plugins/agentic-awesome-skills/skills/it-manager-pro",
+  "path_key": "plugins/agentic-awesome-skills/skills/it-manager-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

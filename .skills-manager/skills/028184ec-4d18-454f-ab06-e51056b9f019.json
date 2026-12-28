@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "028184ec-4d18-454f-ab06-e51056b9f019",
+  "path": "plugins/aasb-aas-agent-mcp-builder/skills/llm-evaluation",
+  "path_key": "plugins/aasb-aas-agent-mcp-builder/skills/llm-evaluation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

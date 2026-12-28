@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e35edb35-94ac-4c54-a70c-c2540cd0a16a",
+  "path": "plugins/agentic-awesome-skills/skills/remotion-video",
+  "path_key": "plugins/agentic-awesome-skills/skills/remotion-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

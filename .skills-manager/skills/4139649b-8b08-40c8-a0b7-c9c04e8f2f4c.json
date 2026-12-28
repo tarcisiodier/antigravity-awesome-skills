@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4139649b-8b08-40c8-a0b7-c9c04e8f2f4c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/recruitment-pipeline",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/recruitment-pipeline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

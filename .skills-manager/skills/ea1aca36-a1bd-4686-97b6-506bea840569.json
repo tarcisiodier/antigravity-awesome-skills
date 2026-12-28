@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ea1aca36-a1bd-4686-97b6-506bea840569",
+  "path": "plugins/agentic-awesome-skills/skills/ai-image-realism",
+  "path_key": "plugins/agentic-awesome-skills/skills/ai-image-realism",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

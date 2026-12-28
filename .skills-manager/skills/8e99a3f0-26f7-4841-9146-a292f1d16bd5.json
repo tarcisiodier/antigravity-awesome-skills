@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8e99a3f0-26f7-4841-9146-a292f1d16bd5",
+  "path": "skills/geo-compare",
+  "path_key": "skills/geo-compare",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

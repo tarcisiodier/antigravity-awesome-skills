@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "81dd1088-db6e-44b2-86c1-f943ba8fb38f",
+  "path": "plugins/agentic-awesome-skills/skills/copilot-delegate",
+  "path_key": "plugins/agentic-awesome-skills/skills/copilot-delegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

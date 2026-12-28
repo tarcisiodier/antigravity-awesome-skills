@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "299f1cd8-df97-45eb-a713-285edf14000a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/bazel-build-optimization",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/bazel-build-optimization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

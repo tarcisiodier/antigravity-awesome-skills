@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "62d20737-71c1-4124-8ea8-d607708643de",
+  "path": "plugins/agentic-awesome-skills/skills/oneroster-csv-validator",
+  "path_key": "plugins/agentic-awesome-skills/skills/oneroster-csv-validator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "98c1f23f-0cd4-41fb-9116-f23aa9a74bca",
+  "path": "plugins/agentic-awesome-skills/skills/pytest-skill",
+  "path_key": "plugins/agentic-awesome-skills/skills/pytest-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

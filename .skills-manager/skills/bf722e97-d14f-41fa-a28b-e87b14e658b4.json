@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bf722e97-d14f-41fa-a28b-e87b14e658b4",
+  "path": "plugins/agentic-awesome-skills/skills/design-it/y2k-design",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-it/y2k-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

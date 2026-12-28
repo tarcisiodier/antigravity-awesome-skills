@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "89f0dfc8-ce13-4a57-b25a-8888e25fe229",
+  "path": "plugins/agentic-awesome-skills-claude/skills/obsidian-clipper-template-creator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/obsidian-clipper-template-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

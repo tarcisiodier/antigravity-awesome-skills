@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "44f4b9f5-50df-4973-a413-a5c30425d887",
+  "path": "plugins/agentic-awesome-skills/skills/azure-compute-batch-java",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-compute-batch-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

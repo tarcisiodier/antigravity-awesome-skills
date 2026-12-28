@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "81d14997-8266-43db-8eba-fca38793431a",
+  "path": "plugins/agentic-awesome-skills/skills/azure-cosmos-java",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-cosmos-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

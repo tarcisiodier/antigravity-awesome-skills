@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bec32a99-a217-4354-a6bf-dc27bbf20441",
+  "path": "skills/rust-c-ffi-struct-layout-testing",
+  "path_key": "skills/rust-c-ffi-struct-layout-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

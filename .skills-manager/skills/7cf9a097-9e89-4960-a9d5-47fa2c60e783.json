@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7cf9a097-9e89-4960-a9d5-47fa2c60e783",
+  "path": "plugins/agentic-awesome-skills-claude/skills/second-deposit-igaming",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/second-deposit-igaming",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

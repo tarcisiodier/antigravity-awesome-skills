@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9ee74373-32e7-4d04-903c-89661cac999a",
+  "path": "plugins/agentic-bundle-aas-marketing-seo-growth/skills/product-marketing-context",
+  "path_key": "plugins/agentic-bundle-aas-marketing-seo-growth/skills/product-marketing-context",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "40731eed-b52d-4e00-b52d-aa615758d6c9",
+  "path": "skills/community-building",
+  "path_key": "skills/community-building",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

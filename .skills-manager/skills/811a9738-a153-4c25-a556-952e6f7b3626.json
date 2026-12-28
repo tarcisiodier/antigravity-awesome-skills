@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "811a9738-a153-4c25-a556-952e6f7b3626",
+  "path": "plugins/agentic-awesome-skills-claude/skills/sast-scanning",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/sast-scanning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aaf12271-7caa-4072-86a0-6218e11bf0ff",
+  "path": "plugins/agentic-awesome-skills/skills/framework-migration-code-migrate",
+  "path_key": "plugins/agentic-awesome-skills/skills/framework-migration-code-migrate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

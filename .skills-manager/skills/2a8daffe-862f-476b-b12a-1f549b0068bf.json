@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2a8daffe-862f-476b-b12a-1f549b0068bf",
+  "path": "plugins/agentic-awesome-skills-claude/skills/computer-vision-expert",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/computer-vision-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

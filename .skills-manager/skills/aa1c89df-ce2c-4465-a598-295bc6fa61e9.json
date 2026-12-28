@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aa1c89df-ce2c-4465-a598-295bc6fa61e9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/design-it/widget-based-design",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/design-it/widget-based-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "45df58fd-e830-482e-8c38-8998bb4b1f2f",
+  "path": "skills/coda-automation",
+  "path_key": "skills/coda-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

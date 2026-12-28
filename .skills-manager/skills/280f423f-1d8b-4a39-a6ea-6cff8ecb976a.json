@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "280f423f-1d8b-4a39-a6ea-6cff8ecb976a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/vps-server-management",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/vps-server-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

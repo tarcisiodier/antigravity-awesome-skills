@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9320016e-7180-41e0-b8f9-92823169491d",
+  "path": "plugins/agentic-awesome-skills/skills/game-docs",
+  "path_key": "plugins/agentic-awesome-skills/skills/game-docs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

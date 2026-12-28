@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "535f854b-7266-4241-9e63-9141f0ac78fa",
+  "path": "skills/git-name-status-path-parsing",
+  "path_key": "skills/git-name-status-path-parsing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

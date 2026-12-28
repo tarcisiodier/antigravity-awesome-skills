@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ca62bff5-d3c0-47e8-89b5-2e82f0277a28",
+  "path": "plugins/agentic-awesome-skills/skills/production-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/production-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

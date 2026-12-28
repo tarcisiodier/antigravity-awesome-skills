@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1e61c4b0-24f4-47d2-bb00-04aef31d27b7",
+  "path": "plugins/aasb-aas-marketing-seo-growth/skills/ab-test-setup",
+  "path_key": "plugins/aasb-aas-marketing-seo-growth/skills/ab-test-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

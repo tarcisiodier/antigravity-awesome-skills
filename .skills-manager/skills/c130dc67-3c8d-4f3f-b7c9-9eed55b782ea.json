@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c130dc67-3c8d-4f3f-b7c9-9eed55b782ea",
+  "path": "plugins/agentic-awesome-skills-claude/skills/crewai",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/crewai",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

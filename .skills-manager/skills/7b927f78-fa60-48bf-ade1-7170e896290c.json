@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7b927f78-fa60-48bf-ade1-7170e896290c",
+  "path": "skills/reverse-engineer",
+  "path_key": "skills/reverse-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

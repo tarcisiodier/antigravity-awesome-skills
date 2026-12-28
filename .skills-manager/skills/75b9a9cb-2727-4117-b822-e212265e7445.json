@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "75b9a9cb-2727-4117-b822-e212265e7445",
+  "path": "skills/statsmodels",
+  "path_key": "skills/statsmodels",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

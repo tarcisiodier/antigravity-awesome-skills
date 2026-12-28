@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "21152335-8b48-407c-9cda-7c2800ed189d",
+  "path": "skills/music-for-robots",
+  "path_key": "skills/music-for-robots",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1a9e65af-9e28-4ec9-a514-ff8175c8fd56",
+  "path": "skills/atlas-contract",
+  "path_key": "skills/atlas-contract",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

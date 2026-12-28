@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "635d64a3-1ace-4d84-818e-f556e06521de",
+  "path": "plugins/agentic-awesome-skills-claude/skills/tcm-constitution-analyzer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/tcm-constitution-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

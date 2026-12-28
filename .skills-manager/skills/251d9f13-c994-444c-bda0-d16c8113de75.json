@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "251d9f13-c994-444c-bda0-d16c8113de75",
+  "path": "plugins/agentic-awesome-skills/skills/longbridge-research",
+  "path_key": "plugins/agentic-awesome-skills/skills/longbridge-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

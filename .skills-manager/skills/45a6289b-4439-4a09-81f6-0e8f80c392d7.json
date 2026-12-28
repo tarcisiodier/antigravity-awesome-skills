@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "45a6289b-4439-4a09-81f6-0e8f80c392d7",
+  "path": "skills/segment-automation",
+  "path_key": "skills/segment-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

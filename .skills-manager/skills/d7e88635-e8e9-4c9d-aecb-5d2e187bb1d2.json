@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d7e88635-e8e9-4c9d-aecb-5d2e187bb1d2",
+  "path": "skills/ssl-tls-management",
+  "path_key": "skills/ssl-tls-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

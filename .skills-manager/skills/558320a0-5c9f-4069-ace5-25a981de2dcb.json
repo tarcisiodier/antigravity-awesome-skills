@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "558320a0-5c9f-4069-ace5-25a981de2dcb",
+  "path": "plugins/agentic-awesome-skills/skills/ldraw-review-and-deliver",
+  "path_key": "plugins/agentic-awesome-skills/skills/ldraw-review-and-deliver",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

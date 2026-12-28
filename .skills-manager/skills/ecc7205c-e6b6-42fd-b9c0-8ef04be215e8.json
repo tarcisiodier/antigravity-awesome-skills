@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ecc7205c-e6b6-42fd-b9c0-8ef04be215e8",
+  "path": "skills/brevo-automation",
+  "path_key": "skills/brevo-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

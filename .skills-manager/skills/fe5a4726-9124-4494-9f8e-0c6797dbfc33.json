@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fe5a4726-9124-4494-9f8e-0c6797dbfc33",
+  "path": "skills/project-based-performance",
+  "path_key": "skills/project-based-performance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

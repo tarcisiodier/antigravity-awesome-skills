@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d653b91d-a769-4f2e-8292-92e4d7b44b88",
+  "path": "plugins/agentic-awesome-skills-claude/skills/python-pptx-generator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/python-pptx-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

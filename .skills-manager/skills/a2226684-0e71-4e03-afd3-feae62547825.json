@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a2226684-0e71-4e03-afd3-feae62547825",
+  "path": "plugins/agentic-awesome-skills-claude/skills/api-testing-observability-api-mock",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/api-testing-observability-api-mock",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

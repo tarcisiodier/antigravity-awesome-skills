@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6562bf60-b8f9-48f3-b845-8e6d98288b78",
+  "path": "plugins/agentic-awesome-skills/skills/temporal-python-pro",
+  "path_key": "plugins/agentic-awesome-skills/skills/temporal-python-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "26ef6b09-ae0d-4c68-b699-020abce696b8",
+  "path": "plugins/agentic-awesome-skills/skills/npm-supply-chain-check",
+  "path_key": "plugins/agentic-awesome-skills/skills/npm-supply-chain-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

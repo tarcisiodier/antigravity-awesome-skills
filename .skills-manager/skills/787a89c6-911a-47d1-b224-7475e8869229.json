@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "787a89c6-911a-47d1-b224-7475e8869229",
+  "path": "plugins/agentic-awesome-skills-claude/skills/seo-aeo-internal-linking",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/seo-aeo-internal-linking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

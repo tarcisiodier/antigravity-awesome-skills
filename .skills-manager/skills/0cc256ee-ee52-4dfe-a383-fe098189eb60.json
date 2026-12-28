@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0cc256ee-ee52-4dfe-a383-fe098189eb60",
+  "path": "plugins/agentic-awesome-skills/skills/x402-wire-watch",
+  "path_key": "plugins/agentic-awesome-skills/skills/x402-wire-watch",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

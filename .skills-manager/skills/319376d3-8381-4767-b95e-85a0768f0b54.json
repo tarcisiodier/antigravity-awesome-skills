@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "319376d3-8381-4767-b95e-85a0768f0b54",
+  "path": "plugins/agentic-awesome-skills-claude/skills/seo-aeo-keyword-research",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/seo-aeo-keyword-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

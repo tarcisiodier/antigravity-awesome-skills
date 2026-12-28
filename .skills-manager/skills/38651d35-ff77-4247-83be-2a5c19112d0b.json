@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "38651d35-ff77-4247-83be-2a5c19112d0b",
+  "path": "plugins/agentic-awesome-skills/skills/bagit-fetch-completeness-review",
+  "path_key": "plugins/agentic-awesome-skills/skills/bagit-fetch-completeness-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

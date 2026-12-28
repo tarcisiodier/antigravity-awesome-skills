@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef04379a-abe2-4a5f-8654-ee93246584ab",
+  "path": "skills/harvey-specter",
+  "path_key": "skills/harvey-specter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

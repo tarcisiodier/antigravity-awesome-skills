@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2a88087d-2586-4e51-9fd9-4135d80d3490",
+  "path": "plugins/agentic-awesome-skills/skills/skill-improver",
+  "path_key": "plugins/agentic-awesome-skills/skills/skill-improver",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

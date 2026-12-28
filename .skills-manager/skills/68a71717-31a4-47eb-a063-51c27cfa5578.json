@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "68a71717-31a4-47eb-a063-51c27cfa5578",
+  "path": "plugins/agentic-awesome-skills-claude/skills/maintain-codex-wiki",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/maintain-codex-wiki",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

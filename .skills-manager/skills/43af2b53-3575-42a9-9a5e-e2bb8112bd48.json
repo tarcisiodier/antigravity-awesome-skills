@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "43af2b53-3575-42a9-9a5e-e2bb8112bd48",
+  "path": "plugins/agentic-awesome-skills/skills/skeleton-first",
+  "path_key": "plugins/agentic-awesome-skills/skills/skeleton-first",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

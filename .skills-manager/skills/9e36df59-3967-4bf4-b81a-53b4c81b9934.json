@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9e36df59-3967-4bf4-b81a-53b4c81b9934",
+  "path": "skills/reel-minimalistic-graphics",
+  "path_key": "skills/reel-minimalistic-graphics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7eec8bf7-34ac-4384-bdda-17481e8baac4",
+  "path": "plugins/agentic-awesome-skills/skills/faster-whisper-karaoke-silence-cutter",
+  "path_key": "plugins/agentic-awesome-skills/skills/faster-whisper-karaoke-silence-cutter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c9b4f42a-0012-4add-8f22-bb59ffbad9fe",
+  "path": "plugins/agentic-awesome-skills/skills/pixeltable",
+  "path_key": "plugins/agentic-awesome-skills/skills/pixeltable",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "465c6215-ee18-4a72-8cfb-11d20f64ffb3",
+  "path": "plugins/agentic-awesome-skills/skills/impression-to-click-ratio-calculator",
+  "path_key": "plugins/agentic-awesome-skills/skills/impression-to-click-ratio-calculator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

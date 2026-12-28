@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fd0562ad-d4cc-4e77-b5ec-2b67ceef58f4",
+  "path": "skills/since-cutoff",
+  "path_key": "skills/since-cutoff",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

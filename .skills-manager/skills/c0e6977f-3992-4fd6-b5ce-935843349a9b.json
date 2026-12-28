@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c0e6977f-3992-4fd6-b5ce-935843349a9b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/mcp-ledger-blitz",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/mcp-ledger-blitz",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

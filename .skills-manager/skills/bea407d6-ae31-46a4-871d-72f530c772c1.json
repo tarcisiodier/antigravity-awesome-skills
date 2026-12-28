@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bea407d6-ae31-46a4-871d-72f530c772c1",
+  "path": "skills/babysit-pr",
+  "path_key": "skills/babysit-pr",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

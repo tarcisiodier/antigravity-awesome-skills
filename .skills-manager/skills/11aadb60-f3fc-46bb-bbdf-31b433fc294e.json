@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "11aadb60-f3fc-46bb-bbdf-31b433fc294e",
+  "path": "skills/evolution",
+  "path_key": "skills/evolution",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

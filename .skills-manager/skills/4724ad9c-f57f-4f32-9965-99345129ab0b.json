@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4724ad9c-f57f-4f32-9965-99345129ab0b",
+  "path": "plugins/agentic-awesome-skills/skills/organic-growth-forecast-tool",
+  "path_key": "plugins/agentic-awesome-skills/skills/organic-growth-forecast-tool",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

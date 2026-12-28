@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3c9b8a05-0f83-44b3-b257-b1bd984511cc",
+  "path": "skills/quality-nonconformance",
+  "path_key": "skills/quality-nonconformance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

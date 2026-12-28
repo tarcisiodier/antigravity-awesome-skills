@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c5292ca3-4212-45d9-a0a7-cf3a216a23fb",
+  "path": "skills/ui-a11y",
+  "path_key": "skills/ui-a11y",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3ccd4a99-5f26-4a59-a32a-716a5ceceb80",
+  "path": "skills/eas-workflows",
+  "path_key": "skills/eas-workflows",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

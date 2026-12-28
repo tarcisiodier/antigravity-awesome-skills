@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ef51b4c-69d9-4f94-ac46-8f9187067dd5",
+  "path": "plugins/agentic-awesome-skills/skills/web-glassmorphism",
+  "path_key": "plugins/agentic-awesome-skills/skills/web-glassmorphism",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

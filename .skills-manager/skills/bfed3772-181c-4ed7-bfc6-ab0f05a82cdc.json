@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bfed3772-181c-4ed7-bfc6-ab0f05a82cdc",
+  "path": "skills/avro-schema-evolution-audit",
+  "path_key": "skills/avro-schema-evolution-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

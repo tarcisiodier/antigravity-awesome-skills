@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a4096cfb-24b7-4d27-a9fc-8f6271732eea",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hig-patterns",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hig-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

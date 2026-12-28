@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ee811c54-8984-4aee-be21-39d8e51d1920",
+  "path": "skills/runthere",
+  "path_key": "skills/runthere",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7a1498c4-6b28-45ea-aec2-178bd82d29e1",
+  "path": "skills/promotion-upgrade-requests",
+  "path_key": "skills/promotion-upgrade-requests",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7b9193ed-2428-4120-b0b3-97bfcd59e2c4",
+  "path": "skills/us-watchlist-alerts",
+  "path_key": "skills/us-watchlist-alerts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

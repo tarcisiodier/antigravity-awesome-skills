@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ee1243dc-3ac5-4ca2-98b9-23c84eefd282",
+  "path": "plugins/agentic-awesome-skills/skills/requirements-writing",
+  "path_key": "plugins/agentic-awesome-skills/skills/requirements-writing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

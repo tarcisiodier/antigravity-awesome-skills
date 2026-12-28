@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "25a2a210-a484-41d5-b9b2-d58534c9f9c5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/acp-feed-lint",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/acp-feed-lint",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "14376394-f510-4a27-8e43-241d8b061aac",
+  "path": "plugins/aasb-web-app/skills/ui-a11y",
+  "path_key": "plugins/aasb-web-app/skills/ui-a11y",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

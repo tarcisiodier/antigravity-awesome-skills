@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "04a35c89-f616-4aa1-af08-672a3b0bf062",
+  "path": "skills/close-automation",
+  "path_key": "skills/close-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

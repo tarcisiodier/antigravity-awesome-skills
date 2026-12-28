@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5511eb3f-68dc-43b8-a9d4-b4da3228d30c",
+  "path": "skills/not-a-vibe-coder",
+  "path_key": "skills/not-a-vibe-coder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

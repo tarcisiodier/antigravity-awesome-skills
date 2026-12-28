@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f7f510cc-3eb0-4d26-9107-6064b8734cf9",
+  "path": "plugins/agentic-awesome-skills/skills/aws-cost-operations",
+  "path_key": "plugins/agentic-awesome-skills/skills/aws-cost-operations",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

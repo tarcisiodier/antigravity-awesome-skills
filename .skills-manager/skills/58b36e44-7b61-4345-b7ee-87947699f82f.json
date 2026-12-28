@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "58b36e44-7b61-4345-b7ee-87947699f82f",
+  "path": "plugins/agentic-awesome-skills/skills/grpc-golang",
+  "path_key": "plugins/agentic-awesome-skills/skills/grpc-golang",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

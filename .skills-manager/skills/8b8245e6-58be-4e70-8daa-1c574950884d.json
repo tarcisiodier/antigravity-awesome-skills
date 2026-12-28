@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8b8245e6-58be-4e70-8daa-1c574950884d",
+  "path": "skills/graphql-schema",
+  "path_key": "skills/graphql-schema",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

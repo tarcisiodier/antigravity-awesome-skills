@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cdcd31aa-b35f-4d07-8108-8719696504ab",
+  "path": "plugins/agentic-awesome-skills/skills/antislop-prose-supreme",
+  "path_key": "plugins/agentic-awesome-skills/skills/antislop-prose-supreme",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

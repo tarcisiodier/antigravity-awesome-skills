@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a3db0ed4-6e08-446f-9193-9941cf495c4d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/event-sourcing-architect",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/event-sourcing-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

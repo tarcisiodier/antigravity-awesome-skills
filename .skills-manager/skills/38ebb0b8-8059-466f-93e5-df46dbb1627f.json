@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "38ebb0b8-8059-466f-93e5-df46dbb1627f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/talking-head-b-roll",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/talking-head-b-roll",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

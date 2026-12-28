@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70eb20b0-cc55-444c-851a-b367b8f49a92",
+  "path": "plugins/agentic-awesome-skills-claude/skills/oss-hunter",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/oss-hunter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "07af093c-4c9c-45ae-b078-cd68035497b3",
+  "path": "skills/boring-marketing-google-ads-tracking",
+  "path_key": "skills/boring-marketing-google-ads-tracking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "48fc1c14-64d7-4872-9620-9bb58686c97d",
+  "path": "plugins/agentic-awesome-skills/skills/fix-review",
+  "path_key": "plugins/agentic-awesome-skills/skills/fix-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "420f3c0a-7d4b-4a46-ab18-4e90a45ac1ef",
+  "path": "skills/api-documentation",
+  "path_key": "skills/api-documentation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

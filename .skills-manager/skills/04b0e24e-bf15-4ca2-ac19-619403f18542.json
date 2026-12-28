@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "04b0e24e-bf15-4ca2-ac19-619403f18542",
+  "path": "skills/macos-reverse",
+  "path_key": "skills/macos-reverse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

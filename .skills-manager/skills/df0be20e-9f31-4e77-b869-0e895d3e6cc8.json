@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "df0be20e-9f31-4e77-b869-0e895d3e6cc8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/legal-advisor",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/legal-advisor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

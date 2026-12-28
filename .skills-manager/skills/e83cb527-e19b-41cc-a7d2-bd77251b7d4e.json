@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e83cb527-e19b-41cc-a7d2-bd77251b7d4e",
+  "path": "plugins/agentic-bundle-aas-saas-launch-revenue/skills/monetization",
+  "path_key": "plugins/agentic-bundle-aas-saas-launch-revenue/skills/monetization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

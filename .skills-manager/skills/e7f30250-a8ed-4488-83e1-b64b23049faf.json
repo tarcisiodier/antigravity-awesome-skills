@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e7f30250-a8ed-4488-83e1-b64b23049faf",
+  "path": "skills/progressive-estimation",
+  "path_key": "skills/progressive-estimation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

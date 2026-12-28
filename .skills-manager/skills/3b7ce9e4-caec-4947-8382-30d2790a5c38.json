@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3b7ce9e4-caec-4947-8382-30d2790a5c38",
+  "path": "skills/one-drive-automation",
+  "path_key": "skills/one-drive-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

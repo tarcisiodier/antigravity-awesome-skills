@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c8e35efd-0a0a-4570-9c40-680b793087d7",
+  "path": "plugins/agentic-awesome-skills/skills/azure-appconfiguration-ts",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-appconfiguration-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

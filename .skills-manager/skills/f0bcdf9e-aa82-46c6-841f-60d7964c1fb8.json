@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f0bcdf9e-aa82-46c6-841f-60d7964c1fb8",
+  "path": "skills/typescript-expert",
+  "path_key": "skills/typescript-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

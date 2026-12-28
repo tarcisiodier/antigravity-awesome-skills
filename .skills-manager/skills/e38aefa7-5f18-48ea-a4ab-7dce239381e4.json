@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e38aefa7-5f18-48ea-a4ab-7dce239381e4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/gpu-kubernetes-operations",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/gpu-kubernetes-operations",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

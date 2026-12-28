@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cb3dbc87-f8ef-41dd-ba85-56868adeb971",
+  "path": "skills/ios-screens",
+  "path_key": "skills/ios-screens",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a625ba67-4263-41d2-9260-b66c6517243d",
+  "path": "plugins/aasb-aas-ai-product-evaluation-ops/skills/product-manager",
+  "path_key": "plugins/aasb-aas-ai-product-evaluation-ops/skills/product-manager",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

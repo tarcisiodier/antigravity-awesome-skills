@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c2d7a68e-86a8-42f0-8eed-e3040a72001d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/backlinks",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/backlinks",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

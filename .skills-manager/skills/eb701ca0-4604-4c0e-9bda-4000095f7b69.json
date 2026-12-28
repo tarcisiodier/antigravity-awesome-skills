@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eb701ca0-4604-4c0e-9bda-4000095f7b69",
+  "path": "plugins/agentic-awesome-skills-claude/skills/trtc-call",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/trtc-call",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

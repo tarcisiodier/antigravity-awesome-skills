@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "281e5d67-336f-41dd-a0c7-e93929355a38",
+  "path": "skills/atelier-ui",
+  "path_key": "skills/atelier-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

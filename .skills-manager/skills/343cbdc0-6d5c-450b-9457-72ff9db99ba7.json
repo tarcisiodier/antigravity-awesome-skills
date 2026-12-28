@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "343cbdc0-6d5c-450b-9457-72ff9db99ba7",
+  "path": "plugins/agentic-bundle-aas-data-engineering-platform/skills/embedding-strategies",
+  "path_key": "plugins/agentic-bundle-aas-data-engineering-platform/skills/embedding-strategies",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

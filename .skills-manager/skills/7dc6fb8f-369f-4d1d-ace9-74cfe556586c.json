@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7dc6fb8f-369f-4d1d-ace9-74cfe556586c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/game-development/web-games",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/game-development/web-games",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e4ea538-01c8-4ab6-bfc3-8a13631a2a0b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/story-bible-continuity",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/story-bible-continuity",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

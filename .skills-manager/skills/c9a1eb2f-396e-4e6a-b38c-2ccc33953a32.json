@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c9a1eb2f-396e-4e6a-b38c-2ccc33953a32",
+  "path": "plugins/agentic-awesome-skills-claude/skills/agent-qa-authoring",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/agent-qa-authoring",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

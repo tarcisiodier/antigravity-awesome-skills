@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "00810c2d-d775-4877-b574-d364dedda99c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ats-job-hunter",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ats-job-hunter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

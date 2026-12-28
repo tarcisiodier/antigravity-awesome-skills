@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "89c85a3d-b421-4cbf-a9cf-6f7c1d0bfbb0",
+  "path": "skills/apify-market-research",
+  "path_key": "skills/apify-market-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0ca1c950-a670-48cf-9b5f-dd69c18b2345",
+  "path": "plugins/agentic-awesome-skills/skills/lead-signals",
+  "path_key": "plugins/agentic-awesome-skills/skills/lead-signals",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

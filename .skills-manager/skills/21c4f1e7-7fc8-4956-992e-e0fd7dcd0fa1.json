@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "21c4f1e7-7fc8-4956-992e-e0fd7dcd0fa1",
+  "path": "skills/flutter-expert",
+  "path_key": "skills/flutter-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

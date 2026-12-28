@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "748a040f-d1a8-4752-b362-be9820d0e5b8",
+  "path": "plugins/agentic-awesome-skills/skills/ledger-tasks-yylo",
+  "path_key": "plugins/agentic-awesome-skills/skills/ledger-tasks-yylo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

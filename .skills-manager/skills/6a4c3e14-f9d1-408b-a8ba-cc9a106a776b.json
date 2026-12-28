@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6a4c3e14-f9d1-408b-a8ba-cc9a106a776b",
+  "path": "skills/app-store-optimization",
+  "path_key": "skills/app-store-optimization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

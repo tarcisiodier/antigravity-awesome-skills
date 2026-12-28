@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4b5b9212-8716-4867-95b5-54d1bc729bd3",
+  "path": "plugins/agentic-awesome-skills/skills/super-code/c",
+  "path_key": "plugins/agentic-awesome-skills/skills/super-code/c",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

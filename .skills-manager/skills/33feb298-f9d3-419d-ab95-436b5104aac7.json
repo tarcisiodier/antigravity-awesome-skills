@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "33feb298-f9d3-419d-ab95-436b5104aac7",
+  "path": "plugins/agentic-awesome-skills/skills/ast-grep-codemods",
+  "path_key": "plugins/agentic-awesome-skills/skills/ast-grep-codemods",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

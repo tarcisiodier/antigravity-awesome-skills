@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f6321554-45a5-47e6-9b66-f34de2b87e45",
+  "path": "skills/boring-marketing-social-content",
+  "path_key": "skills/boring-marketing-social-content",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f4ab88db-f9bb-4925-b6d6-7f524934ceac",
+  "path": "plugins/agentic-awesome-skills/skills/aas-review-stack",
+  "path_key": "plugins/agentic-awesome-skills/skills/aas-review-stack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a8ab6093-876f-4296-827e-083f8f66f819",
+  "path": "skills/agent-evaluation-reporting",
+  "path_key": "skills/agent-evaluation-reporting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

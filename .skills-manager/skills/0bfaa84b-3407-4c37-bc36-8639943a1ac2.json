@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0bfaa84b-3407-4c37-bc36-8639943a1ac2",
+  "path": "skills/tinyfish-web-agent",
+  "path_key": "skills/tinyfish-web-agent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

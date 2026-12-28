@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "86c670cd-4809-48e1-9125-6c98a3983e4a",
+  "path": "skills/odoo-upgrade-advisor",
+  "path_key": "skills/odoo-upgrade-advisor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

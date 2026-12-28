@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e8e135de-f18a-40b4-9a63-491f30195435",
+  "path": "plugins/agentic-awesome-skills-claude/skills/bumblebee",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/bumblebee",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

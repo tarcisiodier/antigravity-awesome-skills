@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a6e65354-b160-46d6-a540-e790f9b5193c",
+  "path": "plugins/agentic-awesome-skills/skills/piloterr-mcp",
+  "path_key": "plugins/agentic-awesome-skills/skills/piloterr-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

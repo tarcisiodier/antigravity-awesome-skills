@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "db6e316a-2f6c-4638-bf48-ed836a73f402",
+  "path": "skills/cmake-install-relocatability-testing",
+  "path_key": "skills/cmake-install-relocatability-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

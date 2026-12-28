@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1a19d799-6b62-4b91-9b2a-c198b2967a38",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hreflang-tag-generator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hreflang-tag-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

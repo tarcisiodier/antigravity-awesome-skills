@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3eefd0fe-3071-41de-bdc3-56343e12840f",
+  "path": "plugins/agentic-awesome-skills/skills/blender-genre-rpg",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-genre-rpg",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

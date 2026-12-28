@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8f2a5760-4013-4234-a62a-80859f884bd9",
+  "path": "skills/mcp-tool-developer",
+  "path_key": "skills/mcp-tool-developer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0f1f5a6b-233d-4ae5-a907-be783afd2549",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ime-composition-form-testing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ime-composition-form-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

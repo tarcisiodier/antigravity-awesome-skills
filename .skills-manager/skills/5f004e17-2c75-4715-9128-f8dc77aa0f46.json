@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5f004e17-2c75-4715-9128-f8dc77aa0f46",
+  "path": "skills/esl-price-sync",
+  "path_key": "skills/esl-price-sync",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5a568c29-c983-4ac4-a394-46c8e27182d3",
+  "path": "plugins/agentic-bundle-oss-maintainer/skills/documentation-templates",
+  "path_key": "plugins/agentic-bundle-oss-maintainer/skills/documentation-templates",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

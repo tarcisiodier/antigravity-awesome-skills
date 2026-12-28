@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7bb87db3-5b43-48dd-8171-3b4482d86efc",
+  "path": "skills/mysql",
+  "path_key": "skills/mysql",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ee46b80-e617-4312-87bc-8c8f482337e6",
+  "path": "plugins/agentic-awesome-skills/skills/terraform-aws-modules",
+  "path_key": "plugins/agentic-awesome-skills/skills/terraform-aws-modules",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

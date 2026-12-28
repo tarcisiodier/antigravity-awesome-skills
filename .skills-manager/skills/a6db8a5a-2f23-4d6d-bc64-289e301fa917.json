@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a6db8a5a-2f23-4d6d-bc64-289e301fa917",
+  "path": "plugins/agentic-awesome-skills/skills/rust-ndarray-row-major-output",
+  "path_key": "plugins/agentic-awesome-skills/skills/rust-ndarray-row-major-output",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

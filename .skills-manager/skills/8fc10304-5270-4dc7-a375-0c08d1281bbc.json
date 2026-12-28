@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8fc10304-5270-4dc7-a375-0c08d1281bbc",
+  "path": "skills/apify-trend-analysis",
+  "path_key": "skills/apify-trend-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

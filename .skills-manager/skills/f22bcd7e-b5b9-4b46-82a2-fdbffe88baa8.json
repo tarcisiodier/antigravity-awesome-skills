@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f22bcd7e-b5b9-4b46-82a2-fdbffe88baa8",
+  "path": "skills/hunt-fintech-graphql",
+  "path_key": "skills/hunt-fintech-graphql",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "51f7760a-292a-49e6-aeaa-15fb62b0c47b",
+  "path": "skills/computer-vision-expert",
+  "path_key": "skills/computer-vision-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

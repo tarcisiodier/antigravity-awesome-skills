@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b162b051-4672-4e70-89ca-b7d6ab911b06",
+  "path": "skills/brand-vibes",
+  "path_key": "skills/brand-vibes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

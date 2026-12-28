@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6977724e-eef2-4a26-a2e8-cf056e7db3af",
+  "path": "plugins/agentic-awesome-skills-claude/skills/efficient-web-research",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/efficient-web-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

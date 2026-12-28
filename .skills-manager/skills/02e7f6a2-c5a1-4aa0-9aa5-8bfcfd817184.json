@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "02e7f6a2-c5a1-4aa0-9aa5-8bfcfd817184",
+  "path": "skills/wechat-cover-maker",
+  "path_key": "skills/wechat-cover-maker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

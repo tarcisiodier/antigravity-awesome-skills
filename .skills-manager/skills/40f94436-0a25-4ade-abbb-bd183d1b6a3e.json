@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "40f94436-0a25-4ade-abbb-bd183d1b6a3e",
+  "path": "skills/blender-dark-gritty-mood",
+  "path_key": "skills/blender-dark-gritty-mood",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

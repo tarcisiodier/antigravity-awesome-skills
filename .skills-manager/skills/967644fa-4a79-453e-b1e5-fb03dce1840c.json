@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "967644fa-4a79-453e-b1e5-fb03dce1840c",
+  "path": "plugins/agentic-awesome-skills/skills/pubmed-database",
+  "path_key": "plugins/agentic-awesome-skills/skills/pubmed-database",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

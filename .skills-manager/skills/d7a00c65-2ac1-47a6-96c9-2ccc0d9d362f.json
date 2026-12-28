@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d7a00c65-2ac1-47a6-96c9-2ccc0d9d362f",
+  "path": "plugins/agentic-awesome-skills/skills/performance-optimizer",
+  "path_key": "plugins/agentic-awesome-skills/skills/performance-optimizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

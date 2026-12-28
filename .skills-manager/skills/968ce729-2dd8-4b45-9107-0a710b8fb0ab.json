@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "968ce729-2dd8-4b45-9107-0a710b8fb0ab",
+  "path": "skills/trading-ledger",
+  "path_key": "skills/trading-ledger",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

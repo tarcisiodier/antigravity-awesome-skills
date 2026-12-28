@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f045063c-3580-48c3-b175-864a3d580a2f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/loki-mode",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/loki-mode",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5c4538c9-3f12-4778-b9ff-828d6a5ab295",
+  "path": "plugins/agentic-awesome-skills-claude/skills/unreal-enhanced-input",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/unreal-enhanced-input",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

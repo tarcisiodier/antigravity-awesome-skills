@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "65c71d6b-44a8-4f90-916b-4409a2022654",
+  "path": "plugins/agentic-awesome-skills/skills/api-documentation",
+  "path_key": "plugins/agentic-awesome-skills/skills/api-documentation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

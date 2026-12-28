@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a17dabc8-5b38-4a23-afc1-1aed7f24b7eb",
+  "path": "skills/frontend-security-coder",
+  "path_key": "skills/frontend-security-coder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

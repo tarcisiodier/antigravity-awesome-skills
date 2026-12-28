@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c2b71515-1222-426e-b16c-63e2514d2fa0",
+  "path": "skills/azure-ai-anomalydetector-java",
+  "path_key": "skills/azure-ai-anomalydetector-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

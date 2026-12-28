@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1e6784c5-03f1-480b-923c-a9faede6f4c2",
+  "path": "skills/imagera-media",
+  "path_key": "skills/imagera-media",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

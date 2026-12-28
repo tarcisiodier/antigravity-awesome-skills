@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "194b38ba-6609-41e4-b471-1e721740098e",
+  "path": "plugins/agentic-awesome-skills/skills/tabretake",
+  "path_key": "plugins/agentic-awesome-skills/skills/tabretake",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

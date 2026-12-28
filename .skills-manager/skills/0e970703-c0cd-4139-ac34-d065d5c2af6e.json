@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e970703-c0cd-4139-ac34-d065d5c2af6e",
+  "path": "skills/azure-ai-formrecognizer-java",
+  "path_key": "skills/azure-ai-formrecognizer-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

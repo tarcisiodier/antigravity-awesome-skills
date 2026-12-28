@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "65fb7e76-451c-45cd-8e66-082e13fdce24",
+  "path": "skills/equibles",
+  "path_key": "skills/equibles",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

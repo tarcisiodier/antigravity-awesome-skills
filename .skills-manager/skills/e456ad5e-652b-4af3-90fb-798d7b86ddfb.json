@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e456ad5e-652b-4af3-90fb-798d7b86ddfb",
+  "path": "plugins/agentic-awesome-skills/skills/fp-either-ref",
+  "path_key": "plugins/agentic-awesome-skills/skills/fp-either-ref",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

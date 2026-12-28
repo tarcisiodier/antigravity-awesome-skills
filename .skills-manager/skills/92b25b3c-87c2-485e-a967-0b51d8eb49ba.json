@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "92b25b3c-87c2-485e-a967-0b51d8eb49ba",
+  "path": "plugins/agentic-awesome-skills/skills/git-evidence-cv",
+  "path_key": "plugins/agentic-awesome-skills/skills/git-evidence-cv",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5ad6200a-0d85-402a-9665-4eb62c5f8572",
+  "path": "skills/api-fuzzing-bug-bounty",
+  "path_key": "skills/api-fuzzing-bug-bounty",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

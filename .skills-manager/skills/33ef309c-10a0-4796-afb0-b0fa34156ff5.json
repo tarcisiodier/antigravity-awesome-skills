@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "33ef309c-10a0-4796-afb0-b0fa34156ff5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-networking",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-networking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

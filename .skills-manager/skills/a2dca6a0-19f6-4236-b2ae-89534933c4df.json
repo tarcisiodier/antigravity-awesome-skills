@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a2dca6a0-19f6-4236-b2ae-89534933c4df",
+  "path": "skills/clerk-production",
+  "path_key": "skills/clerk-production",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

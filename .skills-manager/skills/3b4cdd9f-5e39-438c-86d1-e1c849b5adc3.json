@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3b4cdd9f-5e39-438c-86d1-e1c849b5adc3",
+  "path": "plugins/agentic-awesome-skills/skills/ux-copy",
+  "path_key": "plugins/agentic-awesome-skills/skills/ux-copy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

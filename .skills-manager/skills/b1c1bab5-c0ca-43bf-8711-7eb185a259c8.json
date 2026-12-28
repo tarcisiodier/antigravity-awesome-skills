@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b1c1bab5-c0ca-43bf-8711-7eb185a259c8",
+  "path": "plugins/agentic-awesome-skills/skills/recruitment-pipeline",
+  "path_key": "plugins/agentic-awesome-skills/skills/recruitment-pipeline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9d17b8b3-5ca3-4e7d-824f-8bafe8d00a64",
+  "path": "skills/weather-pipeline-performance-diagnosis",
+  "path_key": "skills/weather-pipeline-performance-diagnosis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

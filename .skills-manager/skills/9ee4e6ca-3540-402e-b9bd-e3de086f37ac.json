@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9ee4e6ca-3540-402e-b9bd-e3de086f37ac",
+  "path": "plugins/agentic-awesome-skills/skills/unreal-blueprints",
+  "path_key": "plugins/agentic-awesome-skills/skills/unreal-blueprints",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

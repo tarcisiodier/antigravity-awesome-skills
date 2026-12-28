@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "34414953-cf50-458e-af82-4d87a8b4f416",
+  "path": "plugins/agentic-awesome-skills/skills/eas-update-insights",
+  "path_key": "plugins/agentic-awesome-skills/skills/eas-update-insights",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

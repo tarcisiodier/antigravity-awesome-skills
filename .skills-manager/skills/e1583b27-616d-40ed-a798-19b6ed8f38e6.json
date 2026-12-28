@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e1583b27-616d-40ed-a798-19b6ed8f38e6",
+  "path": "skills/xbox-codemode",
+  "path_key": "skills/xbox-codemode",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

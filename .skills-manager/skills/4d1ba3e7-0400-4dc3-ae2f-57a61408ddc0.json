@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4d1ba3e7-0400-4dc3-ae2f-57a61408ddc0",
+  "path": "skills/stac-catalog-validation",
+  "path_key": "skills/stac-catalog-validation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6b0ef0f2-ddf9-4751-adda-688eaca7c387",
+  "path": "plugins/agentic-awesome-skills-claude/skills/deprecation-and-migration",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/deprecation-and-migration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

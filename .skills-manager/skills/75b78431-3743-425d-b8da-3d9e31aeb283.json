@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "75b78431-3743-425d-b8da-3d9e31aeb283",
+  "path": "skills/axiom",
+  "path_key": "skills/axiom",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

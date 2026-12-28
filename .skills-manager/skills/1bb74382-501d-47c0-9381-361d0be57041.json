@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1bb74382-501d-47c0-9381-361d0be57041",
+  "path": "skills/gamification-engine",
+  "path_key": "skills/gamification-engine",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

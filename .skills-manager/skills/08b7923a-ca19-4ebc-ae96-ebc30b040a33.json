@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "08b7923a-ca19-4ebc-ae96-ebc30b040a33",
+  "path": "skills/hunt-oauth",
+  "path_key": "skills/hunt-oauth",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8d75b149-8da9-473f-aa13-eca1a0b88262",
+  "path": "plugins/agentic-awesome-skills-claude/skills/podman",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/podman",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

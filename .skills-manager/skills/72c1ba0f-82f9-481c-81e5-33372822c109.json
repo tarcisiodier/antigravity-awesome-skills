@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "72c1ba0f-82f9-481c-81e5-33372822c109",
+  "path": "skills/weather-model-run-discovery",
+  "path_key": "skills/weather-model-run-discovery",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

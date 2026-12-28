@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b20fbdc2-b61d-4b47-b7f2-25a29a08cd76",
+  "path": "plugins/aasb-aas-qa-test-automation/skills/api-contract-testing",
+  "path_key": "plugins/aasb-aas-qa-test-automation/skills/api-contract-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

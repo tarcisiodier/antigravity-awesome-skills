@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7257b428-2117-43ea-aff8-bf980cb06f2e",
+  "path": "skills/godot-audio",
+  "path_key": "skills/godot-audio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70e36b78-d723-4aad-a960-63d7da4c8637",
+  "path": "skills/keyword-suggestion-tool",
+  "path_key": "skills/keyword-suggestion-tool",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

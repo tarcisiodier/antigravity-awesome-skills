@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8f319ba8-4797-4d60-8d8a-59b99ded938a",
+  "path": "skills/trtc-ai-service",
+  "path_key": "skills/trtc-ai-service",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

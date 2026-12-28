@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "402b1923-9c6e-4e0e-819e-a881d6a74743",
+  "path": "skills/team-calendar",
+  "path_key": "skills/team-calendar",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

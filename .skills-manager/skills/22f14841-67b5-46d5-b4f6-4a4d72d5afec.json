@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "22f14841-67b5-46d5-b4f6-4a4d72d5afec",
+  "path": "plugins/agentic-awesome-skills-claude/skills/design-it/swiss-design",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/design-it/swiss-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

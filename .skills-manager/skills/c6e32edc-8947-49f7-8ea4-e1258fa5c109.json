@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c6e32edc-8947-49f7-8ea4-e1258fa5c109",
+  "path": "skills/effect-smol-dependency-maintenance",
+  "path_key": "skills/effect-smol-dependency-maintenance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

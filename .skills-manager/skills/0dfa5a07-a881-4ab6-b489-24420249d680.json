@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0dfa5a07-a881-4ab6-b489-24420249d680",
+  "path": "plugins/agentic-awesome-skills/skills/threat-modeling-expert",
+  "path_key": "plugins/agentic-awesome-skills/skills/threat-modeling-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

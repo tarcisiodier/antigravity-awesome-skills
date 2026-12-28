@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "138ea946-1e30-4dfa-bb3c-f0c5ed38d271",
+  "path": "plugins/aasb-aas-secure-app-builder/skills/frontend-security-coder",
+  "path_key": "plugins/aasb-aas-secure-app-builder/skills/frontend-security-coder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

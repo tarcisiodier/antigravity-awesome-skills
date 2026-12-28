@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "665a75d8-12fc-455d-a877-87060188ceea",
+  "path": "skills/debugging-code",
+  "path_key": "skills/debugging-code",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

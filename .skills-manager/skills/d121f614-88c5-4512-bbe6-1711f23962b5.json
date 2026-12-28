@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d121f614-88c5-4512-bbe6-1711f23962b5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/api-rate-limit-handler",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/api-rate-limit-handler",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

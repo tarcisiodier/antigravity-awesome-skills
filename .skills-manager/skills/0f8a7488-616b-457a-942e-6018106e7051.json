@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0f8a7488-616b-457a-942e-6018106e7051",
+  "path": "skills/super-code/scala",
+  "path_key": "skills/super-code/scala",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

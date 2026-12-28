@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "232e4e1d-d5f1-412f-9ead-783a9110a9f4",
+  "path": "plugins/agentic-bundle-aas-ai-product-evaluation-ops/skills/analytics-product",
+  "path_key": "plugins/agentic-bundle-aas-ai-product-evaluation-ops/skills/analytics-product",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

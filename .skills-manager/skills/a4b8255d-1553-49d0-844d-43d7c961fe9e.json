@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a4b8255d-1553-49d0-844d-43d7c961fe9e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/gamedev-performance-optimization",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/gamedev-performance-optimization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

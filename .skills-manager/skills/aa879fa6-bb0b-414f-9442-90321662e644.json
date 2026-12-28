@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aa879fa6-bb0b-414f-9442-90321662e644",
+  "path": "plugins/agentic-awesome-skills-claude/skills/market-sizing-analysis",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/market-sizing-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

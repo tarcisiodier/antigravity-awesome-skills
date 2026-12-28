@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "679e129a-4017-4587-ab30-6acff96fb814",
+  "path": "plugins/agentic-awesome-skills-claude/skills/identity-federation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/identity-federation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

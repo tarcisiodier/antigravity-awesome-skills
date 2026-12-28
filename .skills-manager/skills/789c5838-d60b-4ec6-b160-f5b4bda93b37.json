@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "789c5838-d60b-4ec6-b160-f5b4bda93b37",
+  "path": "plugins/agentic-awesome-skills/skills/ui-motion",
+  "path_key": "plugins/agentic-awesome-skills/skills/ui-motion",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

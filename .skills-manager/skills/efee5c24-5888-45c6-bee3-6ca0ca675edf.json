@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "efee5c24-5888-45c6-bee3-6ca0ca675edf",
+  "path": "skills/detect-ai-text",
+  "path_key": "skills/detect-ai-text",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

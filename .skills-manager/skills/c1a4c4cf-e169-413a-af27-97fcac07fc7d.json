@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c1a4c4cf-e169-413a-af27-97fcac07fc7d",
+  "path": "plugins/agentic-awesome-skills/skills/supercov",
+  "path_key": "plugins/agentic-awesome-skills/skills/supercov",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

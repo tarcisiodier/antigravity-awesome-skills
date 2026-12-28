@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "31a81c3f-8fb8-4cba-93c0-fc2724634761",
+  "path": "skills/moltnode-chain-reader",
+  "path_key": "skills/moltnode-chain-reader",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

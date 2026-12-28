@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "41abec93-c976-4540-8b81-6de42c257b20",
+  "path": "skills/testing-qa",
+  "path_key": "skills/testing-qa",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

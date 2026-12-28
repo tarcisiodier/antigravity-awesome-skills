@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dc56acba-4fce-4f19-8ffa-01ea1b3d0a83",
+  "path": "plugins/agentic-awesome-skills/skills/advogado-especialista",
+  "path_key": "plugins/agentic-awesome-skills/skills/advogado-especialista",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

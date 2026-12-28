@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6492a7a6-46c1-41e2-8cf9-70e330af56d4",
+  "path": "plugins/agentic-awesome-skills/skills/voxcpm-local-voice-design-clone",
+  "path_key": "plugins/agentic-awesome-skills/skills/voxcpm-local-voice-design-clone",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

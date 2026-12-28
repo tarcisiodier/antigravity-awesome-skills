@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3fd4d05e-2969-48a1-aacd-ec30875f3f81",
+  "path": "skills/nexrad-mosaic-access",
+  "path_key": "skills/nexrad-mosaic-access",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

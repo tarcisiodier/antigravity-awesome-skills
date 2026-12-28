@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "27637b57-4429-4d33-98e1-e6eb859001f6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hunt-nosqli",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hunt-nosqli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

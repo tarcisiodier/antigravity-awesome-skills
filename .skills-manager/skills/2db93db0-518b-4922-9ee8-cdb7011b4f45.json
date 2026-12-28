@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2db93db0-518b-4922-9ee8-cdb7011b4f45",
+  "path": "skills/xml-sitemap-visualizer",
+  "path_key": "skills/xml-sitemap-visualizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

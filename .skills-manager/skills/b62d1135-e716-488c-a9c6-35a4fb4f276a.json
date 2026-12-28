@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b62d1135-e716-488c-a9c6-35a4fb4f276a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/rag-observability-evals",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/rag-observability-evals",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

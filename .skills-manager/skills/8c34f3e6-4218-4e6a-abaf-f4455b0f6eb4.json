@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8c34f3e6-4218-4e6a-abaf-f4455b0f6eb4",
+  "path": "skills/huggingface-lora-space-builder",
+  "path_key": "skills/huggingface-lora-space-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ce5aad8b-b92e-4211-abdf-7a3811791983",
+  "path": "skills/physics-tuning",
+  "path_key": "skills/physics-tuning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

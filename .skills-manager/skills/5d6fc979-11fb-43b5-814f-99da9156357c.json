@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5d6fc979-11fb-43b5-814f-99da9156357c",
+  "path": "plugins/agentic-awesome-skills/skills/opencode-delegate",
+  "path_key": "plugins/agentic-awesome-skills/skills/opencode-delegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

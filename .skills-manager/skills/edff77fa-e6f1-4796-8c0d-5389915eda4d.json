@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "edff77fa-e6f1-4796-8c0d-5389915eda4d",
+  "path": "plugins/agentic-bundle-design-how/skills/design-how-build-design-system",
+  "path_key": "plugins/agentic-bundle-design-how/skills/design-how-build-design-system",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b23f1efe-c0d2-45da-8340-a39fef6c0599",
+  "path": "plugins/agentic-awesome-skills/skills/azure-ai-voicelive-java",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-ai-voicelive-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

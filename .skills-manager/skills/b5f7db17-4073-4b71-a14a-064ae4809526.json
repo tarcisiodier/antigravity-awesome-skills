@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b5f7db17-4073-4b71-a14a-064ae4809526",
+  "path": "skills/60fps-animation",
+  "path_key": "skills/60fps-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

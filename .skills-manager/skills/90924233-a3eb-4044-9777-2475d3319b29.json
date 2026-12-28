@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "90924233-a3eb-4044-9777-2475d3319b29",
+  "path": "plugins/agentic-awesome-skills-claude/skills/s3-multipart-completion-manifest-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/s3-multipart-completion-manifest-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

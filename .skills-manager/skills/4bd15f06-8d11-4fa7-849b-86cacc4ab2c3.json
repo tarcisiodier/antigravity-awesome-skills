@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4bd15f06-8d11-4fa7-849b-86cacc4ab2c3",
+  "path": "skills/fp-ts-errors",
+  "path_key": "skills/fp-ts-errors",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

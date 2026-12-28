@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "28f9a796-b4b8-4252-bddc-e3e6e6260ad8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/veida-image-studio",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/veida-image-studio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

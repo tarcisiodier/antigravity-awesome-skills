@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "40012d7d-b936-4033-a59b-f075fe522841",
+  "path": "skills/sql-running-totals-tied-order",
+  "path_key": "skills/sql-running-totals-tied-order",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

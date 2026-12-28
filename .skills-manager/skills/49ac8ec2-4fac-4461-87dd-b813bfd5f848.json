@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "49ac8ec2-4fac-4461-87dd-b813bfd5f848",
+  "path": "plugins/agentic-bundle-aas-data-engineering-platform/skills/postgres-best-practices",
+  "path_key": "plugins/agentic-bundle-aas-data-engineering-platform/skills/postgres-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

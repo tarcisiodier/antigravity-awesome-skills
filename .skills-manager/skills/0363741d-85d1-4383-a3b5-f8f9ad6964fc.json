@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0363741d-85d1-4383-a3b5-f8f9ad6964fc",
+  "path": "skills/design-it/duotone-design",
+  "path_key": "skills/design-it/duotone-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

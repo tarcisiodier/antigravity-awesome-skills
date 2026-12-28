@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3ed2d8e2-3696-46f0-8b33-28e1524f5732",
+  "path": "plugins/agentic-awesome-skills-claude/skills/glasser",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/glasser",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

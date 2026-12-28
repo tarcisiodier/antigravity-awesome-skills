@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef54fd5d-cb0d-4d5c-a885-3a8589c0bca6",
+  "path": "plugins/agentic-awesome-skills/skills/azure-ai-contentsafety-ts",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-ai-contentsafety-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

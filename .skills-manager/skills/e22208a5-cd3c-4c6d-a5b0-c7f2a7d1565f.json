@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e22208a5-cd3c-4c6d-a5b0-c7f2a7d1565f",
+  "path": "plugins/agentic-awesome-skills/skills/multi-agent-brainstorming",
+  "path_key": "plugins/agentic-awesome-skills/skills/multi-agent-brainstorming",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

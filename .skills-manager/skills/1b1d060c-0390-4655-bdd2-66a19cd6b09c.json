@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1b1d060c-0390-4655-bdd2-66a19cd6b09c",
+  "path": "skills/writing-guidelines",
+  "path_key": "skills/writing-guidelines",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ed115fce-8a64-4308-ba01-4bdfc7c2d4a5",
+  "path": "skills/error-debugging-multi-agent-review",
+  "path_key": "skills/error-debugging-multi-agent-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

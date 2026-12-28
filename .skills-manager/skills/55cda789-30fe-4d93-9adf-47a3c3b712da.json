@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "55cda789-30fe-4d93-9adf-47a3c3b712da",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blog-writing-guide",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blog-writing-guide",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

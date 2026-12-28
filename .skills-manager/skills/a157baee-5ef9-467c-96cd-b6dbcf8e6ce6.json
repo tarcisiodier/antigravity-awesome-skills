@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a157baee-5ef9-467c-96cd-b6dbcf8e6ce6",
+  "path": "plugins/agentic-awesome-skills/skills/postgres-best-practices",
+  "path_key": "plugins/agentic-awesome-skills/skills/postgres-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

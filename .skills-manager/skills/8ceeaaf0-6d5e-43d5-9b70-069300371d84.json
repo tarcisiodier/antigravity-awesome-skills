@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ceeaaf0-6d5e-43d5-9b70-069300371d84",
+  "path": "skills/systematic-debugging",
+  "path_key": "skills/systematic-debugging",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

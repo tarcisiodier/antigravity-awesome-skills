@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "55443af6-dbba-42ff-a3f3-76faeced1f5e",
+  "path": "skills/suzhe-ui",
+  "path_key": "skills/suzhe-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

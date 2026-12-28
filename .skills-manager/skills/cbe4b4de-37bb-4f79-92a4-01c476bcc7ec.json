@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cbe4b4de-37bb-4f79-92a4-01c476bcc7ec",
+  "path": "skills/effect-smol-bundle-analysis",
+  "path_key": "skills/effect-smol-bundle-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

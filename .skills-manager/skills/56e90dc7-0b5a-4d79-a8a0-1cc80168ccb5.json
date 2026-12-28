@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "56e90dc7-0b5a-4d79-a8a0-1cc80168ccb5",
+  "path": "plugins/agentic-awesome-skills/skills/kubernetes-ops",
+  "path_key": "plugins/agentic-awesome-skills/skills/kubernetes-ops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

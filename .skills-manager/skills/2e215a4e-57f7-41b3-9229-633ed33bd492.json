@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2e215a4e-57f7-41b3-9229-633ed33bd492",
+  "path": "plugins/agentic-awesome-skills/skills/git-archive-attribute-verification",
+  "path_key": "plugins/agentic-awesome-skills/skills/git-archive-attribute-verification",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

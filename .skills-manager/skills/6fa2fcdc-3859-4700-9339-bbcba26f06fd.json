@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6fa2fcdc-3859-4700-9339-bbcba26f06fd",
+  "path": "skills/azure-search-documents-dotnet",
+  "path_key": "skills/azure-search-documents-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

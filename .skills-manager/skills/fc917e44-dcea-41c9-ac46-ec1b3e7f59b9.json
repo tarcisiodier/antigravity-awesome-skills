@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fc917e44-dcea-41c9-ac46-ec1b3e7f59b9",
+  "path": "plugins/agentic-awesome-skills/skills/developer-churn",
+  "path_key": "plugins/agentic-awesome-skills/skills/developer-churn",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0d315c25-5619-4d35-b8f4-9e25a724154f",
+  "path": "skills/video-content-extractor",
+  "path_key": "skills/video-content-extractor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

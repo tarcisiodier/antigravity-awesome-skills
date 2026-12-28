@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "23e4c4c0-3094-4e48-b82a-540fe5b37715",
+  "path": "plugins/agentic-awesome-skills-claude/skills/youtube-shorts-originality-firstframe-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/youtube-shorts-originality-firstframe-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

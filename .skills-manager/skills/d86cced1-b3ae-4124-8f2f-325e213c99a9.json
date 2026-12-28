@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d86cced1-b3ae-4124-8f2f-325e213c99a9",
+  "path": "plugins/agentic-awesome-skills/skills/untangle-codebase",
+  "path_key": "plugins/agentic-awesome-skills/skills/untangle-codebase",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

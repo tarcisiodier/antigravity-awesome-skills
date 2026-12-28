@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ac2295e9-5e57-4fea-8fde-f3fac21a5cb9",
+  "path": "plugins/agentic-bundle-aas-observability-ir/skills/grafana-dashboards",
+  "path_key": "plugins/agentic-bundle-aas-observability-ir/skills/grafana-dashboards",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

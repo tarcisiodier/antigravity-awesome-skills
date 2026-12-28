@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4650a5f9-8aea-4ba9-8fa1-a5f9b2331ebd",
+  "path": "skills/multi-agent-patterns",
+  "path_key": "skills/multi-agent-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

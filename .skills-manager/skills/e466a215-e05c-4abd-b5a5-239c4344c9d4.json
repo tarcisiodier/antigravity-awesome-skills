@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e466a215-e05c-4abd-b5a5-239c4344c9d4",
+  "path": "skills/break-ai-fix-loops",
+  "path_key": "skills/break-ai-fix-loops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

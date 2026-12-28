@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "035210d0-7d16-45ed-a0e7-d5b658d505e8",
+  "path": "plugins/agentic-awesome-skills/skills/hunt-nextjs",
+  "path_key": "plugins/agentic-awesome-skills/skills/hunt-nextjs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

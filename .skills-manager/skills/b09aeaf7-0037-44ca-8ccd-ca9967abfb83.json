@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b09aeaf7-0037-44ca-8ccd-ca9967abfb83",
+  "path": "plugins/agentic-awesome-skills/skills/odoo-qweb-templates",
+  "path_key": "plugins/agentic-awesome-skills/skills/odoo-qweb-templates",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "78302e55-0062-40c1-b91e-22983b833cc4",
+  "path": "plugins/agentic-awesome-skills/skills/leiloeiro-ia",
+  "path_key": "plugins/agentic-awesome-skills/skills/leiloeiro-ia",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

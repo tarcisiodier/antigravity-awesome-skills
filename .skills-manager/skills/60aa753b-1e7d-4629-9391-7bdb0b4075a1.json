@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "60aa753b-1e7d-4629-9391-7bdb0b4075a1",
+  "path": "skills/hls-webvtt-timestamp-mapping-testing",
+  "path_key": "skills/hls-webvtt-timestamp-mapping-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

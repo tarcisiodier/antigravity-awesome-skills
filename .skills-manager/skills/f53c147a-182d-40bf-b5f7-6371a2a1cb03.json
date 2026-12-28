@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f53c147a-182d-40bf-b5f7-6371a2a1cb03",
+  "path": "skills/ai-content-improver",
+  "path_key": "skills/ai-content-improver",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

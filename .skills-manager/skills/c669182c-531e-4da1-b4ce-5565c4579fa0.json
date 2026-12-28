@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c669182c-531e-4da1-b4ce-5565c4579fa0",
+  "path": "skills/hf-cli",
+  "path_key": "skills/hf-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

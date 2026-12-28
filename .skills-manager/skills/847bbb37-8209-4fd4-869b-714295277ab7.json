@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "847bbb37-8209-4fd4-869b-714295277ab7",
+  "path": "plugins/agentic-awesome-skills-claude/skills/agentphone",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/agentphone",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

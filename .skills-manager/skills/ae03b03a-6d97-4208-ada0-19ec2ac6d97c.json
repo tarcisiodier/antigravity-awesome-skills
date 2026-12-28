@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ae03b03a-6d97-4208-ada0-19ec2ac6d97c",
+  "path": "skills/soroban-contract-audit",
+  "path_key": "skills/soroban-contract-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

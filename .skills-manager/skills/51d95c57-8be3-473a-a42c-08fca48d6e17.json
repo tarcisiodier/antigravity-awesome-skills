@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "51d95c57-8be3-473a-a42c-08fca48d6e17",
+  "path": "skills/customer-journey",
+  "path_key": "skills/customer-journey",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

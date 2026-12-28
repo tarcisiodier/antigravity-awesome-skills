@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "83548a1e-702a-40d1-83b6-87834b545465",
+  "path": "skills/pypict-skill",
+  "path_key": "skills/pypict-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

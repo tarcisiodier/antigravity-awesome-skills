@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e57561f5-086f-4a46-861b-3741dd19c620",
+  "path": "plugins/agentic-awesome-skills-claude/skills/temporal-golang-pro",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/temporal-golang-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

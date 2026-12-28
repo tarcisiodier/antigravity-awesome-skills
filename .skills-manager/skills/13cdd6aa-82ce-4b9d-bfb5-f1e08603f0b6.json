@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "13cdd6aa-82ce-4b9d-bfb5-f1e08603f0b6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/codebase-cleanup-deps-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/codebase-cleanup-deps-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ce802738-1aa2-44a3-99a4-bd1b7a47935e",
+  "path": "skills/geospatial-python",
+  "path_key": "skills/geospatial-python",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

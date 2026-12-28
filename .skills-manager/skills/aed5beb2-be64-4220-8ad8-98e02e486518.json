@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aed5beb2-be64-4220-8ad8-98e02e486518",
+  "path": "skills/pitstop-queue-review",
+  "path_key": "skills/pitstop-queue-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

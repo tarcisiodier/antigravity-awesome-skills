@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "35a5ccfc-a3e8-47c2-9c89-2abf4d5720c9",
+  "path": "plugins/agentic-awesome-skills/skills/magic-animator",
+  "path_key": "plugins/agentic-awesome-skills/skills/magic-animator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

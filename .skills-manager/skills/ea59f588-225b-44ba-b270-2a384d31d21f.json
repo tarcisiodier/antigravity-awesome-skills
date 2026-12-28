@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ea59f588-225b-44ba-b270-2a384d31d21f",
+  "path": "plugins/agentic-awesome-skills/skills/goal-analyzer",
+  "path_key": "plugins/agentic-awesome-skills/skills/goal-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

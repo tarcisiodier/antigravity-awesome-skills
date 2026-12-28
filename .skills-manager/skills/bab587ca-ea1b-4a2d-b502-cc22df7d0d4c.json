@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bab587ca-ea1b-4a2d-b502-cc22df7d0d4c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/product-manager",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/product-manager",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

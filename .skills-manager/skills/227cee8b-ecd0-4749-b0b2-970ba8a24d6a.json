@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "227cee8b-ecd0-4749-b0b2-970ba8a24d6a",
+  "path": "skills/m365-entra-attack",
+  "path_key": "skills/m365-entra-attack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

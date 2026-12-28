@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "72bfaacb-3666-495d-94f5-cf8963a826e8",
+  "path": "plugins/agentic-bundle-aas-saas-launch-revenue/skills/analytics-product",
+  "path_key": "plugins/agentic-bundle-aas-saas-launch-revenue/skills/analytics-product",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "138e4ec6-4177-4a1e-a4f4-0a5a99be0092",
+  "path": "skills/ui-pattern",
+  "path_key": "skills/ui-pattern",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

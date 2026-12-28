@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7b22b607-b388-474b-9839-52c30474a780",
+  "path": "plugins/agentic-awesome-skills-claude/skills/buddy-program-manager",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/buddy-program-manager",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

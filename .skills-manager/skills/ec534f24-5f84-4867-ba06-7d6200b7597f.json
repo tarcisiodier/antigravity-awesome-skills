@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ec534f24-5f84-4867-ba06-7d6200b7597f",
+  "path": "skills/tree-ring-memory",
+  "path_key": "skills/tree-ring-memory",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

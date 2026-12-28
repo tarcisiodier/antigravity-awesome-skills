@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9ae78144-0740-4412-9d56-980c8acf561b",
+  "path": "plugins/agentic-bundle-aas-marketing-seo-growth/skills/copy-editing",
+  "path_key": "plugins/agentic-bundle-aas-marketing-seo-growth/skills/copy-editing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

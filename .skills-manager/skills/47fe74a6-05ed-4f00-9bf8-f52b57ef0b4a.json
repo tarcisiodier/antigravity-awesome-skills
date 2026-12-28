@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "47fe74a6-05ed-4f00-9bf8-f52b57ef0b4a",
+  "path": "plugins/agentic-awesome-skills/skills/remotion-upgrade",
+  "path_key": "plugins/agentic-awesome-skills/skills/remotion-upgrade",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

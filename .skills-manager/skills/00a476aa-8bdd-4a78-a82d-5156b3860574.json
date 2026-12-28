@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "00a476aa-8bdd-4a78-a82d-5156b3860574",
+  "path": "plugins/agentic-awesome-skills/skills/cicd-automation-workflow-automate",
+  "path_key": "plugins/agentic-awesome-skills/skills/cicd-automation-workflow-automate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

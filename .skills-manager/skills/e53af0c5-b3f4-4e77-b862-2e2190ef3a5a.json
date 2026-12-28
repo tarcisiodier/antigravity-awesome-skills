@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e53af0c5-b3f4-4e77-b862-2e2190ef3a5a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/linux-administration",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/linux-administration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

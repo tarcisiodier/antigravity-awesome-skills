@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1ec63c8b-0450-4999-82dc-70dc15376085",
+  "path": "skills/fal-upscale",
+  "path_key": "skills/fal-upscale",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

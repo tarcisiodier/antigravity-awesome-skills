@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2285989b-badb-4ebf-9fe3-4bca1341ac36",
+  "path": "skills/poka-yoke",
+  "path_key": "skills/poka-yoke",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

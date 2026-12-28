@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ee761bc5-b246-4ef4-94a8-8a2f0eca0963",
+  "path": "plugins/agentic-awesome-skills-claude/skills/instagram-reels-45-loop-packaging",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/instagram-reels-45-loop-packaging",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

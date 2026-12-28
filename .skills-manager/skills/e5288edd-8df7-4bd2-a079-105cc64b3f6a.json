@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e5288edd-8df7-4bd2-a079-105cc64b3f6a",
+  "path": "plugins/agentic-awesome-skills/skills/seo-drift",
+  "path_key": "plugins/agentic-awesome-skills/skills/seo-drift",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

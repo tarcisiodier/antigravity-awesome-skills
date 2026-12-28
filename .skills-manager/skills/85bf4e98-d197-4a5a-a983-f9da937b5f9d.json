@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "85bf4e98-d197-4a5a-a983-f9da937b5f9d",
+  "path": "plugins/agentic-awesome-skills/skills/postman-newman-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/postman-newman-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

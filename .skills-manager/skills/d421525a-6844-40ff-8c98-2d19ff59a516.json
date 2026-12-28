@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d421525a-6844-40ff-8c98-2d19ff59a516",
+  "path": "skills/prometheus-configuration",
+  "path_key": "skills/prometheus-configuration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

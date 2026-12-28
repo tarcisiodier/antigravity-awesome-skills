@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "015c6537-875a-475f-9080-97fdabcb49f3",
+  "path": "plugins/agentic-awesome-skills/skills/agent-qa-result-triage",
+  "path_key": "plugins/agentic-awesome-skills/skills/agent-qa-result-triage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

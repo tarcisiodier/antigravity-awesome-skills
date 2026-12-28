@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d587be77-4dce-4797-a503-0f10cb31ee7a",
+  "path": "plugins/aasb-aas-automation-builder/skills/zapier-make-patterns",
+  "path_key": "plugins/aasb-aas-automation-builder/skills/zapier-make-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

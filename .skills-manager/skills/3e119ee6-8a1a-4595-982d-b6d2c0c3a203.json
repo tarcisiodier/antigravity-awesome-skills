@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3e119ee6-8a1a-4595-982d-b6d2c0c3a203",
+  "path": "skills/astra-rendered-draft-av-review",
+  "path_key": "skills/astra-rendered-draft-av-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

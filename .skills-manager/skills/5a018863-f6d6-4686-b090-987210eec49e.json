@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5a018863-f6d6-4686-b090-987210eec49e",
+  "path": "skills/datadog",
+  "path_key": "skills/datadog",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

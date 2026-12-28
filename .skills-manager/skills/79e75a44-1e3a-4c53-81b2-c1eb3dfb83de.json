@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "79e75a44-1e3a-4c53-81b2-c1eb3dfb83de",
+  "path": "plugins/agentic-awesome-skills-claude/skills/developer-audience-context",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/developer-audience-context",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

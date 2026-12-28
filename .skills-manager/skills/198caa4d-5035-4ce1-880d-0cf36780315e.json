@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "198caa4d-5035-4ce1-880d-0cf36780315e",
+  "path": "plugins/agentic-awesome-skills/skills/codex-delegate",
+  "path_key": "plugins/agentic-awesome-skills/skills/codex-delegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

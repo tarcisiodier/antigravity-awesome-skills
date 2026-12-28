@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ae6ee9b3-6064-44c5-8826-7f5594ee3c73",
+  "path": "skills/saga-orchestration",
+  "path_key": "skills/saga-orchestration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

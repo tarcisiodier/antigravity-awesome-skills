@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "66c45acf-b5c2-4d59-9f11-264300469de2",
+  "path": "plugins/agentic-awesome-skills/skills/llm-api-purity-check",
+  "path_key": "plugins/agentic-awesome-skills/skills/llm-api-purity-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

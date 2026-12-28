@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "da2d2f7f-3cca-4165-8937-3423956084cb",
+  "path": "skills/blender-brutalist-mood",
+  "path_key": "skills/blender-brutalist-mood",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

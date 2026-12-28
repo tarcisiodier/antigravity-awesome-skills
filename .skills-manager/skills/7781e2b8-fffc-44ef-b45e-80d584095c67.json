@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7781e2b8-fffc-44ef-b45e-80d584095c67",
+  "path": "plugins/agentic-awesome-skills-claude/skills/traxy-outbound",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/traxy-outbound",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "56695c52-fdca-4c3f-b2e3-86bfa4fb2822",
+  "path": "plugins/agentic-awesome-skills-claude/skills/file-uploads",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/file-uploads",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

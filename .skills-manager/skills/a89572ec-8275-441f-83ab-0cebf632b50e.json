@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a89572ec-8275-441f-83ab-0cebf632b50e",
+  "path": "skills/assembly-instructions",
+  "path_key": "skills/assembly-instructions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d81aada0-4dc3-4253-a722-62853ceeb0e7",
+  "path": "plugins/agentic-awesome-skills/skills/product-marketing",
+  "path_key": "plugins/agentic-awesome-skills/skills/product-marketing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

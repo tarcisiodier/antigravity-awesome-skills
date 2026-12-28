@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3bab6c7a-801d-4768-bc66-d9a2b1726407",
+  "path": "plugins/agentic-awesome-skills-claude/skills/temporal-python-testing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/temporal-python-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

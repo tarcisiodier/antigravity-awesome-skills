@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b09eca09-a9e5-4514-918c-0cf1e32c3509",
+  "path": "skills/ldraw-review-and-deliver",
+  "path_key": "skills/ldraw-review-and-deliver",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

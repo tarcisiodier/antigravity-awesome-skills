@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "54e27764-da6f-46d5-b410-5ec19c78b2c5",
+  "path": "plugins/agentic-awesome-skills/skills/rust-tokio-cancellation-safe-io",
+  "path_key": "plugins/agentic-awesome-skills/skills/rust-tokio-cancellation-safe-io",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

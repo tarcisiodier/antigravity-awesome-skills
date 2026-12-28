@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a3ce8fa3-102f-4f9e-978a-03b0df70ae92",
+  "path": "skills/antislop-prose-supreme",
+  "path_key": "skills/antislop-prose-supreme",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

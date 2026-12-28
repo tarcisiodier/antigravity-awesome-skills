@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "468466e3-7e08-4ad1-a119-d50ad331e524",
+  "path": "skills/why-did-this-post-flop",
+  "path_key": "skills/why-did-this-post-flop",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

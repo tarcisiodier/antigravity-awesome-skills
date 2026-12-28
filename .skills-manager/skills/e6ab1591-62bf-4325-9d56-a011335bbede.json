@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e6ab1591-62bf-4325-9d56-a011335bbede",
+  "path": "plugins/agentic-awesome-skills-claude/skills/busabase",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/busabase",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

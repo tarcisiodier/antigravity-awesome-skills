@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "13ea4942-5104-4ceb-992f-66ded7fc194c",
+  "path": "skills/linkdr",
+  "path_key": "skills/linkdr",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

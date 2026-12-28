@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3d2c3627-c740-49e9-895f-2b7390a15f4c",
+  "path": "plugins/agentic-bundle-design-studio/skills/content-creator",
+  "path_key": "plugins/agentic-bundle-design-studio/skills/content-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

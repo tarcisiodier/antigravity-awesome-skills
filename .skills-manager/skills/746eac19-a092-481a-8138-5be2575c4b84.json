@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "746eac19-a092-481a-8138-5be2575c4b84",
+  "path": "skills/ecommerce-listing-image-set",
+  "path_key": "skills/ecommerce-listing-image-set",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

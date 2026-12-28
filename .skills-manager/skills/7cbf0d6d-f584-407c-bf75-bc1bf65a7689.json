@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7cbf0d6d-f584-407c-bf75-bc1bf65a7689",
+  "path": "skills/skeleton-first",
+  "path_key": "skills/skeleton-first",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

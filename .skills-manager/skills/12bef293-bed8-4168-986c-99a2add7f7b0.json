@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "12bef293-bed8-4168-986c-99a2add7f7b0",
+  "path": "skills/boxfor-deploy",
+  "path_key": "skills/boxfor-deploy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f3becfba-6198-4b16-a5d7-c30052afd97b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-functions",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-functions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

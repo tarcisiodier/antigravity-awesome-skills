@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "72abf453-9c1e-44fe-9ea5-1e205008e24a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/frontend-architecture",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/frontend-architecture",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

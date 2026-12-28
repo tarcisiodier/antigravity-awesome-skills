@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d5bae8ff-6212-45d9-9585-5015c206f1df",
+  "path": "plugins/agentic-awesome-skills-claude/skills/debugging-and-error-recovery",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/debugging-and-error-recovery",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "22ad0ac4-f91c-4c05-a8ea-56b0ac184c29",
+  "path": "skills/azure-cosmos-db-py",
+  "path_key": "skills/azure-cosmos-db-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

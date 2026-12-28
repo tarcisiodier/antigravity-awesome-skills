@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a7e58db8-f129-456a-965d-30d6517ca82f",
+  "path": "plugins/agentic-awesome-skills/skills/design-it/flat-design",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-it/flat-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

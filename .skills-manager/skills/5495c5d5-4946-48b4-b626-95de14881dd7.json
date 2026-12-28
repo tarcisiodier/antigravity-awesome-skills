@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5495c5d5-4946-48b4-b626-95de14881dd7",
+  "path": "plugins/agentic-awesome-skills-claude/skills/seo-aeo-orchestrator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/seo-aeo-orchestrator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

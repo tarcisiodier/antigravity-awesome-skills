@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ce417b76-e0c1-4a73-bb8e-97538095bd73",
+  "path": "plugins/agentic-awesome-skills/skills/traderspy-market-briefing",
+  "path_key": "plugins/agentic-awesome-skills/skills/traderspy-market-briefing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

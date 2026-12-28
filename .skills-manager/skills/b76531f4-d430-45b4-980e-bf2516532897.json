@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b76531f4-d430-45b4-980e-bf2516532897",
+  "path": "plugins/agentic-awesome-skills/skills/ldraw-lifts-and-linkages",
+  "path_key": "plugins/agentic-awesome-skills/skills/ldraw-lifts-and-linkages",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

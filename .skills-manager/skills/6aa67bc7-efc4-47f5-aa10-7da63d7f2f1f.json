@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6aa67bc7-efc4-47f5-aa10-7da63d7f2f1f",
+  "path": "plugins/agentic-awesome-skills/skills/scrapingbee-cli",
+  "path_key": "plugins/agentic-awesome-skills/skills/scrapingbee-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

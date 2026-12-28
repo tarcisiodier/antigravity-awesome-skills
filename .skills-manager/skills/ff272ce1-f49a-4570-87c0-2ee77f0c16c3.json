@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ff272ce1-f49a-4570-87c0-2ee77f0c16c3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/dsh-deepread",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/dsh-deepread",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

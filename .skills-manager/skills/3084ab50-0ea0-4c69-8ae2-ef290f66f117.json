@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3084ab50-0ea0-4c69-8ae2-ef290f66f117",
+  "path": "skills/seo-title-optimization",
+  "path_key": "skills/seo-title-optimization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

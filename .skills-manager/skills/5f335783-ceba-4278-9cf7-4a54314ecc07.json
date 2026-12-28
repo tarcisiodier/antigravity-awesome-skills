@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5f335783-ceba-4278-9cf7-4a54314ecc07",
+  "path": "skills/motion-canvas",
+  "path_key": "skills/motion-canvas",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

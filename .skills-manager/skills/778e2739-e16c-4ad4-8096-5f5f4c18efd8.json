@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "778e2739-e16c-4ad4-8096-5f5f4c18efd8",
+  "path": "plugins/aasb-design-studio/skills/mobile-design",
+  "path_key": "plugins/aasb-design-studio/skills/mobile-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

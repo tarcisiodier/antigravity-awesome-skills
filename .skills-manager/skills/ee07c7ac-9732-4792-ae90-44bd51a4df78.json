@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ee07c7ac-9732-4792-ae90-44bd51a4df78",
+  "path": "skills/geopackage-rtree-id-envelope-audit",
+  "path_key": "skills/geopackage-rtree-id-envelope-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

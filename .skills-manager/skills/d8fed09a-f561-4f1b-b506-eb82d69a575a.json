@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d8fed09a-f561-4f1b-b506-eb82d69a575a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-biome-worlds",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-biome-worlds",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

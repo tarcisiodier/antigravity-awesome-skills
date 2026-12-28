@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "86dc6422-51f0-4658-82ab-b95104971691",
+  "path": "plugins/agentic-awesome-skills/skills/brand-vibes",
+  "path_key": "plugins/agentic-awesome-skills/skills/brand-vibes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

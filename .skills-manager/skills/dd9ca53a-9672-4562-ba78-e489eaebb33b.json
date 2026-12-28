@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dd9ca53a-9672-4562-ba78-e489eaebb33b",
+  "path": "plugins/agentic-awesome-skills/skills/remove-animations",
+  "path_key": "plugins/agentic-awesome-skills/skills/remove-animations",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

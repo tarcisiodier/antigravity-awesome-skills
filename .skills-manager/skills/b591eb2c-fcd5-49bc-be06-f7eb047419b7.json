@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b591eb2c-fcd5-49bc-be06-f7eb047419b7",
+  "path": "skills/planning-with-files",
+  "path_key": "skills/planning-with-files",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

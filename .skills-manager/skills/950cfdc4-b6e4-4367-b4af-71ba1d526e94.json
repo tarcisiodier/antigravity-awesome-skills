@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "950cfdc4-b6e4-4367-b4af-71ba1d526e94",
+  "path": "skills/asha-arena",
+  "path_key": "skills/asha-arena",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

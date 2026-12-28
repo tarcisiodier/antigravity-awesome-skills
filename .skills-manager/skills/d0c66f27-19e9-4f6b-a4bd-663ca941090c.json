@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d0c66f27-19e9-4f6b-a4bd-663ca941090c",
+  "path": "plugins/agentic-awesome-skills/skills/seo-sitemap",
+  "path_key": "plugins/agentic-awesome-skills/skills/seo-sitemap",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

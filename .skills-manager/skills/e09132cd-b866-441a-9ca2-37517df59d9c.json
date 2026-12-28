@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e09132cd-b866-441a-9ca2-37517df59d9c",
+  "path": "skills/resumable-implementation-contracts",
+  "path_key": "skills/resumable-implementation-contracts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

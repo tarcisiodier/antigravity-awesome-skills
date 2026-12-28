@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0185d081-8ad8-407d-9731-b411307794cb",
+  "path": "skills/seo-health-score-calculator",
+  "path_key": "skills/seo-health-score-calculator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

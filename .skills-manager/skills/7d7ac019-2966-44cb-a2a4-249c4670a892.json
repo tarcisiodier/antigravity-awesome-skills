@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7d7ac019-2966-44cb-a2a4-249c4670a892",
+  "path": "skills/reel-dan-koe",
+  "path_key": "skills/reel-dan-koe",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

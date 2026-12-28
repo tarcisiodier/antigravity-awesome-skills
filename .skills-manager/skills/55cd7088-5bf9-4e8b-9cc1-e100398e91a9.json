@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "55cd7088-5bf9-4e8b-9cc1-e100398e91a9",
+  "path": "skills/research-prompt",
+  "path_key": "skills/research-prompt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

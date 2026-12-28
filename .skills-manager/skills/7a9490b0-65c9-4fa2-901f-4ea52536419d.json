@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7a9490b0-65c9-4fa2-901f-4ea52536419d",
+  "path": "skills/sybil-glm53-offload-setup",
+  "path_key": "skills/sybil-glm53-offload-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

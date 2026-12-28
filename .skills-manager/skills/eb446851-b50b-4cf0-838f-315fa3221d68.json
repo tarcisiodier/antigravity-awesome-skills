@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eb446851-b50b-4cf0-838f-315fa3221d68",
+  "path": "plugins/agentic-awesome-skills-claude/skills/tutorial-engineer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/tutorial-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9a44b35e-21c9-4abd-9703-403518e39e1f",
+  "path": "skills/figma-automation",
+  "path_key": "skills/figma-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

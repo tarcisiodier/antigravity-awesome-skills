@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4bd87bde-6539-48ea-ab47-006db01c615e",
+  "path": "plugins/agentic-awesome-skills/skills/uxkin-research",
+  "path_key": "plugins/agentic-awesome-skills/skills/uxkin-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

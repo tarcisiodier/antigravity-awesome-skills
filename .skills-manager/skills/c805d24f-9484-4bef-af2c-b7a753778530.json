@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c805d24f-9484-4bef-af2c-b7a753778530",
+  "path": "skills/ckw-design",
+  "path_key": "skills/ckw-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "85ef5d26-57d9-493e-b235-d5edf2f3734a",
+  "path": "plugins/agentic-awesome-skills/skills/360-feedback-system",
+  "path_key": "plugins/agentic-awesome-skills/skills/360-feedback-system",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "66511882-46af-45ab-980b-7801b0aa7847",
+  "path": "skills/parasite-and-pr",
+  "path_key": "skills/parasite-and-pr",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

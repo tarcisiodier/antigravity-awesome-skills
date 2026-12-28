@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "21289d2a-4239-4fee-9b78-0ef2e3a70390",
+  "path": "skills/onboarding-psychologist",
+  "path_key": "skills/onboarding-psychologist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

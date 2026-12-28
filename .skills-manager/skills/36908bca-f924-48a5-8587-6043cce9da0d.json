@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "36908bca-f924-48a5-8587-6043cce9da0d",
+  "path": "skills/security-scanning-security-sast",
+  "path_key": "skills/security-scanning-security-sast",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

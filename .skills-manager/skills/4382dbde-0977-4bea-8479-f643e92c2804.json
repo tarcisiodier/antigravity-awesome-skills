@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4382dbde-0977-4bea-8479-f643e92c2804",
+  "path": "plugins/agentic-awesome-skills-claude/skills/shopify-review-triage",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/shopify-review-triage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

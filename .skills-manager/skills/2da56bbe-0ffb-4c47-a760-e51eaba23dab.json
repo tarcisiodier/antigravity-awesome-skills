@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2da56bbe-0ffb-4c47-a760-e51eaba23dab",
+  "path": "plugins/agentic-awesome-skills-claude/skills/drizzle-migration-conflict",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/drizzle-migration-conflict",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

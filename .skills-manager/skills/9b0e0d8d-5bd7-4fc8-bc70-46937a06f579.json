@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9b0e0d8d-5bd7-4fc8-bc70-46937a06f579",
+  "path": "skills/accesslint-audit",
+  "path_key": "skills/accesslint-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

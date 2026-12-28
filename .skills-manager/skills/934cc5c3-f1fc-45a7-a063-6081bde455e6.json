@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "934cc5c3-f1fc-45a7-a063-6081bde455e6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/algolia-search",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/algolia-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

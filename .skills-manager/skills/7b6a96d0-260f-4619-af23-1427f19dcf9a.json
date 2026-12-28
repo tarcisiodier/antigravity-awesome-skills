@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7b6a96d0-260f-4619-af23-1427f19dcf9a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/obsess",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/obsess",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dcaf8b09-7c53-4987-b455-40de1b72361c",
+  "path": "skills/salary-wage-accounting",
+  "path_key": "skills/salary-wage-accounting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

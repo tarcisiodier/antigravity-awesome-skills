@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70cc0eea-81e3-4d16-9826-0121422a5bcc",
+  "path": "plugins/agentic-awesome-skills/skills/design-how-ui-review",
+  "path_key": "plugins/agentic-awesome-skills/skills/design-how-ui-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

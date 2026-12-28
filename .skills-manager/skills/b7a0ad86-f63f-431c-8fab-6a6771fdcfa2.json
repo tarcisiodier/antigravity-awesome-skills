@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b7a0ad86-f63f-431c-8fab-6a6771fdcfa2",
+  "path": "skills/ldraw-motion-studies",
+  "path_key": "skills/ldraw-motion-studies",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

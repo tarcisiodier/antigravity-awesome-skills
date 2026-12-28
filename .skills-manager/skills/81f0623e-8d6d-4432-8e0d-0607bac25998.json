@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "81f0623e-8d6d-4432-8e0d-0607bac25998",
+  "path": "plugins/agentic-awesome-skills/skills/competitor-keyword-overlap-checker",
+  "path_key": "plugins/agentic-awesome-skills/skills/competitor-keyword-overlap-checker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

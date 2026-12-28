@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ad13a5b4-aff5-443a-b95c-75765665bdd1",
+  "path": "plugins/agentic-awesome-skills/skills/groundsocial-subreddit-research",
+  "path_key": "plugins/agentic-awesome-skills/skills/groundsocial-subreddit-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

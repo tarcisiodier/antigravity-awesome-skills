@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bac77fae-a647-41ae-8171-66a9ce4571cd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/rust-tokio-watch-updates",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/rust-tokio-watch-updates",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

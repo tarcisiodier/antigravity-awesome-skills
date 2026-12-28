@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aadfe382-417a-4bf8-bb1f-66ff76f32e85",
+  "path": "plugins/agentic-awesome-skills/skills/huggingface-spaces",
+  "path_key": "plugins/agentic-awesome-skills/skills/huggingface-spaces",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

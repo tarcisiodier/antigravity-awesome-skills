@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0d2e7edf-b296-4ed9-86fa-32444010b93d",
+  "path": "plugins/agentic-awesome-skills/skills/recon-scope-triage",
+  "path_key": "plugins/agentic-awesome-skills/skills/recon-scope-triage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

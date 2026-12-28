@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f88f3713-23f3-47e3-808b-ebeebe9cad56",
+  "path": "plugins/agentic-awesome-skills/skills/cloudish",
+  "path_key": "plugins/agentic-awesome-skills/skills/cloudish",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dafac271-7ad5-4c48-adb4-9569724921c9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/logo-animation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/logo-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

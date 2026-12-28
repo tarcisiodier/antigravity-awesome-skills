@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f0a2c8fa-a8bd-493c-8e9b-e03c6afc4def",
+  "path": "plugins/agentic-bundle-aas-api-platform-builder/skills/database-design",
+  "path_key": "plugins/agentic-bundle-aas-api-platform-builder/skills/database-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "33ee6541-11f1-409d-a563-73bfabc39808",
+  "path": "plugins/agentic-bundle-aas-qa-test-automation/skills/testing-patterns",
+  "path_key": "plugins/agentic-bundle-aas-qa-test-automation/skills/testing-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

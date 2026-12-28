@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ae71b995-1419-4b82-8133-1c2bff58af7f",
+  "path": "plugins/agentic-bundle-web-app/skills/build-ui",
+  "path_key": "plugins/agentic-bundle-web-app/skills/build-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

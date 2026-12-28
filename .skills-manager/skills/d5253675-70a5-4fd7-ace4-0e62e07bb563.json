@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d5253675-70a5-4fd7-ace4-0e62e07bb563",
+  "path": "plugins/agentic-bundle-aas-marketing-seo-growth/skills/seo-cannibalization-detector",
+  "path_key": "plugins/agentic-bundle-aas-marketing-seo-growth/skills/seo-cannibalization-detector",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a412cbec-4731-4438-acd1-cc44431c3c47",
+  "path": "plugins/agentic-awesome-skills-claude/skills/haskell-pro",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/haskell-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

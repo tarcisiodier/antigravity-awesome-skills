@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "57191c43-597a-4681-92f5-71c0a21b25bc",
+  "path": "skills/gdpr-data-handling",
+  "path_key": "skills/gdpr-data-handling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

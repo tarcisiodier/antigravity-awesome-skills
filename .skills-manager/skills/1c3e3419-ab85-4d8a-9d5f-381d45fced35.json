@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1c3e3419-ab85-4d8a-9d5f-381d45fced35",
+  "path": "skills/claude-code-guide",
+  "path_key": "skills/claude-code-guide",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

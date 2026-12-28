@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cf7677da-e4bd-4746-b23d-bfa7fc347ded",
+  "path": "plugins/agentic-bundle-aas-saas-launch-revenue/skills/stripe-integration",
+  "path_key": "plugins/agentic-bundle-aas-saas-launch-revenue/skills/stripe-integration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

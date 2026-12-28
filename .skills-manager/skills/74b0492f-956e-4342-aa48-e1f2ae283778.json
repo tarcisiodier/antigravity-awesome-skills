@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "74b0492f-956e-4342-aa48-e1f2ae283778",
+  "path": "plugins/agentic-awesome-skills/skills/enhance-prompt",
+  "path_key": "plugins/agentic-awesome-skills/skills/enhance-prompt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

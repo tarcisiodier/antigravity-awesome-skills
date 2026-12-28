@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b446819b-ce3b-4d24-bfe5-7ce1c124d380",
+  "path": "plugins/agentic-awesome-skills-claude/skills/agent-squad/dep",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/agent-squad/dep",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

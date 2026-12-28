@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "80f699dd-3b5f-4830-944c-62f5294386fc",
+  "path": "skills/hunt-dispatch",
+  "path_key": "skills/hunt-dispatch",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

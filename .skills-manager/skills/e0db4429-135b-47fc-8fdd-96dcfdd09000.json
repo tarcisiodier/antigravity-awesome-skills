@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e0db4429-135b-47fc-8fdd-96dcfdd09000",
+  "path": "skills/jq",
+  "path_key": "skills/jq",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

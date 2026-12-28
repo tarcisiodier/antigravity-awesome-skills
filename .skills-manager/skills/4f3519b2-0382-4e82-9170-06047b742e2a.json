@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4f3519b2-0382-4e82-9170-06047b742e2a",
+  "path": "plugins/agentic-awesome-skills/skills/senior-frontend",
+  "path_key": "plugins/agentic-awesome-skills/skills/senior-frontend",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "faa8f26a-10e9-4644-8b5a-cbfcda2cd8b7",
+  "path": "skills/verification-before-completion",
+  "path_key": "skills/verification-before-completion",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

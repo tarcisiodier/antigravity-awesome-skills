@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cf1f11ba-9940-44a1-a458-ec1eecb1a5eb",
+  "path": "skills/trello-automation",
+  "path_key": "skills/trello-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

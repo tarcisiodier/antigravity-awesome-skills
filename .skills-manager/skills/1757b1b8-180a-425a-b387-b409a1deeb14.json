@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1757b1b8-180a-425a-b387-b409a1deeb14",
+  "path": "plugins/agentic-awesome-skills/skills/hunt-rag-vector",
+  "path_key": "plugins/agentic-awesome-skills/skills/hunt-rag-vector",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

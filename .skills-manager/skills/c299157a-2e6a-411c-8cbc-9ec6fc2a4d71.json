@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c299157a-2e6a-411c-8cbc-9ec6fc2a4d71",
+  "path": "skills/hybrid-cloud-architect",
+  "path_key": "skills/hybrid-cloud-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

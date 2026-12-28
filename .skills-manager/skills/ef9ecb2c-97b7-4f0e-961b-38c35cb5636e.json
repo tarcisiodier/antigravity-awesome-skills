@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef9ecb2c-97b7-4f0e-961b-38c35cb5636e",
+  "path": "plugins/agentic-awesome-skills/skills/azure-eventhub-java",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-eventhub-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

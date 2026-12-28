@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ea3c5a32-8917-47c2-b9a6-8d889df3ebad",
+  "path": "plugins/agentic-awesome-skills-claude/skills/runbook-creation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/runbook-creation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

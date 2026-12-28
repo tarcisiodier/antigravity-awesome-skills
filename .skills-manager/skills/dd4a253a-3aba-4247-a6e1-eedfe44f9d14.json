@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dd4a253a-3aba-4247-a6e1-eedfe44f9d14",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-procedural-modeling",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-procedural-modeling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a425a4b7-1a3c-49b2-966b-516c1a584bd9",
+  "path": "plugins/agentic-awesome-skills/skills/risk-metrics-calculation",
+  "path_key": "plugins/agentic-awesome-skills/skills/risk-metrics-calculation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

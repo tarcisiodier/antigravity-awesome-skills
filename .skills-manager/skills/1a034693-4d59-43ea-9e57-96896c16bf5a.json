@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1a034693-4d59-43ea-9e57-96896c16bf5a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/email-security",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/email-security",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

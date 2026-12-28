@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7fbf9c77-cee4-4f87-8c13-28a38778d5ea",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-retopology",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-retopology",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

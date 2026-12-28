@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b141f9d1-425c-4987-8ea9-e215b2f32d18",
+  "path": "plugins/agentic-awesome-skills/skills/phaser-core",
+  "path_key": "plugins/agentic-awesome-skills/skills/phaser-core",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

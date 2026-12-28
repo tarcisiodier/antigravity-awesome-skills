@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2347b380-1774-4ea2-a8cb-e0c85374ccfb",
+  "path": "plugins/agentic-awesome-skills-claude/skills/camera-systems",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/camera-systems",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

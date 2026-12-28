@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c1d5584b-b783-490c-88e7-2e0d246ecee4",
+  "path": "skills/dependency-analysis",
+  "path_key": "skills/dependency-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

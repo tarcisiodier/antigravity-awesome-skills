@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "49262dcf-3ecf-4b5f-879a-9e1aff397b58",
+  "path": "plugins/agentic-awesome-skills/skills/rust-bufread-bounded-records",
+  "path_key": "plugins/agentic-awesome-skills/skills/rust-bufread-bounded-records",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

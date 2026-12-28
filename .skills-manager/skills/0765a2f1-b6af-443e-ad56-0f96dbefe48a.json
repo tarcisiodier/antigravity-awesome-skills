@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0765a2f1-b6af-443e-ad56-0f96dbefe48a",
+  "path": "plugins/agentic-awesome-skills/skills/agent-memory-mcp",
+  "path_key": "plugins/agentic-awesome-skills/skills/agent-memory-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

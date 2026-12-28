@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6cbd16e7-cb7d-4a12-b655-d325ff9c0659",
+  "path": "plugins/agentic-awesome-skills/skills/discord-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/discord-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

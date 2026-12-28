@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "780e06cb-4cf6-41e3-bb72-69d3e82cc790",
+  "path": "skills/blender-animation",
+  "path_key": "skills/blender-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

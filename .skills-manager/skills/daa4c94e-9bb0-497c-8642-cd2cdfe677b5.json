@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "daa4c94e-9bb0-497c-8642-cd2cdfe677b5",
+  "path": "skills/steve-jobs",
+  "path_key": "skills/steve-jobs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ab253347-10f6-4aee-bcba-da7ede4573fd",
+  "path": "skills/odoo-migration-helper",
+  "path_key": "skills/odoo-migration-helper",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

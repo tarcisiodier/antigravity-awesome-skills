@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e62f5700-df5f-4729-a7d3-958085370818",
+  "path": "skills/openhook",
+  "path_key": "skills/openhook",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d356797d-a763-412a-b8eb-f2ba30185018",
+  "path": "skills/ios-review",
+  "path_key": "skills/ios-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

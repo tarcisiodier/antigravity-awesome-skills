@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0f837f43-bd1a-4c21-af3f-6465f6e9a0c6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/smart-git-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/smart-git-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

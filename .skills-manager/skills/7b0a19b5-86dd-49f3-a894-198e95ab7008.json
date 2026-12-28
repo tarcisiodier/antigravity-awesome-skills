@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7b0a19b5-86dd-49f3-a894-198e95ab7008",
+  "path": "skills/model-serving-kubernetes",
+  "path_key": "skills/model-serving-kubernetes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c5293044-9c75-4054-bb92-adfb9a830da9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/design-it/card-based-design",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/design-it/card-based-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

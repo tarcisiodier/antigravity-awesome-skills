@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5eb007b9-5314-4d15-b131-cf3efa11a9a0",
+  "path": "skills/customs-trade-compliance",
+  "path_key": "skills/customs-trade-compliance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

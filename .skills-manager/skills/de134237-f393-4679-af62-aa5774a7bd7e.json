@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "de134237-f393-4679-af62-aa5774a7bd7e",
+  "path": "plugins/agentic-awesome-skills/skills/memory-safety-patterns",
+  "path_key": "plugins/agentic-awesome-skills/skills/memory-safety-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f46de272-383f-41c9-82f1-e939e5dc8c05",
+  "path": "plugins/agentic-awesome-skills/skills/foliyo",
+  "path_key": "plugins/agentic-awesome-skills/skills/foliyo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

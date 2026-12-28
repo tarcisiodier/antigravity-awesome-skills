@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "50a9bc42-131a-4af4-9c6b-9928e4a37cb8",
+  "path": "skills/hunt-forgot-password",
+  "path_key": "skills/hunt-forgot-password",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

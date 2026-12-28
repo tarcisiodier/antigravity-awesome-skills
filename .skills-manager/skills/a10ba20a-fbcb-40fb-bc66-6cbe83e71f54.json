@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a10ba20a-fbcb-40fb-bc66-6cbe83e71f54",
+  "path": "skills/dependency-management-deps-audit",
+  "path_key": "skills/dependency-management-deps-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "987e48e5-e5f8-4eac-959e-6eb5b949d626",
+  "path": "skills/azure-resource-manager-playwright-dotnet",
+  "path_key": "skills/azure-resource-manager-playwright-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

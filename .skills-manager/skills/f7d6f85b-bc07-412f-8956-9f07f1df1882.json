@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f7d6f85b-bc07-412f-8956-9f07f1df1882",
+  "path": "plugins/agentic-awesome-skills/skills/powershell-process-argument-list",
+  "path_key": "plugins/agentic-awesome-skills/skills/powershell-process-argument-list",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

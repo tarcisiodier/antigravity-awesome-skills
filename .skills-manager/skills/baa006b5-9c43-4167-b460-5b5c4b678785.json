@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "baa006b5-9c43-4167-b460-5b5c4b678785",
+  "path": "skills/azure-speech-to-text-rest-py",
+  "path_key": "skills/azure-speech-to-text-rest-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

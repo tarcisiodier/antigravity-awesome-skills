@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "41a0c818-d69c-4add-8a2e-8e59737325cc",
+  "path": "plugins/agentic-awesome-skills-claude/skills/gemini-interactions-api",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/gemini-interactions-api",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

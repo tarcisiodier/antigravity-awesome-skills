@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "67101262-ed8b-4555-b306-e538b4d42e1d",
+  "path": "plugins/agentic-awesome-skills/skills/tds-booking-payment",
+  "path_key": "plugins/agentic-awesome-skills/skills/tds-booking-payment",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

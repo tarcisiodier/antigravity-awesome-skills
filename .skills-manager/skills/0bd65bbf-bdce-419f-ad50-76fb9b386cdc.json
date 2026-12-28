@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0bd65bbf-bdce-419f-ad50-76fb9b386cdc",
+  "path": "skills/design-it/3d-ui",
+  "path_key": "skills/design-it/3d-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

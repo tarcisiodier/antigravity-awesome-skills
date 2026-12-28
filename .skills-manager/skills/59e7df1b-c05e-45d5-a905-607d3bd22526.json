@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "59e7df1b-c05e-45d5-a905-607d3bd22526",
+  "path": "skills/convertkit-automation",
+  "path_key": "skills/convertkit-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

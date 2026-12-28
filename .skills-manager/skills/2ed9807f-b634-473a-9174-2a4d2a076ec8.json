@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2ed9807f-b634-473a-9174-2a4d2a076ec8",
+  "path": "skills/deployment-validation-config-validate",
+  "path_key": "skills/deployment-validation-config-validate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

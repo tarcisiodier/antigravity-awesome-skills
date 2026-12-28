@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "39750d4e-adb9-4d59-921a-e18a16ada411",
+  "path": "skills/libreoffice/impress",
+  "path_key": "skills/libreoffice/impress",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

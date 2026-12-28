@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "26d08158-c68b-4aaf-91fe-bfc70aa703a0",
+  "path": "plugins/agentic-awesome-skills/skills/vexor-cli",
+  "path_key": "plugins/agentic-awesome-skills/skills/vexor-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

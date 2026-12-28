@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d25bbb24-25a8-4827-89d5-01d2ad8ad6d0",
+  "path": "skills/ai-agent-development",
+  "path_key": "skills/ai-agent-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

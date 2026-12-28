@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "54313b7e-3c34-4ec7-b7f4-9347a76903b9",
+  "path": "plugins/agentic-awesome-skills/skills/godot-signals-groups",
+  "path_key": "plugins/agentic-awesome-skills/skills/godot-signals-groups",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

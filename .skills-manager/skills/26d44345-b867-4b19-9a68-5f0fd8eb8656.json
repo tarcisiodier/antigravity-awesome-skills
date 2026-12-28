@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "26d44345-b867-4b19-9a68-5f0fd8eb8656",
+  "path": "plugins/agentic-awesome-skills/skills/odoo-accounting-setup",
+  "path_key": "plugins/agentic-awesome-skills/skills/odoo-accounting-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

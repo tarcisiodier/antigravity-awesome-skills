@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e9beef2b-d8ba-4e1c-8d13-dd58b6ef90f2",
+  "path": "plugins/agentic-bundle-aas-security-engineer/skills/top-web-vulnerabilities",
+  "path_key": "plugins/agentic-bundle-aas-security-engineer/skills/top-web-vulnerabilities",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

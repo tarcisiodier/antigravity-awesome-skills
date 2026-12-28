@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "182bd1eb-d88f-4b63-a6de-f64e991ee11f",
+  "path": "skills/internal-linking",
+  "path_key": "skills/internal-linking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "318d195d-c23d-4297-9cc6-823df3601778",
+  "path": "plugins/agentic-awesome-skills/skills/markdown-rendering",
+  "path_key": "plugins/agentic-awesome-skills/skills/markdown-rendering",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

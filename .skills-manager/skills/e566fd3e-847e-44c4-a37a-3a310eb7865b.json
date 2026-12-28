@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e566fd3e-847e-44c4-a37a-3a310eb7865b",
+  "path": "skills/upstash-ratelimit",
+  "path_key": "skills/upstash-ratelimit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

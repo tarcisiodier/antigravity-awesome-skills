@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5ddbcaa2-0058-49b4-87b5-f57e6d919302",
+  "path": "skills/ai-multilingual-dubbing",
+  "path_key": "skills/ai-multilingual-dubbing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

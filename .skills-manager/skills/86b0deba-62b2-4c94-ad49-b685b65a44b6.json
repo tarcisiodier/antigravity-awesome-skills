@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "86b0deba-62b2-4c94-ad49-b685b65a44b6",
+  "path": "plugins/aasb-aas-data-engineering-platform/skills/embedding-strategies",
+  "path_key": "plugins/aasb-aas-data-engineering-platform/skills/embedding-strategies",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

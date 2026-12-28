@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6365e936-1885-483c-bc84-332138ff1310",
+  "path": "plugins/aasb-aas-api-platform-builder/skills/e2e-testing-patterns",
+  "path_key": "plugins/aasb-aas-api-platform-builder/skills/e2e-testing-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

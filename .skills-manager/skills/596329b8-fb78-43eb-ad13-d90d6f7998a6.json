@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "596329b8-fb78-43eb-ad13-d90d6f7998a6",
+  "path": "skills/legal-pages",
+  "path_key": "skills/legal-pages",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

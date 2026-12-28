@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "426a2902-6257-4901-b4f3-2c18dfb7a95b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-servicebus-ts",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-servicebus-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

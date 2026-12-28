@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7a1f83b2-c9cc-4c7d-911d-d03d66d0732f",
+  "path": "skills/blender-genre-narrative-vn",
+  "path_key": "skills/blender-genre-narrative-vn",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

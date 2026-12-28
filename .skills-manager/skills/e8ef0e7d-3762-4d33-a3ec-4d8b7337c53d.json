@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e8ef0e7d-3762-4d33-a3ec-4d8b7337c53d",
+  "path": "plugins/agentic-awesome-skills/skills/ocfl-inventory-content-manifest-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/ocfl-inventory-content-manifest-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

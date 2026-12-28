@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "081a5712-072d-4dc5-977b-c8529ec174b3",
+  "path": "plugins/agentic-awesome-skills/skills/antigravity-skill-orchestrator",
+  "path_key": "plugins/agentic-awesome-skills/skills/antigravity-skill-orchestrator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

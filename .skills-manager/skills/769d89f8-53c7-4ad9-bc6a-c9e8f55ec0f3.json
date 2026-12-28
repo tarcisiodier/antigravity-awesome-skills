@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "769d89f8-53c7-4ad9-bc6a-c9e8f55ec0f3",
+  "path": "plugins/agentic-awesome-skills/skills/shader-programming",
+  "path_key": "plugins/agentic-awesome-skills/skills/shader-programming",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

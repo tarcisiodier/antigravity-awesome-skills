@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ff72a2c4-3add-4da9-b72b-0ebf409cb1fa",
+  "path": "skills/circleci-automation",
+  "path_key": "skills/circleci-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

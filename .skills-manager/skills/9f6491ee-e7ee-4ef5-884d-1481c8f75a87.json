@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9f6491ee-e7ee-4ef5-884d-1481c8f75a87",
+  "path": "skills/stride-analysis-patterns",
+  "path_key": "skills/stride-analysis-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

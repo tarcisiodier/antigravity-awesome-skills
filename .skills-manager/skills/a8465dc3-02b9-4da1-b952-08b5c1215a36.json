@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a8465dc3-02b9-4da1-b952-08b5c1215a36",
+  "path": "plugins/agentic-awesome-skills/skills/sybil-glm53-offload-setup",
+  "path_key": "plugins/agentic-awesome-skills/skills/sybil-glm53-offload-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5fadae0a-60bb-4ab0-8575-8f0c8487d31d",
+  "path": "skills/telegram-bot-messaging",
+  "path_key": "skills/telegram-bot-messaging",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

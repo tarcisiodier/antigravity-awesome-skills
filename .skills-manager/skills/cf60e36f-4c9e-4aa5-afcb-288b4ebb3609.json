@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cf60e36f-4c9e-4aa5-afcb-288b4ebb3609",
+  "path": "plugins/aasb-aas-observability-ir/skills/observability-engineer",
+  "path_key": "plugins/aasb-aas-observability-ir/skills/observability-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

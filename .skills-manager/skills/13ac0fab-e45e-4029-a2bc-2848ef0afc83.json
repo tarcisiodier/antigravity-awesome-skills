@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "13ac0fab-e45e-4029-a2bc-2848ef0afc83",
+  "path": "plugins/agentic-awesome-skills-claude/skills/flatkey-media",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/flatkey-media",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

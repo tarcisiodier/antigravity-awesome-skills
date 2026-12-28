@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8cccee45-9f6c-45ab-aecd-a52cbbcfa200",
+  "path": "skills/blender-isometric-style",
+  "path_key": "skills/blender-isometric-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

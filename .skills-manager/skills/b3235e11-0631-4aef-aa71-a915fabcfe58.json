@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b3235e11-0631-4aef-aa71-a915fabcfe58",
+  "path": "plugins/agentic-awesome-skills-claude/skills/us-import-supplier-research",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/us-import-supplier-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

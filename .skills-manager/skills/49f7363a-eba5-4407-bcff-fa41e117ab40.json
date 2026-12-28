@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "49f7363a-eba5-4407-bcff-fa41e117ab40",
+  "path": "plugins/agentic-awesome-skills-claude/skills/robius-state-management",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/robius-state-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

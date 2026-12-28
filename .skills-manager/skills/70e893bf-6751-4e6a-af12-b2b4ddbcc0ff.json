@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70e893bf-6751-4e6a-af12-b2b4ddbcc0ff",
+  "path": "skills/bdistill-behavioral-xray",
+  "path_key": "skills/bdistill-behavioral-xray",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

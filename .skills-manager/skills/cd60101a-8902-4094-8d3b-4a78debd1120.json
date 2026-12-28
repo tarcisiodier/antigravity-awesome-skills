@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cd60101a-8902-4094-8d3b-4a78debd1120",
+  "path": "skills/trpc-fullstack",
+  "path_key": "skills/trpc-fullstack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

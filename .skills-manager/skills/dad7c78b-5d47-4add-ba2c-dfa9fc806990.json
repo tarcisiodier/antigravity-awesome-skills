@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dad7c78b-5d47-4add-ba2c-dfa9fc806990",
+  "path": "plugins/aasb-architecture-design/skills/architecture-decision-records",
+  "path_key": "plugins/aasb-architecture-design/skills/architecture-decision-records",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

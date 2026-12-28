@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e0591ca8-b8c2-4b02-95ad-cd2b93cc741a",
+  "path": "skills/n8n-binary-and-data",
+  "path_key": "skills/n8n-binary-and-data",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

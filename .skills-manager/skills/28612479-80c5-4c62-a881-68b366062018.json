@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "28612479-80c5-4c62-a881-68b366062018",
+  "path": "skills/tax-register",
+  "path_key": "skills/tax-register",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4137f6c7-2846-49e6-9e98-65f3ea05084b",
+  "path": "skills/nameio-ai-visibility",
+  "path_key": "skills/nameio-ai-visibility",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

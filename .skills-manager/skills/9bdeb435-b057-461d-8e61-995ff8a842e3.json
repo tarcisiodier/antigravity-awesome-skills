@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9bdeb435-b057-461d-8e61-995ff8a842e3",
+  "path": "skills/traderspy-position-check",
+  "path_key": "skills/traderspy-position-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

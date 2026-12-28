@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7117c1e0-9261-4087-a74b-5acccd731c83",
+  "path": "skills/screenstudio-alt",
+  "path_key": "skills/screenstudio-alt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "34392a2a-e916-4acb-bd34-a30965d58e97",
+  "path": "skills/clickup-automation",
+  "path_key": "skills/clickup-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

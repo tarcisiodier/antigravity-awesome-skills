@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ab6ee509-9789-4946-a17a-b6b0fb3bf59c",
+  "path": "skills/http-precondition-order-testing",
+  "path_key": "skills/http-precondition-order-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

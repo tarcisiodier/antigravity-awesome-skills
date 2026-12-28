@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ec7dc748-1c81-421f-b26c-fe7646e42c6c",
+  "path": "skills/ocfl-inventory-version-lineage-audit",
+  "path_key": "skills/ocfl-inventory-version-lineage-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

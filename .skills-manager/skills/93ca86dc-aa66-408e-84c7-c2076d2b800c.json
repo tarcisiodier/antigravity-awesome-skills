@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "93ca86dc-aa66-408e-84c7-c2076d2b800c",
+  "path": "skills/ai-travel-booking-safety",
+  "path_key": "skills/ai-travel-booking-safety",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

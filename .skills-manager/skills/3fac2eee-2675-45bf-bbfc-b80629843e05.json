@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3fac2eee-2675-45bf-bbfc-b80629843e05",
+  "path": "plugins/agentic-awesome-skills/skills/google-analytics-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/google-analytics-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

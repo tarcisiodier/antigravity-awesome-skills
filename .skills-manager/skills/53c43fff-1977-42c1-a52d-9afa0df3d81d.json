@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "53c43fff-1977-42c1-a52d-9afa0df3d81d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/monte-carlo-analyze-root-cause",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/monte-carlo-analyze-root-cause",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b482f0b5-de0c-4a34-a75f-2efbb57b63f3",
+  "path": "skills/devops-troubleshooter",
+  "path_key": "skills/devops-troubleshooter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

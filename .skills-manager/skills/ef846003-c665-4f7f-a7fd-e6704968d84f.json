@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef846003-c665-4f7f-a7fd-e6704968d84f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/keyword-roi-calculator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/keyword-roi-calculator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

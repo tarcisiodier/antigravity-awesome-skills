@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b2ccc30d-bbe2-4e70-8e42-7a5bd8b1a462",
+  "path": "plugins/agentic-awesome-skills/skills/attack-chain",
+  "path_key": "plugins/agentic-awesome-skills/skills/attack-chain",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

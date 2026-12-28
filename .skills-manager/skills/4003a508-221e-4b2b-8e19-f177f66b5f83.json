@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4003a508-221e-4b2b-8e19-f177f66b5f83",
+  "path": "plugins/agentic-awesome-skills/skills/famulor-skill",
+  "path_key": "plugins/agentic-awesome-skills/skills/famulor-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

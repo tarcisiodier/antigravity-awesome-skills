@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "890b9725-31d1-4179-a698-151ef38a56a5",
+  "path": "skills/vendor-contractor-management",
+  "path_key": "skills/vendor-contractor-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

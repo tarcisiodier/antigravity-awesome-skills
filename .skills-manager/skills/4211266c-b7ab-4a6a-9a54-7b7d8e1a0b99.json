@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4211266c-b7ab-4a6a-9a54-7b7d8e1a0b99",
+  "path": "plugins/agentic-awesome-skills/skills/junta-leiloeiros",
+  "path_key": "plugins/agentic-awesome-skills/skills/junta-leiloeiros",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "24ae9a6b-c6bc-47c6-87dd-d22d7b8d40fd",
+  "path": "skills/payments-received",
+  "path_key": "skills/payments-received",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "02b4d7d2-ca25-4d38-8e5d-a2c65bae5230",
+  "path": "plugins/agentic-bundle-aas-documents-presentations/skills/copy-editing",
+  "path_key": "plugins/agentic-bundle-aas-documents-presentations/skills/copy-editing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

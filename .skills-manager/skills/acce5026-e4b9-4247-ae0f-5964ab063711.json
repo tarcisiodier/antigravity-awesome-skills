@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "acce5026-e4b9-4247-ae0f-5964ab063711",
+  "path": "skills/weather-observation-fetching",
+  "path_key": "skills/weather-observation-fetching",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

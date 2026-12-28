@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b0b6d916-9f41-4e30-9b23-aaf2cafa918a",
+  "path": "skills/linear-automation",
+  "path_key": "skills/linear-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

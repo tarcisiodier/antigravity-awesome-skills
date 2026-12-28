@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2458a2f8-d097-458d-b248-2c24472d41fc",
+  "path": "skills/supply-chain-attack-response",
+  "path_key": "skills/supply-chain-attack-response",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

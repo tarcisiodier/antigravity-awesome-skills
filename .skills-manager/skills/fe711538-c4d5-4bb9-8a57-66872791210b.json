@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fe711538-c4d5-4bb9-8a57-66872791210b",
+  "path": "plugins/agentic-awesome-skills/skills/upstash-ratelimit",
+  "path_key": "plugins/agentic-awesome-skills/skills/upstash-ratelimit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

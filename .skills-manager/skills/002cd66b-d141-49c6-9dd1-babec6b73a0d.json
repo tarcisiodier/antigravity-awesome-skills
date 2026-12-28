@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "002cd66b-d141-49c6-9dd1-babec6b73a0d",
+  "path": "skills/robius-state-management",
+  "path_key": "skills/robius-state-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

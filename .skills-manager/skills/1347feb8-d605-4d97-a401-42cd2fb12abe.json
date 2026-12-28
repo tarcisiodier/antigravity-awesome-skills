@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1347feb8-d605-4d97-a401-42cd2fb12abe",
+  "path": "skills/longbridge-fundamentals",
+  "path_key": "skills/longbridge-fundamentals",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

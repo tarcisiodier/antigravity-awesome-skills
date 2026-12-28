@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ed969323-9715-4015-baf9-4d68e516eb2d",
+  "path": "skills/create-issue-gate",
+  "path_key": "skills/create-issue-gate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

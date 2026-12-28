@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2a61f9e4-e04a-4040-883f-1ac7322439bc",
+  "path": "plugins/agentic-awesome-skills/skills/noaa-radar-satellite-fetching",
+  "path_key": "plugins/agentic-awesome-skills/skills/noaa-radar-satellite-fetching",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

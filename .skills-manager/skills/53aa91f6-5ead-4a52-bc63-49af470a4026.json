@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "53aa91f6-5ead-4a52-bc63-49af470a4026",
+  "path": "skills/keepmacawake",
+  "path_key": "skills/keepmacawake",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

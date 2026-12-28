@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "abd4f26f-07af-4a65-851c-d32716bd1602",
+  "path": "skills/codebase-aware-ui-prompts",
+  "path_key": "skills/codebase-aware-ui-prompts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

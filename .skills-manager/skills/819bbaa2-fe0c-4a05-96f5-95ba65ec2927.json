@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "819bbaa2-fe0c-4a05-96f5-95ba65ec2927",
+  "path": "plugins/agentic-bundle-aas-agent-mcp-builder/skills/prompt-engineering",
+  "path_key": "plugins/agentic-bundle-aas-agent-mcp-builder/skills/prompt-engineering",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

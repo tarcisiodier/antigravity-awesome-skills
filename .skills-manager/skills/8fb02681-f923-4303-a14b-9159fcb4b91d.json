@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8fb02681-f923-4303-a14b-9159fcb4b91d",
+  "path": "plugins/agentic-bundle-aas-data-analytics/skills/claude-d3js-skill",
+  "path_key": "plugins/agentic-bundle-aas-data-analytics/skills/claude-d3js-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

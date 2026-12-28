@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "af34163a-c1a3-452a-ba00-17b73b856783",
+  "path": "plugins/agentic-awesome-skills-claude/skills/gdocs-agent-memory",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/gdocs-agent-memory",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

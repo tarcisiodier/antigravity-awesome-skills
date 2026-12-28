@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bdd5c29f-4366-44bf-8263-e0e1b30a8c60",
+  "path": "skills/rust-criterion-fresh-inputs",
+  "path_key": "skills/rust-criterion-fresh-inputs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

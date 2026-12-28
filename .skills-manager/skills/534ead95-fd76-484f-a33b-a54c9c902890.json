@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "534ead95-fd76-484f-a33b-a54c9c902890",
+  "path": "plugins/agentic-awesome-skills/skills/blender-export-pipeline",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-export-pipeline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

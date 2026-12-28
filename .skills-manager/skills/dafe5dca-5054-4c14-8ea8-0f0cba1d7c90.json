@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dafe5dca-5054-4c14-8ea8-0f0cba1d7c90",
+  "path": "plugins/agentic-awesome-skills/skills/azure-storage-file-share-py",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-storage-file-share-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

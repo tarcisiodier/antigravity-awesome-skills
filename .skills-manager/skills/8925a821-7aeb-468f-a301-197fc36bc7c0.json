@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8925a821-7aeb-468f-a301-197fc36bc7c0",
+  "path": "plugins/agentic-awesome-skills/skills/ranking-opportunity-finder",
+  "path_key": "plugins/agentic-awesome-skills/skills/ranking-opportunity-finder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

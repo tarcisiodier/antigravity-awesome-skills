@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4c0739d2-913a-44ec-b129-2cfff77798b4",
+  "path": "skills/html-injection-testing",
+  "path_key": "skills/html-injection-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

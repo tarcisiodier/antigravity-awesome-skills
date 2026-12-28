@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7c4167f0-4871-4cf9-a34f-7785ecf000a7",
+  "path": "skills/frontend-lighthouse",
+  "path_key": "skills/frontend-lighthouse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

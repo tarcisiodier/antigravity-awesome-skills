@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ce93b971-0d79-4d64-88ab-a00dd73e365b",
+  "path": "skills/leiloeiro-ia",
+  "path_key": "skills/leiloeiro-ia",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

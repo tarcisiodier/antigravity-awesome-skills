@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4136e9a7-24c3-4397-88a9-3c003f70ebd4",
+  "path": "skills/kubestellar-console",
+  "path_key": "skills/kubestellar-console",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

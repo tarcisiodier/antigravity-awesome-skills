@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ba8cc908-816c-47ce-be5f-e6f8ca63abdd",
+  "path": "plugins/agentic-awesome-skills/skills/packopt",
+  "path_key": "plugins/agentic-awesome-skills/skills/packopt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

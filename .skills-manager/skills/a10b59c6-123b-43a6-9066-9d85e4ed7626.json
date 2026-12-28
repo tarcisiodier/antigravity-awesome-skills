@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a10b59c6-123b-43a6-9066-9d85e4ed7626",
+  "path": "skills/manage-skills",
+  "path_key": "skills/manage-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

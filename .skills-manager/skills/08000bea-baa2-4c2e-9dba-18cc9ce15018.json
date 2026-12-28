@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "08000bea-baa2-4c2e-9dba-18cc9ce15018",
+  "path": "plugins/agentic-awesome-skills-claude/skills/options-flow-analyzer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/options-flow-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

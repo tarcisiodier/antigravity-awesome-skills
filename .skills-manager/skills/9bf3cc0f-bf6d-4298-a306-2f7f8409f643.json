@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9bf3cc0f-bf6d-4298-a306-2f7f8409f643",
+  "path": "skills/meme-coin-audit",
+  "path_key": "skills/meme-coin-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

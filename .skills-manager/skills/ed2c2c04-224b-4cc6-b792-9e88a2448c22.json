@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ed2c2c04-224b-4cc6-b792-9e88a2448c22",
+  "path": "plugins/agentic-awesome-skills/skills/vibers-code-review",
+  "path_key": "plugins/agentic-awesome-skills/skills/vibers-code-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

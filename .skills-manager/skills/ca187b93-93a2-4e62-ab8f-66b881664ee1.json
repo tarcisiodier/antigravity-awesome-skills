@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ca187b93-93a2-4e62-ab8f-66b881664ee1",
+  "path": "skills/datadog-automation",
+  "path_key": "skills/datadog-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

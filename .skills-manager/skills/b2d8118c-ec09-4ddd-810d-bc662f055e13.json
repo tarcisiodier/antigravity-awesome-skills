@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b2d8118c-ec09-4ddd-810d-bc662f055e13",
+  "path": "plugins/agentic-awesome-skills/skills/rag-implementation",
+  "path_key": "plugins/agentic-awesome-skills/skills/rag-implementation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

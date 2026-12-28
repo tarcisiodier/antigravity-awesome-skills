@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1d1eef69-272c-4150-9328-3e90e15a5709",
+  "path": "plugins/aasb-oss-maintainer/skills/receiving-code-review",
+  "path_key": "plugins/aasb-oss-maintainer/skills/receiving-code-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

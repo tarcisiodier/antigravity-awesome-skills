@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "879d366e-442e-43a6-ac6f-7df7c87ad220",
+  "path": "skills/report-writing",
+  "path_key": "skills/report-writing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

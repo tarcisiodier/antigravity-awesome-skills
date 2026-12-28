@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cf962d92-95fb-4106-aea9-259abf08d9ad",
+  "path": "plugins/agentic-awesome-skills-claude/skills/vendor-management",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/vendor-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

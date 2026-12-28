@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fd7bf604-3e9c-45a4-b50b-b914270ac3d2",
+  "path": "plugins/agentic-awesome-skills-claude/skills/rust-petgraph-node-index-lifetimes",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/rust-petgraph-node-index-lifetimes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

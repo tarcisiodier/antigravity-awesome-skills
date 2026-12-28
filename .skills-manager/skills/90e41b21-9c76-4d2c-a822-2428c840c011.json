@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "90e41b21-9c76-4d2c-a822-2428c840c011",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hunt-xss",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hunt-xss",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

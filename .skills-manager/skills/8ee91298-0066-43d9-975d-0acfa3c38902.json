@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ee91298-0066-43d9-975d-0acfa3c38902",
+  "path": "plugins/agentic-awesome-skills/skills/oral-health-analyzer",
+  "path_key": "plugins/agentic-awesome-skills/skills/oral-health-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

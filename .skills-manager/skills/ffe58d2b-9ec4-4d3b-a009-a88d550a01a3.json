@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ffe58d2b-9ec4-4d3b-a009-a88d550a01a3",
+  "path": "skills/logo-to-stickers",
+  "path_key": "skills/logo-to-stickers",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

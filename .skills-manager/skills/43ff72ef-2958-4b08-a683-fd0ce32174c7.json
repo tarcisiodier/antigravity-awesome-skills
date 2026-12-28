@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "43ff72ef-2958-4b08-a683-fd0ce32174c7",
+  "path": "skills/backup-recovery",
+  "path_key": "skills/backup-recovery",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

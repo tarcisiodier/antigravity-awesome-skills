@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dfe8b27e-b234-40d5-8f27-d9c33528db7a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/moyu",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/moyu",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

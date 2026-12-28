@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f06fe51b-f510-46d2-b119-ea1bb2e844d4",
+  "path": "plugins/agentic-bundle-aas-accessibility-inclusive-ux/skills/playwright-skill",
+  "path_key": "plugins/agentic-bundle-aas-accessibility-inclusive-ux/skills/playwright-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

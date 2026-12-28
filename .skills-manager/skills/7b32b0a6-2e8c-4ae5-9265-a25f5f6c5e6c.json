@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7b32b0a6-2e8c-4ae5-9265-a25f5f6c5e6c",
+  "path": "plugins/agentic-awesome-skills/skills/frontend-ui-engineering",
+  "path_key": "plugins/agentic-awesome-skills/skills/frontend-ui-engineering",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

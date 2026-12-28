@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "297c370c-9b4c-4f97-95d6-3786ba6266a5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/animate-expo",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/animate-expo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

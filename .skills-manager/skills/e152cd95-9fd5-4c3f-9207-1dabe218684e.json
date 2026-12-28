@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e152cd95-9fd5-4c3f-9207-1dabe218684e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/amplitude-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/amplitude-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

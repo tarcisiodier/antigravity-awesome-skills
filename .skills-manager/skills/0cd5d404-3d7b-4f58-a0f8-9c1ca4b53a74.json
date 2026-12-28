@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0cd5d404-3d7b-4f58-a0f8-9c1ca4b53a74",
+  "path": "plugins/agentic-awesome-skills/skills/aiseotracker",
+  "path_key": "plugins/agentic-awesome-skills/skills/aiseotracker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

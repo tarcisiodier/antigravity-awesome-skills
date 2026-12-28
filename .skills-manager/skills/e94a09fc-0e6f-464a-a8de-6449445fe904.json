@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e94a09fc-0e6f-464a-a8de-6449445fe904",
+  "path": "skills/jev-use",
+  "path_key": "skills/jev-use",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

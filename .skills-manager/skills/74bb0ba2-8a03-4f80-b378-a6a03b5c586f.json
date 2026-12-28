@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "74bb0ba2-8a03-4f80-b378-a6a03b5c586f",
+  "path": "skills/python-subprocess-pipe-capture",
+  "path_key": "skills/python-subprocess-pipe-capture",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

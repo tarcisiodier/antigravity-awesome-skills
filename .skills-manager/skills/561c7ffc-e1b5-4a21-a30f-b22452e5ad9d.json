@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "561c7ffc-e1b5-4a21-a30f-b22452e5ad9d",
+  "path": "plugins/agentic-awesome-skills/skills/kubernetes-node-drain-inventory-review",
+  "path_key": "plugins/agentic-awesome-skills/skills/kubernetes-node-drain-inventory-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

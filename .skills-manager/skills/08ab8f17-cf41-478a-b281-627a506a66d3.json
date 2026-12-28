@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "08ab8f17-cf41-478a-b281-627a506a66d3",
+  "path": "plugins/agentic-awesome-skills/skills/openshorts-local-clip-pipeline",
+  "path_key": "plugins/agentic-awesome-skills/skills/openshorts-local-clip-pipeline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

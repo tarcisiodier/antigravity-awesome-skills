@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "420e1311-85a9-4970-8c13-a85f3c712d93",
+  "path": "plugins/agentic-awesome-skills/skills/claude-monitor",
+  "path_key": "plugins/agentic-awesome-skills/skills/claude-monitor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

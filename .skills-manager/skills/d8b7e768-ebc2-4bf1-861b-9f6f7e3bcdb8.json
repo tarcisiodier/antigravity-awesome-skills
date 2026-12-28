@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d8b7e768-ebc2-4bf1-861b-9f6f7e3bcdb8",
+  "path": "plugins/agentic-awesome-skills/skills/radix-ui-design-system",
+  "path_key": "plugins/agentic-awesome-skills/skills/radix-ui-design-system",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

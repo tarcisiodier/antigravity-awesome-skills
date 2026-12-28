@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "be69d605-6a3f-4a8f-8c7e-b4a1ffa46688",
+  "path": "skills/seo-directory-backlinks",
+  "path_key": "skills/seo-directory-backlinks",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

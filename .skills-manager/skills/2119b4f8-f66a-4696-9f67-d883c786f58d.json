@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2119b4f8-f66a-4696-9f67-d883c786f58d",
+  "path": "skills/sexual-health-analyzer",
+  "path_key": "skills/sexual-health-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c4bb6753-00cc-40da-bcf4-efefdb33c1b1",
+  "path": "plugins/agentic-awesome-skills/skills/anchor-text-analyzer",
+  "path_key": "plugins/agentic-awesome-skills/skills/anchor-text-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

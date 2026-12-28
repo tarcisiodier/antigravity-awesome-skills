@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7f6bc2a6-0f44-4733-8fb7-e1a47b25d7b7",
+  "path": "skills/maxia",
+  "path_key": "skills/maxia",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

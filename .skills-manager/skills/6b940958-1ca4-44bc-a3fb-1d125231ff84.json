@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6b940958-1ca4-44bc-a3fb-1d125231ff84",
+  "path": "plugins/agentic-awesome-skills-claude/skills/infracircle",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/infracircle",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

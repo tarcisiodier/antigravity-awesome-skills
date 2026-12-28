@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d0a94a62-46c3-4800-a27b-d247daacc1f6",
+  "path": "skills/break",
+  "path_key": "skills/break",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

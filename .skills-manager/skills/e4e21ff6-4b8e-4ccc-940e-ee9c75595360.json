@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e4e21ff6-4b8e-4ccc-940e-ee9c75595360",
+  "path": "skills/dialogue-systems",
+  "path_key": "skills/dialogue-systems",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

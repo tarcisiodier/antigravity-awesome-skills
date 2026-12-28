@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b43c7472-ff34-4736-abcd-6780dd789c26",
+  "path": "skills/tus-upload-offset-recovery-testing",
+  "path_key": "skills/tus-upload-offset-recovery-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

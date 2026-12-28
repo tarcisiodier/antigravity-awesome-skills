@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "99b1e364-a7e6-4702-a591-936f97ce0dfe",
+  "path": "skills/skill-audit",
+  "path_key": "skills/skill-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2a3c21df-bee0-4f5b-ba7e-eb0cf1e5d0f5",
+  "path": "plugins/agentic-awesome-skills/skills/blitz-copy",
+  "path_key": "plugins/agentic-awesome-skills/skills/blitz-copy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

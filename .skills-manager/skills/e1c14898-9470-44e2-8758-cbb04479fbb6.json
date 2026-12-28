@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e1c14898-9470-44e2-8758-cbb04479fbb6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/healthcare-job-search",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/healthcare-job-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

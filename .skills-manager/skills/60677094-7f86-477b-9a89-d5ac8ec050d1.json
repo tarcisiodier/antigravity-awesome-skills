@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "60677094-7f86-477b-9a89-d5ac8ec050d1",
+  "path": "plugins/agentic-awesome-skills/skills/helm-chart-scaffolding",
+  "path_key": "plugins/agentic-awesome-skills/skills/helm-chart-scaffolding",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

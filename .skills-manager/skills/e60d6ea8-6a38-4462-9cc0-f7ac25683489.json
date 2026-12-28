@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e60d6ea8-6a38-4462-9cc0-f7ac25683489",
+  "path": "plugins/agentic-awesome-skills/skills/ingest-youtube",
+  "path_key": "plugins/agentic-awesome-skills/skills/ingest-youtube",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "501718b1-ad4e-4860-9f55-2d343ff4f11e",
+  "path": "skills/odoo-module-developer",
+  "path_key": "skills/odoo-module-developer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

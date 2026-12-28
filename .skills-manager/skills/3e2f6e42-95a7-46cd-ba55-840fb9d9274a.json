@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3e2f6e42-95a7-46cd-ba55-840fb9d9274a",
+  "path": "skills/loki-logging",
+  "path_key": "skills/loki-logging",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7b424e5c-3a31-4a70-b3cc-fe5ba84c41e1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/apify-content-analytics",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/apify-content-analytics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fc4b94b1-1375-462d-b8b5-0b584f49b316",
+  "path": "skills/cloudish",
+  "path_key": "skills/cloudish",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

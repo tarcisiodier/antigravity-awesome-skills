@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "60cdc312-3025-4134-8220-3929fe598e87",
+  "path": "plugins/agentic-awesome-skills/skills/patch-diff-exploit",
+  "path_key": "plugins/agentic-awesome-skills/skills/patch-diff-exploit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e1c1a287-3ee4-4033-bea9-f020bdede582",
+  "path": "skills/design-thinking",
+  "path_key": "skills/design-thinking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

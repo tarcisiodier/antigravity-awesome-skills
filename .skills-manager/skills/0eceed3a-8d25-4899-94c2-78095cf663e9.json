@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0eceed3a-8d25-4899-94c2-78095cf663e9",
+  "path": "plugins/agentic-awesome-skills/skills/css-custom-property-invalid-values",
+  "path_key": "plugins/agentic-awesome-skills/skills/css-custom-property-invalid-values",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

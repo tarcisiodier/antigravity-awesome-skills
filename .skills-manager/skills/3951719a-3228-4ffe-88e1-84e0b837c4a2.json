@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3951719a-3228-4ffe-88e1-84e0b837c4a2",
+  "path": "plugins/agentic-awesome-skills-claude/skills/video-content-extractor",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/video-content-extractor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

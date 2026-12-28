@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e2d449f0-928c-4426-8421-2f4f534a67ab",
+  "path": "skills/acceptance-orchestrator",
+  "path_key": "skills/acceptance-orchestrator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2e85720e-fbac-4df3-867c-945fd1308ca7",
+  "path": "plugins/agentic-awesome-skills-claude/skills/foragent-call",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/foragent-call",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

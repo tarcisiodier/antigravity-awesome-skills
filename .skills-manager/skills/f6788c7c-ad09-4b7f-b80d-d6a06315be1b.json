@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f6788c7c-ad09-4b7f-b80d-d6a06315be1b",
+  "path": "plugins/agentic-awesome-skills/skills/security-arsenal",
+  "path_key": "plugins/agentic-awesome-skills/skills/security-arsenal",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

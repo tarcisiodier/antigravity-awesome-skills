@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d2d65d0f-f6e8-4f72-b648-5f8461f06dd4",
+  "path": "skills/dotnet-reverse",
+  "path_key": "skills/dotnet-reverse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

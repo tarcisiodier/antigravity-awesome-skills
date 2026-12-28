@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bd8e81ef-4695-4ff1-ba9a-fafef9518073",
+  "path": "plugins/agentic-awesome-skills/skills/etsy-search-listings",
+  "path_key": "plugins/agentic-awesome-skills/skills/etsy-search-listings",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

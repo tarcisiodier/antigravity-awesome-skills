@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d0620d5a-6313-4734-b4e3-6e5445dad14a",
+  "path": "skills/rust-slice-duplicate-key-ranges",
+  "path_key": "skills/rust-slice-duplicate-key-ranges",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

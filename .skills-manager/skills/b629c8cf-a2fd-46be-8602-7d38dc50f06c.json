@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b629c8cf-a2fd-46be-8602-7d38dc50f06c",
+  "path": "plugins/agentic-awesome-skills/skills/us-property-data",
+  "path_key": "plugins/agentic-awesome-skills/skills/us-property-data",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

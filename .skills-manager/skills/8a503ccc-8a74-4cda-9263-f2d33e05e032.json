@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8a503ccc-8a74-4cda-9263-f2d33e05e032",
+  "path": "plugins/agentic-awesome-skills-claude/skills/monopoly/security-checklist",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/monopoly/security-checklist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

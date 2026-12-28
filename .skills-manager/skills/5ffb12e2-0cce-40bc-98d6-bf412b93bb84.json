@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5ffb12e2-0cce-40bc-98d6-bf412b93bb84",
+  "path": "plugins/agentic-awesome-skills-claude/skills/directory-listing-liveness-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/directory-listing-liveness-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

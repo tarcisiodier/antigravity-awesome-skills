@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ddf9d01a-75f4-4952-9bd0-b5454979d4c2",
+  "path": "plugins/agentic-awesome-skills-claude/skills/apify-lead-generation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/apify-lead-generation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

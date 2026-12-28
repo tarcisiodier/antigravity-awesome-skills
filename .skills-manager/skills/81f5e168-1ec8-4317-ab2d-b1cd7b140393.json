@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "81f5e168-1ec8-4317-ab2d-b1cd7b140393",
+  "path": "plugins/agentic-awesome-skills/skills/ffuf-web-fuzzing",
+  "path_key": "plugins/agentic-awesome-skills/skills/ffuf-web-fuzzing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

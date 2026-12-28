@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4adabc71-542c-4bc7-92c8-a1bde16ba7e5",
+  "path": "plugins/agentic-awesome-skills/skills/python-fastapi-development",
+  "path_key": "plugins/agentic-awesome-skills/skills/python-fastapi-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

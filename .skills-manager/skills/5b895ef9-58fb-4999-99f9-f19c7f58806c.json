@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5b895ef9-58fb-4999-99f9-f19c7f58806c",
+  "path": "plugins/agentic-bundle-aas-mobile-app-builder/skills/expo-deployment",
+  "path_key": "plugins/agentic-bundle-aas-mobile-app-builder/skills/expo-deployment",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

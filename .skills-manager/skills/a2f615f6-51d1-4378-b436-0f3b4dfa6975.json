@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a2f615f6-51d1-4378-b436-0f3b4dfa6975",
+  "path": "skills/typescript-pro",
+  "path_key": "skills/typescript-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

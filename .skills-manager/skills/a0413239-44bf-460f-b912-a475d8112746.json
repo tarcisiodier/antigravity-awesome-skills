@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a0413239-44bf-460f-b912-a475d8112746",
+  "path": "skills/stitch-loop",
+  "path_key": "skills/stitch-loop",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

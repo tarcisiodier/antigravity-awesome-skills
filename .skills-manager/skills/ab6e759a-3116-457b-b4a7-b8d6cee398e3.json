@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ab6e759a-3116-457b-b4a7-b8d6cee398e3",
+  "path": "plugins/aasb-aas-security-engineer/skills/top-web-vulnerabilities",
+  "path_key": "plugins/aasb-aas-security-engineer/skills/top-web-vulnerabilities",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

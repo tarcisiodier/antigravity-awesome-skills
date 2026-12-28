@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "60ca1ead-38b7-4509-ab68-f56e4657fbd0",
+  "path": "skills/telegram",
+  "path_key": "skills/telegram",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

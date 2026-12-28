@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0903ba99-067e-415d-8caa-4ccda29a2991",
+  "path": "skills/design-it/flat-design",
+  "path_key": "skills/design-it/flat-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

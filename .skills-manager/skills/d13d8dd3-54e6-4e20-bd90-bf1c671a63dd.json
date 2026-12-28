@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d13d8dd3-54e6-4e20-bd90-bf1c671a63dd",
+  "path": "plugins/agentic-awesome-skills/skills/data-export-engine",
+  "path_key": "plugins/agentic-awesome-skills/skills/data-export-engine",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

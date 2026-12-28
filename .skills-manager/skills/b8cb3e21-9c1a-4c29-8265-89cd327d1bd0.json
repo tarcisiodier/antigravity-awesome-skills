@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b8cb3e21-9c1a-4c29-8265-89cd327d1bd0",
+  "path": "plugins/agentic-awesome-skills/skills/game-development/game-audio",
+  "path_key": "plugins/agentic-awesome-skills/skills/game-development/game-audio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

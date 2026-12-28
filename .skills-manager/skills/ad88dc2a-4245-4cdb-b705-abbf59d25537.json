@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ad88dc2a-4245-4cdb-b705-abbf59d25537",
+  "path": "skills/azure-identity-dotnet",
+  "path_key": "skills/azure-identity-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

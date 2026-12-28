@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3f7d6b5d-b2fd-41c6-888a-f4d14a69dc15",
+  "path": "plugins/agentic-awesome-skills/skills/accesslint-scan",
+  "path_key": "plugins/agentic-awesome-skills/skills/accesslint-scan",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

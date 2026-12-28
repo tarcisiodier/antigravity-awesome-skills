@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5554d991-3bc4-4785-bcc4-3ccf5fe0e22c",
+  "path": "skills/parallel-search-mcp",
+  "path_key": "skills/parallel-search-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

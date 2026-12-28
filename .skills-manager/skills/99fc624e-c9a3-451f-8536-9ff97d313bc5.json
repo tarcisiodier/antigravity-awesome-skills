@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "99fc624e-c9a3-451f-8536-9ff97d313bc5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/agent-qa-debug-fix",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/agent-qa-debug-fix",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

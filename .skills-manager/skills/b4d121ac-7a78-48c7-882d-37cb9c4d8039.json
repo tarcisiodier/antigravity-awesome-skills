@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b4d121ac-7a78-48c7-882d-37cb9c4d8039",
+  "path": "plugins/agentic-awesome-skills-claude/skills/gltf-node-hierarchy-scene-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/gltf-node-hierarchy-scene-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

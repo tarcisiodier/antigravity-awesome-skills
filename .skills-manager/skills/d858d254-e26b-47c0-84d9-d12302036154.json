@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d858d254-e26b-47c0-84d9-d12302036154",
+  "path": "skills/audio-transcriber",
+  "path_key": "skills/audio-transcriber",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

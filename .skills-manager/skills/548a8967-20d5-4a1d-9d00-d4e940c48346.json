@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "548a8967-20d5-4a1d-9d00-d4e940c48346",
+  "path": "plugins/agentic-awesome-skills-claude/skills/selenium-skill",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/selenium-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

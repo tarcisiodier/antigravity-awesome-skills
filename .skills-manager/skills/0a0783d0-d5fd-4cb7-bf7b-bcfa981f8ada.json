@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0a0783d0-d5fd-4cb7-bf7b-bcfa981f8ada",
+  "path": "plugins/agentic-bundle-aas-localization-international-growth/skills/seo-content-refresher",
+  "path_key": "plugins/agentic-bundle-aas-localization-international-growth/skills/seo-content-refresher",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

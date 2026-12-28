@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "148cc88d-5a0f-4499-82ed-7b2e246a28ae",
+  "path": "plugins/agentic-bundle-indie-game-dev/skills/game-design",
+  "path_key": "plugins/agentic-bundle-indie-game-dev/skills/game-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

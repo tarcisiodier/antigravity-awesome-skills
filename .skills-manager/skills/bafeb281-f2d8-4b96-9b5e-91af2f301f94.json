@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bafeb281-f2d8-4b96-9b5e-91af2f301f94",
+  "path": "plugins/agentic-awesome-skills-claude/skills/video-router",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/video-router",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "06c30b3b-3e55-4c57-88c7-ffc533f44a72",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ui-visual-validator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ui-visual-validator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

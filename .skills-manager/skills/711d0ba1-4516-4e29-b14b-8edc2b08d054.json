@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "711d0ba1-4516-4e29-b14b-8edc2b08d054",
+  "path": "skills/azure-eventhub-ts",
+  "path_key": "skills/azure-eventhub-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

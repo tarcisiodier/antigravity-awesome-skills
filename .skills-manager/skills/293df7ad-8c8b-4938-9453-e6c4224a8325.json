@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "293df7ad-8c8b-4938-9453-e6c4224a8325",
+  "path": "skills/azure-eventhub-py",
+  "path_key": "skills/azure-eventhub-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

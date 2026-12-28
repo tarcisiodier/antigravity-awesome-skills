@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "01bcd6a6-f6ca-418c-bb1e-4f3bf8614243",
+  "path": "plugins/agentic-awesome-skills/skills/apify-reddit-scraper",
+  "path_key": "plugins/agentic-awesome-skills/skills/apify-reddit-scraper",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

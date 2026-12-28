@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8bbf1ea4-54ee-44d4-92f3-cad148e15fd2",
+  "path": "plugins/agentic-awesome-skills-claude/skills/apify-integration-development",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/apify-integration-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6258ab08-6a61-4637-99d4-0e1b5b07540e",
+  "path": "skills/wp-site-health-auditor",
+  "path_key": "skills/wp-site-health-auditor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

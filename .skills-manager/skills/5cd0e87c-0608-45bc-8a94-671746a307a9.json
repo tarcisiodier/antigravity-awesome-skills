@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5cd0e87c-0608-45bc-8a94-671746a307a9",
+  "path": "skills/agents-md",
+  "path_key": "skills/agents-md",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

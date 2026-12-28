@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ae554653-8dad-453b-b77b-ce248a143691",
+  "path": "skills/hunt-misc",
+  "path_key": "skills/hunt-misc",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

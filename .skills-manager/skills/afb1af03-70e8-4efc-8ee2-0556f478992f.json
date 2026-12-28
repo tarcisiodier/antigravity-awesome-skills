@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "afb1af03-70e8-4efc-8ee2-0556f478992f",
+  "path": "skills/mtls-configuration",
+  "path_key": "skills/mtls-configuration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

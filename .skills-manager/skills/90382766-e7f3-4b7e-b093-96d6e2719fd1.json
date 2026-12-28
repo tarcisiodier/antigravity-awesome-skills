@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "90382766-e7f3-4b7e-b093-96d6e2719fd1",
+  "path": "skills/unship",
+  "path_key": "skills/unship",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

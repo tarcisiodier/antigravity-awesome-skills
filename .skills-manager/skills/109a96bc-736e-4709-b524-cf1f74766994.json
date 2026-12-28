@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "109a96bc-736e-4709-b524-cf1f74766994",
+  "path": "plugins/agentic-awesome-skills/skills/unity-tilemap-2d",
+  "path_key": "plugins/agentic-awesome-skills/skills/unity-tilemap-2d",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cd316319-139c-424c-9428-9bdd031db6e7",
+  "path": "skills/newman-cicd-integration",
+  "path_key": "skills/newman-cicd-integration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

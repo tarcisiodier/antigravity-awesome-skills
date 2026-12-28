@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3c2beeb8-ef70-448f-b817-394461a14147",
+  "path": "plugins/agentic-awesome-skills-claude/skills/the-ai-panel",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/the-ai-panel",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

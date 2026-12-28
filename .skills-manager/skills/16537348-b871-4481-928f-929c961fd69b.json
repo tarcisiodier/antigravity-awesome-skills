@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "16537348-b871-4481-928f-929c961fd69b",
+  "path": "plugins/aasb-aas-accessibility-inclusive-ux/skills/ui-states",
+  "path_key": "plugins/aasb-aas-accessibility-inclusive-ux/skills/ui-states",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

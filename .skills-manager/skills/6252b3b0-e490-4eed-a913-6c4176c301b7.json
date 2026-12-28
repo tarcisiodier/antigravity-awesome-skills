@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6252b3b0-e490-4eed-a913-6c4176c301b7",
+  "path": "skills/data-engineer",
+  "path_key": "skills/data-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

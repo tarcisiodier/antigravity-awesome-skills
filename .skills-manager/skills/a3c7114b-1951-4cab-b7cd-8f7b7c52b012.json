@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a3c7114b-1951-4cab-b7cd-8f7b7c52b012",
+  "path": "plugins/agentic-bundle-aas-qa-test-automation/skills/test-fixing",
+  "path_key": "plugins/agentic-bundle-aas-qa-test-automation/skills/test-fixing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

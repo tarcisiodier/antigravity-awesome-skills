@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7c235ae6-afba-4308-b458-dd29b61e3392",
+  "path": "skills/before-you-build",
+  "path_key": "skills/before-you-build",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

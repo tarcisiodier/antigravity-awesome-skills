@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ddc3195f-9a7a-4b95-a6f1-4072d8076d16",
+  "path": "plugins/agentic-awesome-skills/skills/data-engineering-data-pipeline",
+  "path_key": "plugins/agentic-awesome-skills/skills/data-engineering-data-pipeline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

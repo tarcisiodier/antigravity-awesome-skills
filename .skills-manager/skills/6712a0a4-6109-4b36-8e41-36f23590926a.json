@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6712a0a4-6109-4b36-8e41-36f23590926a",
+  "path": "plugins/agentic-bundle-aas-agent-mcp-builder/skills/rag-implementation",
+  "path_key": "plugins/agentic-bundle-aas-agent-mcp-builder/skills/rag-implementation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

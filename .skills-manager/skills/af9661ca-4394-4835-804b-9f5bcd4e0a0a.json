@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "af9661ca-4394-4835-804b-9f5bcd4e0a0a",
+  "path": "plugins/agentic-awesome-skills/skills/iskillz",
+  "path_key": "plugins/agentic-awesome-skills/skills/iskillz",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0ea6d303-b906-4572-879e-eb4fff643220",
+  "path": "skills/awesome-video",
+  "path_key": "skills/awesome-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

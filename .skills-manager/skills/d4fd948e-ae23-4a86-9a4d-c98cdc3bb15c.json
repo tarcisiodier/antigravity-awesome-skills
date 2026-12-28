@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d4fd948e-ae23-4a86-9a4d-c98cdc3bb15c",
+  "path": "skills/lower-thirds",
+  "path_key": "skills/lower-thirds",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

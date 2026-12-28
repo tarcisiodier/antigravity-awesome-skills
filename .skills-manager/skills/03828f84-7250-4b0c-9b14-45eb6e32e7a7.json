@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "03828f84-7250-4b0c-9b14-45eb6e32e7a7",
+  "path": "plugins/agentic-awesome-skills/skills/blender-liminal-space-style",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-liminal-space-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d0fd7050-fe9b-4cb0-a394-438a971d0e5f",
+  "path": "skills/warp-delegate",
+  "path_key": "skills/warp-delegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

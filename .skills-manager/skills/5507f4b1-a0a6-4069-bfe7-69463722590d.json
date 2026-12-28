@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5507f4b1-a0a6-4069-bfe7-69463722590d",
+  "path": "skills/cloudformation-best-practices",
+  "path_key": "skills/cloudformation-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

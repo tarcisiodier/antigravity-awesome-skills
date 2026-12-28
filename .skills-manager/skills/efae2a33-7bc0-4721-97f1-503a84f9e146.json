@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "efae2a33-7bc0-4721-97f1-503a84f9e146",
+  "path": "skills/trigger-dev",
+  "path_key": "skills/trigger-dev",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

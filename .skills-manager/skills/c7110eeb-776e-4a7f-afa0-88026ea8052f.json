@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c7110eeb-776e-4a7f-afa0-88026ea8052f",
+  "path": "skills/blender-genre-strategy-sim",
+  "path_key": "skills/blender-genre-strategy-sim",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

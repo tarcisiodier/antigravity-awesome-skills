@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0bde24cb-1ba6-4fdd-8995-d5f077c94a39",
+  "path": "plugins/agentic-awesome-skills-claude/skills/swiftui-ui-patterns",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/swiftui-ui-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

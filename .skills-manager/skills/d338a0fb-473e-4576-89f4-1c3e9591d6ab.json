@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d338a0fb-473e-4576-89f4-1c3e9591d6ab",
+  "path": "skills/monte-carlo-validation-notebook",
+  "path_key": "skills/monte-carlo-validation-notebook",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

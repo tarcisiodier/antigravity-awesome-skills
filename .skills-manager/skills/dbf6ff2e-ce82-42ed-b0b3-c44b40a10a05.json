@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dbf6ff2e-ce82-42ed-b0b3-c44b40a10a05",
+  "path": "skills/tavily-web",
+  "path_key": "skills/tavily-web",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

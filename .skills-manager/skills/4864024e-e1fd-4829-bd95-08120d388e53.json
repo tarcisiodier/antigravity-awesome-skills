@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4864024e-e1fd-4829-bd95-08120d388e53",
+  "path": "skills/fp-errors",
+  "path_key": "skills/fp-errors",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

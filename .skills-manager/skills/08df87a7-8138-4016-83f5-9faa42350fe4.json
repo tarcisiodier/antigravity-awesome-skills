@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "08df87a7-8138-4016-83f5-9faa42350fe4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/fda-crl-pai-cmc-readiness",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/fda-crl-pai-cmc-readiness",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

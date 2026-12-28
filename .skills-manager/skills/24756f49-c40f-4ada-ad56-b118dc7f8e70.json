@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "24756f49-c40f-4ada-ad56-b118dc7f8e70",
+  "path": "plugins/agentic-awesome-skills-claude/skills/agent-storefront-lint",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/agent-storefront-lint",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

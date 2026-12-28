@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fd95e350-3cb7-4ba9-9966-560ce9353f12",
+  "path": "skills/privacy-mask",
+  "path_key": "skills/privacy-mask",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7a72910c-318f-4bae-8e01-f4b6db661e49",
+  "path": "plugins/agentic-awesome-skills-claude/skills/zcode-delegate",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/zcode-delegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

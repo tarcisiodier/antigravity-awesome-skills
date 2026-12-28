@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fe9dff59-534c-401a-99b7-bcf6554f69f3",
+  "path": "plugins/agentic-awesome-skills/skills/multi-platform-apps-multi-platform",
+  "path_key": "plugins/agentic-awesome-skills/skills/multi-platform-apps-multi-platform",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

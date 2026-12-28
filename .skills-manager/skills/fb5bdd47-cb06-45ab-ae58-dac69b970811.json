@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fb5bdd47-cb06-45ab-ae58-dac69b970811",
+  "path": "skills/geo-report",
+  "path_key": "skills/geo-report",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

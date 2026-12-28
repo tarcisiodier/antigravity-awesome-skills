@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1705ec99-0922-429b-9c6b-d0e424016e5f",
+  "path": "plugins/agentic-awesome-skills/skills/apify-actor-development",
+  "path_key": "plugins/agentic-awesome-skills/skills/apify-actor-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

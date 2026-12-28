@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9c4b78ce-a137-4109-9593-51551a366ccb",
+  "path": "skills/suno-lyrics-to-song",
+  "path_key": "skills/suno-lyrics-to-song",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "070b6c63-8521-4071-a5e0-a22066bb7ebc",
+  "path": "plugins/agentic-awesome-skills/skills/ckw-design",
+  "path_key": "plugins/agentic-awesome-skills/skills/ckw-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

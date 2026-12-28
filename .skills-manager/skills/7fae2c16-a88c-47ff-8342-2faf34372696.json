@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7fae2c16-a88c-47ff-8342-2faf34372696",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hono",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hono",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

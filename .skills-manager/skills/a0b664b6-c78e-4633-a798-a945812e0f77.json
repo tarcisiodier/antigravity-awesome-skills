@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a0b664b6-c78e-4633-a798-a945812e0f77",
+  "path": "skills/remotion-to-hyperframes",
+  "path_key": "skills/remotion-to-hyperframes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

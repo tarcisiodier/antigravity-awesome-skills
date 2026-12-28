@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f44f4eab-480d-4bf1-a8b0-e6ca3bc11293",
+  "path": "plugins/agentic-awesome-skills/skills/pitstop-queue-review",
+  "path_key": "plugins/agentic-awesome-skills/skills/pitstop-queue-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "20b296e2-f401-4631-9d75-08add7fc4918",
+  "path": "skills/helium-mcp",
+  "path_key": "skills/helium-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

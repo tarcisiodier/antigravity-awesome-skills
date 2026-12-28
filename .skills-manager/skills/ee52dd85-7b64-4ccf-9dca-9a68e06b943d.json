@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ee52dd85-7b64-4ccf-9dca-9a68e06b943d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/linkedin-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/linkedin-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

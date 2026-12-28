@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cb7dd3bc-570f-4e62-8026-6ca682c7dc35",
+  "path": "plugins/agentic-awesome-skills/skills/beautiful-prose",
+  "path_key": "plugins/agentic-awesome-skills/skills/beautiful-prose",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

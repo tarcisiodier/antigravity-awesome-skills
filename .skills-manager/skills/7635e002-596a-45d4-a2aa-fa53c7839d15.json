@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7635e002-596a-45d4-a2aa-fa53c7839d15",
+  "path": "skills/effect-smol-changesets",
+  "path_key": "skills/effect-smol-changesets",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

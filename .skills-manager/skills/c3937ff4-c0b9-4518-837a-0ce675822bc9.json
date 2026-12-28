@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c3937ff4-c0b9-4518-837a-0ce675822bc9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ai-crawler-robots-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ai-crawler-robots-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2ef83686-3406-4a4a-b5ff-632960912e4a",
+  "path": "skills/supercov",
+  "path_key": "skills/supercov",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

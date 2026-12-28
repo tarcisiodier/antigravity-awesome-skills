@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "67f5fbc2-f940-4844-b643-22999020c35c",
+  "path": "plugins/agentic-awesome-skills/skills/nap-consistency-checker",
+  "path_key": "plugins/agentic-awesome-skills/skills/nap-consistency-checker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

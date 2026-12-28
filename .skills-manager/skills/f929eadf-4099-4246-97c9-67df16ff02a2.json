@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f929eadf-4099-4246-97c9-67df16ff02a2",
+  "path": "skills/nitrosend-klaviyo-migration",
+  "path_key": "skills/nitrosend-klaviyo-migration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

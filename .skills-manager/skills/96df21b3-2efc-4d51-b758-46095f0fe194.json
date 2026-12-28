@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "96df21b3-2efc-4d51-b758-46095f0fe194",
+  "path": "plugins/agentic-awesome-skills/skills/database-migration",
+  "path_key": "plugins/agentic-awesome-skills/skills/database-migration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

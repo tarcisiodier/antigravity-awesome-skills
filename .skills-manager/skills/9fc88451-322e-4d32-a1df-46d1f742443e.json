@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9fc88451-322e-4d32-a1df-46d1f742443e",
+  "path": "skills/windows-agent-shell",
+  "path_key": "skills/windows-agent-shell",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

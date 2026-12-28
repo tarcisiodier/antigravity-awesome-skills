@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e39ab858-57b2-4ff6-92fb-5fb2f036f120",
+  "path": "skills/hunt-business-logic",
+  "path_key": "skills/hunt-business-logic",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

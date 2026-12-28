@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eed4cef3-bbcf-4f93-8717-d6f15ac5b143",
+  "path": "plugins/agentic-awesome-skills-claude/skills/component-canvas",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/component-canvas",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

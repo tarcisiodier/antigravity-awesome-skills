@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "29535c9e-f017-4486-a862-f53e081b0a97",
+  "path": "skills/go-rust-reverse",
+  "path_key": "skills/go-rust-reverse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

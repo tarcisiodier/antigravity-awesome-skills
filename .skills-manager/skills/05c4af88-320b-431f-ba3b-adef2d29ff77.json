@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "05c4af88-320b-431f-ba3b-adef2d29ff77",
+  "path": "plugins/agentic-awesome-skills/skills/vibe-abliteration",
+  "path_key": "plugins/agentic-awesome-skills/skills/vibe-abliteration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

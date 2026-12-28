@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f0c62734-d8f3-4132-935a-b055c4096143",
+  "path": "plugins/agentic-awesome-skills-claude/skills/design-it/command-center-ui",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/design-it/command-center-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

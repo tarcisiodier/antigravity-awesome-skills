@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e538265e-ae72-4aef-b4ed-2a2f4b3af58d",
+  "path": "plugins/agentic-awesome-skills/skills/us-import-supplier-research",
+  "path_key": "plugins/agentic-awesome-skills/skills/us-import-supplier-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

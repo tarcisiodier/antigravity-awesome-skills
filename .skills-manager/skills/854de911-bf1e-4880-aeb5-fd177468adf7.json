@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "854de911-bf1e-4880-aeb5-fd177468adf7",
+  "path": "plugins/agentic-awesome-skills-claude/skills/pipedrive-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/pipedrive-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

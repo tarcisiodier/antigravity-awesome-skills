@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4eeddcdc-05d2-4fe9-8a20-ecdf56cbd5e5",
+  "path": "skills/shapers-x402",
+  "path_key": "skills/shapers-x402",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

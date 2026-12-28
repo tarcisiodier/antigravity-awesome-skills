@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "20b11273-9d20-4371-aa4c-3ff471cc28f6",
+  "path": "skills/pydantic-ai",
+  "path_key": "skills/pydantic-ai",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

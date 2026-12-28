@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "799687e5-e868-435d-aa65-db29933340dc",
+  "path": "skills/bagit-payload-manifest-coverage-audit",
+  "path_key": "skills/bagit-payload-manifest-coverage-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "49063e79-4bcf-47d5-9607-d00c33089bdf",
+  "path": "plugins/agentic-awesome-skills-claude/skills/file-organizer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/file-organizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

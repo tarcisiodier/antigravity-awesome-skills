@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "522a927e-cc60-442e-8a74-29d8d960770b",
+  "path": "skills/ai-photo-restyler",
+  "path_key": "skills/ai-photo-restyler",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

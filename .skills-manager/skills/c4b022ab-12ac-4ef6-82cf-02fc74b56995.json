@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c4b022ab-12ac-4ef6-82cf-02fc74b56995",
+  "path": "plugins/agentic-awesome-skills/skills/content-freshness-checker",
+  "path_key": "plugins/agentic-awesome-skills/skills/content-freshness-checker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

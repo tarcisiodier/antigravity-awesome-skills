@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d449c5a3-a17f-4c61-b38c-6093fdb4b6b1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/idea-to-blueprint",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/idea-to-blueprint",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eea1e2f2-8be0-4347-8c6c-475ddc401d55",
+  "path": "plugins/agentic-awesome-skills/skills/technical-change-tracker",
+  "path_key": "plugins/agentic-awesome-skills/skills/technical-change-tracker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

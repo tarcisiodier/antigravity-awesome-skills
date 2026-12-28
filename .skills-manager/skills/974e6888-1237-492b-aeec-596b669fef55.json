@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "974e6888-1237-492b-aeec-596b669fef55",
+  "path": "skills/shark",
+  "path_key": "skills/shark",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

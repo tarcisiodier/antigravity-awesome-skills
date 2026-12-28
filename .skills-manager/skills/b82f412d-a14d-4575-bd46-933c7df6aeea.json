@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b82f412d-a14d-4575-bd46-933c7df6aeea",
+  "path": "plugins/agentic-awesome-skills/skills/shopify-apps",
+  "path_key": "plugins/agentic-awesome-skills/skills/shopify-apps",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

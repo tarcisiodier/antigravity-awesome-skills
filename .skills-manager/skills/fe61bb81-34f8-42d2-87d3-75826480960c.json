@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fe61bb81-34f8-42d2-87d3-75826480960c",
+  "path": "plugins/agentic-awesome-skills/skills/bdistill-behavioral-xray",
+  "path_key": "plugins/agentic-awesome-skills/skills/bdistill-behavioral-xray",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

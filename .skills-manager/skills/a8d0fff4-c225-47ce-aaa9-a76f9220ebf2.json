@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a8d0fff4-c225-47ce-aaa9-a76f9220ebf2",
+  "path": "plugins/agentic-awesome-skills/skills/frontend-optimistic-mutations",
+  "path_key": "plugins/agentic-awesome-skills/skills/frontend-optimistic-mutations",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

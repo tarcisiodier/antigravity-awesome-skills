@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8d8392dc-3e9f-4e24-997f-4dc3b89703df",
+  "path": "plugins/agentic-awesome-skills-claude/skills/design-it/high-contrast",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/design-it/high-contrast",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

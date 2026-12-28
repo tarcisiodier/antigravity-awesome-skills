@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "09d6ee75-48da-46a4-b95d-9bc485ad4e49",
+  "path": "skills/feature-flags",
+  "path_key": "skills/feature-flags",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "114f2a83-9c05-47a5-9f71-3b1290bd8c24",
+  "path": "plugins/agentic-awesome-skills/skills/kryptera-preflight-guard",
+  "path_key": "plugins/agentic-awesome-skills/skills/kryptera-preflight-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

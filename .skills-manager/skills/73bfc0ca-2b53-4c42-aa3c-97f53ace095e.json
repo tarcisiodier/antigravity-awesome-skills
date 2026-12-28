@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "73bfc0ca-2b53-4c42-aa3c-97f53ace095e",
+  "path": "skills/read-all-adrs",
+  "path_key": "skills/read-all-adrs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

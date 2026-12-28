@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e7cc0240-8481-43eb-aaf5-ac1499e2923b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/puzzle-activity-planner",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/puzzle-activity-planner",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

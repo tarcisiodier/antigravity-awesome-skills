@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4b25ceb3-ab78-4521-ac5f-efc341bbfd56",
+  "path": "plugins/agentic-awesome-skills-claude/skills/godot-2d-movement",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/godot-2d-movement",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5a5f2d66-50e1-4ae9-b406-07b3ae790f58",
+  "path": "plugins/agentic-awesome-skills/skills/trtc-chat",
+  "path_key": "plugins/agentic-awesome-skills/skills/trtc-chat",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

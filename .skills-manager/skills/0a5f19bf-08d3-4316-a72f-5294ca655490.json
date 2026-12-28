@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0a5f19bf-08d3-4316-a72f-5294ca655490",
+  "path": "plugins/agentic-awesome-skills-claude/skills/llmops-platform-engineering",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/llmops-platform-engineering",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

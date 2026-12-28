@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "44b2d515-ac80-49b5-971d-5904ac5762fe",
+  "path": "skills/data-export-engine",
+  "path_key": "skills/data-export-engine",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

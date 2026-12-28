@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "af58a179-b6ad-4e98-91a6-5b47322df294",
+  "path": "plugins/agentic-awesome-skills-claude/skills/code-review-gate",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/code-review-gate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

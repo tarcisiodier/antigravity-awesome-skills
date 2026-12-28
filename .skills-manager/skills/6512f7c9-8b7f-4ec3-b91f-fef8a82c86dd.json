@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6512f7c9-8b7f-4ec3-b91f-fef8a82c86dd",
+  "path": "skills/hunt-captcha-bypass",
+  "path_key": "skills/hunt-captcha-bypass",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2a2de410-f2c4-41b5-88c6-a48a379a2bff",
+  "path": "plugins/aasb-aas-marketing-seo-growth/skills/schema-markup",
+  "path_key": "plugins/aasb-aas-marketing-seo-growth/skills/schema-markup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

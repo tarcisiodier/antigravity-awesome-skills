@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c4da60fa-85e9-4a70-92ca-87cad3b86074",
+  "path": "skills/no-obvious-questions",
+  "path_key": "skills/no-obvious-questions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

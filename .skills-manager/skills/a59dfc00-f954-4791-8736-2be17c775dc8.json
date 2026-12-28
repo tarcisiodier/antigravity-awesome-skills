@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a59dfc00-f954-4791-8736-2be17c775dc8",
+  "path": "plugins/agentic-awesome-skills/skills/dev-to-hashnode",
+  "path_key": "plugins/agentic-awesome-skills/skills/dev-to-hashnode",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

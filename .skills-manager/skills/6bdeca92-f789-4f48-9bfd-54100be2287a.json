@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6bdeca92-f789-4f48-9bfd-54100be2287a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/tiktok-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/tiktok-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

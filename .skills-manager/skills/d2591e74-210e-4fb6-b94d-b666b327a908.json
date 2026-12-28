@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d2591e74-210e-4fb6-b94d-b666b327a908",
+  "path": "skills/pronounce-word",
+  "path_key": "skills/pronounce-word",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

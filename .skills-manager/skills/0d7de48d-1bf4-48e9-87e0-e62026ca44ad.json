@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0d7de48d-1bf4-48e9-87e0-e62026ca44ad",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-ai-language-conversations-py",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-ai-language-conversations-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

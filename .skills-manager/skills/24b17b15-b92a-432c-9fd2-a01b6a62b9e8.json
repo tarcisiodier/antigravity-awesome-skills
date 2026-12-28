@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "24b17b15-b92a-432c-9fd2-a01b6a62b9e8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/featured-snippet-optimizer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/featured-snippet-optimizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

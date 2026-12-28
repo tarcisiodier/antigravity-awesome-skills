@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "727bd15e-4480-4ef5-ad4f-06bf48ce5e0a",
+  "path": "skills/tech-writing-proofread",
+  "path_key": "skills/tech-writing-proofread",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

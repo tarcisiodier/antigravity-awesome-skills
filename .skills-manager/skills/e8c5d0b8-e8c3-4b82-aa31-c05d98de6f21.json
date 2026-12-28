@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e8c5d0b8-e8c3-4b82-aa31-c05d98de6f21",
+  "path": "plugins/agentic-awesome-skills/skills/graceful-shutdown",
+  "path_key": "plugins/agentic-awesome-skills/skills/graceful-shutdown",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

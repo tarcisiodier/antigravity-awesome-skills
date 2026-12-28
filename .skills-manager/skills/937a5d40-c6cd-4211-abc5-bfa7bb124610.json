@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "937a5d40-c6cd-4211-abc5-bfa7bb124610",
+  "path": "plugins/agentic-awesome-skills/skills/hugging-face-papers",
+  "path_key": "plugins/agentic-awesome-skills/skills/hugging-face-papers",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

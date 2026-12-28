@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0057d97a-4be3-4831-92fc-702265b23cb9",
+  "path": "plugins/aasb-indie-game-dev/skills/2d-games",
+  "path_key": "plugins/aasb-indie-game-dev/skills/2d-games",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

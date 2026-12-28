@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e0537adf-fcbe-45a4-aae1-419e061ef075",
+  "path": "skills/clearprose-editorial",
+  "path_key": "skills/clearprose-editorial",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

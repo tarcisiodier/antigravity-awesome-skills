@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "37110b4f-d925-47f8-8dda-df7fefe959cb",
+  "path": "skills/show-the-change",
+  "path_key": "skills/show-the-change",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

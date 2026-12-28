@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c7fe3bb7-0d49-48bf-ad97-e62520b9aac5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/typescript-advanced-types",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/typescript-advanced-types",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

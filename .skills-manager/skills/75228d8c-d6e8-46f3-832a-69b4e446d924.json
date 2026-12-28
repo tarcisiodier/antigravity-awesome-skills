@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "75228d8c-d6e8-46f3-832a-69b4e446d924",
+  "path": "plugins/agentic-awesome-skills-claude/skills/avalonia-zafiro-development",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/avalonia-zafiro-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

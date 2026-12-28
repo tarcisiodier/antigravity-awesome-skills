@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "36f2abae-5efb-4ed3-9c2f-dd5f3e08a028",
+  "path": "skills/crypto-bd-agent",
+  "path_key": "skills/crypto-bd-agent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

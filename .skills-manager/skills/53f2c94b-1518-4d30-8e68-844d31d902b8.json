@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "53f2c94b-1518-4d30-8e68-844d31d902b8",
+  "path": "skills/azure-ai-contentsafety-ts",
+  "path_key": "skills/azure-ai-contentsafety-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

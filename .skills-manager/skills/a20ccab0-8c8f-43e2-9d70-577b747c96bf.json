@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a20ccab0-8c8f-43e2-9d70-577b747c96bf",
+  "path": "plugins/aasb-architecture-design/skills/saga-orchestration",
+  "path_key": "plugins/aasb-architecture-design/skills/saga-orchestration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

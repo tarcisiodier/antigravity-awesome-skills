@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "31bd9d06-d246-473c-9553-180b460229bf",
+  "path": "skills/requirements-writing",
+  "path_key": "skills/requirements-writing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

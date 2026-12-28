@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "35dc0391-99d5-471b-b1d5-7a691d7a0fd6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/review-swarm",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/review-swarm",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

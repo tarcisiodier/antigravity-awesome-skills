@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f2848799-a626-468c-9363-d6b0bed0b5b9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/competitive-landscape",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/competitive-landscape",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

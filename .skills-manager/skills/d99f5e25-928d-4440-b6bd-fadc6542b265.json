@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d99f5e25-928d-4440-b6bd-fadc6542b265",
+  "path": "skills/ldraw-nova",
+  "path_key": "skills/ldraw-nova",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "683396ad-0e2e-4fbf-9985-16aeb13ce559",
+  "path": "skills/readme",
+  "path_key": "skills/readme",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

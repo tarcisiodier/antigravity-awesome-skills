@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "caf66ace-b1cf-4e36-a25b-247658bad2c4",
+  "path": "skills/file-uploads",
+  "path_key": "skills/file-uploads",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

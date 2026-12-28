@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a22a4566-12a2-426d-becd-b7909dacb987",
+  "path": "plugins/agentic-awesome-skills/skills/pricing-strategy",
+  "path_key": "plugins/agentic-awesome-skills/skills/pricing-strategy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

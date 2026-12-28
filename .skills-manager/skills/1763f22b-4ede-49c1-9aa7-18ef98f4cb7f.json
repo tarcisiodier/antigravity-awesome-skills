@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1763f22b-4ede-49c1-9aa7-18ef98f4cb7f",
+  "path": "plugins/agentic-awesome-skills/skills/azure-ai-openai-dotnet",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-ai-openai-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6aaefe8d-0e14-472b-b18d-20f5e9f98dfa",
+  "path": "plugins/agentic-awesome-skills/skills/draft-my-comments",
+  "path_key": "plugins/agentic-awesome-skills/skills/draft-my-comments",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6498f2d0-48c2-4119-978d-2a9d6c64dc00",
+  "path": "skills/rust-sqlx-migration-checksums",
+  "path_key": "skills/rust-sqlx-migration-checksums",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

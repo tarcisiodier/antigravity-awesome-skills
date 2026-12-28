@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "26f00064-0d18-48f0-a92c-6073a7e7fb13",
+  "path": "skills/enterprise-vpn-attack",
+  "path_key": "skills/enterprise-vpn-attack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

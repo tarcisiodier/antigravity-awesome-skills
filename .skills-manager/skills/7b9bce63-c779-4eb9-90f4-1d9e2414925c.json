@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7b9bce63-c779-4eb9-90f4-1d9e2414925c",
+  "path": "skills/renhua",
+  "path_key": "skills/renhua",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

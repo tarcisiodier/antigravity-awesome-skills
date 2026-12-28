@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "332ba0a9-03af-4f46-997d-ab676b4c90d5",
+  "path": "plugins/agentic-awesome-skills/skills/monte-carlo-validation-notebook",
+  "path_key": "plugins/agentic-awesome-skills/skills/monte-carlo-validation-notebook",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

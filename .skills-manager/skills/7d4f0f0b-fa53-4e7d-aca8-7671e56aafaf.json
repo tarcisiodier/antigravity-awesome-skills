@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7d4f0f0b-fa53-4e7d-aca8-7671e56aafaf",
+  "path": "plugins/agentic-awesome-skills/skills/supply-chain-attack-response",
+  "path_key": "plugins/agentic-awesome-skills/skills/supply-chain-attack-response",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

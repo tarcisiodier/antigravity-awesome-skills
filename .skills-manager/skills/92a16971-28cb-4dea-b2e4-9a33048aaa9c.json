@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "92a16971-28cb-4dea-b2e4-9a33048aaa9c",
+  "path": "skills/qoder-delegate",
+  "path_key": "skills/qoder-delegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

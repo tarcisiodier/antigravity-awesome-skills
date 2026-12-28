@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "34b92c5a-c4b9-4f37-b6bc-f0aa84fe4bab",
+  "path": "plugins/agentic-awesome-skills/skills/email-issue-fixer",
+  "path_key": "plugins/agentic-awesome-skills/skills/email-issue-fixer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e9887ebb-f101-4112-84b4-db01be9c952f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/agentic-test-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/agentic-test-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

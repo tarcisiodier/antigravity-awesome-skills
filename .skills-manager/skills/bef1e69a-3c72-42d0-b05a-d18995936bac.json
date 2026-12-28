@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bef1e69a-3c72-42d0-b05a-d18995936bac",
+  "path": "skills/webdriverio-skill",
+  "path_key": "skills/webdriverio-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

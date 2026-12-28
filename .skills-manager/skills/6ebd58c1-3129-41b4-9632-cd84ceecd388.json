@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6ebd58c1-3129-41b4-9632-cd84ceecd388",
+  "path": "plugins/agentic-awesome-skills-claude/skills/neverapply",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/neverapply",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

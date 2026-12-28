@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5f6ba9cc-51ed-4aab-bf7d-19695d2a1c00",
+  "path": "plugins/agentic-awesome-skills-claude/skills/unity-scriptableobjects",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/unity-scriptableobjects",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

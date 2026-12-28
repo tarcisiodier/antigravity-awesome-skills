@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ce9f2d62-89ba-45b6-a5f3-922376b5459e",
+  "path": "skills/appdeploy",
+  "path_key": "skills/appdeploy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

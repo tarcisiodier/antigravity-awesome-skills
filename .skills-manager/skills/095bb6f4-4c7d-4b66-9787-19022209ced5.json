@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "095bb6f4-4c7d-4b66-9787-19022209ced5",
+  "path": "plugins/agentic-awesome-skills/skills/mcpmails-physical",
+  "path_key": "plugins/agentic-awesome-skills/skills/mcpmails-physical",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

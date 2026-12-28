@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c078f417-a65c-4993-8f15-7d990f55532e",
+  "path": "plugins/aasb-aas-mobile-app-builder/skills/expo-dev-client",
+  "path_key": "plugins/aasb-aas-mobile-app-builder/skills/expo-dev-client",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

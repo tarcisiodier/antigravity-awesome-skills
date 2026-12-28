@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7e1fedfb-4ffc-4942-bb3a-0337f1c84e79",
+  "path": "plugins/agentic-awesome-skills/skills/saas-pricing-strategist",
+  "path_key": "plugins/agentic-awesome-skills/skills/saas-pricing-strategist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

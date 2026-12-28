@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e86212e1-e7c9-4c3c-ab7d-7690038b15c0",
+  "path": "skills/rag-infrastructure",
+  "path_key": "skills/rag-infrastructure",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

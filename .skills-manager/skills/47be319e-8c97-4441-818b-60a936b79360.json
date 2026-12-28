@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "47be319e-8c97-4441-818b-60a936b79360",
+  "path": "skills/monte-carlo-push-ingestion",
+  "path_key": "skills/monte-carlo-push-ingestion",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

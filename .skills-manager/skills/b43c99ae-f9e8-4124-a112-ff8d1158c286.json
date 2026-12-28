@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b43c99ae-f9e8-4124-a112-ff8d1158c286",
+  "path": "plugins/agentic-awesome-skills-claude/skills/sop-company-wiki",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/sop-company-wiki",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5103fdf5-6b49-4f67-adfd-6095addcf8bf",
+  "path": "plugins/aasb-aas-marketing-seo-growth/skills/seo-content-planner",
+  "path_key": "plugins/aasb-aas-marketing-seo-growth/skills/seo-content-planner",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

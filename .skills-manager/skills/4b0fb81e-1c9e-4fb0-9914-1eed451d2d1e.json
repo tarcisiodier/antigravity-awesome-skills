@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4b0fb81e-1c9e-4fb0-9914-1eed451d2d1e",
+  "path": "skills/vector-database-ops",
+  "path_key": "skills/vector-database-ops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3f552dd4-3a36-4f3d-aac3-6e4ecf45b8f1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/sybil-inference-optimisation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/sybil-inference-optimisation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

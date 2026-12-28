@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fc305bdd-0453-4812-8d77-2ab456815895",
+  "path": "skills/makepad-animation",
+  "path_key": "skills/makepad-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

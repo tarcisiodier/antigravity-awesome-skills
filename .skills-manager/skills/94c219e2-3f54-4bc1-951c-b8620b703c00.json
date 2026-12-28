@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "94c219e2-3f54-4bc1-951c-b8620b703c00",
+  "path": "skills/hunt-clickjacking",
+  "path_key": "skills/hunt-clickjacking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

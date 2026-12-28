@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e5bb3ef8-39f9-47c6-a71b-e9ca9155eb03",
+  "path": "plugins/agentic-awesome-skills-claude/skills/candidate-talent-pool",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/candidate-talent-pool",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a5ace938-2d54-4f65-a7fe-2346c71f69eb",
+  "path": "plugins/agentic-awesome-skills-claude/skills/cursor-rig",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/cursor-rig",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

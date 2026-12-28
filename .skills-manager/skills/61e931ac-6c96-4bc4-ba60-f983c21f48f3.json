@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "61e931ac-6c96-4bc4-ba60-f983c21f48f3",
+  "path": "skills/dollar-bill-texture-shader-figma",
+  "path_key": "skills/dollar-bill-texture-shader-figma",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

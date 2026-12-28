@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70eab389-253a-4792-ab21-6c210e2bc54d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/game-development/game-art",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/game-development/game-art",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

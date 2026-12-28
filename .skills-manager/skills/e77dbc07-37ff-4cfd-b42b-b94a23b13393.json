@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e77dbc07-37ff-4cfd-b42b-b94a23b13393",
+  "path": "plugins/agentic-awesome-skills/skills/keyword-suggestion-tool",
+  "path_key": "plugins/agentic-awesome-skills/skills/keyword-suggestion-tool",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

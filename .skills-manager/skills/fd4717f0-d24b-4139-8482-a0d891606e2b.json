@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fd4717f0-d24b-4139-8482-a0d891606e2b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/guest-post-price-check",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/guest-post-price-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

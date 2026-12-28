@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "221001b9-bfd0-48e9-bf4b-123287ce30da",
+  "path": "skills/notebooklm",
+  "path_key": "skills/notebooklm",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

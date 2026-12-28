@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "367b7cde-ea58-4827-a790-128bfd9bc04c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/cdn-setup",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/cdn-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

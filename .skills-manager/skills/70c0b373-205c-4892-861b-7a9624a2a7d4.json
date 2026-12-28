@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70c0b373-205c-4892-861b-7a9624a2a7d4",
+  "path": "plugins/agentic-awesome-skills/skills/sharp-coder",
+  "path_key": "plugins/agentic-awesome-skills/skills/sharp-coder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

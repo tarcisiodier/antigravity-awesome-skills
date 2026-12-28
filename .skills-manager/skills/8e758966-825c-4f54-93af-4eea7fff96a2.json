@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8e758966-825c-4f54-93af-4eea7fff96a2",
+  "path": "skills/agent-storefront-lint",
+  "path_key": "skills/agent-storefront-lint",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "211b2cb2-bfac-4248-9efa-da4b66df3118",
+  "path": "plugins/agentic-awesome-skills-claude/skills/keyword-gap-finder",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/keyword-gap-finder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

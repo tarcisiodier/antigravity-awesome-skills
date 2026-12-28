@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "20d1a194-4d34-4d3d-a956-2b5177fe94e3",
+  "path": "skills/get-seen-in-replies",
+  "path_key": "skills/get-seen-in-replies",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

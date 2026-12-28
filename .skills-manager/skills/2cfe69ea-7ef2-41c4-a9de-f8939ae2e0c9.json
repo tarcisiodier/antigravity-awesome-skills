@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2cfe69ea-7ef2-41c4-a9de-f8939ae2e0c9",
+  "path": "skills/tiktok-slideshows",
+  "path_key": "skills/tiktok-slideshows",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

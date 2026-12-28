@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "86f25dc3-cf8d-4f73-a132-ae95ac697313",
+  "path": "plugins/agentic-awesome-skills/skills/rust-tracing-async-spans",
+  "path_key": "plugins/agentic-awesome-skills/skills/rust-tracing-async-spans",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

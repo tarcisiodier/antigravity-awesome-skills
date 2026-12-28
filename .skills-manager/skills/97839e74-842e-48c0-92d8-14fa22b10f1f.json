@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "97839e74-842e-48c0-92d8-14fa22b10f1f",
+  "path": "skills/daily-gift",
+  "path_key": "skills/daily-gift",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

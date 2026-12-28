@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "db1d572a-9b80-4591-a25e-2b03d09daf9e",
+  "path": "skills/hunt-dom",
+  "path_key": "skills/hunt-dom",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

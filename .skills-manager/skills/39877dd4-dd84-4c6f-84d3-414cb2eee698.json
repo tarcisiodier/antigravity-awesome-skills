@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "39877dd4-dd84-4c6f-84d3-414cb2eee698",
+  "path": "plugins/agentic-bundle-aas-saas-launch-revenue/skills/usage-based-pricing",
+  "path_key": "plugins/agentic-bundle-aas-saas-launch-revenue/skills/usage-based-pricing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

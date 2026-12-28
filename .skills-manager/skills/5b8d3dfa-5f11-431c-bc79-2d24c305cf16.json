@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5b8d3dfa-5f11-431c-bc79-2d24c305cf16",
+  "path": "plugins/agentic-awesome-skills/skills/seo-content-auditor",
+  "path_key": "plugins/agentic-awesome-skills/skills/seo-content-auditor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

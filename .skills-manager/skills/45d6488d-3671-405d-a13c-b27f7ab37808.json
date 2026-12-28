@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "45d6488d-3671-405d-a13c-b27f7ab37808",
+  "path": "skills/threejs-materials",
+  "path_key": "skills/threejs-materials",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "038e65c1-050e-426f-99b8-a3f913fc39b6",
+  "path": "skills/python-sqlite-batch-returning",
+  "path_key": "skills/python-sqlite-batch-returning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

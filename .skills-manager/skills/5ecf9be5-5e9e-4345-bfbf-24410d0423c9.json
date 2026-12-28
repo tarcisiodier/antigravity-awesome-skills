@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5ecf9be5-5e9e-4345-bfbf-24410d0423c9",
+  "path": "plugins/agentic-awesome-skills/skills/azure-data-tables-java",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-data-tables-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d0a99c9e-cc91-4e4a-9dba-dd03763f7495",
+  "path": "plugins/agentic-awesome-skills/skills/tower-defense",
+  "path_key": "plugins/agentic-awesome-skills/skills/tower-defense",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

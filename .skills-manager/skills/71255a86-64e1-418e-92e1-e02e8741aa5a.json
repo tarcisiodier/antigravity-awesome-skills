@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "71255a86-64e1-418e-92e1-e02e8741aa5a",
+  "path": "plugins/agentic-awesome-skills/skills/agent-skill-guard",
+  "path_key": "plugins/agentic-awesome-skills/skills/agent-skill-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

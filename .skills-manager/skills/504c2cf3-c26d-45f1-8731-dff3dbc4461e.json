@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "504c2cf3-c26d-45f1-8731-dff3dbc4461e",
+  "path": "plugins/agentic-awesome-skills/skills/ethalys-payment-guard",
+  "path_key": "plugins/agentic-awesome-skills/skills/ethalys-payment-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

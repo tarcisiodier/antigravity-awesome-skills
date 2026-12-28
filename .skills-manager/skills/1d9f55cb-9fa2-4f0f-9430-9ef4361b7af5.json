@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1d9f55cb-9fa2-4f0f-9430-9ef4361b7af5",
+  "path": "skills/hashicorp-vault",
+  "path_key": "skills/hashicorp-vault",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f2b64085-f4e9-4eb9-b0b1-ba29964c968f",
+  "path": "skills/hunt-file-upload",
+  "path_key": "skills/hunt-file-upload",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

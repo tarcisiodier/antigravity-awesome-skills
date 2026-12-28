@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "04231eca-5c8d-41d7-9a0d-9308e0228261",
+  "path": "skills/shifty",
+  "path_key": "skills/shifty",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

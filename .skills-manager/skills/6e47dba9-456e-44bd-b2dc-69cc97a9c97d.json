@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6e47dba9-456e-44bd-b2dc-69cc97a9c97d",
+  "path": "skills/ai-agent-tool-routing",
+  "path_key": "skills/ai-agent-tool-routing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

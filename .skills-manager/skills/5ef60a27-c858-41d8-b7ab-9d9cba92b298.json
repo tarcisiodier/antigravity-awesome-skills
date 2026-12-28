@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5ef60a27-c858-41d8-b7ab-9d9cba92b298",
+  "path": "skills/taisly-social-media-posting",
+  "path_key": "skills/taisly-social-media-posting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

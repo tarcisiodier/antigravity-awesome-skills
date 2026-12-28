@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "895e45a4-a247-426f-8474-1b23212f16fc",
+  "path": "plugins/agentic-awesome-skills-claude/skills/short-form-video",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/short-form-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

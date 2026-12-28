@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7651bc00-43e8-45a2-9ae6-70032d11e480",
+  "path": "skills/joinguard",
+  "path_key": "skills/joinguard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c320fbfd-93b8-4acf-8591-77a2d4da6133",
+  "path": "plugins/aasb-web-app/skills/build-ui",
+  "path_key": "plugins/aasb-web-app/skills/build-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

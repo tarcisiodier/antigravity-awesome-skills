@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "da088783-736e-44a1-97c6-0c65f657f66f",
+  "path": "plugins/agentic-awesome-skills/skills/blender-uv-workflow",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-uv-workflow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

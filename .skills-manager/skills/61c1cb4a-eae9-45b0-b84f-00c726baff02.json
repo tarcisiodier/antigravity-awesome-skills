@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "61c1cb4a-eae9-45b0-b84f-00c726baff02",
+  "path": "skills/fda-crl-pai-cmc-readiness",
+  "path_key": "skills/fda-crl-pai-cmc-readiness",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

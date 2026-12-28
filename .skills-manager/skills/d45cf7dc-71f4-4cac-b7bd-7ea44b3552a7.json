@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d45cf7dc-71f4-4cac-b7bd-7ea44b3552a7",
+  "path": "plugins/agentic-awesome-skills/skills/martllm-media",
+  "path_key": "plugins/agentic-awesome-skills/skills/martllm-media",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

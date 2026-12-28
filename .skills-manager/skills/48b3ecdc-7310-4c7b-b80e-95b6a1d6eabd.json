@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "48b3ecdc-7310-4c7b-b80e-95b6a1d6eabd",
+  "path": "skills/hugging-face-dataset-viewer",
+  "path_key": "skills/hugging-face-dataset-viewer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

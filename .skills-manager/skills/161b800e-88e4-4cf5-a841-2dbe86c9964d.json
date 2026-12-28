@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "161b800e-88e4-4cf5-a841-2dbe86c9964d",
+  "path": "plugins/agentic-awesome-skills/skills/huggingface-tool-builder",
+  "path_key": "plugins/agentic-awesome-skills/skills/huggingface-tool-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

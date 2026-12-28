@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5c543300-5dc0-4577-94b2-5d07271daad7",
+  "path": "plugins/agentic-awesome-skills/skills/ocfl-inventory-version-lineage-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/ocfl-inventory-version-lineage-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

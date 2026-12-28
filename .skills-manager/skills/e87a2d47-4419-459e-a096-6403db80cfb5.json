@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e87a2d47-4419-459e-a096-6403db80cfb5",
+  "path": "skills/git-commit-message",
+  "path_key": "skills/git-commit-message",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

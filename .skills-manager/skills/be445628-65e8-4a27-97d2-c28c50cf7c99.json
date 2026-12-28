@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "be445628-65e8-4a27-97d2-c28c50cf7c99",
+  "path": "plugins/agentic-awesome-skills/skills/azure-ai-vision-imageanalysis-java",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-ai-vision-imageanalysis-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

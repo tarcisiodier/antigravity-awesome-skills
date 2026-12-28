@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e48f0dc4-0a1c-4a86-991a-3c8fcfc7094d",
+  "path": "skills/screen-adverse-media",
+  "path_key": "skills/screen-adverse-media",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

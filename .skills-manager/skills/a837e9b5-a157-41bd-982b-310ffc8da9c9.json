@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a837e9b5-a157-41bd-982b-310ffc8da9c9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/klaviyo-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/klaviyo-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

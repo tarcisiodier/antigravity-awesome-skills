@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c961506c-2b6f-4d5e-90fc-3208b1fb03dc",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ab-test-setup",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ab-test-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

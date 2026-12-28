@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d5044442-e076-4f6a-b1a4-8be8dc11419d",
+  "path": "skills/hunt-host-header",
+  "path_key": "skills/hunt-host-header",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

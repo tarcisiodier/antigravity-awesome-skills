@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "50c6c9f4-6085-4665-9199-f3eeaa5836f3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/boring-marketing-google-business-profile",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/boring-marketing-google-business-profile",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

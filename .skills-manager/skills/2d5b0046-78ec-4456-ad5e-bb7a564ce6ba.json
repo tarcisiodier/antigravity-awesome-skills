@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2d5b0046-78ec-4456-ad5e-bb7a564ce6ba",
+  "path": "plugins/agentic-awesome-skills/skills/repo-foundation",
+  "path_key": "plugins/agentic-awesome-skills/skills/repo-foundation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

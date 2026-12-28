@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1e770079-9940-4828-bb56-e2a547bd130d",
+  "path": "plugins/agentic-awesome-skills/skills/api-contract-testing",
+  "path_key": "plugins/agentic-awesome-skills/skills/api-contract-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

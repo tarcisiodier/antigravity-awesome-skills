@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3478f3ba-5feb-40e0-8303-c750a7792637",
+  "path": "skills/skill-suggester",
+  "path_key": "skills/skill-suggester",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

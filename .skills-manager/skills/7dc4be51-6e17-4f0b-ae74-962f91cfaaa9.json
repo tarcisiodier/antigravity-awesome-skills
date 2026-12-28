@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7dc4be51-6e17-4f0b-ae74-962f91cfaaa9",
+  "path": "skills/conductor-revert",
+  "path_key": "skills/conductor-revert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

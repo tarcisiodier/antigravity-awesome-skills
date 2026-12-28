@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c6afe76c-e98d-4c9b-b309-6050b7b642f1",
+  "path": "plugins/agentic-awesome-skills/skills/review-and-simplify-changes",
+  "path_key": "plugins/agentic-awesome-skills/skills/review-and-simplify-changes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

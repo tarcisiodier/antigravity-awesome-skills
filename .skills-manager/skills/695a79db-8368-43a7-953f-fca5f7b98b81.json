@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "695a79db-8368-43a7-953f-fca5f7b98b81",
+  "path": "skills/sqlite-versioned-write-conflicts",
+  "path_key": "skills/sqlite-versioned-write-conflicts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

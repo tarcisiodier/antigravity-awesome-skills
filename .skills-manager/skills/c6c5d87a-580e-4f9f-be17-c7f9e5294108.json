@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c6c5d87a-580e-4f9f-be17-c7f9e5294108",
+  "path": "plugins/agentic-awesome-skills-claude/skills/web-design-guidelines",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/web-design-guidelines",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

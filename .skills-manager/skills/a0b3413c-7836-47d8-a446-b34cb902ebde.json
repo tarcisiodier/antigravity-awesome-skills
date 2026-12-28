@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a0b3413c-7836-47d8-a446-b34cb902ebde",
+  "path": "skills/design-ux",
+  "path_key": "skills/design-ux",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

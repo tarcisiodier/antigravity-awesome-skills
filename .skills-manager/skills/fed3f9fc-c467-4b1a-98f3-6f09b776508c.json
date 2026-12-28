@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fed3f9fc-c467-4b1a-98f3-6f09b776508c",
+  "path": "skills/monday-automation",
+  "path_key": "skills/monday-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

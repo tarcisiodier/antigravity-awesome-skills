@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "483b6b1f-83a4-4b43-a8cf-86bdf377c165",
+  "path": "skills/closed-loop-delivery",
+  "path_key": "skills/closed-loop-delivery",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fb3439ea-9d32-44f8-a1c4-da9480a0d2bf",
+  "path": "skills/documentation-and-adrs",
+  "path_key": "skills/documentation-and-adrs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

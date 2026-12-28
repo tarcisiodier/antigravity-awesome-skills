@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "776f1f66-c638-4ca4-adab-a4dc0662e95f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/pi-delegate",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/pi-delegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

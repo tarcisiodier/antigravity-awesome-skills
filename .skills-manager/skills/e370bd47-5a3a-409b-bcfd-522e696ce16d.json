@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e370bd47-5a3a-409b-bcfd-522e696ce16d",
+  "path": "skills/trtc-chat-android",
+  "path_key": "skills/trtc-chat-android",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

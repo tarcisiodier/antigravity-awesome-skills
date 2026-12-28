@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1a8fcfa2-1ddf-417f-bb72-e5e68d147141",
+  "path": "plugins/agentic-awesome-skills-claude/skills/code-simplifier",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/code-simplifier",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

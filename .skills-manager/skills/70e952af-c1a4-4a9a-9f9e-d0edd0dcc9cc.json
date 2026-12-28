@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70e952af-c1a4-4a9a-9f9e-d0edd0dcc9cc",
+  "path": "plugins/agentic-awesome-skills-claude/skills/huggingface-lora-space-builder",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/huggingface-lora-space-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

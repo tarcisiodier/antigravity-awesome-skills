@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "196f6da5-8ed2-4935-a9ce-b9ffaa0821ef",
+  "path": "skills/product-engineering-propose",
+  "path_key": "skills/product-engineering-propose",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

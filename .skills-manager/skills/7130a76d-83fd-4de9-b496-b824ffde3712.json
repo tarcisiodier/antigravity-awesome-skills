@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7130a76d-83fd-4de9-b496-b824ffde3712",
+  "path": "plugins/agentic-awesome-skills/skills/weather-data-lifecycle-management",
+  "path_key": "plugins/agentic-awesome-skills/skills/weather-data-lifecycle-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

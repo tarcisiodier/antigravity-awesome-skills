@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b7014bed-3c14-460a-a028-efca41d280df",
+  "path": "skills/e2e-testing-patterns",
+  "path_key": "skills/e2e-testing-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

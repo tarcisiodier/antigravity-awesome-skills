@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dcc5e91d-636f-4b2b-8689-27bafbb1dcdb",
+  "path": "plugins/agentic-awesome-skills-claude/skills/cdk-patterns",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/cdk-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

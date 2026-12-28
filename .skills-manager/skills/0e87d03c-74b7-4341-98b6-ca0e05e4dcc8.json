@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e87d03c-74b7-4341-98b6-ca0e05e4dcc8",
+  "path": "skills/quit-sponsor",
+  "path_key": "skills/quit-sponsor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

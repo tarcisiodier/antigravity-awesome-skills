@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b9d83997-2e76-42ed-9906-7aa588b9c6b8",
+  "path": "plugins/agentic-awesome-skills/skills/carbium-solana-api",
+  "path_key": "plugins/agentic-awesome-skills/skills/carbium-solana-api",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

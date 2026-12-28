@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ba47f3e7-3005-4057-8e9b-2b7898ad1a80",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-web-pubsub-ts",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-web-pubsub-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

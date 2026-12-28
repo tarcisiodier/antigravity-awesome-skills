@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5763e570-1155-4682-8faf-7eea6e282bbb",
+  "path": "plugins/agentic-awesome-skills-claude/skills/game-development/vr-ar",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/game-development/vr-ar",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

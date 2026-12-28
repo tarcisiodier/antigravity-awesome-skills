@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6aea50b4-7e18-4ea0-afc9-3bdd2308e33c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/writing-guidelines",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/writing-guidelines",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

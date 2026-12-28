@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9d6e6c92-4ef3-4bcd-af70-80d585d9f446",
+  "path": "skills/duckdb-timestamptz-day-bounds",
+  "path_key": "skills/duckdb-timestamptz-day-bounds",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

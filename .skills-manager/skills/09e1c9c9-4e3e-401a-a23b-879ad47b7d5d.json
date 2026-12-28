@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "09e1c9c9-4e3e-401a-a23b-879ad47b7d5d",
+  "path": "plugins/agentic-awesome-skills/skills/fal-workflow",
+  "path_key": "plugins/agentic-awesome-skills/skills/fal-workflow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

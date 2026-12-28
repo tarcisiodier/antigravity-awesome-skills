@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "26701a3c-d689-4248-9d5c-fe2523f5d6f1",
+  "path": "plugins/agentic-awesome-skills/skills/copilot-sdk",
+  "path_key": "plugins/agentic-awesome-skills/skills/copilot-sdk",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

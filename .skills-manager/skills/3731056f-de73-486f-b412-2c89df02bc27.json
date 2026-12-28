@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3731056f-de73-486f-b412-2c89df02bc27",
+  "path": "skills/gpu-kubernetes-operations",
+  "path_key": "skills/gpu-kubernetes-operations",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

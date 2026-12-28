@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9229067c-9c4d-438b-95cc-8dfce2453147",
+  "path": "plugins/agentic-awesome-skills/skills/short",
+  "path_key": "plugins/agentic-awesome-skills/skills/short",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

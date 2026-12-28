@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7aa8c2de-43e4-498c-b311-29c7c8b7b9c6",
+  "path": "plugins/aasb-web-app/skills/typescript-expert",
+  "path_key": "plugins/aasb-web-app/skills/typescript-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

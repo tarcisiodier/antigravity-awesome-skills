@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0bbbabd1-86bb-4c57-bec3-3a93927e996d",
+  "path": "plugins/agentic-awesome-skills/skills/link-relevance-evaluator",
+  "path_key": "plugins/agentic-awesome-skills/skills/link-relevance-evaluator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

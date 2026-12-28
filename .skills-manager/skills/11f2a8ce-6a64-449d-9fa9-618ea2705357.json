@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "11f2a8ce-6a64-449d-9fa9-618ea2705357",
+  "path": "skills/azure-resource-manager-durabletask-dotnet",
+  "path_key": "skills/azure-resource-manager-durabletask-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

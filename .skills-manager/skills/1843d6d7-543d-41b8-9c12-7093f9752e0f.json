@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1843d6d7-543d-41b8-9c12-7093f9752e0f",
+  "path": "skills/frontend-observability",
+  "path_key": "skills/frontend-observability",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

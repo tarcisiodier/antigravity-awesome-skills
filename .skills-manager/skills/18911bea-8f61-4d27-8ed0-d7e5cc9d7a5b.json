@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "18911bea-8f61-4d27-8ed0-d7e5cc9d7a5b",
+  "path": "plugins/aasb-aas-observability-ir/skills/slo-implementation",
+  "path_key": "plugins/aasb-aas-observability-ir/skills/slo-implementation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

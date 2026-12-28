@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a9fbea89-25ee-405d-8aa1-16e2bb75de17",
+  "path": "skills/boring-marketing-direct-response-copy",
+  "path_key": "skills/boring-marketing-direct-response-copy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "205cb4f5-4177-4933-9bcc-8bdc3b0f0b52",
+  "path": "skills/json-schema-manual",
+  "path_key": "skills/json-schema-manual",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

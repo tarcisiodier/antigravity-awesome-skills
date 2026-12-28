@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a2331e09-5489-4a12-8df4-353233fe9252",
+  "path": "plugins/agentic-bundle-aas-qa-test-automation/skills/k6-load-testing",
+  "path_key": "plugins/agentic-bundle-aas-qa-test-automation/skills/k6-load-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

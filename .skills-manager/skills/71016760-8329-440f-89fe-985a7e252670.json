@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "71016760-8329-440f-89fe-985a7e252670",
+  "path": "plugins/agentic-bundle-indie-game-dev/skills/algorithmic-art",
+  "path_key": "plugins/agentic-bundle-indie-game-dev/skills/algorithmic-art",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

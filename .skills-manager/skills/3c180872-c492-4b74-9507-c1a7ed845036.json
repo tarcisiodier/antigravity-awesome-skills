@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3c180872-c492-4b74-9507-c1a7ed845036",
+  "path": "skills/stitch-design-taste",
+  "path_key": "skills/stitch-design-taste",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

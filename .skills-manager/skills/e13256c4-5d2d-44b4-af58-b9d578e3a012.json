@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e13256c4-5d2d-44b4-af58-b9d578e3a012",
+  "path": "skills/brand-growth-system-builder",
+  "path_key": "skills/brand-growth-system-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

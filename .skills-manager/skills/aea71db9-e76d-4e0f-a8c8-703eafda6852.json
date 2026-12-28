@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aea71db9-e76d-4e0f-a8c8-703eafda6852",
+  "path": "skills/mlops-engineer",
+  "path_key": "skills/mlops-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

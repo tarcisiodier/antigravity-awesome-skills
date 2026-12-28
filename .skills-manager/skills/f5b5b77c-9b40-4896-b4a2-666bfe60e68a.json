@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f5b5b77c-9b40-4896-b4a2-666bfe60e68a",
+  "path": "plugins/agentic-awesome-skills/skills/incident-management",
+  "path_key": "plugins/agentic-awesome-skills/skills/incident-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6e7a21ce-47f7-4204-895c-c1d2afd5e175",
+  "path": "plugins/agentic-awesome-skills-claude/skills/assay",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/assay",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

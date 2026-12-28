@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4cc2e1c9-e71e-4653-80c8-9a5f82a4b25d",
+  "path": "plugins/agentic-awesome-skills/skills/ai-agent-development",
+  "path_key": "plugins/agentic-awesome-skills/skills/ai-agent-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

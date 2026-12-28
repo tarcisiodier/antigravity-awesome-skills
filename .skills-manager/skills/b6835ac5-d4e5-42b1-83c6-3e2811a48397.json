@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b6835ac5-d4e5-42b1-83c6-3e2811a48397",
+  "path": "plugins/agentic-awesome-skills/skills/agent-reach",
+  "path_key": "plugins/agentic-awesome-skills/skills/agent-reach",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

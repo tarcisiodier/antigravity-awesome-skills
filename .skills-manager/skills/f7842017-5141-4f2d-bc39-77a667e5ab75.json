@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f7842017-5141-4f2d-bc39-77a667e5ab75",
+  "path": "plugins/agentic-awesome-skills-claude/skills/sqlmap-database-pentesting",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/sqlmap-database-pentesting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c664b9ac-c0ee-4414-bd66-0ea58accfd19",
+  "path": "skills/sql-optimization-patterns",
+  "path_key": "skills/sql-optimization-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

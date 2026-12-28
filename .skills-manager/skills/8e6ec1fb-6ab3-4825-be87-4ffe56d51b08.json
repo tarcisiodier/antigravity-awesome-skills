@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8e6ec1fb-6ab3-4825-be87-4ffe56d51b08",
+  "path": "skills/azure-ai-voicelive-py",
+  "path_key": "skills/azure-ai-voicelive-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

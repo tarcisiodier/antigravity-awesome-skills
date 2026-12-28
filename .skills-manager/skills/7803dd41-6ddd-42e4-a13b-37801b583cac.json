@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7803dd41-6ddd-42e4-a13b-37801b583cac",
+  "path": "skills/azure-mgmt-weightsandbiases-dotnet",
+  "path_key": "skills/azure-mgmt-weightsandbiases-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

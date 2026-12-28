@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5ad82d86-dd66-49ed-8573-d333ee426c25",
+  "path": "skills/event-store-design",
+  "path_key": "skills/event-store-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

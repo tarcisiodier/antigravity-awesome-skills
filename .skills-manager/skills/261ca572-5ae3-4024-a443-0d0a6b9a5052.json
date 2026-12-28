@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "261ca572-5ae3-4024-a443-0d0a6b9a5052",
+  "path": "plugins/agentic-awesome-skills/skills/ab-test-setup",
+  "path_key": "plugins/agentic-awesome-skills/skills/ab-test-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

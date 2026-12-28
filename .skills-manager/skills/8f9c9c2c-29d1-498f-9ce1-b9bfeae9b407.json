@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8f9c9c2c-29d1-498f-9ce1-b9bfeae9b407",
+  "path": "plugins/agentic-awesome-skills-claude/skills/cross-chain-relayer-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/cross-chain-relayer-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

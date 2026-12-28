@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f673871a-eb2f-407e-a9dd-d7db1ea96e2b",
+  "path": "plugins/agentic-awesome-skills/skills/faf-expert",
+  "path_key": "plugins/agentic-awesome-skills/skills/faf-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

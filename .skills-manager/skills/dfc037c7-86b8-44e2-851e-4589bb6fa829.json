@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dfc037c7-86b8-44e2-851e-4589bb6fa829",
+  "path": "skills/cinetic",
+  "path_key": "skills/cinetic",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

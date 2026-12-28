@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ab636ba7-6ac8-49a8-8124-26c0b7473442",
+  "path": "plugins/agentic-awesome-skills-claude/skills/scroll-experience",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/scroll-experience",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "00297af6-17da-467d-bac0-7461e0ccfc71",
+  "path": "plugins/agentic-awesome-skills/skills/claude-ally-health",
+  "path_key": "plugins/agentic-awesome-skills/skills/claude-ally-health",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

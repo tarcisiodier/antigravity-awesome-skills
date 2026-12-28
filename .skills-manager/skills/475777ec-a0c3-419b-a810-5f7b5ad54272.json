@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "475777ec-a0c3-419b-a810-5f7b5ad54272",
+  "path": "skills/xdg-mime-default-handler-resolution-testing",
+  "path_key": "skills/xdg-mime-default-handler-resolution-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

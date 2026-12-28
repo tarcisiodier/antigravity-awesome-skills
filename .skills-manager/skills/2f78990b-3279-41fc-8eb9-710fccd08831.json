@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2f78990b-3279-41fc-8eb9-710fccd08831",
+  "path": "skills/ats-job-hunter",
+  "path_key": "skills/ats-job-hunter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

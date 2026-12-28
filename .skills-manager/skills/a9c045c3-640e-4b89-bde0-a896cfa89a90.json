@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a9c045c3-640e-4b89-bde0-a896cfa89a90",
+  "path": "skills/opentype-loca-glyph-offset-audit",
+  "path_key": "skills/opentype-loca-glyph-offset-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

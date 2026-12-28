@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5a134e03-7484-4830-8b7b-c64cf7db3cca",
+  "path": "plugins/agentic-awesome-skills-claude/skills/og-social-card-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/og-social-card-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

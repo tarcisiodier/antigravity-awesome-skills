@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c2107197-d193-42eb-a32d-4851c0dca212",
+  "path": "plugins/agentic-awesome-skills-claude/skills/pwn-chain",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/pwn-chain",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6425e2d5-0bb2-47b7-a2f7-770b556b4033",
+  "path": "skills/doi-bibtex-retraction-audit",
+  "path_key": "skills/doi-bibtex-retraction-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "507c8ea3-7cc0-486e-ae4f-fc1837366f0d",
+  "path": "skills/blender-genre-metroidvania-roguelike",
+  "path_key": "skills/blender-genre-metroidvania-roguelike",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

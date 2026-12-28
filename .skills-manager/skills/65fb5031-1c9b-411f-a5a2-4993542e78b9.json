@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "65fb5031-1c9b-411f-a5a2-4993542e78b9",
+  "path": "skills/llm-security",
+  "path_key": "skills/llm-security",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

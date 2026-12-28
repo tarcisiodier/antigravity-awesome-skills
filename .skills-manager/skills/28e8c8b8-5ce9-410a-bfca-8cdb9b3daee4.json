@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "28e8c8b8-5ce9-410a-bfca-8cdb9b3daee4",
+  "path": "plugins/aasb-aas-data-analytics/skills/startup-metrics-framework",
+  "path_key": "plugins/aasb-aas-data-analytics/skills/startup-metrics-framework",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

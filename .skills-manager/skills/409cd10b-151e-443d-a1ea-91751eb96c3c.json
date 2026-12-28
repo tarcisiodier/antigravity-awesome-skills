@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "409cd10b-151e-443d-a1ea-91751eb96c3c",
+  "path": "plugins/agentic-awesome-skills/skills/m365-agents-py",
+  "path_key": "plugins/agentic-awesome-skills/skills/m365-agents-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

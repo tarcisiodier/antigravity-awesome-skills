@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "90793736-6ee6-436e-8d99-c0b5069345ba",
+  "path": "skills/azure-ai-projects-ts",
+  "path_key": "skills/azure-ai-projects-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

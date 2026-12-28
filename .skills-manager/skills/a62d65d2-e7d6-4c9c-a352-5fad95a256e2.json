@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a62d65d2-e7d6-4c9c-a352-5fad95a256e2",
+  "path": "plugins/agentic-awesome-skills/skills/startup-credits",
+  "path_key": "plugins/agentic-awesome-skills/skills/startup-credits",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d7df882f-6c0d-4e97-9704-7afc8033c8fd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blockvectra-docs",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blockvectra-docs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b8e80096-af0e-4d25-af23-6a537e54348e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/arcmira-find-quotes",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/arcmira-find-quotes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

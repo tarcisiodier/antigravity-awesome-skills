@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "29ed3591-d01d-46fb-abf1-4ad5c2ebfb87",
+  "path": "plugins/agentic-awesome-skills-claude/skills/workflow-orchestration-patterns",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/workflow-orchestration-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

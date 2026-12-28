@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "41a4453c-4bd2-4b0e-a514-c38c4815133f",
+  "path": "skills/nexrad-mosaic-construction",
+  "path_key": "skills/nexrad-mosaic-construction",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

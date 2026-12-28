@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9a4bd781-77f1-4edc-9b5a-448d6e2851ab",
+  "path": "skills/faber-language",
+  "path_key": "skills/faber-language",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

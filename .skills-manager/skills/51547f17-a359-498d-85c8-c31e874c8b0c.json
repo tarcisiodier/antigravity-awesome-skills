@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "51547f17-a359-498d-85c8-c31e874c8b0c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/peoplesearch-b2b-enrichment",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/peoplesearch-b2b-enrichment",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

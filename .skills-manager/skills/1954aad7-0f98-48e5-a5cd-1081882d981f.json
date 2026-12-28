@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1954aad7-0f98-48e5-a5cd-1081882d981f",
+  "path": "skills/logo-image-design",
+  "path_key": "skills/logo-image-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

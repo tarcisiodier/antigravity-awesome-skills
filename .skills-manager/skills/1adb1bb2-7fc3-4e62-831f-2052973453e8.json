@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1adb1bb2-7fc3-4e62-831f-2052973453e8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/design-it/neumorphism",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/design-it/neumorphism",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

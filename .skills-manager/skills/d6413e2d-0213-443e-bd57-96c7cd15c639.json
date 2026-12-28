@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d6413e2d-0213-443e-bd57-96c7cd15c639",
+  "path": "plugins/agentic-awesome-skills-claude/skills/compare-ai-chats",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/compare-ai-chats",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

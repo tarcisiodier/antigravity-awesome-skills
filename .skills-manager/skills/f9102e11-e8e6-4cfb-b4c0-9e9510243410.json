@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f9102e11-e8e6-4cfb-b4c0-9e9510243410",
+  "path": "skills/pr-merge-champion",
+  "path_key": "skills/pr-merge-champion",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

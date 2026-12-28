@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "235c167b-37e9-47bd-8996-38dcb9098943",
+  "path": "skills/claude-speed-reader",
+  "path_key": "skills/claude-speed-reader",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

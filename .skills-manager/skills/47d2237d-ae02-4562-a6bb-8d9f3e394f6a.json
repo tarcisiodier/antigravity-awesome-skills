@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "47d2237d-ae02-4562-a6bb-8d9f3e394f6a",
+  "path": "skills/identity-access-management",
+  "path_key": "skills/identity-access-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

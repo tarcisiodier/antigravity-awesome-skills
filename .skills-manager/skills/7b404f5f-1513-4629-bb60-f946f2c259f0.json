@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7b404f5f-1513-4629-bb60-f946f2c259f0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/placecall",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/placecall",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

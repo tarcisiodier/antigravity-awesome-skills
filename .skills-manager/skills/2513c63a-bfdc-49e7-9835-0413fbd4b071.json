@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2513c63a-bfdc-49e7-9835-0413fbd4b071",
+  "path": "skills/awareness-stage-mapper",
+  "path_key": "skills/awareness-stage-mapper",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

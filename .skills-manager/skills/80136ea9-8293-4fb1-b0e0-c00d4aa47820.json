@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "80136ea9-8293-4fb1-b0e0-c00d4aa47820",
+  "path": "skills/blender-cozy-wholesome-mood",
+  "path_key": "skills/blender-cozy-wholesome-mood",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

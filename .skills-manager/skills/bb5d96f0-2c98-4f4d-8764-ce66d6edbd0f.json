@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bb5d96f0-2c98-4f4d-8764-ce66d6edbd0f",
+  "path": "plugins/agentic-bundle-aas-secure-app-builder/skills/dependency-management-deps-audit",
+  "path_key": "plugins/agentic-bundle-aas-secure-app-builder/skills/dependency-management-deps-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

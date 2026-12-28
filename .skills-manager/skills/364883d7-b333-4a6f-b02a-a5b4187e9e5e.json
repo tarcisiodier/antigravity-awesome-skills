@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "364883d7-b333-4a6f-b02a-a5b4187e9e5e",
+  "path": "plugins/agentic-awesome-skills/skills/cloud-penetration-testing",
+  "path_key": "plugins/agentic-awesome-skills/skills/cloud-penetration-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

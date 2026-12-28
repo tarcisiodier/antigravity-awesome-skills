@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5897756d-068a-4b0f-b964-88d62540b8a7",
+  "path": "plugins/agentic-awesome-skills-claude/skills/http-cache-age-calculation-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/http-cache-age-calculation-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

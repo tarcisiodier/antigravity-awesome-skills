@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bcda0af1-1457-4db2-bfa4-6dd5264cc1ba",
+  "path": "plugins/agentic-awesome-skills/skills/reel-breakdown",
+  "path_key": "plugins/agentic-awesome-skills/skills/reel-breakdown",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

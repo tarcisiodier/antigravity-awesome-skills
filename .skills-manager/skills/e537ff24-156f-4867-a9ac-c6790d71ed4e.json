@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e537ff24-156f-4867-a9ac-c6790d71ed4e",
+  "path": "skills/growth-loops",
+  "path_key": "skills/growth-loops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "564555cf-4d25-4d49-aab4-a39bb0b18828",
+  "path": "plugins/agentic-bundle-aas-ai-product-evaluation-ops/skills/kpi-dashboard-design",
+  "path_key": "plugins/agentic-bundle-aas-ai-product-evaluation-ops/skills/kpi-dashboard-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

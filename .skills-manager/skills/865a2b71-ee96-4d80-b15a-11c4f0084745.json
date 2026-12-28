@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "865a2b71-ee96-4d80-b15a-11c4f0084745",
+  "path": "skills/claude-win11-speckit-update-skill",
+  "path_key": "skills/claude-win11-speckit-update-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

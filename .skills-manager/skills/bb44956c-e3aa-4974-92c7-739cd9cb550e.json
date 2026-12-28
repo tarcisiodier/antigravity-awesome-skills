@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bb44956c-e3aa-4974-92c7-739cd9cb550e",
+  "path": "skills/opentype-avar-segment-map-validation",
+  "path_key": "skills/opentype-avar-segment-map-validation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

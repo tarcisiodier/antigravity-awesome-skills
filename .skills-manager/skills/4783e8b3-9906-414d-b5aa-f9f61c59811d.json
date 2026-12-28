@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4783e8b3-9906-414d-b5aa-f9f61c59811d",
+  "path": "skills/constraint-driven-development",
+  "path_key": "skills/constraint-driven-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

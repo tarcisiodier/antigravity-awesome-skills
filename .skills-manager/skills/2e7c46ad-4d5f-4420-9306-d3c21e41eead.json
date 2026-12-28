@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2e7c46ad-4d5f-4420-9306-d3c21e41eead",
+  "path": "skills/game-feel",
+  "path_key": "skills/game-feel",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

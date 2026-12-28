@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9155f144-bca6-4ca1-925e-bc7add6bfc3a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/fda-483-readiness",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/fda-483-readiness",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

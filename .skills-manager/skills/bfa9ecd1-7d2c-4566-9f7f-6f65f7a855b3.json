@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bfa9ecd1-7d2c-4566-9f7f-6f65f7a855b3",
+  "path": "skills/advanced-analytics-dashboard",
+  "path_key": "skills/advanced-analytics-dashboard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

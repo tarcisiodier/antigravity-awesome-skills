@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3116d21b-2ba6-4f83-9039-2c040c34a6fe",
+  "path": "plugins/aasb-aas-saas-launch-revenue/skills/competitor-alternatives",
+  "path_key": "plugins/aasb-aas-saas-launch-revenue/skills/competitor-alternatives",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

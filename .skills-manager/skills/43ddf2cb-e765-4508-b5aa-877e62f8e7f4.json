@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "43ddf2cb-e765-4508-b5aa-877e62f8e7f4",
+  "path": "plugins/agentic-awesome-skills/skills/vibe-code-cleanup",
+  "path_key": "plugins/agentic-awesome-skills/skills/vibe-code-cleanup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

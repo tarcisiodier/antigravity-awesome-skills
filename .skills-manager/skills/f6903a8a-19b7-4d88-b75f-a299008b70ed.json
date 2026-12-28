@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f6903a8a-19b7-4d88-b75f-a299008b70ed",
+  "path": "plugins/agentic-awesome-skills-claude/skills/codebase-cleanup-refactor-clean",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/codebase-cleanup-refactor-clean",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

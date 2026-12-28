@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0a4d8ea2-ddb6-448a-825d-fbb0499ffc76",
+  "path": "plugins/agentic-awesome-skills/skills/rust-clap-config-precedence",
+  "path_key": "plugins/agentic-awesome-skills/skills/rust-clap-config-precedence",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

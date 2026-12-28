@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "28260859-9df0-4bd8-87d9-ad14a4353fc6",
+  "path": "plugins/agentic-bundle-aas-data-analytics/skills/sql-optimization-patterns",
+  "path_key": "plugins/agentic-bundle-aas-data-analytics/skills/sql-optimization-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

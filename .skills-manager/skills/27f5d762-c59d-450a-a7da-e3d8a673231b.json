@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "27f5d762-c59d-450a-a7da-e3d8a673231b",
+  "path": "skills/sshepherd",
+  "path_key": "skills/sshepherd",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

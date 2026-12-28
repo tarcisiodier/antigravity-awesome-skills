@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "82caec38-d874-46bc-ab7c-27e1b00a68ca",
+  "path": "skills/smart-voice",
+  "path_key": "skills/smart-voice",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

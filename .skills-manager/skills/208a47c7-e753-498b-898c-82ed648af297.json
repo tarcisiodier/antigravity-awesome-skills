@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "208a47c7-e753-498b-898c-82ed648af297",
+  "path": "skills/filming-software",
+  "path_key": "skills/filming-software",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

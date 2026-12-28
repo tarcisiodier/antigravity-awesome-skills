@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ddeb78b4-7341-4df1-96db-bf9bd6cdd729",
+  "path": "plugins/agentic-awesome-skills/skills/seo-competitor-pages",
+  "path_key": "plugins/agentic-awesome-skills/skills/seo-competitor-pages",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

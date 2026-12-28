@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5442f580-dc00-451d-b843-ea21a7a96956",
+  "path": "skills/beat-sync-editing",
+  "path_key": "skills/beat-sync-editing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

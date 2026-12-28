@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "188c490e-f1d2-4998-875d-368dba0b46d2",
+  "path": "skills/sculta",
+  "path_key": "skills/sculta",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

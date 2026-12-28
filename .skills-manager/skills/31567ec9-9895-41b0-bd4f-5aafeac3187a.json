@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "31567ec9-9895-41b0-bd4f-5aafeac3187a",
+  "path": "plugins/agentic-awesome-skills/skills/pro-motion",
+  "path_key": "plugins/agentic-awesome-skills/skills/pro-motion",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

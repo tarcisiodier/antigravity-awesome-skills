@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7583a9c7-ff2f-4628-8d0f-c841d0af2081",
+  "path": "plugins/agentic-awesome-skills-claude/skills/coupler-marketing-analytics",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/coupler-marketing-analytics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

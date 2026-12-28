@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c6cd0733-236c-48d2-a953-05184da1f1a6",
+  "path": "skills/database-architect",
+  "path_key": "skills/database-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

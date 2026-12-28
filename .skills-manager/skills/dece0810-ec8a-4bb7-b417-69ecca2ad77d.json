@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dece0810-ec8a-4bb7-b417-69ecca2ad77d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/xbox-codemode",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/xbox-codemode",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

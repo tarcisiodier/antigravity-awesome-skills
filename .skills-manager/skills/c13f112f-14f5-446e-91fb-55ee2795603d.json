@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c13f112f-14f5-446e-91fb-55ee2795603d",
+  "path": "skills/blender-lighting",
+  "path_key": "skills/blender-lighting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

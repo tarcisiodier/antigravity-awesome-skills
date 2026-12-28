@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9de5c599-5544-4d45-b27f-eb49acb05254",
+  "path": "skills/applicationinsights-web-ts",
+  "path_key": "skills/applicationinsights-web-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

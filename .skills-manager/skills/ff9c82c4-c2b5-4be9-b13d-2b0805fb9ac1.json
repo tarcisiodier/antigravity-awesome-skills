@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ff9c82c4-c2b5-4be9-b13d-2b0805fb9ac1",
+  "path": "plugins/agentic-awesome-skills/skills/card-game",
+  "path_key": "plugins/agentic-awesome-skills/skills/card-game",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c519abdf-9171-4ca4-a2e1-2d0eec598981",
+  "path": "skills/graceful-shutdown",
+  "path_key": "skills/graceful-shutdown",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

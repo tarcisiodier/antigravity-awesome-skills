@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "93b98b8f-186c-49fe-9142-28cbc7957531",
+  "path": "plugins/agentic-awesome-skills/skills/obsidian-markdown",
+  "path_key": "plugins/agentic-awesome-skills/skills/obsidian-markdown",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

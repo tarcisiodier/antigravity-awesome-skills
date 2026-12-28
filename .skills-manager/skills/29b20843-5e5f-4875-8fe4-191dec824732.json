@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "29b20843-5e5f-4875-8fe4-191dec824732",
+  "path": "skills/maintain-codex-wiki",
+  "path_key": "skills/maintain-codex-wiki",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

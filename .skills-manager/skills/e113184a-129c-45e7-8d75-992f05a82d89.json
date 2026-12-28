@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e113184a-129c-45e7-8d75-992f05a82d89",
+  "path": "plugins/agentic-awesome-skills/skills/creative-psychology-hooks",
+  "path_key": "plugins/agentic-awesome-skills/skills/creative-psychology-hooks",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

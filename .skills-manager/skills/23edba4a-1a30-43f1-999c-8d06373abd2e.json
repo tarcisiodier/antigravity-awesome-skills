@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "23edba4a-1a30-43f1-999c-8d06373abd2e",
+  "path": "plugins/agentic-awesome-skills/skills/distributed-debugging-debug-trace",
+  "path_key": "plugins/agentic-awesome-skills/skills/distributed-debugging-debug-trace",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

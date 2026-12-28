@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4bc0fb70-4c98-42d2-ac19-a3271a37ba9d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/atlas-cloud-media",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/atlas-cloud-media",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

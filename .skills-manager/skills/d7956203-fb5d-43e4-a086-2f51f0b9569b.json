@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d7956203-fb5d-43e4-a086-2f51f0b9569b",
+  "path": "skills/longbridge-quant",
+  "path_key": "skills/longbridge-quant",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

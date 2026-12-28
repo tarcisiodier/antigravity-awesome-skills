@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8a7e0387-d7d1-49cb-9efa-f9e677f57ff5",
+  "path": "skills/overleaf-collaboration",
+  "path_key": "skills/overleaf-collaboration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

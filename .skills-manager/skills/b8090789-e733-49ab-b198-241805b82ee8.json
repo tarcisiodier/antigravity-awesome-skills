@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b8090789-e733-49ab-b198-241805b82ee8",
+  "path": "plugins/agentic-awesome-skills/skills/pre-boarding",
+  "path_key": "plugins/agentic-awesome-skills/skills/pre-boarding",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

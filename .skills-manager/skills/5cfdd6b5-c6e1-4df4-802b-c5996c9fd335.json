@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5cfdd6b5-c6e1-4df4-802b-c5996c9fd335",
+  "path": "skills/ai-competitor-title-rewriter",
+  "path_key": "skills/ai-competitor-title-rewriter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

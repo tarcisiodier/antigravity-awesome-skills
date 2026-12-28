@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "54e730b5-914e-4ee1-a2ca-a495453fa0d6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/sfxmint",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/sfxmint",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

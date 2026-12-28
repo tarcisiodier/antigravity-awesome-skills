@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7e1cb55e-5ba5-4dfb-bade-255e741a09fc",
+  "path": "plugins/agentic-awesome-skills-claude/skills/fp-ts-pragmatic",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/fp-ts-pragmatic",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

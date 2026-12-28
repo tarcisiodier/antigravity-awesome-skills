@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "54e817ef-fbe2-4687-98b3-b88d45e958fc",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ml-pipeline-workflow",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ml-pipeline-workflow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

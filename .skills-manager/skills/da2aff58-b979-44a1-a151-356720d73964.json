@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "da2aff58-b979-44a1-a151-356720d73964",
+  "path": "plugins/agentic-awesome-skills/skills/payments-received",
+  "path_key": "plugins/agentic-awesome-skills/skills/payments-received",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

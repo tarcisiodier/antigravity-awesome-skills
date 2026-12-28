@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "08e80a0c-6ee7-4632-acac-b462c800680f",
+  "path": "plugins/agentic-bundle-aas-python-api-builder/skills/fastapi-pro",
+  "path_key": "plugins/agentic-bundle-aas-python-api-builder/skills/fastapi-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1a477bb9-4f69-487c-a58b-6b50b236b862",
+  "path": "plugins/agentic-awesome-skills-claude/skills/perq",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/perq",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

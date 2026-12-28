@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e4735bdc-f331-48de-802f-db3e0839a498",
+  "path": "skills/claude-code-breaking-changes",
+  "path_key": "skills/claude-code-breaking-changes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3fe33c83-c83b-4bd0-863b-b36fce38789e",
+  "path": "skills/hunt-source-leak",
+  "path_key": "skills/hunt-source-leak",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

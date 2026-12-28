@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f1052e8a-8433-4b16-8a6c-4864b7773c30",
+  "path": "skills/robius-matrix-integration",
+  "path_key": "skills/robius-matrix-integration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

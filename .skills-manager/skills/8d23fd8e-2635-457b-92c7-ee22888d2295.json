@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8d23fd8e-2635-457b-92c7-ee22888d2295",
+  "path": "skills/blender-collision-proxy",
+  "path_key": "skills/blender-collision-proxy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

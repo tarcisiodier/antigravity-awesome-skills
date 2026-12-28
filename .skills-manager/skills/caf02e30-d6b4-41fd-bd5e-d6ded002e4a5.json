@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "caf02e30-d6b4-41fd-bd5e-d6ded002e4a5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/python-zip-resource-lifetimes",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/python-zip-resource-lifetimes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

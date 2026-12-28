@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a95ef774-b97c-4899-bf05-12041b3dfcfd",
+  "path": "skills/text-message-animation",
+  "path_key": "skills/text-message-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

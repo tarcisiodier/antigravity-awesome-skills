@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5e43fa85-047d-40e2-b0f0-76bcfb7b325c",
+  "path": "plugins/agentic-awesome-skills/skills/embedding-strategies",
+  "path_key": "plugins/agentic-awesome-skills/skills/embedding-strategies",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c4290515-031b-4f3c-b510-ae9e540c516b",
+  "path": "skills/markstream-vue2-vite",
+  "path_key": "skills/markstream-vue2-vite",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

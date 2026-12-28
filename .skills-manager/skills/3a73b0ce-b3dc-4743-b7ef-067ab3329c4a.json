@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3a73b0ce-b3dc-4743-b7ef-067ab3329c4a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/loki-logging",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/loki-logging",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

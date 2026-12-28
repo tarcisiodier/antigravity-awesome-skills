@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c413da85-a32a-49cb-8b82-63278a2e08fa",
+  "path": "plugins/agentic-awesome-skills-claude/skills/mobile-native",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/mobile-native",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

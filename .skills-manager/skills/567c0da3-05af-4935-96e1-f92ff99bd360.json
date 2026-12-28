@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "567c0da3-05af-4935-96e1-f92ff99bd360",
+  "path": "plugins/agentic-awesome-skills/skills/treg",
+  "path_key": "plugins/agentic-awesome-skills/skills/treg",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

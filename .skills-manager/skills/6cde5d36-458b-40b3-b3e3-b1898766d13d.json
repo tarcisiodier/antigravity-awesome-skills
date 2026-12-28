@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6cde5d36-458b-40b3-b3e3-b1898766d13d",
+  "path": "skills/cross-border-landed-cost-2026",
+  "path_key": "skills/cross-border-landed-cost-2026",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

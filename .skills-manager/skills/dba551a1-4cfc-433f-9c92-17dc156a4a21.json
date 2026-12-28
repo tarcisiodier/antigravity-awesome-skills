@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dba551a1-4cfc-433f-9c92-17dc156a4a21",
+  "path": "skills/agent-qa-authoring",
+  "path_key": "skills/agent-qa-authoring",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

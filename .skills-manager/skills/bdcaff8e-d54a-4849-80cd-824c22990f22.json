@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bdcaff8e-d54a-4849-80cd-824c22990f22",
+  "path": "skills/local-citation-finder",
+  "path_key": "skills/local-citation-finder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

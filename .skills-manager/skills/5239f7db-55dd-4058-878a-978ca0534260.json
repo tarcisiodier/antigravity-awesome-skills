@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5239f7db-55dd-4058-878a-978ca0534260",
+  "path": "plugins/aasb-web-app/skills/seo-audit",
+  "path_key": "plugins/aasb-web-app/skills/seo-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8c7881da-19ef-44c2-8f11-3c4038968998",
+  "path": "plugins/agentic-awesome-skills-claude/skills/elixir-pro",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/elixir-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

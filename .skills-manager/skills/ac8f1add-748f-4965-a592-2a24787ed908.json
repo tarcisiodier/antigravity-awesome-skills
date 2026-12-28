@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ac8f1add-748f-4965-a592-2a24787ed908",
+  "path": "plugins/agentic-awesome-skills/skills/postgresql-optimization",
+  "path_key": "plugins/agentic-awesome-skills/skills/postgresql-optimization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

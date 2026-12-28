@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0b4d213c-ad13-491b-a121-654c9b8077d9",
+  "path": "skills/hunt-aspnet",
+  "path_key": "skills/hunt-aspnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

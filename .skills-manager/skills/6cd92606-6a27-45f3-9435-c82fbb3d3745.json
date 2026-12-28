@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6cd92606-6a27-45f3-9435-c82fbb3d3745",
+  "path": "skills/work-humanizer",
+  "path_key": "skills/work-humanizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

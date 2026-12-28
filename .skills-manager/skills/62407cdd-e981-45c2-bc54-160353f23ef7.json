@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "62407cdd-e981-45c2-bc54-160353f23ef7",
+  "path": "skills/lovable-cleanup",
+  "path_key": "skills/lovable-cleanup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

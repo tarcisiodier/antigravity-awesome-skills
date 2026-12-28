@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "196d7d7e-56d8-413b-8054-fed6ab6adad6",
+  "path": "skills/attack-tree-construction",
+  "path_key": "skills/attack-tree-construction",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

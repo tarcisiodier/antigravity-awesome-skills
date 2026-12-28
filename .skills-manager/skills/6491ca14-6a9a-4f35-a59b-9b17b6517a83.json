@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6491ca14-6a9a-4f35-a59b-9b17b6517a83",
+  "path": "skills/draft-my-comments",
+  "path_key": "skills/draft-my-comments",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

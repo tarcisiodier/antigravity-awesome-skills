@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c8e5288c-7aeb-4592-b893-355e70c5da6b",
+  "path": "skills/jobgpt",
+  "path_key": "skills/jobgpt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

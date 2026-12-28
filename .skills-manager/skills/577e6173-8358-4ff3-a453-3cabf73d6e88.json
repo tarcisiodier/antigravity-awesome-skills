@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "577e6173-8358-4ff3-a453-3cabf73d6e88",
+  "path": "plugins/agentic-awesome-skills/skills/google-code-review",
+  "path_key": "plugins/agentic-awesome-skills/skills/google-code-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

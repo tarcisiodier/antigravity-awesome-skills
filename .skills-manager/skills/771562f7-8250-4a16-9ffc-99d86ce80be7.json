@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "771562f7-8250-4a16-9ffc-99d86ce80be7",
+  "path": "plugins/agentic-awesome-skills/skills/incremental-implementation",
+  "path_key": "plugins/agentic-awesome-skills/skills/incremental-implementation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

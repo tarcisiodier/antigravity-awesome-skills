@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "23670731-c438-4153-bad5-312d4d344d52",
+  "path": "skills/distributed-tracing",
+  "path_key": "skills/distributed-tracing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

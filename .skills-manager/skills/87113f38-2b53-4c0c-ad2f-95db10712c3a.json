@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "87113f38-2b53-4c0c-ad2f-95db10712c3a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/data-engineering-data-driven-feature",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/data-engineering-data-driven-feature",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

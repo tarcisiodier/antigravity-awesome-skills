@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "06e2768f-863a-4172-8c80-2a418611716b",
+  "path": "skills/claude-scientific-skills",
+  "path_key": "skills/claude-scientific-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

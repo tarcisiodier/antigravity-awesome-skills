@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3ac47a50-b195-4f84-811c-8903a9772110",
+  "path": "plugins/aasb-aas-data-analytics/skills/sql-pro",
+  "path_key": "plugins/aasb-aas-data-analytics/skills/sql-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ec146d72-7c98-41ef-b222-ae997d912aa7",
+  "path": "plugins/agentic-awesome-skills-claude/skills/jira-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/jira-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

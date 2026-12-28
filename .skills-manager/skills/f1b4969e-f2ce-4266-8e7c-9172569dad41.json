@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f1b4969e-f2ce-4266-8e7c-9172569dad41",
+  "path": "plugins/aasb-aas-accessibility-inclusive-ux/skills/accesslint-scan",
+  "path_key": "plugins/aasb-aas-accessibility-inclusive-ux/skills/accesslint-scan",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

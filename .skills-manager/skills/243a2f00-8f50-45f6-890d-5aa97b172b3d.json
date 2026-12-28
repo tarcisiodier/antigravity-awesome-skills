@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "243a2f00-8f50-45f6-890d-5aa97b172b3d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/sandbase-mcp",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/sandbase-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

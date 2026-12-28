@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "63b7ae4d-ca7e-4409-bcf8-163a1a559ff7",
+  "path": "plugins/agentic-bundle-design-how/skills/design-how-ui-review",
+  "path_key": "plugins/agentic-bundle-design-how/skills/design-how-ui-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

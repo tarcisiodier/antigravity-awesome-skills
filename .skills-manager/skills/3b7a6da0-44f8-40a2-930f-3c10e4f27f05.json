@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3b7a6da0-44f8-40a2-930f-3c10e4f27f05",
+  "path": "skills/lusor-phone",
+  "path_key": "skills/lusor-phone",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

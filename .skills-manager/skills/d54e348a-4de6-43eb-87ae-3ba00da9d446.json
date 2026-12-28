@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d54e348a-4de6-43eb-87ae-3ba00da9d446",
+  "path": "skills/azure-storage-queue-rust",
+  "path_key": "skills/azure-storage-queue-rust",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

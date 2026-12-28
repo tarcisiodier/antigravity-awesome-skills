@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "284c94a2-8c98-4fac-b3aa-1b9f8490c5b9",
+  "path": "skills/performance-testing-review-ai-review",
+  "path_key": "skills/performance-testing-review-ai-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

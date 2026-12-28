@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3e363d1a-d39f-48ae-8349-9a711cf054b9",
+  "path": "skills/link-toxicity-checker",
+  "path_key": "skills/link-toxicity-checker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

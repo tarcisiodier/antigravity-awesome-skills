@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "291b01ec-c13a-404a-a553-4fff3fd42366",
+  "path": "skills/unity-ai-game-creator",
+  "path_key": "skills/unity-ai-game-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

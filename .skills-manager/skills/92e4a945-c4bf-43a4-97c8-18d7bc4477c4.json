@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "92e4a945-c4bf-43a4-97c8-18d7bc4477c4",
+  "path": "skills/hunt-nextjs",
+  "path_key": "skills/hunt-nextjs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a47abef9-b64e-4c00-a666-31edd9ec6115",
+  "path": "skills/rust-loom-atomic-publication",
+  "path_key": "skills/rust-loom-atomic-publication",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7daa0a52-002c-490d-86a9-154e9b72fc2d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/radio-sdr",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/radio-sdr",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

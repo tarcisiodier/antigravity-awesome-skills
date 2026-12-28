@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ad76b3a5-0a2e-41b7-ac0d-0c747f089d4f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/brooks-lint",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/brooks-lint",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

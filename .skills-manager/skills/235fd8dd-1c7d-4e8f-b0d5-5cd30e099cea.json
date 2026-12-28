@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "235fd8dd-1c7d-4e8f-b0d5-5cd30e099cea",
+  "path": "plugins/agentic-awesome-skills-claude/skills/browser-testing-with-devtools",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/browser-testing-with-devtools",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

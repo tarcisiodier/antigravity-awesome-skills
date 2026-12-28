@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9e185819-19b1-48bf-b74c-4a31c107cfa9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/receipts",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/receipts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

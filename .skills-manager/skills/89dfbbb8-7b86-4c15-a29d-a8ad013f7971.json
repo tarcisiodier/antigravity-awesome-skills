@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "89dfbbb8-7b86-4c15-a29d-a8ad013f7971",
+  "path": "skills/gamedev-router",
+  "path_key": "skills/gamedev-router",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

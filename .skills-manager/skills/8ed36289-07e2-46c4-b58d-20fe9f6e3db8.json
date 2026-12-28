@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ed36289-07e2-46c4-b58d-20fe9f6e3db8",
+  "path": "skills/ios-debugger-agent",
+  "path_key": "skills/ios-debugger-agent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

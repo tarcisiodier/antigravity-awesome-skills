@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2b99d6b9-287c-4def-a2b3-6bafcad2e388",
+  "path": "skills/file-path-traversal",
+  "path_key": "skills/file-path-traversal",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

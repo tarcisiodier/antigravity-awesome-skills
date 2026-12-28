@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d56ccb01-558d-4355-8deb-882ac55954fb",
+  "path": "plugins/agentic-bundle-aas-agent-mcp-builder/skills/context-window-management",
+  "path_key": "plugins/agentic-bundle-aas-agent-mcp-builder/skills/context-window-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

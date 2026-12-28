@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f013fcb8-4f6b-4435-8bd4-64ace153a982",
+  "path": "skills/ghost-record",
+  "path_key": "skills/ghost-record",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

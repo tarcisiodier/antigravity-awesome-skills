@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b88aef3f-db87-427e-959d-d808c81f4c66",
+  "path": "plugins/agentic-awesome-skills/skills/xlsx-formula-cache-verification",
+  "path_key": "plugins/agentic-awesome-skills/skills/xlsx-formula-cache-verification",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

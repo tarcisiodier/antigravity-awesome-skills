@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eed7fbb5-c580-42a5-b262-3d4f833b09e0",
+  "path": "skills/vibers-code-review",
+  "path_key": "skills/vibers-code-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

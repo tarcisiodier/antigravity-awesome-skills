@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6ab08cde-17ad-4e7b-877e-cc1c1cde87a4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/source-driven-development",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/source-driven-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

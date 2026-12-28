@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "13f03a2c-dc59-4697-bf68-6c13d61274ec",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ssl-tls-management",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ssl-tls-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "864059a4-2ff4-41b9-aaca-97c6ec2f314c",
+  "path": "skills/algolia-search",
+  "path_key": "skills/algolia-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

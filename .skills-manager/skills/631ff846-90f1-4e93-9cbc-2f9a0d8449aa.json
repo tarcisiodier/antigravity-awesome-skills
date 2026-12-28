@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "631ff846-90f1-4e93-9cbc-2f9a0d8449aa",
+  "path": "skills/voxcpm-local-voice-design-clone",
+  "path_key": "skills/voxcpm-local-voice-design-clone",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

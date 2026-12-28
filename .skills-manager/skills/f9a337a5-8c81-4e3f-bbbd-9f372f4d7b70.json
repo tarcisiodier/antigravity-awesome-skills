@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f9a337a5-8c81-4e3f-bbbd-9f372f4d7b70",
+  "path": "plugins/agentic-awesome-skills-claude/skills/multi-tenant-llm-hosting",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/multi-tenant-llm-hosting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

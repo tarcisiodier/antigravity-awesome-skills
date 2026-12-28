@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "41191218-c568-4f53-905c-9307885935af",
+  "path": "skills/speckit-updater",
+  "path_key": "skills/speckit-updater",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fc4b3db0-9ca9-49b3-9ac7-b0185bbeeff0",
+  "path": "skills/accint-solve",
+  "path_key": "skills/accint-solve",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

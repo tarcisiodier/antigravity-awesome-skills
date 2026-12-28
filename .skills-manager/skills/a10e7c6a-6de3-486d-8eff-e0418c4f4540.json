@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a10e7c6a-6de3-486d-8eff-e0418c4f4540",
+  "path": "skills/security-scanning-security-dependencies",
+  "path_key": "skills/security-scanning-security-dependencies",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

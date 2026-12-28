@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "33b3f2d4-3830-444f-b621-a7dff0c4239a",
+  "path": "skills/azure-storage-blob-rust",
+  "path_key": "skills/azure-storage-blob-rust",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

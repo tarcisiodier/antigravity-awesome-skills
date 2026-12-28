@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f0fb6438-3fe2-4296-a77d-c20037fc0781",
+  "path": "plugins/agentic-awesome-skills/skills/product-design-harness",
+  "path_key": "plugins/agentic-awesome-skills/skills/product-design-harness",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

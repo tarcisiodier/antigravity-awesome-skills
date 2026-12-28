@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "73849b5e-4f16-4877-9a34-214658adfd01",
+  "path": "plugins/aasb-aas-python-api-builder/skills/fastapi-pro",
+  "path_key": "plugins/aasb-aas-python-api-builder/skills/fastapi-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

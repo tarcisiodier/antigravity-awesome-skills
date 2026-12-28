@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "90648eab-3f30-42b4-81e9-e201b1380f40",
+  "path": "plugins/agentic-awesome-skills-claude/skills/logic-diff",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/logic-diff",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

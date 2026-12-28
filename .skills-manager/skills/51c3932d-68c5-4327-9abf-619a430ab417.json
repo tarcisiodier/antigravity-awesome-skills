@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "51c3932d-68c5-4327-9abf-619a430ab417",
+  "path": "skills/ui-visual-validator",
+  "path_key": "skills/ui-visual-validator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

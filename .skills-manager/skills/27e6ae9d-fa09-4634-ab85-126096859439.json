@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "27e6ae9d-fa09-4634-ab85-126096859439",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-cosmos-rust",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-cosmos-rust",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

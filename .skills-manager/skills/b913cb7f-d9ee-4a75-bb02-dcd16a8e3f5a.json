@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b913cb7f-d9ee-4a75-bb02-dcd16a8e3f5a",
+  "path": "skills/bounce-rate-estimator",
+  "path_key": "skills/bounce-rate-estimator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

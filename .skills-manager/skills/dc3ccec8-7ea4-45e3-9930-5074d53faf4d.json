@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dc3ccec8-7ea4-45e3-9930-5074d53faf4d",
+  "path": "skills/rag-engineer",
+  "path_key": "skills/rag-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

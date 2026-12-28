@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ae1d4b88-2a65-4129-8d38-f2b534003802",
+  "path": "plugins/agentic-awesome-skills/skills/keepmacawake",
+  "path_key": "plugins/agentic-awesome-skills/skills/keepmacawake",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

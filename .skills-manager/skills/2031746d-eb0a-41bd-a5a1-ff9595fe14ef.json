@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2031746d-eb0a-41bd-a5a1-ff9595fe14ef",
+  "path": "skills/python-multiprocessing-queue-drain",
+  "path_key": "skills/python-multiprocessing-queue-drain",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

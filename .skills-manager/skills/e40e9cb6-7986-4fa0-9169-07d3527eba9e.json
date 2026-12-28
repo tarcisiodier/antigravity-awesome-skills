@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e40e9cb6-7986-4fa0-9169-07d3527eba9e",
+  "path": "skills/blender-camera-cinematography",
+  "path_key": "skills/blender-camera-cinematography",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

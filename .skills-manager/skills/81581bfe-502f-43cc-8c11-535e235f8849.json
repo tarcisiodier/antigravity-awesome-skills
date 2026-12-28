@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "81581bfe-502f-43cc-8c11-535e235f8849",
+  "path": "plugins/agentic-awesome-skills-claude/skills/three-session-setup",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/three-session-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

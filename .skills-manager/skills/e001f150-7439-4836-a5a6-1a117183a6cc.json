@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e001f150-7439-4836-a5a6-1a117183a6cc",
+  "path": "skills/golang-pro",
+  "path_key": "skills/golang-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "47bbe401-ea62-4b2e-9199-ff64a84e2e91",
+  "path": "skills/auth-implementation-patterns",
+  "path_key": "skills/auth-implementation-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

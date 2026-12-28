@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "80f95cef-03e1-4d0e-9cce-aa437b77ca9a",
+  "path": "skills/data-scientist",
+  "path_key": "skills/data-scientist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3c01acf3-4f03-4d4d-9ef0-3ba62c9e555e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/aws-serverless",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/aws-serverless",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6bfb780d-bdd1-4149-959b-237f6eda9ab1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/sharp-edges",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/sharp-edges",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

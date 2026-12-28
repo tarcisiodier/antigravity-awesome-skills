@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bd00ce61-3e70-4ba3-9222-5f427b2242be",
+  "path": "plugins/agentic-awesome-skills/skills/blender-visual-console-eras",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-visual-console-eras",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

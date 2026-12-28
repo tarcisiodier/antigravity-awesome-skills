@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e37846f3-1621-47d3-8334-fa4b8c8ab9d9",
+  "path": "plugins/agentic-awesome-skills/skills/geopackage-contents-table-link-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/geopackage-contents-table-link-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

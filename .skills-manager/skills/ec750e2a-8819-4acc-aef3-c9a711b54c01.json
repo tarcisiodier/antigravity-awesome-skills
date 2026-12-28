@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ec750e2a-8819-4acc-aef3-c9a711b54c01",
+  "path": "plugins/agentic-awesome-skills/skills/infinity",
+  "path_key": "plugins/agentic-awesome-skills/skills/infinity",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

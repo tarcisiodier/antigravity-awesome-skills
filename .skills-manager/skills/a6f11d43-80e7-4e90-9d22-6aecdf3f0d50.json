@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a6f11d43-80e7-4e90-9d22-6aecdf3f0d50",
+  "path": "plugins/agentic-bundle-aas-saas-launch-revenue/skills/onboarding-cro",
+  "path_key": "plugins/agentic-bundle-aas-saas-launch-revenue/skills/onboarding-cro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

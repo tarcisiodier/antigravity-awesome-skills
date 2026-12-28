@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "975cafac-0e35-4554-8f0b-e08072761322",
+  "path": "skills/react-native-architecture",
+  "path_key": "skills/react-native-architecture",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

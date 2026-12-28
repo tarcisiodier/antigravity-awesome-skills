@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "100e5dee-5669-4e70-b2a2-35fde298c920",
+  "path": "plugins/agentic-bundle-architecture-design/skills/event-sourcing-architect",
+  "path_key": "plugins/agentic-bundle-architecture-design/skills/event-sourcing-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

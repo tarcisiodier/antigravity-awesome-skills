@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "72b5da83-5e35-4593-80fb-3497a7bff9a2",
+  "path": "skills/nano-settlement-verify",
+  "path_key": "skills/nano-settlement-verify",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

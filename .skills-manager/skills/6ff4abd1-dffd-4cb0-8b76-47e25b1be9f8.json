@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6ff4abd1-dffd-4cb0-8b76-47e25b1be9f8",
+  "path": "plugins/agentic-awesome-skills/skills/blender-noir-style",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-noir-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

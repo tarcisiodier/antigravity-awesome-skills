@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "37e8eb52-8f16-419e-9dd5-484a52628ef2",
+  "path": "skills/geo-prospect",
+  "path_key": "skills/geo-prospect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

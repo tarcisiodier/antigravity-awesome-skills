@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0063d544-6d07-4eee-ab04-ea95bf47b384",
+  "path": "skills/postgres-readonly-queries",
+  "path_key": "skills/postgres-readonly-queries",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

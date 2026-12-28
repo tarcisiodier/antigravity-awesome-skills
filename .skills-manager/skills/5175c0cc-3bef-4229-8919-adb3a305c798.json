@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5175c0cc-3bef-4229-8919-adb3a305c798",
+  "path": "plugins/agentic-awesome-skills/skills/unity-animation",
+  "path_key": "plugins/agentic-awesome-skills/skills/unity-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

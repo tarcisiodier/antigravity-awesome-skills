@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c5a85d8e-7dc3-4041-9511-59423e99b887",
+  "path": "plugins/agentic-awesome-skills-claude/skills/django-perf-review",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/django-perf-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

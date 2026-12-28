@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d60cdc18-c067-4e2b-949b-f0f81079ffbe",
+  "path": "skills/boring-marketing-site-audit",
+  "path_key": "skills/boring-marketing-site-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "130dc54b-ceb1-4755-ab06-e6254e9ab321",
+  "path": "plugins/agentic-awesome-skills/skills/rust-tower-service-readiness",
+  "path_key": "plugins/agentic-awesome-skills/skills/rust-tower-service-readiness",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

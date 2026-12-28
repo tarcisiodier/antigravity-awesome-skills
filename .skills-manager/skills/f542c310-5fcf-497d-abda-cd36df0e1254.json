@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f542c310-5fcf-497d-abda-cd36df0e1254",
+  "path": "skills/blender-physics-sim",
+  "path_key": "skills/blender-physics-sim",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

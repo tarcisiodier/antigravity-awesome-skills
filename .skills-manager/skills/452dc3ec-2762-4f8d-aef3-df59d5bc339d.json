@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "452dc3ec-2762-4f8d-aef3-df59d5bc339d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/10-andruia-skill-smith",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/10-andruia-skill-smith",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

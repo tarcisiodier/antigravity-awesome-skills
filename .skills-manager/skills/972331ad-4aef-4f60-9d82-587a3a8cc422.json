@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "972331ad-4aef-4f60-9d82-587a3a8cc422",
+  "path": "plugins/agentic-awesome-skills/skills/alerting-oncall",
+  "path_key": "plugins/agentic-awesome-skills/skills/alerting-oncall",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

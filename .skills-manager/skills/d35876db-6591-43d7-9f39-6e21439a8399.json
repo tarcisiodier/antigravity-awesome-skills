@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d35876db-6591-43d7-9f39-6e21439a8399",
+  "path": "plugins/aasb-commerce-payments/skills/monetization",
+  "path_key": "plugins/aasb-commerce-payments/skills/monetization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

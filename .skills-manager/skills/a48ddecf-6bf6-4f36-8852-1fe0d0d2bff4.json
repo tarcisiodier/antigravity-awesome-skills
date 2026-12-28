@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a48ddecf-6bf6-4f36-8852-1fe0d0d2bff4",
+  "path": "skills/tailwind-patterns",
+  "path_key": "skills/tailwind-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

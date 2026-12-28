@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d8e254d5-ef58-4736-a2c2-d12209d310ab",
+  "path": "plugins/agentic-awesome-skills/skills/uiverify-triage-visual-changes",
+  "path_key": "plugins/agentic-awesome-skills/skills/uiverify-triage-visual-changes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

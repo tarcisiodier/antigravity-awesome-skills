@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9cd0fb99-9ca3-4ebf-bd00-fee990e7a332",
+  "path": "skills/similarity-search-patterns",
+  "path_key": "skills/similarity-search-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

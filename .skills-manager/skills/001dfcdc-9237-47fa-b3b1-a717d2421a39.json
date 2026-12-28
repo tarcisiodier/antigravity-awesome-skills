@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "001dfcdc-9237-47fa-b3b1-a717d2421a39",
+  "path": "plugins/agentic-awesome-skills-claude/skills/taasky",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/taasky",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e003dff3-77fa-42ab-9e35-fcafd382528e",
+  "path": "plugins/agentic-awesome-skills/skills/logo-animation",
+  "path_key": "plugins/agentic-awesome-skills/skills/logo-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

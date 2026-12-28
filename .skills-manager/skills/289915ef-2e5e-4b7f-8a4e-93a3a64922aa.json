@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "289915ef-2e5e-4b7f-8a4e-93a3a64922aa",
+  "path": "plugins/agentic-awesome-skills/skills/tapline-search-api",
+  "path_key": "plugins/agentic-awesome-skills/skills/tapline-search-api",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

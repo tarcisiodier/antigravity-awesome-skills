@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e10a4e6-2057-4ae6-bad8-b5556a7d27bc",
+  "path": "skills/blender-stop-motion-craft-style",
+  "path_key": "skills/blender-stop-motion-craft-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

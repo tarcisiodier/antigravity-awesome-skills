@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d0f1e455-1f84-44dd-88e2-717c108e4c20",
+  "path": "plugins/agentic-awesome-skills/skills/testdriver-e2e-testing",
+  "path_key": "plugins/agentic-awesome-skills/skills/testdriver-e2e-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

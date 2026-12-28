@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dce33789-a31d-4a81-81a8-6e2872a4821f",
+  "path": "skills/brendangregg-use-tsa",
+  "path_key": "skills/brendangregg-use-tsa",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

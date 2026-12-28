@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8867a08c-2bf6-4ed5-8cae-46c27ed907c8",
+  "path": "plugins/agentic-awesome-skills/skills/distributed-tracing",
+  "path_key": "plugins/agentic-awesome-skills/skills/distributed-tracing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

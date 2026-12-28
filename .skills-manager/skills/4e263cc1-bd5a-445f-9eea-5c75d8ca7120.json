@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4e263cc1-bd5a-445f-9eea-5c75d8ca7120",
+  "path": "skills/recallmax",
+  "path_key": "skills/recallmax",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

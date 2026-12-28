@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ea802659-55f4-406a-96bf-1c2f35753677",
+  "path": "skills/ai-faq-creator",
+  "path_key": "skills/ai-faq-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

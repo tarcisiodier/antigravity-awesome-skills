@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d6fb6031-d240-40ea-b8b6-44a77f704438",
+  "path": "skills/code-refactoring-refactor-clean",
+  "path_key": "skills/code-refactoring-refactor-clean",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

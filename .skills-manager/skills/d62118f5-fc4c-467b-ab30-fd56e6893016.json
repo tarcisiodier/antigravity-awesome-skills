@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d62118f5-fc4c-467b-ab30-fd56e6893016",
+  "path": "plugins/agentic-awesome-skills-claude/skills/cline-pilot",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/cline-pilot",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

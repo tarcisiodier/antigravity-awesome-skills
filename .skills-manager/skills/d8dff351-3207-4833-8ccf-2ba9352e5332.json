@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d8dff351-3207-4833-8ccf-2ba9352e5332",
+  "path": "skills/analytics",
+  "path_key": "skills/analytics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

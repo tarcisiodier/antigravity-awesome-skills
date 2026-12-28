@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7dedb657-2f48-482f-9006-302d679507b9",
+  "path": "skills/kubernetes-architect",
+  "path_key": "skills/kubernetes-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

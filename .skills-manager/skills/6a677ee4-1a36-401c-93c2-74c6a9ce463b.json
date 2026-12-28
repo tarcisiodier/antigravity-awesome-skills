@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6a677ee4-1a36-401c-93c2-74c6a9ce463b",
+  "path": "plugins/agentic-awesome-skills/skills/bounce-rate-estimator",
+  "path_key": "plugins/agentic-awesome-skills/skills/bounce-rate-estimator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

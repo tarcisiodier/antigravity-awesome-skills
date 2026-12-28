@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "108cfc73-d5c9-4804-82c9-f1eda1dcebae",
+  "path": "skills/gltf-animation-sampler-timing-audit",
+  "path_key": "skills/gltf-animation-sampler-timing-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

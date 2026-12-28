@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "31f9026f-d716-4646-b278-0a9507fdbdc2",
+  "path": "plugins/aasb-aas-accessibility-inclusive-ux/skills/accesslint-diff",
+  "path_key": "plugins/aasb-aas-accessibility-inclusive-ux/skills/accesslint-diff",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

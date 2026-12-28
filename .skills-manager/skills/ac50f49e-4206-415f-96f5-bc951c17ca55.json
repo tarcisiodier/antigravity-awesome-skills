@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ac50f49e-4206-415f-96f5-bc951c17ca55",
+  "path": "plugins/agentic-awesome-skills/skills/azure-identity-rust",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-identity-rust",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e3e239a0-f493-4dc1-ba13-397f8342cbf5",
+  "path": "skills/greatpages-landing-page",
+  "path_key": "skills/greatpages-landing-page",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

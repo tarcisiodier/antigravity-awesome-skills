@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e2bbf181-b2ad-4e6c-9335-a538b4e512d8",
+  "path": "plugins/agentic-awesome-skills/skills/mid-engagement-ir-detection",
+  "path_key": "plugins/agentic-awesome-skills/skills/mid-engagement-ir-detection",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

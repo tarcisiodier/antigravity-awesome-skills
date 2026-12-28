@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4ff48db9-878e-49fb-a18d-12b05625aa94",
+  "path": "plugins/agentic-awesome-skills-claude/skills/release-gate",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/release-gate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

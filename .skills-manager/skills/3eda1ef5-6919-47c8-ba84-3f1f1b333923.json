@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3eda1ef5-6919-47c8-ba84-3f1f1b333923",
+  "path": "skills/mcp-ledger-blitz",
+  "path_key": "skills/mcp-ledger-blitz",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

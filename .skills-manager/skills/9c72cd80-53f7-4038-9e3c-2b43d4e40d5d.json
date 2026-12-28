@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9c72cd80-53f7-4038-9e3c-2b43d4e40d5d",
+  "path": "plugins/agentic-awesome-skills/skills/agent-handoff-report",
+  "path_key": "plugins/agentic-awesome-skills/skills/agent-handoff-report",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

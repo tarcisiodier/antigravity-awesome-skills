@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c2b99bd2-5734-4329-9c6a-031a24084478",
+  "path": "skills/design-it/minimalism",
+  "path_key": "skills/design-it/minimalism",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

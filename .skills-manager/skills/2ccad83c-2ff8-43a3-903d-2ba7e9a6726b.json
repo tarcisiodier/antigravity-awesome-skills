@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2ccad83c-2ff8-43a3-903d-2ba7e9a6726b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/transcriptfetch",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/transcriptfetch",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

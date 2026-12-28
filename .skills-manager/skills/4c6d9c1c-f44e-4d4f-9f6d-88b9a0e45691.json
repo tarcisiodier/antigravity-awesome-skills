@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4c6d9c1c-f44e-4d4f-9f6d-88b9a0e45691",
+  "path": "plugins/aasb-aas-mobile-app-builder/skills/frontend-api-integration-patterns",
+  "path_key": "plugins/aasb-aas-mobile-app-builder/skills/frontend-api-integration-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

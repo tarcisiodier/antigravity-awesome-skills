@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cf690a04-d138-47b7-8428-ca3dd4cf42fc",
+  "path": "skills/kpi-dashboard-design",
+  "path_key": "skills/kpi-dashboard-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8c7792ca-5dd7-4476-90ed-5ff869e149a1",
+  "path": "plugins/agentic-awesome-skills/skills/audio-design",
+  "path_key": "plugins/agentic-awesome-skills/skills/audio-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

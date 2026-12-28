@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4a122a50-f69c-4c9e-bbc3-75ea0838f246",
+  "path": "plugins/agentic-awesome-skills/skills/earllm-build",
+  "path_key": "plugins/agentic-awesome-skills/skills/earllm-build",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

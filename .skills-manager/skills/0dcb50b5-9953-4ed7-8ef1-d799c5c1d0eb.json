@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0dcb50b5-9953-4ed7-8ef1-d799c5c1d0eb",
+  "path": "skills/master-pitcher",
+  "path_key": "skills/master-pitcher",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

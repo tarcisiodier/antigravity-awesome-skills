@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "958453f2-807c-4cee-b5a7-cb928824fc4e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/defold-core",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/defold-core",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

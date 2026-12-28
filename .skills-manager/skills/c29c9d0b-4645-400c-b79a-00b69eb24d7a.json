@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c29c9d0b-4645-400c-b79a-00b69eb24d7a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ppl-personal-crm",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ppl-personal-crm",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

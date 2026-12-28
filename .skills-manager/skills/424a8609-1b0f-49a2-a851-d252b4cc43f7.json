@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "424a8609-1b0f-49a2-a851-d252b4cc43f7",
+  "path": "plugins/agentic-awesome-skills/skills/conductor-implement",
+  "path_key": "plugins/agentic-awesome-skills/skills/conductor-implement",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

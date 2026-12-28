@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "91c24be9-7505-4716-9d4f-41949554efa7",
+  "path": "plugins/agentic-awesome-skills/skills/threejs-geometry",
+  "path_key": "plugins/agentic-awesome-skills/skills/threejs-geometry",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

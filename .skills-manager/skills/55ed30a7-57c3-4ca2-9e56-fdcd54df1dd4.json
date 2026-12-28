@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "55ed30a7-57c3-4ca2-9e56-fdcd54df1dd4",
+  "path": "plugins/agentic-awesome-skills/skills/interactive-portfolio",
+  "path_key": "plugins/agentic-awesome-skills/skills/interactive-portfolio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d0cabb7a-4cfe-4771-8cc1-f3d30de39818",
+  "path": "plugins/agentic-awesome-skills-claude/skills/supabase-production",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/supabase-production",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

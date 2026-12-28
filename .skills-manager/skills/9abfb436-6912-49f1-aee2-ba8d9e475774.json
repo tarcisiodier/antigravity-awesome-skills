@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9abfb436-6912-49f1-aee2-ba8d9e475774",
+  "path": "plugins/agentic-awesome-skills-claude/skills/cline-delegate",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/cline-delegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

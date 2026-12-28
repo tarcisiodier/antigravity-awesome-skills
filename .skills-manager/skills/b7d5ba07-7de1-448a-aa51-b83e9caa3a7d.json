@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b7d5ba07-7de1-448a-aa51-b83e9caa3a7d",
+  "path": "skills/astro",
+  "path_key": "skills/astro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

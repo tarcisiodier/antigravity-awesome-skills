@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "66eff8e3-d399-49f0-bfa0-afa56506b45f",
+  "path": "plugins/agentic-bundle-commerce-payments/skills/monetization",
+  "path_key": "plugins/agentic-bundle-commerce-payments/skills/monetization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "db278ae0-c725-442c-bcc2-8ac87a3cb835",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ai-faq-creator",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ai-faq-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

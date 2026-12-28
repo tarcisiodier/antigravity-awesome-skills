@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b6d86d5d-2599-47bf-8a8a-2c056dd0aab2",
+  "path": "plugins/aasb-aas-data-engineering-platform/skills/database-architect",
+  "path_key": "plugins/aasb-aas-data-engineering-platform/skills/database-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

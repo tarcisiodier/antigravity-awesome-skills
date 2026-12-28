@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b88a9059-d2e9-440c-8e92-e758050e543a",
+  "path": "plugins/aasb-aas-saas-launch-revenue/skills/stripe-integration",
+  "path_key": "plugins/aasb-aas-saas-launch-revenue/skills/stripe-integration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

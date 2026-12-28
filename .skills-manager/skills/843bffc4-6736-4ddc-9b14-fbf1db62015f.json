@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "843bffc4-6736-4ddc-9b14-fbf1db62015f",
+  "path": "plugins/agentic-awesome-skills/skills/accesslint-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/accesslint-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "07dd0700-f03c-493d-9aa0-f2185c0fb7bd",
+  "path": "plugins/agentic-awesome-skills/skills/web3-testing",
+  "path_key": "plugins/agentic-awesome-skills/skills/web3-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

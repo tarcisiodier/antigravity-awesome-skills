@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b167db49-c345-4c84-a528-e3f4d34551bc",
+  "path": "skills/godot-4-migration",
+  "path_key": "skills/godot-4-migration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

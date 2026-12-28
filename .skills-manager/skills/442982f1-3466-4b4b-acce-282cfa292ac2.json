@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "442982f1-3466-4b4b-acce-282cfa292ac2",
+  "path": "plugins/aasb-aas-devops-cloud/skills/kubernetes-architect",
+  "path_key": "plugins/aasb-aas-devops-cloud/skills/kubernetes-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

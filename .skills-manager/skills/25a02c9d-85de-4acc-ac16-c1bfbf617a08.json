@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "25a02c9d-85de-4acc-ac16-c1bfbf617a08",
+  "path": "plugins/agentic-bundle-design-how/skills/design-how-component-docs",
+  "path_key": "plugins/agentic-bundle-design-how/skills/design-how-component-docs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

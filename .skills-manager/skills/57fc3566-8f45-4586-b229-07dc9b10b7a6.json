@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "57fc3566-8f45-4586-b229-07dc9b10b7a6",
+  "path": "skills/headline-psychologist",
+  "path_key": "skills/headline-psychologist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

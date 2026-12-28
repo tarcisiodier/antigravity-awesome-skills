@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "01820707-fecd-44ce-a7eb-8b0703ffd6c6",
+  "path": "skills/ldraw-write-plans",
+  "path_key": "skills/ldraw-write-plans",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a0b92b7c-4391-442b-b638-d3f940ad224f",
+  "path": "skills/seo-competitor-pages",
+  "path_key": "skills/seo-competitor-pages",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

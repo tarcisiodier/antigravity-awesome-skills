@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2e7b7f3e-c08e-43f1-8ed8-d33596cabc82",
+  "path": "skills/team-collaboration-issue",
+  "path_key": "skills/team-collaboration-issue",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

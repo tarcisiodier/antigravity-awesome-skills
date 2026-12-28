@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b13d4e3c-16d9-4ded-a44c-03202ca0fead",
+  "path": "plugins/agentic-awesome-skills/skills/tiktok-shop-creator-research",
+  "path_key": "plugins/agentic-awesome-skills/skills/tiktok-shop-creator-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

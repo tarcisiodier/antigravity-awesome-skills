@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ca53d6e3-2c43-40db-a5b1-965a9a3e80ab",
+  "path": "plugins/aasb-aas-localization-international-growth/skills/seo-content-refresher",
+  "path_key": "plugins/aasb-aas-localization-international-growth/skills/seo-content-refresher",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

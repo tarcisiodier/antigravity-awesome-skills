@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fa7f46ef-b521-4869-87e1-d81679f55041",
+  "path": "skills/day-book",
+  "path_key": "skills/day-book",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

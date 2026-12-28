@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "849c474b-4e7f-47f2-825b-2349b437894b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/service-mesh-expert",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/service-mesh-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "18219573-80a9-4d1e-92d8-956100e7947c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-retro-16bit-style",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-retro-16bit-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

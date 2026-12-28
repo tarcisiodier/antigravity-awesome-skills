@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f7a41ab2-7d78-4532-b2bb-5550629d9778",
+  "path": "plugins/agentic-awesome-skills/skills/aas-compose-stack",
+  "path_key": "plugins/agentic-awesome-skills/skills/aas-compose-stack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6120121a-bc85-4361-90ac-c4ecf1df31ef",
+  "path": "skills/markstream-vue2-cli",
+  "path_key": "skills/markstream-vue2-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

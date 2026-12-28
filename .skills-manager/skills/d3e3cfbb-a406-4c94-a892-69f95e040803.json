@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d3e3cfbb-a406-4c94-a892-69f95e040803",
+  "path": "skills/http-cache-age-calculation-audit",
+  "path_key": "skills/http-cache-age-calculation-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

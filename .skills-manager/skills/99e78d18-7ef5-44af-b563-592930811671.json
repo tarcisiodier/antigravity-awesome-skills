@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "99e78d18-7ef5-44af-b563-592930811671",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ui-lint",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ui-lint",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

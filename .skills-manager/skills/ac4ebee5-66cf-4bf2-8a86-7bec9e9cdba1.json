@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ac4ebee5-66cf-4bf2-8a86-7bec9e9cdba1",
+  "path": "plugins/agentic-awesome-skills/skills/unreal-engine-cpp-pro",
+  "path_key": "plugins/agentic-awesome-skills/skills/unreal-engine-cpp-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

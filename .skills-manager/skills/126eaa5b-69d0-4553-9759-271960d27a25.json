@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "126eaa5b-69d0-4553-9759-271960d27a25",
+  "path": "skills/rds-pg14-audit",
+  "path_key": "skills/rds-pg14-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c9fcaa40-de85-4a87-ba98-afec2d913fa8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/slidemuse",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/slidemuse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

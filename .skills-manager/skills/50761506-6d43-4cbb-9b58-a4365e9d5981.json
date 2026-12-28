@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "50761506-6d43-4cbb-9b58-a4365e9d5981",
+  "path": "skills/kinetic-typography",
+  "path_key": "skills/kinetic-typography",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

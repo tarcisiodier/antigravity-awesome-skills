@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "777a7d3a-aac8-459d-b1c0-00466bee9d2a",
+  "path": "plugins/aasb-aas-api-platform-builder/skills/deprecation-and-migration",
+  "path_key": "plugins/aasb-aas-api-platform-builder/skills/deprecation-and-migration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

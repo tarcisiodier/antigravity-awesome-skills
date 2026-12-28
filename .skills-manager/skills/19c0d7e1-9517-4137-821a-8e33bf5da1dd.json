@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "19c0d7e1-9517-4137-821a-8e33bf5da1dd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/visual-diff-gate-lite",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/visual-diff-gate-lite",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

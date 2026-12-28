@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "405d5686-b93e-4bb3-b8b8-0d9997b81496",
+  "path": "skills/azure-functions",
+  "path_key": "skills/azure-functions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

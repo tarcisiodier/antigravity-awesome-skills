@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e691cb28-7625-49cf-af85-02f26d5c2bd7",
+  "path": "plugins/agentic-awesome-skills-claude/skills/yolf",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/yolf",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

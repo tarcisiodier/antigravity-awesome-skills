@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4471d532-c304-4d61-91a9-8398ce2b9279",
+  "path": "plugins/agentic-awesome-skills/skills/expense-management",
+  "path_key": "plugins/agentic-awesome-skills/skills/expense-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

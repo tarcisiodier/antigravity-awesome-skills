@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c8177a19-3cd1-401c-bcde-94159e28229d",
+  "path": "skills/robots-txt-creator",
+  "path_key": "skills/robots-txt-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

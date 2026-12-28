@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "42155418-f31f-41f7-a289-2b3b518d1063",
+  "path": "plugins/agentic-awesome-skills/skills/database-admin",
+  "path_key": "plugins/agentic-awesome-skills/skills/database-admin",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

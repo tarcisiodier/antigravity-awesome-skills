@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ac3cadbd-ffe0-44e2-8f40-2a382612300c",
+  "path": "skills/network-engineer",
+  "path_key": "skills/network-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

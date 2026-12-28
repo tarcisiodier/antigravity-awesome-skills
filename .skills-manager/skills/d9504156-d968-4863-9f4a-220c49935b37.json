@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d9504156-d968-4863-9f4a-220c49935b37",
+  "path": "skills/promo-video",
+  "path_key": "skills/promo-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

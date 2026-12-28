@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "451c8936-8a6a-4fff-9c41-b88c8196c033",
+  "path": "plugins/agentic-awesome-skills-claude/skills/api-endpoint-builder",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/api-endpoint-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

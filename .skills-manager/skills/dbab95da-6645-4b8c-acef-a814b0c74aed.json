@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dbab95da-6645-4b8c-acef-a814b0c74aed",
+  "path": "plugins/aasb-aas-qa-test-automation/skills/systematic-debugging",
+  "path_key": "plugins/aasb-aas-qa-test-automation/skills/systematic-debugging",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b19744cb-d00a-4ec3-91e4-e52698251944",
+  "path": "plugins/agentic-awesome-skills-claude/skills/dialogue-systems",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/dialogue-systems",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

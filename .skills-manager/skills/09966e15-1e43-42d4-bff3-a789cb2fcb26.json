@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "09966e15-1e43-42d4-bff3-a789cb2fcb26",
+  "path": "skills/swiftui-expert-skill",
+  "path_key": "skills/swiftui-expert-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

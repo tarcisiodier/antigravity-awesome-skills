@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "632c1fb7-d8d1-42f7-8586-71670163cc18",
+  "path": "plugins/agentic-awesome-skills/skills/gcp-compute",
+  "path_key": "plugins/agentic-awesome-skills/skills/gcp-compute",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

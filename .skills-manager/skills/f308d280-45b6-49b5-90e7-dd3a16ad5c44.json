@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f308d280-45b6-49b5-90e7-dd3a16ad5c44",
+  "path": "plugins/agentic-awesome-skills-claude/skills/model-supply-chain-security",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/model-supply-chain-security",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

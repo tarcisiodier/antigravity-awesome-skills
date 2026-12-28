@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "61855c46-ece0-4148-a8e9-ab0b3d2f1d12",
+  "path": "skills/parcel-coupon",
+  "path_key": "skills/parcel-coupon",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

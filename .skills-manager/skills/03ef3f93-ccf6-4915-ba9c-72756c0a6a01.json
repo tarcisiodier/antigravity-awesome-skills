@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "03ef3f93-ccf6-4915-ba9c-72756c0a6a01",
+  "path": "plugins/agentic-awesome-skills/skills/scenepond-media",
+  "path_key": "plugins/agentic-awesome-skills/skills/scenepond-media",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

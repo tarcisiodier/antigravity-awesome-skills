@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "467fb0b5-ae39-40d7-9ddb-d08c4a616ea6",
+  "path": "skills/blender-vector-style",
+  "path_key": "skills/blender-vector-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

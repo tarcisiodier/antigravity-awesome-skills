@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5dcfedcf-c8b6-4db0-9ef6-e3121ab5507d",
+  "path": "plugins/agentic-bundle-web-app/skills/seo-audit",
+  "path_key": "plugins/agentic-bundle-web-app/skills/seo-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "56607ffe-43fd-44a1-8f60-1e19a2d25059",
+  "path": "skills/pwn-chain",
+  "path_key": "skills/pwn-chain",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

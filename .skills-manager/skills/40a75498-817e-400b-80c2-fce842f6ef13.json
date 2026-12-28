@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "40a75498-817e-400b-80c2-fce842f6ef13",
+  "path": "skills/azure-ai-translation-ts",
+  "path_key": "skills/azure-ai-translation-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "481b1aac-5a4a-4975-ab8a-22598473e84f",
+  "path": "plugins/agentic-bundle-design-studio/skills/scroll-experience",
+  "path_key": "plugins/agentic-bundle-design-studio/skills/scroll-experience",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

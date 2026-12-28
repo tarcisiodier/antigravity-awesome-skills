@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "95b9deb7-5a14-4202-88cd-6b52fa625ef6",
+  "path": "plugins/agentic-bundle-aas-saas-launch-revenue/skills/email-sequence",
+  "path_key": "plugins/agentic-bundle-aas-saas-launch-revenue/skills/email-sequence",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

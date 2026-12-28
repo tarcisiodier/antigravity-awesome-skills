@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f0fffaf9-bd8f-488e-9d92-d97fc7ac430e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ux-flow",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ux-flow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

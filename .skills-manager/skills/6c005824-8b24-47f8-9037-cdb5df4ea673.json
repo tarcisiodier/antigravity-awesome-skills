@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6c005824-8b24-47f8-9037-cdb5df4ea673",
+  "path": "plugins/agentic-awesome-skills/skills/planetscale",
+  "path_key": "plugins/agentic-awesome-skills/skills/planetscale",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

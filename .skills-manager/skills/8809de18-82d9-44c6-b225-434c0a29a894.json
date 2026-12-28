@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8809de18-82d9-44c6-b225-434c0a29a894",
+  "path": "plugins/agentic-awesome-skills/skills/code-showcase-core-components",
+  "path_key": "plugins/agentic-awesome-skills/skills/code-showcase-core-components",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

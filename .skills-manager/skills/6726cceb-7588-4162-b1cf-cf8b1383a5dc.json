@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6726cceb-7588-4162-b1cf-cf8b1383a5dc",
+  "path": "skills/blockvectra-docs",
+  "path_key": "skills/blockvectra-docs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

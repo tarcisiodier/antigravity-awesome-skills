@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "419ac3b5-89ed-438c-9bcf-2a0897e61eb1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/sred-work-summary",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/sred-work-summary",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

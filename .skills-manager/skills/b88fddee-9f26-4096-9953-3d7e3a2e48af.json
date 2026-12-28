@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b88fddee-9f26-4096-9953-3d7e3a2e48af",
+  "path": "plugins/agentic-awesome-skills/skills/blender-modeler",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-modeler",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

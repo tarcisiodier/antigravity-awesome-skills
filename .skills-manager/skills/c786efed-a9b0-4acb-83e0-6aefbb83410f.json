@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c786efed-a9b0-4acb-83e0-6aefbb83410f",
+  "path": "plugins/agentic-bundle-aas-automation-builder/skills/workflow-automation",
+  "path_key": "plugins/agentic-bundle-aas-automation-builder/skills/workflow-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

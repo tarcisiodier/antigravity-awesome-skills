@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d05f176f-bc6b-45c6-8cce-ba65d3c3ae32",
+  "path": "skills/electron-drive-skill",
+  "path_key": "skills/electron-drive-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

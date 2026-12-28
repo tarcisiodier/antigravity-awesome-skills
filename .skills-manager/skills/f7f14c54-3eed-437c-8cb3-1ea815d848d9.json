@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f7f14c54-3eed-437c-8cb3-1ea815d848d9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/testimonial-video",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/testimonial-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

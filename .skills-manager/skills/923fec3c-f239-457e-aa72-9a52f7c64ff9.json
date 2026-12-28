@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "923fec3c-f239-457e-aa72-9a52f7c64ff9",
+  "path": "skills/faf-context",
+  "path_key": "skills/faf-context",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "67f7f97b-c1a6-43bd-a9f5-9979b5cbebe8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-appconfiguration-java",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-appconfiguration-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "db7530ed-613d-4b73-94f4-8ca42fb4378c",
+  "path": "skills/ssh-penetration-testing",
+  "path_key": "skills/ssh-penetration-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

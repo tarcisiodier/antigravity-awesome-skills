@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b93e9813-a949-420e-a28b-3a3edf99493f",
+  "path": "plugins/agentic-awesome-skills/skills/frontend-mobile-development-component-scaffold",
+  "path_key": "plugins/agentic-awesome-skills/skills/frontend-mobile-development-component-scaffold",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

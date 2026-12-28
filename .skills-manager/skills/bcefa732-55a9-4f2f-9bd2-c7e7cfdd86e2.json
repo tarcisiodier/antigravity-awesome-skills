@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bcefa732-55a9-4f2f-9bd2-c7e7cfdd86e2",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hunt-ntlm-info",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hunt-ntlm-info",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

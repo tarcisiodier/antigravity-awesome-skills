@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9d6415a4-1a4f-4761-a378-b237066f86d4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/diagnose-android-overheating",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/diagnose-android-overheating",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

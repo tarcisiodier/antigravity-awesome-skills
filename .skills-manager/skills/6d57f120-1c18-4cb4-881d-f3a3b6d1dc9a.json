@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6d57f120-1c18-4cb4-881d-f3a3b6d1dc9a",
+  "path": "skills/atlas-ledger",
+  "path_key": "skills/atlas-ledger",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

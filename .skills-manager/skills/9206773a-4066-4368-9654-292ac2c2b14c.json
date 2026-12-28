@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9206773a-4066-4368-9654-292ac2c2b14c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/trtc-chat-android",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/trtc-chat-android",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

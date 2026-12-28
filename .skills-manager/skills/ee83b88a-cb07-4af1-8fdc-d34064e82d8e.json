@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ee83b88a-cb07-4af1-8fdc-d34064e82d8e",
+  "path": "plugins/aasb-aas-secure-app-builder/skills/sast-configuration",
+  "path_key": "plugins/aasb-aas-secure-app-builder/skills/sast-configuration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

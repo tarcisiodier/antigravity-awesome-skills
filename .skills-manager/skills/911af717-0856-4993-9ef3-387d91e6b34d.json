@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "911af717-0856-4993-9ef3-387d91e6b34d",
+  "path": "skills/observability-monitoring-monitor-setup",
+  "path_key": "skills/observability-monitoring-monitor-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "60b5226b-e1c4-4c61-af36-f3813c4c3148",
+  "path": "plugins/agentic-awesome-skills/skills/production-runtime-certification",
+  "path_key": "plugins/agentic-awesome-skills/skills/production-runtime-certification",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

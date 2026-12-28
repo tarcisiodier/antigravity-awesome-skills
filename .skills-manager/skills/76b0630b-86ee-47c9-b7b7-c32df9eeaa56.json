@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "76b0630b-86ee-47c9-b7b7-c32df9eeaa56",
+  "path": "skills/langfuse",
+  "path_key": "skills/langfuse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

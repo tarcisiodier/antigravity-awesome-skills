@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4225e929-e152-4639-b559-649f02cb55b0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/mental-health-analyzer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/mental-health-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1cc78bfe-b09e-48a1-a4c9-9ce321d0f9b5",
+  "path": "skills/shadcn",
+  "path_key": "skills/shadcn",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

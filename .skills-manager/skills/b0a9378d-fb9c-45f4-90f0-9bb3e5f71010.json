@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b0a9378d-fb9c-45f4-90f0-9bb3e5f71010",
+  "path": "plugins/agentic-awesome-skills-claude/skills/redock-mobile-workflow",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/redock-mobile-workflow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

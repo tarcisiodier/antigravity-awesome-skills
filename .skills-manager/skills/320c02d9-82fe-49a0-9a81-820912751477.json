@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "320c02d9-82fe-49a0-9a81-820912751477",
+  "path": "skills/solidping",
+  "path_key": "skills/solidping",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

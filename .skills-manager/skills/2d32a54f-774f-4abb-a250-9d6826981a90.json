@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2d32a54f-774f-4abb-a250-9d6826981a90",
+  "path": "skills/design-how-build-design-system",
+  "path_key": "skills/design-how-build-design-system",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

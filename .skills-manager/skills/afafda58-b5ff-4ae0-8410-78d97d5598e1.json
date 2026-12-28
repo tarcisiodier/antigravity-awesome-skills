@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "afafda58-b5ff-4ae0-8410-78d97d5598e1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/soroban-token-minter",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/soroban-token-minter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

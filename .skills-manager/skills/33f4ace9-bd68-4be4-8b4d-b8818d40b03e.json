@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "33f4ace9-bd68-4be4-8b4d-b8818d40b03e",
+  "path": "skills/azure-cosmos-rust",
+  "path_key": "skills/azure-cosmos-rust",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

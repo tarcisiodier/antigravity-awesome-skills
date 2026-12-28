@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "02b65a14-3d86-4a2a-bc2f-635888e6417b",
+  "path": "skills/find-matching-tenders",
+  "path_key": "skills/find-matching-tenders",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

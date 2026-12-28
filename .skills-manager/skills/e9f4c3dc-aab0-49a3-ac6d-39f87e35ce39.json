@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e9f4c3dc-aab0-49a3-ac6d-39f87e35ce39",
+  "path": "skills/bulletmind",
+  "path_key": "skills/bulletmind",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

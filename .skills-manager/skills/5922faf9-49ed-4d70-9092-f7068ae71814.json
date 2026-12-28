@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5922faf9-49ed-4d70-9092-f7068ae71814",
+  "path": "plugins/agentic-awesome-skills-claude/skills/slack-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/slack-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

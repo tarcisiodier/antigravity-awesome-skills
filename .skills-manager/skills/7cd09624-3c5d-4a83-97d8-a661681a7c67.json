@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7cd09624-3c5d-4a83-97d8-a661681a7c67",
+  "path": "skills/find-complementary-founders",
+  "path_key": "skills/find-complementary-founders",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

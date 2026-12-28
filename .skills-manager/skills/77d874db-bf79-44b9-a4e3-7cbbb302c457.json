@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "77d874db-bf79-44b9-a4e3-7cbbb302c457",
+  "path": "skills/bazel-build-optimization",
+  "path_key": "skills/bazel-build-optimization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a97654a4-aae2-4668-8d6e-776663d5ad0b",
+  "path": "plugins/agentic-awesome-skills/skills/deployment-validation-config-validate",
+  "path_key": "plugins/agentic-awesome-skills/skills/deployment-validation-config-validate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

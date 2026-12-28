@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ca458612-fc19-4d0f-b411-1a8f9375effd",
+  "path": "skills/pentest-commands",
+  "path_key": "skills/pentest-commands",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6ea7ad25-cbae-485d-9870-364d0b2a9ae1",
+  "path": "plugins/aasb-systems-programming/skills/memory-safety-patterns",
+  "path_key": "plugins/aasb-systems-programming/skills/memory-safety-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

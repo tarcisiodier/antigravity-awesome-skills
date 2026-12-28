@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "816260fc-bc9b-4bec-9654-12664808891a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/word-count-structure-checker",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/word-count-structure-checker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

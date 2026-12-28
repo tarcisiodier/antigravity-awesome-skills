@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "35731eb4-7f5b-4cdb-8731-ad24cb54e16e",
+  "path": "skills/web-artifacts-builder",
+  "path_key": "skills/web-artifacts-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

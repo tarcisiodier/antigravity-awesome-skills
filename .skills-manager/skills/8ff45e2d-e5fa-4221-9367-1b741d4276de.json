@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ff45e2d-e5fa-4221-9367-1b741d4276de",
+  "path": "skills/mailtrap-managing-contacts",
+  "path_key": "skills/mailtrap-managing-contacts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

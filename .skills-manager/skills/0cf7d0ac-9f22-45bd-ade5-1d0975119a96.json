@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0cf7d0ac-9f22-45bd-ade5-1d0975119a96",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ldraw-inspection-boards",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ldraw-inspection-boards",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

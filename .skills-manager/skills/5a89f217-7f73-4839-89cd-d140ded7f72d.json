@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5a89f217-7f73-4839-89cd-d140ded7f72d",
+  "path": "skills/same-idea-both-platforms",
+  "path_key": "skills/same-idea-both-platforms",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

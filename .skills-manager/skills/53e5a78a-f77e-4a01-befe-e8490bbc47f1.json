@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "53e5a78a-f77e-4a01-befe-e8490bbc47f1",
+  "path": "plugins/agentic-bundle-aas-accessibility-inclusive-ux/skills/wcag-audit-patterns",
+  "path_key": "plugins/agentic-bundle-aas-accessibility-inclusive-ux/skills/wcag-audit-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6c8bc070-be01-46bf-9341-0aeb6e851e7b",
+  "path": "skills/guest-posting-opportunity-finder",
+  "path_key": "skills/guest-posting-opportunity-finder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

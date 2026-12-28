@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2eaaac9f-80b5-4794-896d-3621fdb8b5c3",
+  "path": "skills/model-registry-governance",
+  "path_key": "skills/model-registry-governance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a9827bf0-cb43-4017-880c-84b2dc61084b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/interview-style-doc-building",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/interview-style-doc-building",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

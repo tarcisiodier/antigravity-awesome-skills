@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "da3925de-7f20-4b04-908e-88584b972c30",
+  "path": "plugins/agentic-awesome-skills-claude/skills/user-thoughts",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/user-thoughts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "31aaccf2-4334-47ec-9d7d-04f87a721f10",
+  "path": "skills/email-systems",
+  "path_key": "skills/email-systems",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

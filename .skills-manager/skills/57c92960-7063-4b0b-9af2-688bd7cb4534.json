@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "57c92960-7063-4b0b-9af2-688bd7cb4534",
+  "path": "skills/improve-animations",
+  "path_key": "skills/improve-animations",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

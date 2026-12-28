@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d813ae24-d337-4db0-a697-d0180984f723",
+  "path": "plugins/agentic-awesome-skills-claude/skills/whatsapp-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/whatsapp-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

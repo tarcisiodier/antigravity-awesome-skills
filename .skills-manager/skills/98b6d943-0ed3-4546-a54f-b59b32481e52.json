@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "98b6d943-0ed3-4546-a54f-b59b32481e52",
+  "path": "plugins/agentic-awesome-skills/skills/llm-caching",
+  "path_key": "plugins/agentic-awesome-skills/skills/llm-caching",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

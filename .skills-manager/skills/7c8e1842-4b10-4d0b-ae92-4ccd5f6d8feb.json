@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7c8e1842-4b10-4d0b-ae92-4ccd5f6d8feb",
+  "path": "plugins/agentic-awesome-skills/skills/monte-carlo-remediation",
+  "path_key": "plugins/agentic-awesome-skills/skills/monte-carlo-remediation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

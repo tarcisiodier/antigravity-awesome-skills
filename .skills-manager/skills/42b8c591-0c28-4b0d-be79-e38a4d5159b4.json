@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "42b8c591-0c28-4b0d-be79-e38a4d5159b4",
+  "path": "skills/aws-iam",
+  "path_key": "skills/aws-iam",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

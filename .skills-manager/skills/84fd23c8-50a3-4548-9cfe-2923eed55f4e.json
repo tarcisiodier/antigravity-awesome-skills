@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "84fd23c8-50a3-4548-9cfe-2923eed55f4e",
+  "path": "skills/pi-custom-model",
+  "path_key": "skills/pi-custom-model",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

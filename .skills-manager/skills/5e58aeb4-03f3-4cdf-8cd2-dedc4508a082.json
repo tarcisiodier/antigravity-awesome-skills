@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5e58aeb4-03f3-4cdf-8cd2-dedc4508a082",
+  "path": "skills/customer-psychographic-profiler",
+  "path_key": "skills/customer-psychographic-profiler",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

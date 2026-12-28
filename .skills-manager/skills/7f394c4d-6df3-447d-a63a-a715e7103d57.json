@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7f394c4d-6df3-447d-a63a-a715e7103d57",
+  "path": "plugins/agentic-awesome-skills/skills/dotlottie-bundle-validation",
+  "path_key": "plugins/agentic-awesome-skills/skills/dotlottie-bundle-validation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

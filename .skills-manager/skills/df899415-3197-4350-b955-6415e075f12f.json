@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "df899415-3197-4350-b955-6415e075f12f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ad-creative",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ad-creative",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

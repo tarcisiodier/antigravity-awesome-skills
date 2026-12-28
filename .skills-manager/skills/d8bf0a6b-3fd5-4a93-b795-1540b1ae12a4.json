@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d8bf0a6b-3fd5-4a93-b795-1540b1ae12a4",
+  "path": "skills/untangle-codebase",
+  "path_key": "skills/untangle-codebase",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

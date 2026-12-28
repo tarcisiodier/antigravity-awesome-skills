@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "52a31906-2bd9-4fb4-aec2-8a6f4b99fe06",
+  "path": "plugins/agentic-bundle-aas-qa-test-automation/skills/playwright-skill",
+  "path_key": "plugins/agentic-bundle-aas-qa-test-automation/skills/playwright-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

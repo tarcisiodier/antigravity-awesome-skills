@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ae576ec-e9a5-4bcd-bd53-ac796de1f30d",
+  "path": "skills/design-it/frutiger-aero",
+  "path_key": "skills/design-it/frutiger-aero",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

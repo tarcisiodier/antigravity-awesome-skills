@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "00d58d25-8f0e-4390-9c24-26dc1c10b4d0",
+  "path": "skills/cross-source-metric-reconciliation",
+  "path_key": "skills/cross-source-metric-reconciliation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

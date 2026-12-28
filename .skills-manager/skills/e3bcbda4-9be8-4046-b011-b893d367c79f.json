@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e3bcbda4-9be8-4046-b011-b893d367c79f",
+  "path": "skills/expo-ui-swift-ui",
+  "path_key": "skills/expo-ui-swift-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

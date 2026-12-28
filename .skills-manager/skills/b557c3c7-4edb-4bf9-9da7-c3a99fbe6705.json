@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b557c3c7-4edb-4bf9-9da7-c3a99fbe6705",
+  "path": "skills/auto-research",
+  "path_key": "skills/auto-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

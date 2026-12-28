@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b98020e7-0800-4e6b-8ee9-ab76feabb037",
+  "path": "plugins/agentic-awesome-skills/skills/survival-crafting",
+  "path_key": "plugins/agentic-awesome-skills/skills/survival-crafting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

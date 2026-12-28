@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8dcaf7c0-b0a4-4b32-8efc-4a894390a443",
+  "path": "skills/x-article-publisher-skill",
+  "path_key": "skills/x-article-publisher-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

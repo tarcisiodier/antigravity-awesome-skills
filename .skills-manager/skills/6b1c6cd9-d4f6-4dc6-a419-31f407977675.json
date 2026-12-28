@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6b1c6cd9-d4f6-4dc6-a419-31f407977675",
+  "path": "plugins/agentic-awesome-skills-claude/skills/enterprise-vpn-attack",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/enterprise-vpn-attack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

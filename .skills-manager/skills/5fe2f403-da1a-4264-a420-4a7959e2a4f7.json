@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5fe2f403-da1a-4264-a420-4a7959e2a4f7",
+  "path": "skills/mimikflow-hot-leads-rundown",
+  "path_key": "skills/mimikflow-hot-leads-rundown",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3846f33d-a1e7-48aa-88cf-3ab1dea52246",
+  "path": "plugins/agentic-awesome-skills/skills/generate-nanobanana",
+  "path_key": "plugins/agentic-awesome-skills/skills/generate-nanobanana",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

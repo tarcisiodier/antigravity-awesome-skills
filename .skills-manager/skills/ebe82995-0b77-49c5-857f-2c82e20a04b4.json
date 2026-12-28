@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ebe82995-0b77-49c5-857f-2c82e20a04b4",
+  "path": "skills/azure-mgmt-apicenter-py",
+  "path_key": "skills/azure-mgmt-apicenter-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

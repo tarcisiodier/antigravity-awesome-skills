@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "68923bae-0ee2-4ca9-b3a0-3c4904700832",
+  "path": "plugins/aasb-aas-ai-product-evaluation-ops/skills/ai-wrapper-product",
+  "path_key": "plugins/aasb-aas-ai-product-evaluation-ops/skills/ai-wrapper-product",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

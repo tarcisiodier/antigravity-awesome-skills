@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ad1eeeec-6a4c-4589-9415-3d57227cb579",
+  "path": "skills/rust-child-stdin-eof",
+  "path_key": "skills/rust-child-stdin-eof",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

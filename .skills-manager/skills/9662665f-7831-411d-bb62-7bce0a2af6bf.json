@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9662665f-7831-411d-bb62-7bce0a2af6bf",
+  "path": "plugins/agentic-awesome-skills/skills/godot-3d-essentials",
+  "path_key": "plugins/agentic-awesome-skills/skills/godot-3d-essentials",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

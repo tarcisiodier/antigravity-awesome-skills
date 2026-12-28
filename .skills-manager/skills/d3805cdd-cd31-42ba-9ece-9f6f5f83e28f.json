@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d3805cdd-cd31-42ba-9ece-9f6f5f83e28f",
+  "path": "plugins/agentic-awesome-skills/skills/food-database-query",
+  "path_key": "plugins/agentic-awesome-skills/skills/food-database-query",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5adb7392-0f2e-4e2f-a5ba-a076a6d69060",
+  "path": "plugins/aasb-aas-python-api-builder/skills/django-pro",
+  "path_key": "plugins/aasb-aas-python-api-builder/skills/django-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

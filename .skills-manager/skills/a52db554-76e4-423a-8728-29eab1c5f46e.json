@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a52db554-76e4-423a-8728-29eab1c5f46e",
+  "path": "skills/ai-video-pricing",
+  "path_key": "skills/ai-video-pricing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

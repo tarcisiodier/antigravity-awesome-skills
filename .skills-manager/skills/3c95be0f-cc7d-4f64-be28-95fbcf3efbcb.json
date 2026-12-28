@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3c95be0f-cc7d-4f64-be28-95fbcf3efbcb",
+  "path": "skills/reelcue",
+  "path_key": "skills/reelcue",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

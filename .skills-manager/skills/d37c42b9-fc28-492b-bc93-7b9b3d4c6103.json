@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d37c42b9-fc28-492b-bc93-7b9b3d4c6103",
+  "path": "plugins/agentic-awesome-skills/skills/cpp-pro",
+  "path_key": "plugins/agentic-awesome-skills/skills/cpp-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

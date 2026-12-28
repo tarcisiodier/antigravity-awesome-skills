@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f91a49dd-839a-44d7-9c40-cce68841e0b4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/permission-manager",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/permission-manager",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

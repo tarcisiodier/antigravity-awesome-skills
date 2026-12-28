@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "090b4f9d-4fcb-4c50-b9b6-11783aaa306c",
+  "path": "skills/warren-buffett",
+  "path_key": "skills/warren-buffett",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7eeb7dcf-4e98-4375-9024-b99de518b991",
+  "path": "skills/stellar-anchor-integration",
+  "path_key": "skills/stellar-anchor-integration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

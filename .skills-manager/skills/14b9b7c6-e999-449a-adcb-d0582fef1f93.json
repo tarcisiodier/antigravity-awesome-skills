@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "14b9b7c6-e999-449a-adcb-d0582fef1f93",
+  "path": "skills/istio-traffic-management",
+  "path_key": "skills/istio-traffic-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

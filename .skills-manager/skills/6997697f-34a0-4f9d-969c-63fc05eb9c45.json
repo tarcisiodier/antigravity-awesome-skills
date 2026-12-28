@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6997697f-34a0-4f9d-969c-63fc05eb9c45",
+  "path": "plugins/agentic-awesome-skills-claude/skills/web-scraper",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/web-scraper",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

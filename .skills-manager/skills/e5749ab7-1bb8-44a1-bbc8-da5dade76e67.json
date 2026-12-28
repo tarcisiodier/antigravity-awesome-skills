@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e5749ab7-1bb8-44a1-bbc8-da5dade76e67",
+  "path": "skills/odoo-security-rules",
+  "path_key": "skills/odoo-security-rules",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

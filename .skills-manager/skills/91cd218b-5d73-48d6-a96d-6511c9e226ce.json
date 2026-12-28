@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "91cd218b-5d73-48d6-a96d-6511c9e226ce",
+  "path": "plugins/agentic-awesome-skills/skills/api-security-best-practices",
+  "path_key": "plugins/agentic-awesome-skills/skills/api-security-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

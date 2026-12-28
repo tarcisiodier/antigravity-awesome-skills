@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5f32390b-e92f-4685-b455-757045aa718e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hunt-k8s",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hunt-k8s",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

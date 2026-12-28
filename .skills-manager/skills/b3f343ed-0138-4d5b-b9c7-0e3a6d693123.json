@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b3f343ed-0138-4d5b-b9c7-0e3a6d693123",
+  "path": "skills/blender-export-pipeline",
+  "path_key": "skills/blender-export-pipeline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

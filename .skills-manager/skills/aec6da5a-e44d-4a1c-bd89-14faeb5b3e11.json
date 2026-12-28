@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aec6da5a-e44d-4a1c-bd89-14faeb5b3e11",
+  "path": "plugins/aasb-aas-devops-cloud/skills/ci-cd-and-automation",
+  "path_key": "plugins/aasb-aas-devops-cloud/skills/ci-cd-and-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

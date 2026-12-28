@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e1aa61dc-acc7-4d7c-8ebb-177a9423d9dc",
+  "path": "plugins/aasb-aas-agent-mcp-builder/skills/ai-agents-architect",
+  "path_key": "plugins/aasb-aas-agent-mcp-builder/skills/ai-agents-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e7102169-eccd-45f1-8eb8-2e16c29ded3d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/activecampaign-automation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/activecampaign-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

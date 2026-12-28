@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "baa40099-3409-4995-9e38-4f101dd94ed2",
+  "path": "skills/inline-svg-fragment-ids",
+  "path_key": "skills/inline-svg-fragment-ids",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

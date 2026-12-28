@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "333b2404-d31e-4a8a-bd61-856bfcdf264d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/bagit-declaration-encoding-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/bagit-declaration-encoding-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

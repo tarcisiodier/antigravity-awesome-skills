@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a07f9fac-647a-4dd4-b681-6589ec3cb07b",
+  "path": "skills/takhrij",
+  "path_key": "skills/takhrij",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e033b721-0cf2-4a90-a11c-5841016f3c87",
+  "path": "plugins/agentic-awesome-skills-claude/skills/accint-frames",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/accint-frames",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

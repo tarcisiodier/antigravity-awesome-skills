@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f048d58f-1e25-4f28-a158-ffc061b352b4",
+  "path": "plugins/agentic-awesome-skills/skills/altorank",
+  "path_key": "plugins/agentic-awesome-skills/skills/altorank",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

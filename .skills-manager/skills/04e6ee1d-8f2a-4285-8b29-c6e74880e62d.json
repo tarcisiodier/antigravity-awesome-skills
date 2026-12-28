@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "04e6ee1d-8f2a-4285-8b29-c6e74880e62d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/little-canary",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/little-canary",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

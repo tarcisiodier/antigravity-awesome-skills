@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e96ac41-e909-40a2-b896-dec202916117",
+  "path": "plugins/agentic-awesome-skills/skills/rust-cargo-patch-resolution",
+  "path_key": "plugins/agentic-awesome-skills/skills/rust-cargo-patch-resolution",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

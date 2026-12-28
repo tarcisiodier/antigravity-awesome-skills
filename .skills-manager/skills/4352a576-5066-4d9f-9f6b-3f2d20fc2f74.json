@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4352a576-5066-4d9f-9f6b-3f2d20fc2f74",
+  "path": "plugins/agentic-awesome-skills/skills/hunt-fintech-graphql",
+  "path_key": "plugins/agentic-awesome-skills/skills/hunt-fintech-graphql",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

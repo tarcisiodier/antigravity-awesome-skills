@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "36cde065-e844-4c7a-a256-6af9284d7c5e",
+  "path": "skills/agent-qa-result-triage",
+  "path_key": "skills/agent-qa-result-triage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

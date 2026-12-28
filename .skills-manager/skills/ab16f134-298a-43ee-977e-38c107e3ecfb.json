@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ab16f134-298a-43ee-977e-38c107e3ecfb",
+  "path": "skills/error-diagnostics-smart-debug",
+  "path_key": "skills/error-diagnostics-smart-debug",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

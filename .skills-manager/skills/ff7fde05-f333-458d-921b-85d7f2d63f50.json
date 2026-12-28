@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ff7fde05-f333-458d-921b-85d7f2d63f50",
+  "path": "skills/ccc",
+  "path_key": "skills/ccc",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

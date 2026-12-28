@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7dd2f848-41a3-4edf-a04a-d55ce5f00048",
+  "path": "skills/dbos-golang",
+  "path_key": "skills/dbos-golang",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

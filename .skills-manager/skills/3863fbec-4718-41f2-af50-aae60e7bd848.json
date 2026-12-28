@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3863fbec-4718-41f2-af50-aae60e7bd848",
+  "path": "plugins/agentic-awesome-skills-claude/skills/http-precondition-order-testing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/http-precondition-order-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

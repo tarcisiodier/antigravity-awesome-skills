@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dac78e0f-fa41-4908-ab9f-cf24d1c4b071",
+  "path": "skills/vidmoat-editing",
+  "path_key": "skills/vidmoat-editing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

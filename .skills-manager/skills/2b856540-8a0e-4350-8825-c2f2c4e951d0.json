@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2b856540-8a0e-4350-8825-c2f2c4e951d0",
+  "path": "skills/azure-servicebus-dotnet",
+  "path_key": "skills/azure-servicebus-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

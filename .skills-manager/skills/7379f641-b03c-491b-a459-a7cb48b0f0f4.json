@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7379f641-b03c-491b-a459-a7cb48b0f0f4",
+  "path": "plugins/agentic-awesome-skills/skills/ios-build-and-test",
+  "path_key": "plugins/agentic-awesome-skills/skills/ios-build-and-test",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

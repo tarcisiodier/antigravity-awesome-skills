@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "97b82947-7ef5-4061-8606-9210fe2efacb",
+  "path": "skills/agent-squad/alex",
+  "path_key": "skills/agent-squad/alex",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

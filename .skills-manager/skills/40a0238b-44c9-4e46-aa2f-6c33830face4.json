@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "40a0238b-44c9-4e46-aa2f-6c33830face4",
+  "path": "skills/itil-expert",
+  "path_key": "skills/itil-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

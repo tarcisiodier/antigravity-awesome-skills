@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a1dbfaae-ac52-42c4-8e89-e0c8bf91d255",
+  "path": "skills/remotion-multimedia",
+  "path_key": "skills/remotion-multimedia",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

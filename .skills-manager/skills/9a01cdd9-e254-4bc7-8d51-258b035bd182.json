@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9a01cdd9-e254-4bc7-8d51-258b035bd182",
+  "path": "skills/talking-head",
+  "path_key": "skills/talking-head",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

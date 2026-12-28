@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8c2b7ed0-de13-4135-91ec-6e328829ef10",
+  "path": "skills/seo-cannibalization-detector",
+  "path_key": "skills/seo-cannibalization-detector",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

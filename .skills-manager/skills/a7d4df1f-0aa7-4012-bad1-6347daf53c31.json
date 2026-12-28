@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a7d4df1f-0aa7-4012-bad1-6347daf53c31",
+  "path": "plugins/agentic-awesome-skills-claude/skills/tdd-workflows-tdd-red",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/tdd-workflows-tdd-red",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

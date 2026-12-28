@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5d667936-ffa7-4503-ba08-e0de86c8ee55",
+  "path": "plugins/agentic-awesome-skills/skills/mobbin",
+  "path_key": "plugins/agentic-awesome-skills/skills/mobbin",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

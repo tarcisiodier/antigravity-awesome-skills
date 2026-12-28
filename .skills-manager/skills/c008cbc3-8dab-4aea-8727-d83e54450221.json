@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c008cbc3-8dab-4aea-8727-d83e54450221",
+  "path": "plugins/agentic-awesome-skills/skills/leiloeiro-edital",
+  "path_key": "plugins/agentic-awesome-skills/skills/leiloeiro-edital",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

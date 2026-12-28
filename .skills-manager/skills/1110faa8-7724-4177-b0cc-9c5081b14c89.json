@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1110faa8-7724-4177-b0cc-9c5081b14c89",
+  "path": "skills/n8n-multi-instance",
+  "path_key": "skills/n8n-multi-instance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

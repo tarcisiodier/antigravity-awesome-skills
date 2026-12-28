@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ea1e673d-ea52-4f7d-9e66-938003224ed2",
+  "path": "plugins/aasb-aas-ai-product-evaluation-ops/skills/agent-evaluation",
+  "path_key": "plugins/aasb-aas-ai-product-evaluation-ops/skills/agent-evaluation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

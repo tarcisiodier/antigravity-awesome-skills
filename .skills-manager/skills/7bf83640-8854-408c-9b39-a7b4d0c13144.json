@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7bf83640-8854-408c-9b39-a7b4d0c13144",
+  "path": "plugins/agentic-awesome-skills/skills/hugging-face-vision-trainer",
+  "path_key": "plugins/agentic-awesome-skills/skills/hugging-face-vision-trainer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

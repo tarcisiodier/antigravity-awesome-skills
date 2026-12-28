@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e81f48ed-ed0e-4afb-84d5-1bfd4752e6ca",
+  "path": "skills/roguelike",
+  "path_key": "skills/roguelike",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4448ef02-6bca-40f9-a224-e7fb2b300ffe",
+  "path": "skills/high-end-visual-design",
+  "path_key": "skills/high-end-visual-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

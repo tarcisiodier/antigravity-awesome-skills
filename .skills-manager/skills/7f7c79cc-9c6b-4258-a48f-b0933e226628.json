@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7f7c79cc-9c6b-4258-a48f-b0933e226628",
+  "path": "plugins/agentic-awesome-skills/skills/sales-enablement",
+  "path_key": "plugins/agentic-awesome-skills/skills/sales-enablement",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

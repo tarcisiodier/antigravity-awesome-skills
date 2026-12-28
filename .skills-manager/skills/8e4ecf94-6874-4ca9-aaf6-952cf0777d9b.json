@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8e4ecf94-6874-4ca9-aaf6-952cf0777d9b",
+  "path": "skills/domain-driven-design",
+  "path_key": "skills/domain-driven-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

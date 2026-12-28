@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ff3e5d76-60cc-4918-8e39-765e8c174f1f",
+  "path": "skills/monte-carlo-remediation",
+  "path_key": "skills/monte-carlo-remediation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

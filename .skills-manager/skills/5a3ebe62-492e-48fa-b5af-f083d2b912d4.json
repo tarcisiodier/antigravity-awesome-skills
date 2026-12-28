@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5a3ebe62-492e-48fa-b5af-f083d2b912d4",
+  "path": "plugins/agentic-awesome-skills-claude/skills/langgraph",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/langgraph",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

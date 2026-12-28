@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bdb3794e-0476-47a1-90dc-173c640f0f3a",
+  "path": "plugins/agentic-bundle-aas-marketing-seo-growth/skills/analytics-tracking",
+  "path_key": "plugins/agentic-bundle-aas-marketing-seo-growth/skills/analytics-tracking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

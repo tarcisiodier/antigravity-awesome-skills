@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f7d8d434-e98d-47f4-a139-4fbf4e858ad2",
+  "path": "skills/risk-manager",
+  "path_key": "skills/risk-manager",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

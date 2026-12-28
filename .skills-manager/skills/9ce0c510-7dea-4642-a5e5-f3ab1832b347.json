@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9ce0c510-7dea-4642-a5e5-f3ab1832b347",
+  "path": "plugins/agentic-awesome-skills/skills/culture-retention",
+  "path_key": "plugins/agentic-awesome-skills/skills/culture-retention",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

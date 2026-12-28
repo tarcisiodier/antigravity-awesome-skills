@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "86a5d56f-1761-44a0-8e7d-a10c7273a2cb",
+  "path": "skills/procedural-gen",
+  "path_key": "skills/procedural-gen",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

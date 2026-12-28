@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8fefe6b9-4e9c-4f42-8a68-18dfefa9776d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/repo-maintainer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/repo-maintainer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

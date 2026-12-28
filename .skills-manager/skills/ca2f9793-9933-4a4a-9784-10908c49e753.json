@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ca2f9793-9933-4a4a-9784-10908c49e753",
+  "path": "skills/attendance",
+  "path_key": "skills/attendance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

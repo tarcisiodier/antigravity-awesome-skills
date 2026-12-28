@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6daa4abd-4e4b-458c-aaa2-05403bbb04f1",
+  "path": "skills/azure-networking",
+  "path_key": "skills/azure-networking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

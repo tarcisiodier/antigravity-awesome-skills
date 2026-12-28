@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3c231f46-804d-4fe0-8b73-cef0372416d4",
+  "path": "plugins/agentic-awesome-skills/skills/ldraw-buildings",
+  "path_key": "plugins/agentic-awesome-skills/skills/ldraw-buildings",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

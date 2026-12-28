@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2d173569-10b5-4a09-8515-ce5344047ae4",
+  "path": "skills/review-animations",
+  "path_key": "skills/review-animations",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

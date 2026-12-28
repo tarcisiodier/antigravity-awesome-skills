@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d79d9fff-a5ab-4fab-9e96-1dab4036146e",
+  "path": "skills/ui-ux-designer",
+  "path_key": "skills/ui-ux-designer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

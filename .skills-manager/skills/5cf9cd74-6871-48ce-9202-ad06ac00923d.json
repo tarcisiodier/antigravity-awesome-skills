@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5cf9cd74-6871-48ce-9202-ad06ac00923d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/dev-session",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/dev-session",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

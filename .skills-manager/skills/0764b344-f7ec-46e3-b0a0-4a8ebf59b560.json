@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0764b344-f7ec-46e3-b0a0-4a8ebf59b560",
+  "path": "skills/apify-brand-reputation-monitoring",
+  "path_key": "skills/apify-brand-reputation-monitoring",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

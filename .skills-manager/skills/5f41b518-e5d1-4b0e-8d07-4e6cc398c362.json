@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5f41b518-e5d1-4b0e-8d07-4e6cc398c362",
+  "path": "skills/gha-security-review",
+  "path_key": "skills/gha-security-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f76df3e2-1845-41e9-9d5f-1b13d3491d40",
+  "path": "skills/yann-lecun-tecnico",
+  "path_key": "skills/yann-lecun-tecnico",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d15ce7a1-bfce-4e07-8dec-d81851612d14",
+  "path": "plugins/aasb-design-studio/skills/ui-review",
+  "path_key": "plugins/aasb-design-studio/skills/ui-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

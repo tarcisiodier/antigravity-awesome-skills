@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "30f3f0ef-721d-43ce-82a8-4cd2b4412fec",
+  "path": "plugins/aasb-aas-ai-product-evaluation-ops/skills/kpi-dashboard-design",
+  "path_key": "plugins/aasb-aas-ai-product-evaluation-ops/skills/kpi-dashboard-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

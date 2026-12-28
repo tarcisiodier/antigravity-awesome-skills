@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "567461e9-40b8-4644-8c54-0f8b99ac89a5",
+  "path": "plugins/agentic-awesome-skills/skills/markstream-react",
+  "path_key": "plugins/agentic-awesome-skills/skills/markstream-react",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

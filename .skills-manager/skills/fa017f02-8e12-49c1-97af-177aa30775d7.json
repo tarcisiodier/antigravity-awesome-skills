@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fa017f02-8e12-49c1-97af-177aa30775d7",
+  "path": "plugins/agentic-awesome-skills-claude/skills/sred-project-organizer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/sred-project-organizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

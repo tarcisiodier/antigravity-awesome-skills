@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef21cfb8-e4d4-4053-9739-74e1ae02d7b5",
+  "path": "plugins/agentic-bundle-aas-secure-app-builder/skills/cc-skill-security-review",
+  "path_key": "plugins/agentic-bundle-aas-secure-app-builder/skills/cc-skill-security-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

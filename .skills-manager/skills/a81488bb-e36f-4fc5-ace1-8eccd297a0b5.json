@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a81488bb-e36f-4fc5-ace1-8eccd297a0b5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/poster-design-studio",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/poster-design-studio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

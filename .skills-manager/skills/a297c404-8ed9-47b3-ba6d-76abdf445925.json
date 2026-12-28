@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a297c404-8ed9-47b3-ba6d-76abdf445925",
+  "path": "skills/gmail-privacy-shield",
+  "path_key": "skills/gmail-privacy-shield",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

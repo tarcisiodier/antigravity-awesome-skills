@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d57ccea3-95bd-4446-a6f0-1fa2afcb3c78",
+  "path": "skills/http-content-digest-verification",
+  "path_key": "skills/http-content-digest-verification",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dd5050c5-e835-4ebe-a838-6e2712490841",
+  "path": "skills/opentype-sfnt-table-checksum-audit",
+  "path_key": "skills/opentype-sfnt-table-checksum-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b536522c-ed92-492a-bfa6-bf3cbc86a506",
+  "path": "skills/okr-system",
+  "path_key": "skills/okr-system",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

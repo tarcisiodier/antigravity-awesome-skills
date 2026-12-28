@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "327113c5-af51-4203-a64e-02000f3f6075",
+  "path": "plugins/aasb-aas-devops-cloud/skills/azure-monitor-opentelemetry-ts",
+  "path_key": "plugins/aasb-aas-devops-cloud/skills/azure-monitor-opentelemetry-ts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

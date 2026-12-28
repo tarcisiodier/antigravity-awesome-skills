@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b74ebe67-e933-4ebe-bef5-1bd0a747195a",
+  "path": "skills/langchain-architecture",
+  "path_key": "skills/langchain-architecture",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

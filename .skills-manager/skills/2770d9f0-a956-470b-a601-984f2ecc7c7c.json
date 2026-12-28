@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2770d9f0-a956-470b-a601-984f2ecc7c7c",
+  "path": "plugins/aasb-aas-api-platform-builder/skills/backend-architect",
+  "path_key": "plugins/aasb-aas-api-platform-builder/skills/backend-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

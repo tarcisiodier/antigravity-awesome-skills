@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "15eaf4eb-6a34-4b51-af8c-b6db2ea20cb8",
+  "path": "plugins/agentic-awesome-skills-claude/skills/angular-state-management",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/angular-state-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

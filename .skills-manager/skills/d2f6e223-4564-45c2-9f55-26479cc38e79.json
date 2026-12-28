@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d2f6e223-4564-45c2-9f55-26479cc38e79",
+  "path": "skills/vibe-code-auditor",
+  "path_key": "skills/vibe-code-auditor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

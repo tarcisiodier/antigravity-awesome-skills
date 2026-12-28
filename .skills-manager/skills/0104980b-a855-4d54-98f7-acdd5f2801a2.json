@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0104980b-a855-4d54-98f7-acdd5f2801a2",
+  "path": "plugins/agentic-awesome-skills-claude/skills/nexrad-product-access",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/nexrad-product-access",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

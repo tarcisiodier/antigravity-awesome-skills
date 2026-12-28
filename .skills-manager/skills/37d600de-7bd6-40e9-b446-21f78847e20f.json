@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "37d600de-7bd6-40e9-b446-21f78847e20f",
+  "path": "plugins/aasb-aas-security-engineer/skills/vulnerability-scanner",
+  "path_key": "plugins/aasb-aas-security-engineer/skills/vulnerability-scanner",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

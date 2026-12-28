@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f5b5043d-56e8-4f42-ad84-c27b5d80fadb",
+  "path": "skills/oci-image-platform-audit",
+  "path_key": "skills/oci-image-platform-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

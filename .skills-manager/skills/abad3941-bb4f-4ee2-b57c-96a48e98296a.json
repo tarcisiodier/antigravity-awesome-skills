@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "abad3941-bb4f-4ee2-b57c-96a48e98296a",
+  "path": "skills/distribute-skill-to-all-agents",
+  "path_key": "skills/distribute-skill-to-all-agents",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

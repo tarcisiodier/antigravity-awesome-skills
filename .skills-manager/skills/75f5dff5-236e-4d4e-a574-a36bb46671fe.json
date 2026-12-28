@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "75f5dff5-236e-4d4e-a574-a36bb46671fe",
+  "path": "plugins/agentic-awesome-skills-claude/skills/neon-ai-gateway",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/neon-ai-gateway",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

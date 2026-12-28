@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "49c5ee5f-d42b-44bd-9164-78958e5dc8a7",
+  "path": "skills/sharp-edges",
+  "path_key": "skills/sharp-edges",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

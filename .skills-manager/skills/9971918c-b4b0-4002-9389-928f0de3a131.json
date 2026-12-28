@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9971918c-b4b0-4002-9389-928f0de3a131",
+  "path": "plugins/agentic-awesome-skills/skills/azure-resource-manager-postgresql-dotnet",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-resource-manager-postgresql-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

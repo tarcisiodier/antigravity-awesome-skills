@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4b98cb0e-47af-4657-bd40-54f09f143347",
+  "path": "plugins/aasb-aas-accessibility-inclusive-ux/skills/wcag-audit-patterns",
+  "path_key": "plugins/aasb-aas-accessibility-inclusive-ux/skills/wcag-audit-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

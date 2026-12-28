@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7ae44823-8cdf-4136-849a-bfde05adc831",
+  "path": "skills/context-window-management",
+  "path_key": "skills/context-window-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

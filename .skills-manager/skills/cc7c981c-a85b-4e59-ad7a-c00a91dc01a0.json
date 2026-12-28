@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cc7c981c-a85b-4e59-ad7a-c00a91dc01a0",
+  "path": "skills/darkmoon-pentest",
+  "path_key": "skills/darkmoon-pentest",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

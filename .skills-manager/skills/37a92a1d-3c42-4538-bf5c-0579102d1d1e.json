@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "37a92a1d-3c42-4538-bf5c-0579102d1d1e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/chartquery-mcp",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/chartquery-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a4659832-0352-4579-926f-362f6e23cc21",
+  "path": "plugins/agentic-awesome-skills-claude/skills/fal-image-edit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/fal-image-edit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

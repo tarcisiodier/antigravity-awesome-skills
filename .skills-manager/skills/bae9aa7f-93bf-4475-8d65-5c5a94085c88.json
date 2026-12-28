@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bae9aa7f-93bf-4475-8d65-5c5a94085c88",
+  "path": "skills/threat-mitigation-mapping",
+  "path_key": "skills/threat-mitigation-mapping",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

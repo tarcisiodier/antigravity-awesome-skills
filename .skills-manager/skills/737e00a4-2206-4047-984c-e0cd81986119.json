@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "737e00a4-2206-4047-984c-e0cd81986119",
+  "path": "plugins/agentic-awesome-skills/skills/daily-news-report",
+  "path_key": "plugins/agentic-awesome-skills/skills/daily-news-report",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

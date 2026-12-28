@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1965a6be-910a-4059-94ee-2cdfff9af1e5",
+  "path": "skills/ui-setup",
+  "path_key": "skills/ui-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

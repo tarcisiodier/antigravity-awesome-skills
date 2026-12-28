@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a8c28299-dc15-4ade-bdb8-f79f2f0881b6",
+  "path": "skills/riglint",
+  "path_key": "skills/riglint",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

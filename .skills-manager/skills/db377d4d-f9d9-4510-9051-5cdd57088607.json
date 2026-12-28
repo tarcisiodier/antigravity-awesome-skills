@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "db377d4d-f9d9-4510-9051-5cdd57088607",
+  "path": "plugins/agentic-awesome-skills/skills/super-code/bash",
+  "path_key": "plugins/agentic-awesome-skills/skills/super-code/bash",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

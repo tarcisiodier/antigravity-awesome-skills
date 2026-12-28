@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9c112ee0-e1ed-4fff-8c97-51ff653b89fd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/terraform-specialist",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/terraform-specialist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

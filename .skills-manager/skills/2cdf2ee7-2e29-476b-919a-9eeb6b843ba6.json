@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2cdf2ee7-2e29-476b-919a-9eeb6b843ba6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/segment-cdp",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/segment-cdp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

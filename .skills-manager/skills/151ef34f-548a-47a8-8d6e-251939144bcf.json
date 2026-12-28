@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "151ef34f-548a-47a8-8d6e-251939144bcf",
+  "path": "plugins/agentic-awesome-skills-claude/skills/opentimelineio-edit-range-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/opentimelineio-edit-range-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

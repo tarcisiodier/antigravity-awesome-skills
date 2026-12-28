@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "435afa87-4b41-48fd-be7b-7cee0d55f57f",
+  "path": "skills/apify-tiktok-scraper",
+  "path_key": "skills/apify-tiktok-scraper",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

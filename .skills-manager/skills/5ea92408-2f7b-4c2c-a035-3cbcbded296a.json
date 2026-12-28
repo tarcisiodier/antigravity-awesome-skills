@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5ea92408-2f7b-4c2c-a035-3cbcbded296a",
+  "path": "plugins/agentic-awesome-skills/skills/chatcut-video-editor",
+  "path_key": "plugins/agentic-awesome-skills/skills/chatcut-video-editor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

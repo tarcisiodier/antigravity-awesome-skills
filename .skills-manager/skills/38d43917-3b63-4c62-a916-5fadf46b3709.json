@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "38d43917-3b63-4c62-a916-5fadf46b3709",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hunt-tls-network",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hunt-tls-network",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

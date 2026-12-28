@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3e98c2cc-e577-48b4-854d-7599ffb0a5e0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/bagit-tagmanifest-coverage-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/bagit-tagmanifest-coverage-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

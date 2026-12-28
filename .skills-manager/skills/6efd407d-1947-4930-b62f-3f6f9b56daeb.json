@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6efd407d-1947-4930-b62f-3f6f9b56daeb",
+  "path": "skills/pi-delegate",
+  "path_key": "skills/pi-delegate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b961fb06-a3fb-4eb4-b52a-b1b480e65e71",
+  "path": "plugins/agentic-awesome-skills-claude/skills/geopackage-extension-registration-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/geopackage-extension-registration-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

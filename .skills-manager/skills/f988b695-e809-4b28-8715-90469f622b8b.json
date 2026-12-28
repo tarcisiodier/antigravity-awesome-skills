@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f988b695-e809-4b28-8715-90469f622b8b",
+  "path": "plugins/aasb-indie-game-dev/skills/game-audio",
+  "path_key": "plugins/aasb-indie-game-dev/skills/game-audio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

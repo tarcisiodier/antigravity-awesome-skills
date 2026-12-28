@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1674a5ec-81ab-45e1-bc64-d3a44b3d0509",
+  "path": "skills/embedding-strategies",
+  "path_key": "skills/embedding-strategies",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

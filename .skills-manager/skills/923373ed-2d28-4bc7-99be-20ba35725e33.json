@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "923373ed-2d28-4bc7-99be-20ba35725e33",
+  "path": "skills/lumify-odds",
+  "path_key": "skills/lumify-odds",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

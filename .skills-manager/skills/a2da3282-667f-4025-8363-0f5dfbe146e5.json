@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a2da3282-667f-4025-8363-0f5dfbe146e5",
+  "path": "skills/kling-ai-generate-audio",
+  "path_key": "skills/kling-ai-generate-audio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

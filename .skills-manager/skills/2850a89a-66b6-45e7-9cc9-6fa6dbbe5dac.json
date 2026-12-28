@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2850a89a-66b6-45e7-9cc9-6fa6dbbe5dac",
+  "path": "skills/make-automation",
+  "path_key": "skills/make-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

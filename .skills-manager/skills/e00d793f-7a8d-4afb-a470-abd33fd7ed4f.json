@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e00d793f-7a8d-4afb-a470-abd33fd7ed4f",
+  "path": "plugins/agentic-awesome-skills/skills/makepad-event-action",
+  "path_key": "plugins/agentic-awesome-skills/skills/makepad-event-action",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

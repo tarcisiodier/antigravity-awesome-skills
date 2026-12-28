@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e29d04b-ed5d-4798-a60c-a1266bfdc17b",
+  "path": "plugins/agentic-awesome-skills/skills/azure-monitor-ingestion-py",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-monitor-ingestion-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1fb74a5f-2b4b-4985-914c-50925a1bb5f0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/azure-ai-contentsafety-java",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/azure-ai-contentsafety-java",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

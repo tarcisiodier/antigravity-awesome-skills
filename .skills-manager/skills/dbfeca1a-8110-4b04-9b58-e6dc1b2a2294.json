@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dbfeca1a-8110-4b04-9b58-e6dc1b2a2294",
+  "path": "skills/design-it/dark-mode",
+  "path_key": "skills/design-it/dark-mode",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

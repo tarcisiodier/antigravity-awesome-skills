@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d957f360-5cb7-4cc1-ba11-8c6b108aec87",
+  "path": "skills/message-link-rendering",
+  "path_key": "skills/message-link-rendering",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

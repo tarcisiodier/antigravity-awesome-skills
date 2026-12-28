@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b27a17ad-6d68-4cef-9097-80e7a498595a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-psx-horror-style",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-psx-horror-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "09eb1f54-f2e8-4853-aba9-c79a680884cb",
+  "path": "skills/product-marketing",
+  "path_key": "skills/product-marketing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

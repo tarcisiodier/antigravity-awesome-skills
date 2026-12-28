@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "08a3f078-5439-49b8-82bd-f7ad42280001",
+  "path": "skills/monte-carlo-performance-diagnosis",
+  "path_key": "skills/monte-carlo-performance-diagnosis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

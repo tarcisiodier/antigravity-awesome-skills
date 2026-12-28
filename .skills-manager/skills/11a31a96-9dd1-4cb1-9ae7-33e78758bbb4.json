@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "11a31a96-9dd1-4cb1-9ae7-33e78758bbb4",
+  "path": "skills/dotnet-backend-patterns",
+  "path_key": "skills/dotnet-backend-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

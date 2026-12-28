@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ed2ba5f3-7881-42c4-b451-f1d25d5425a1",
+  "path": "skills/wiki-yylo",
+  "path_key": "skills/wiki-yylo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

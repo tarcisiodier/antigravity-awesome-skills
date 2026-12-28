@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b6861975-7d9e-4ea8-91fb-f791a2032d98",
+  "path": "skills/idea-evaluator/idea-evaluator-con",
+  "path_key": "skills/idea-evaluator/idea-evaluator-con",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

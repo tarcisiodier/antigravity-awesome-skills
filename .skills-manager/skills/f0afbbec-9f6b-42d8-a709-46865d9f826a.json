@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f0afbbec-9f6b-42d8-a709-46865d9f826a",
+  "path": "plugins/agentic-awesome-skills/skills/cmux",
+  "path_key": "plugins/agentic-awesome-skills/skills/cmux",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

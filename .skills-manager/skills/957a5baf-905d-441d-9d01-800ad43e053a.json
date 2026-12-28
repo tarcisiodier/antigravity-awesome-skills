@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "957a5baf-905d-441d-9d01-800ad43e053a",
+  "path": "plugins/agentic-awesome-skills/skills/python-sqlite-batch-returning",
+  "path_key": "plugins/agentic-awesome-skills/skills/python-sqlite-batch-returning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

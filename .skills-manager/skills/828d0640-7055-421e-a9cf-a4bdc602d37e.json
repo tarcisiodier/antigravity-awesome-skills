@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "828d0640-7055-421e-a9cf-a4bdc602d37e",
+  "path": "skills/emblemai-crypto-wallet",
+  "path_key": "skills/emblemai-crypto-wallet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8d471c00-3cf4-4a9d-8e2a-4dfa2c60894f",
+  "path": "plugins/agentic-awesome-skills/skills/bagit-payload-oxum-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/bagit-payload-oxum-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

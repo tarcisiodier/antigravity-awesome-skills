@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e520f3a4-a0e2-465c-8f2f-aeeac2d623c9",
+  "path": "skills/terraform-gcp",
+  "path_key": "skills/terraform-gcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

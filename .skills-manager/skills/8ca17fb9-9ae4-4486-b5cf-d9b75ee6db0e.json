@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ca17fb9-9ae4-4486-b5cf-d9b75ee6db0e",
+  "path": "skills/diary",
+  "path_key": "skills/diary",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

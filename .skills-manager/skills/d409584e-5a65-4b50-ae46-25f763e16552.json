@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d409584e-5a65-4b50-ae46-25f763e16552",
+  "path": "plugins/agentic-awesome-skills/skills/pentest-tools",
+  "path_key": "plugins/agentic-awesome-skills/skills/pentest-tools",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

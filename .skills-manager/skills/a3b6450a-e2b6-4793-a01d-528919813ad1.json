@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a3b6450a-e2b6-4793-a01d-528919813ad1",
+  "path": "skills/oss-hunter",
+  "path_key": "skills/oss-hunter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

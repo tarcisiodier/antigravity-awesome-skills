@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b699fdd2-13bd-4f0d-a5a1-6d9105550141",
+  "path": "plugins/agentic-awesome-skills/skills/byagent",
+  "path_key": "plugins/agentic-awesome-skills/skills/byagent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

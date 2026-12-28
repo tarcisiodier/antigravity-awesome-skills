@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7416db1e-4ba3-474d-b57d-2b0b6c039464",
+  "path": "skills/framework-migration-deps-upgrade",
+  "path_key": "skills/framework-migration-deps-upgrade",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "934208c9-181f-4d75-a6b1-ce6e49e8b39f",
+  "path": "plugins/agentic-awesome-skills/skills/vmware-vcenter-attack",
+  "path_key": "plugins/agentic-awesome-skills/skills/vmware-vcenter-attack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "771dc5ac-9309-4e47-8fd6-b4b52379e502",
+  "path": "plugins/aasb-aas-secure-app-builder/skills/secrets-management",
+  "path_key": "plugins/aasb-aas-secure-app-builder/skills/secrets-management",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0b4e73a2-5ea7-46bb-aa29-790a243fbca2",
+  "path": "skills/ai-agent-security",
+  "path_key": "skills/ai-agent-security",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

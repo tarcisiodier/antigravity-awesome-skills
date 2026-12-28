@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "51640467-4d25-483c-946c-25973fd1ce4b",
+  "path": "skills/workflow-orchestration-patterns",
+  "path_key": "skills/workflow-orchestration-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

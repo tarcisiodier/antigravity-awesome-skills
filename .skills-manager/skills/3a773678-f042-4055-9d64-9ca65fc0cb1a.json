@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3a773678-f042-4055-9d64-9ca65fc0cb1a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/scrapely-scrape",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/scrapely-scrape",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "66d87c51-2046-4e38-b964-d4955980a8bb",
+  "path": "plugins/agentic-awesome-skills/skills/hig-technologies",
+  "path_key": "plugins/agentic-awesome-skills/skills/hig-technologies",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

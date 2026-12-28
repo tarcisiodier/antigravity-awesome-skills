@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "165603b2-9885-40ed-9a77-0504339c2e52",
+  "path": "skills/marketing-plan",
+  "path_key": "skills/marketing-plan",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

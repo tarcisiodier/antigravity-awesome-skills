@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1c1ea7a7-e744-4316-b013-7e0dd1986ca7",
+  "path": "skills/go-in-depth",
+  "path_key": "skills/go-in-depth",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

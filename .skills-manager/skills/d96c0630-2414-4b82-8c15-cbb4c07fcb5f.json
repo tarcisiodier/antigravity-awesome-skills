@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d96c0630-2414-4b82-8c15-cbb4c07fcb5f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/odoo-inventory-optimizer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/odoo-inventory-optimizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

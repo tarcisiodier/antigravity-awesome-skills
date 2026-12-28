@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ed06d1a5-8a05-4e83-82e5-606196fa3ea7",
+  "path": "skills/react-modernization",
+  "path_key": "skills/react-modernization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

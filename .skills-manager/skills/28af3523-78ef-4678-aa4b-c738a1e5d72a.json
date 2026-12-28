@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "28af3523-78ef-4678-aa4b-c738a1e5d72a",
+  "path": "plugins/aasb-commerce-payments/skills/twilio-communications",
+  "path_key": "plugins/aasb-commerce-payments/skills/twilio-communications",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

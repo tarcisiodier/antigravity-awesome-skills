@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b726fa87-08e9-49f2-8832-22303ad2e111",
+  "path": "plugins/agentic-awesome-skills/skills/chord-token-safety-check",
+  "path_key": "plugins/agentic-awesome-skills/skills/chord-token-safety-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

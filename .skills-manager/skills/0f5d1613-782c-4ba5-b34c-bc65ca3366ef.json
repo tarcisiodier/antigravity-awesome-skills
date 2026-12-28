@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0f5d1613-782c-4ba5-b34c-bc65ca3366ef",
+  "path": "plugins/agentic-awesome-skills/skills/internal-comms-community",
+  "path_key": "plugins/agentic-awesome-skills/skills/internal-comms-community",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

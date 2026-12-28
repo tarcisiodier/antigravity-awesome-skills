@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7370bc40-42db-45d7-bb27-2f06dee23f31",
+  "path": "plugins/agentic-awesome-skills/skills/algorithmic-art",
+  "path_key": "plugins/agentic-awesome-skills/skills/algorithmic-art",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2fffa65e-8452-4e84-985d-d0d047e7b6f7",
+  "path": "skills/opentelemetry",
+  "path_key": "skills/opentelemetry",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "701290f9-296c-4115-a1d0-ea2d3fedcc54",
+  "path": "skills/opentype-sfnt-table-directory-audit",
+  "path_key": "skills/opentype-sfnt-table-directory-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

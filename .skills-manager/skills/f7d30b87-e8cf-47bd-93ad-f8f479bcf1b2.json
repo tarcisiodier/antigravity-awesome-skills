@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f7d30b87-e8cf-47bd-93ad-f8f479bcf1b2",
+  "path": "plugins/agentic-awesome-skills/skills/leiloeiro-avaliacao",
+  "path_key": "plugins/agentic-awesome-skills/skills/leiloeiro-avaliacao",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

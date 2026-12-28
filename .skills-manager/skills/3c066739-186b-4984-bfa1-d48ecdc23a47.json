@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3c066739-186b-4984-bfa1-d48ecdc23a47",
+  "path": "plugins/agentic-awesome-skills-claude/skills/after-effects",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/after-effects",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

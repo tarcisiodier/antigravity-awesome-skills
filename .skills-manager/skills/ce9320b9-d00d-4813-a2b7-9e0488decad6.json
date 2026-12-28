@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ce9320b9-d00d-4813-a2b7-9e0488decad6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/http-vary-variant-selection-testing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/http-vary-variant-selection-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

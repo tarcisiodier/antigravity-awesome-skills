@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f39458cf-e52a-42dc-b7c2-30ca4bbcb7a1",
+  "path": "skills/openclaw-security-hardening",
+  "path_key": "skills/openclaw-security-hardening",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

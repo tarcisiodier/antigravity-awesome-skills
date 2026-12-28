@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7d755a7a-18b4-48dc-8b77-0a0b3238bb86",
+  "path": "plugins/agentic-awesome-skills/skills/expo-ui",
+  "path_key": "plugins/agentic-awesome-skills/skills/expo-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

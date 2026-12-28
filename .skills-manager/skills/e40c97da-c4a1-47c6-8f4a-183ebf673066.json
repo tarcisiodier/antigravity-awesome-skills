@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e40c97da-c4a1-47c6-8f4a-183ebf673066",
+  "path": "plugins/agentic-awesome-skills/skills/open-dynamic-workflows",
+  "path_key": "plugins/agentic-awesome-skills/skills/open-dynamic-workflows",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

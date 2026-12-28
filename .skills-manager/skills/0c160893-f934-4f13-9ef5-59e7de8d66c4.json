@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0c160893-f934-4f13-9ef5-59e7de8d66c4",
+  "path": "plugins/agentic-awesome-skills/skills/open-source-marketing",
+  "path_key": "plugins/agentic-awesome-skills/skills/open-source-marketing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

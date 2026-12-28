@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4f3fe703-7d48-4982-be32-9ccae7aceb1a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/title-meta-length-counter",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/title-meta-length-counter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

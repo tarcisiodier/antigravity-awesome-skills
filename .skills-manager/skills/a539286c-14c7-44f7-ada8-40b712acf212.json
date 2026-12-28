@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a539286c-14c7-44f7-ada8-40b712acf212",
+  "path": "plugins/agentic-bundle-commerce-payments/skills/api-integration",
+  "path_key": "plugins/agentic-bundle-commerce-payments/skills/api-integration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

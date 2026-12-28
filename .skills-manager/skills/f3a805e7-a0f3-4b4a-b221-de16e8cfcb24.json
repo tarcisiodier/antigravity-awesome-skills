@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f3a805e7-a0f3-4b4a-b221-de16e8cfcb24",
+  "path": "skills/supply-chain-risk-auditor",
+  "path_key": "skills/supply-chain-risk-auditor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

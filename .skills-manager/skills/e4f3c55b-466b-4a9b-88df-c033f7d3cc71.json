@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e4f3c55b-466b-4a9b-88df-c033f7d3cc71",
+  "path": "skills/scroll-film",
+  "path_key": "skills/scroll-film",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ebdcea4a-de40-442b-bcd2-4e350a434f48",
+  "path": "plugins/agentic-awesome-skills/skills/deterministic-design",
+  "path_key": "plugins/agentic-awesome-skills/skills/deterministic-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

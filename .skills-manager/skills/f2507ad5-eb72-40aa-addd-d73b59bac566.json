@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f2507ad5-eb72-40aa-addd-d73b59bac566",
+  "path": "plugins/agentic-awesome-skills/skills/vitest-skill",
+  "path_key": "plugins/agentic-awesome-skills/skills/vitest-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

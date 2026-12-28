@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0bf145cd-8d0f-4e25-9219-3dc2e622481c",
+  "path": "skills/twilio-communications",
+  "path_key": "skills/twilio-communications",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

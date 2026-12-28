@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "034b1649-557a-4080-bdc6-6f481f952fd7",
+  "path": "skills/mac-api-connection-diagnostics",
+  "path_key": "skills/mac-api-connection-diagnostics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

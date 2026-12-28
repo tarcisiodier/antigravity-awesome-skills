@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "548984ec-3c4e-4a49-96dd-1cd1036cfb08",
+  "path": "skills/dev-session",
+  "path_key": "skills/dev-session",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

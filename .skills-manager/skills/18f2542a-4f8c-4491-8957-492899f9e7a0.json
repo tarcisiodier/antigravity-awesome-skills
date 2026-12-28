@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "18f2542a-4f8c-4491-8957-492899f9e7a0",
+  "path": "plugins/agentic-bundle-aas-saas-launch-revenue/skills/launch-strategy",
+  "path_key": "plugins/agentic-bundle-aas-saas-launch-revenue/skills/launch-strategy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

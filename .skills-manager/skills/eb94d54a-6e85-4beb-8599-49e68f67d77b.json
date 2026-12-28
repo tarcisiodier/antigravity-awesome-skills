@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eb94d54a-6e85-4beb-8599-49e68f67d77b",
+  "path": "plugins/aasb-design-studio/skills/3d-web-experience",
+  "path_key": "plugins/aasb-design-studio/skills/3d-web-experience",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ba0d4a25-f935-400c-af29-17c19dc8156e",
+  "path": "skills/security-bluebook-builder",
+  "path_key": "skills/security-bluebook-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

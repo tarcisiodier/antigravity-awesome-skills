@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "737dd251-f88f-4e30-9ad0-274f4fcf1afe",
+  "path": "skills/skipcalls-receptionist",
+  "path_key": "skills/skipcalls-receptionist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

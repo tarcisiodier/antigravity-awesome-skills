@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "712ecd4f-0f76-4522-b70b-6dc959b8854a",
+  "path": "skills/react-nextjs-development",
+  "path_key": "skills/react-nextjs-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f921ecb8-089a-406f-a716-1198d241ee4a",
+  "path": "skills/mobile-security-coder",
+  "path_key": "skills/mobile-security-coder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

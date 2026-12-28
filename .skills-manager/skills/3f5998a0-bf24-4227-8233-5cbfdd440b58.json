@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3f5998a0-bf24-4227-8233-5cbfdd440b58",
+  "path": "skills/vercel-automation",
+  "path_key": "skills/vercel-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

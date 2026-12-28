@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3da9d94e-560a-47ff-9298-328bdf4813a3",
+  "path": "skills/hunt-lfi",
+  "path_key": "skills/hunt-lfi",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

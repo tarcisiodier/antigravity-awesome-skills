@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8f054c08-8c59-40a3-b194-ac99c8cb0f6a",
+  "path": "plugins/agentic-awesome-skills/skills/sculta",
+  "path_key": "plugins/agentic-awesome-skills/skills/sculta",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

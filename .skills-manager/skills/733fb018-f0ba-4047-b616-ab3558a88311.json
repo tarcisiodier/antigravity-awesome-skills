@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "733fb018-f0ba-4047-b616-ab3558a88311",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-brutalist-mood",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-brutalist-mood",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c26a37e0-487b-4b86-b005-47b4c4a7a7c8",
+  "path": "skills/cloud-architect",
+  "path_key": "skills/cloud-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

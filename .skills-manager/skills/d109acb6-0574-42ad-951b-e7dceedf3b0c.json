@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d109acb6-0574-42ad-951b-e7dceedf3b0c",
+  "path": "plugins/agentic-awesome-skills/skills/n8n-mcp-tools-expert",
+  "path_key": "plugins/agentic-awesome-skills/skills/n8n-mcp-tools-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

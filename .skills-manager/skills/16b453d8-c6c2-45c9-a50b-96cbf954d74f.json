@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "16b453d8-c6c2-45c9-a50b-96cbf954d74f",
+  "path": "skills/roblox-studio-workflow",
+  "path_key": "skills/roblox-studio-workflow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

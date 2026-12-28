@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f0258751-8b15-4b9b-ada7-96229377664c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/linux-privilege-escalation",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/linux-privilege-escalation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

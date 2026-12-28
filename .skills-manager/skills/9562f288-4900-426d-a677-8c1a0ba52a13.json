@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9562f288-4900-426d-a677-8c1a0ba52a13",
+  "path": "skills/presentation-video",
+  "path_key": "skills/presentation-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

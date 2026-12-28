@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70ab1f53-a656-46cc-b71f-d92e5643d765",
+  "path": "plugins/agentic-awesome-skills/skills/ui-component",
+  "path_key": "plugins/agentic-awesome-skills/skills/ui-component",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

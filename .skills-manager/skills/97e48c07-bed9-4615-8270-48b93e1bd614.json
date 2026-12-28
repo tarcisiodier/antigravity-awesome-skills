@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "97e48c07-bed9-4615-8270-48b93e1bd614",
+  "path": "plugins/agentic-awesome-skills-claude/skills/woo-guard",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/woo-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

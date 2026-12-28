@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ebac90ff-990d-413c-b69c-677dc286c159",
+  "path": "skills/sqlalchemy-alembic",
+  "path_key": "skills/sqlalchemy-alembic",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

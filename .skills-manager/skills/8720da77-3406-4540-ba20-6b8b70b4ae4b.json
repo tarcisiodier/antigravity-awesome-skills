@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8720da77-3406-4540-ba20-6b8b70b4ae4b",
+  "path": "skills/agent-squad",
+  "path_key": "skills/agent-squad",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

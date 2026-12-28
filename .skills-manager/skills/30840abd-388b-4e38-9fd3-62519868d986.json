@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "30840abd-388b-4e38-9fd3-62519868d986",
+  "path": "skills/helpdesk-automation",
+  "path_key": "skills/helpdesk-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

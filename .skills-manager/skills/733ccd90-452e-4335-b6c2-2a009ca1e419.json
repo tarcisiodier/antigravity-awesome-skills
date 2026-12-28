@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "733ccd90-452e-4335-b6c2-2a009ca1e419",
+  "path": "skills/visibility-index-calculator",
+  "path_key": "skills/visibility-index-calculator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

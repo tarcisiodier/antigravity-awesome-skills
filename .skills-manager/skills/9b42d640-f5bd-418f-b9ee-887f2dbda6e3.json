@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9b42d640-f5bd-418f-b9ee-887f2dbda6e3",
+  "path": "skills/word-count-structure-checker",
+  "path_key": "skills/word-count-structure-checker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

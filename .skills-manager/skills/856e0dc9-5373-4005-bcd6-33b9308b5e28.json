@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "856e0dc9-5373-4005-bcd6-33b9308b5e28",
+  "path": "skills/game-development/pc-games",
+  "path_key": "skills/game-development/pc-games",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

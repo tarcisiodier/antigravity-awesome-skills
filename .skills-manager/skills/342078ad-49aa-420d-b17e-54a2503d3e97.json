@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "342078ad-49aa-420d-b17e-54a2503d3e97",
+  "path": "plugins/agentic-awesome-skills-claude/skills/dollar-bill-texture-shader-figma",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/dollar-bill-texture-shader-figma",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

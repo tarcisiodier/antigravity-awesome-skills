@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ba222015-eaf6-4718-a89d-91cf4d34dca3",
+  "path": "skills/apple-container",
+  "path_key": "skills/apple-container",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

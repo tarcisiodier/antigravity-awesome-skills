@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "45a8cf26-d9fb-47b9-a5d9-a650bbc703c1",
+  "path": "skills/blender-vfx-fx",
+  "path_key": "skills/blender-vfx-fx",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

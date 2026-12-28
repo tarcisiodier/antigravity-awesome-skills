@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ad77f156-2ced-4369-96c1-509ae1f5cd7f",
+  "path": "skills/rankinpublic-submit",
+  "path_key": "skills/rankinpublic-submit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

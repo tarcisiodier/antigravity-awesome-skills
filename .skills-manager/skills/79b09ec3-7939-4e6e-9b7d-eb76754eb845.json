@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "79b09ec3-7939-4e6e-9b7d-eb76754eb845",
+  "path": "skills/keyword-comparison-tool",
+  "path_key": "skills/keyword-comparison-tool",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

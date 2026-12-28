@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "de890e79-d1a1-4c8b-bb7a-47159df50118",
+  "path": "skills/lightning-channel-factories",
+  "path_key": "skills/lightning-channel-factories",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

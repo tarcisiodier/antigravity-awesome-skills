@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c2a3fd59-3ecb-4906-aee8-4b3102f60a80",
+  "path": "plugins/agentic-awesome-skills-claude/skills/openclaw-deployment-hardening",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/openclaw-deployment-hardening",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

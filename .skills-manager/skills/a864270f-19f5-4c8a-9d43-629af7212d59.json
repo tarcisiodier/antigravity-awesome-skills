@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a864270f-19f5-4c8a-9d43-629af7212d59",
+  "path": "skills/python-csv-newline-preservation",
+  "path_key": "skills/python-csv-newline-preservation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

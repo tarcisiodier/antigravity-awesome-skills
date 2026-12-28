@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4d0f85ad-4d7c-4aae-981a-505f39977d57",
+  "path": "plugins/agentic-awesome-skills/skills/quant-backtest-guard",
+  "path_key": "plugins/agentic-awesome-skills/skills/quant-backtest-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

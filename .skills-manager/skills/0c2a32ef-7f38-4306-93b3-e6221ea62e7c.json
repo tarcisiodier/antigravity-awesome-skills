@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0c2a32ef-7f38-4306-93b3-e6221ea62e7c",
+  "path": "skills/microservices-patterns",
+  "path_key": "skills/microservices-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

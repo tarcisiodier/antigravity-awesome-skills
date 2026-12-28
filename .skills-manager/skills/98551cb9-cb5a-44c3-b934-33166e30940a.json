@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "98551cb9-cb5a-44c3-b934-33166e30940a",
+  "path": "skills/micro-interaction",
+  "path_key": "skills/micro-interaction",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

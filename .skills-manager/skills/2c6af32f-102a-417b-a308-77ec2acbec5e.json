@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2c6af32f-102a-417b-a308-77ec2acbec5e",
+  "path": "skills/debugging-strategies",
+  "path_key": "skills/debugging-strategies",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

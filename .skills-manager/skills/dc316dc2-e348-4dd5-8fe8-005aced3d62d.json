@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dc316dc2-e348-4dd5-8fe8-005aced3d62d",
+  "path": "plugins/agentic-bundle-aas-automation-builder/skills/api-integration",
+  "path_key": "plugins/agentic-bundle-aas-automation-builder/skills/api-integration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b078c80b-f890-43c8-94f1-1823d0d913cd",
+  "path": "plugins/agentic-awesome-skills/skills/antigravity-design-expert",
+  "path_key": "plugins/agentic-awesome-skills/skills/antigravity-design-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "783b54b3-ec43-49ab-92a3-88c6de8e452a",
+  "path": "plugins/aasb-aas-mobile-app-builder/skills/hig-foundations",
+  "path_key": "plugins/aasb-aas-mobile-app-builder/skills/hig-foundations",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

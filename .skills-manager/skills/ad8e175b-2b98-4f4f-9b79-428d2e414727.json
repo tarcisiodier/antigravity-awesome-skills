@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ad8e175b-2b98-4f4f-9b79-428d2e414727",
+  "path": "plugins/agentic-awesome-skills/skills/blender-lowpoly-style",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-lowpoly-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

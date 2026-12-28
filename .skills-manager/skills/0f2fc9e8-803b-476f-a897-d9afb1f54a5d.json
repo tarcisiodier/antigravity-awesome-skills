@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0f2fc9e8-803b-476f-a897-d9afb1f54a5d",
+  "path": "skills/accounting-audit-system-builder",
+  "path_key": "skills/accounting-audit-system-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

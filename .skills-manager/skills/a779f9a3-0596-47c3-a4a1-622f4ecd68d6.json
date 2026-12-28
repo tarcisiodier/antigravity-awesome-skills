@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a779f9a3-0596-47c3-a4a1-622f4ecd68d6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/compilative-thesis-supreme",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/compilative-thesis-supreme",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "88965177-3dec-412f-b332-be96a073f3b6",
+  "path": "plugins/agentic-awesome-skills-claude/skills/soloknuckle",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/soloknuckle",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

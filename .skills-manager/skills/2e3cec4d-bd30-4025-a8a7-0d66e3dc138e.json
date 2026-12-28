@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2e3cec4d-bd30-4025-a8a7-0d66e3dc138e",
+  "path": "plugins/agentic-awesome-skills/skills/tool-use-guardian",
+  "path_key": "plugins/agentic-awesome-skills/skills/tool-use-guardian",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

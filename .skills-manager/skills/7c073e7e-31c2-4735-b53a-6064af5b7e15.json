@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7c073e7e-31c2-4735-b53a-6064af5b7e15",
+  "path": "skills/rust-tree-sitter-queries",
+  "path_key": "skills/rust-tree-sitter-queries",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f6d2d446-7e4d-4482-af75-8a7054d51fcb",
+  "path": "plugins/agentic-awesome-skills/skills/blender-environment-artist",
+  "path_key": "plugins/agentic-awesome-skills/skills/blender-environment-artist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

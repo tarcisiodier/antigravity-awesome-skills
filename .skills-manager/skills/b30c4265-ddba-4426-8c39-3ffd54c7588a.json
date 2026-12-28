@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b30c4265-ddba-4426-8c39-3ffd54c7588a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/probation-tracker",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/probation-tracker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

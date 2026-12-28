@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "979b8222-a3e8-4ae0-9205-0ad4a5c9f477",
+  "path": "plugins/agentic-bundle-aas-observability-ir/skills/observability-and-instrumentation",
+  "path_key": "plugins/agentic-bundle-aas-observability-ir/skills/observability-and-instrumentation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

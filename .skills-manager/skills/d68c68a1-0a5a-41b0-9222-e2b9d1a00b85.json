@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d68c68a1-0a5a-41b0-9222-e2b9d1a00b85",
+  "path": "plugins/agentic-awesome-skills/skills/react-nextjs-development",
+  "path_key": "plugins/agentic-awesome-skills/skills/react-nextjs-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

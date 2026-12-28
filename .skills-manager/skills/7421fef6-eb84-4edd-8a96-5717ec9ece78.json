@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7421fef6-eb84-4edd-8a96-5717ec9ece78",
+  "path": "skills/bagit-fetch-completeness-review",
+  "path_key": "skills/bagit-fetch-completeness-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

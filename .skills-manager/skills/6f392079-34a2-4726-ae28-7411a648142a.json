@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6f392079-34a2-4726-ae28-7411a648142a",
+  "path": "plugins/agentic-awesome-skills/skills/azure-identity-py",
+  "path_key": "plugins/agentic-awesome-skills/skills/azure-identity-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

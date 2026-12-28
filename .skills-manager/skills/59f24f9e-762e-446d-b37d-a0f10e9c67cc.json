@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "59f24f9e-762e-446d-b37d-a0f10e9c67cc",
+  "path": "plugins/agentic-awesome-skills-claude/skills/aws-mcp-setup",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/aws-mcp-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a4bfb34d-c61c-44b4-b419-6bb3a27662aa",
+  "path": "plugins/agentic-awesome-skills/skills/product-decision-agent",
+  "path_key": "plugins/agentic-awesome-skills/skills/product-decision-agent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

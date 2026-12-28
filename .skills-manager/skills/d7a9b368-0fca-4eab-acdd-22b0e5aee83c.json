@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d7a9b368-0fca-4eab-acdd-22b0e5aee83c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/wp-guard",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/wp-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

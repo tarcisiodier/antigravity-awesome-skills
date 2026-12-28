@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "034e095b-0ee0-4eb1-bca3-cbd355a46577",
+  "path": "skills/claude-ally-health",
+  "path_key": "skills/claude-ally-health",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

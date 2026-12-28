@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8515ef66-b71f-4460-94bf-29fa4658199d",
+  "path": "skills/odoo-hr-payroll-setup",
+  "path_key": "skills/odoo-hr-payroll-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

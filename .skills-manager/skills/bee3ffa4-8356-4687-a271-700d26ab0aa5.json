@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bee3ffa4-8356-4687-a271-700d26ab0aa5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/osint-recon-opsec",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/osint-recon-opsec",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

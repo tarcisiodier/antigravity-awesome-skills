@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "831149a1-c64b-4182-b3c8-b62db96cbaf6",
+  "path": "plugins/agentic-awesome-skills/skills/etsy-review-research",
+  "path_key": "plugins/agentic-awesome-skills/skills/etsy-review-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

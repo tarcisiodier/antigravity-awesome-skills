@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "108c4fdb-6665-4af6-861e-51396498c91c",
+  "path": "plugins/agentic-awesome-skills/skills/image-studio",
+  "path_key": "plugins/agentic-awesome-skills/skills/image-studio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

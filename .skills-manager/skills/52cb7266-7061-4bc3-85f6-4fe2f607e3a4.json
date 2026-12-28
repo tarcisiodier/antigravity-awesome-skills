@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "52cb7266-7061-4bc3-85f6-4fe2f607e3a4",
+  "path": "plugins/agentic-awesome-skills/skills/tone-of-voice-analyzer",
+  "path_key": "plugins/agentic-awesome-skills/skills/tone-of-voice-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

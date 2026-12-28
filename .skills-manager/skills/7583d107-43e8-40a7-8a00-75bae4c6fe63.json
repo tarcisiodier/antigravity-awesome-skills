@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7583d107-43e8-40a7-8a00-75bae4c6fe63",
+  "path": "plugins/aasb-aas-python-api-builder/skills/api-rate-limit-handler",
+  "path_key": "plugins/aasb-aas-python-api-builder/skills/api-rate-limit-handler",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

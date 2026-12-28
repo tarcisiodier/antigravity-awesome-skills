@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "411519ad-78f6-4f9f-8c2e-a95d97cb6a1a",
+  "path": "skills/no-free-work",
+  "path_key": "skills/no-free-work",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

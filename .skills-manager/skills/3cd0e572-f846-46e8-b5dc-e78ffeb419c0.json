@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3cd0e572-f846-46e8-b5dc-e78ffeb419c0",
+  "path": "skills/geopackage-srs-catalog-audit",
+  "path_key": "skills/geopackage-srs-catalog-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

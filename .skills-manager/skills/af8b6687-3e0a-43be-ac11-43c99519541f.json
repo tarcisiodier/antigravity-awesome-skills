@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "af8b6687-3e0a-43be-ac11-43c99519541f",
+  "path": "skills/api-and-interface-design",
+  "path_key": "skills/api-and-interface-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

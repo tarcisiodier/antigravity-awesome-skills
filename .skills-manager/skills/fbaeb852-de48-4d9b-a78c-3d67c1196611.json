@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fbaeb852-de48-4d9b-a78c-3d67c1196611",
+  "path": "skills/requesting-code-review",
+  "path_key": "skills/requesting-code-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

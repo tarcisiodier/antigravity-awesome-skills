@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "56c62468-5a08-486b-b100-10c10bfbac16",
+  "path": "skills/blender-mascot-puppet-horror",
+  "path_key": "skills/blender-mascot-puppet-horror",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

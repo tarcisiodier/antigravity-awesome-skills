@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "14ae7cce-9ccd-426d-9695-5f91b4cca49e",
+  "path": "skills/2slides-ppt-generator",
+  "path_key": "skills/2slides-ppt-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cb7dd535-56c4-40ec-afa6-aabc9fc586c1",
+  "path": "skills/tenderline-uk-procurement",
+  "path_key": "skills/tenderline-uk-procurement",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

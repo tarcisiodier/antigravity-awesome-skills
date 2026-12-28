@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "40c9d197-5473-4e60-92a8-60dc256f933e",
+  "path": "plugins/agentic-awesome-skills-claude/skills/pitch-psychologist",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/pitch-psychologist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

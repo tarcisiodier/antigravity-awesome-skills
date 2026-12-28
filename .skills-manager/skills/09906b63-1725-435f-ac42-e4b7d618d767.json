@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "09906b63-1725-435f-ac42-e4b7d618d767",
+  "path": "plugins/agentic-awesome-skills-claude/skills/comment-to-dm-cta",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/comment-to-dm-cta",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

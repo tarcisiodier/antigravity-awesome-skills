@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e0fe885-f34e-4462-b282-eb7a7d458a45",
+  "path": "plugins/agentic-awesome-skills-claude/skills/markstream-angular",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/markstream-angular",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

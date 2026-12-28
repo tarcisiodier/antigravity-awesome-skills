@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "02b09738-b0ee-4fe2-9de4-e7285d28fd1d",
+  "path": "skills/traderspy-technical-analysis",
+  "path_key": "skills/traderspy-technical-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

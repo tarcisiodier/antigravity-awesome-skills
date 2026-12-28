@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "90838a3c-6f25-423f-84a1-84394ff7d346",
+  "path": "skills/unity-tilemap-2d",
+  "path_key": "skills/unity-tilemap-2d",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c3bc40ec-5a1d-4199-85c5-de7b186a73b8",
+  "path": "skills/voice-ai-development",
+  "path_key": "skills/voice-ai-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

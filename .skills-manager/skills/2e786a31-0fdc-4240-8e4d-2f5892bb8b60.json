@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2e786a31-0fdc-4240-8e4d-2f5892bb8b60",
+  "path": "skills/autorekt",
+  "path_key": "skills/autorekt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

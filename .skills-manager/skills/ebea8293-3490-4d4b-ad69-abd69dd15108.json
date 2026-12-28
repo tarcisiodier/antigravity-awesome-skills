@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ebea8293-3490-4d4b-ad69-abd69dd15108",
+  "path": "plugins/agentic-awesome-skills-claude/skills/inspo-to-design",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/inspo-to-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

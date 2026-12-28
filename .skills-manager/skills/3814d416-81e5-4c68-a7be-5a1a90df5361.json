@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3814d416-81e5-4c68-a7be-5a1a90df5361",
+  "path": "plugins/agentic-awesome-skills/skills/heading-analyzer",
+  "path_key": "plugins/agentic-awesome-skills/skills/heading-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "66f5ce6f-6c73-40f8-9e72-5432bdc0a123",
+  "path": "skills/azure-eventhub-dotnet",
+  "path_key": "skills/azure-eventhub-dotnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

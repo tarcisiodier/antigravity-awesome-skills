@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "78b3a16c-4e05-4293-80a5-fa09b49229ef",
+  "path": "skills/gltf-node-hierarchy-scene-audit",
+  "path_key": "skills/gltf-node-hierarchy-scene-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

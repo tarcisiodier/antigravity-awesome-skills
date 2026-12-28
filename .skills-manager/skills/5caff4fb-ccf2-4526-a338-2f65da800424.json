@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5caff4fb-ccf2-4526-a338-2f65da800424",
+  "path": "plugins/aasb-design-how/skills/design-how-component-docs",
+  "path_key": "plugins/aasb-design-how/skills/design-how-component-docs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

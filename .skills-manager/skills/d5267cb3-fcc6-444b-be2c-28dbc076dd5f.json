@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d5267cb3-fcc6-444b-be2c-28dbc076dd5f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/workorai",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/workorai",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

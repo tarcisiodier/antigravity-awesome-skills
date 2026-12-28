@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c4d70e47-c3d2-42f4-97d8-eb060565530a",
+  "path": "plugins/agentic-bundle-aas-devops-cloud/skills/deployment-procedures",
+  "path_key": "plugins/agentic-bundle-aas-devops-cloud/skills/deployment-procedures",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "66826c0b-02cb-4175-9a10-3c893e93ae5f",
+  "path": "plugins/agentic-awesome-skills/skills/framework-migration-legacy-modernize",
+  "path_key": "plugins/agentic-awesome-skills/skills/framework-migration-legacy-modernize",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

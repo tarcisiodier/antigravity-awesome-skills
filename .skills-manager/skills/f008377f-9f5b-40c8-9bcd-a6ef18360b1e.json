@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f008377f-9f5b-40c8-9bcd-a6ef18360b1e",
+  "path": "skills/email-crm-contact-scorer",
+  "path_key": "skills/email-crm-contact-scorer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

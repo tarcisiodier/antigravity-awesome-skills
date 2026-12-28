@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7f69af7b-2c71-42ab-8901-7eb272f0771e",
+  "path": "skills/product-inventor",
+  "path_key": "skills/product-inventor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

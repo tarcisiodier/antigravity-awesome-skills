@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6b47cb39-20ae-46e5-bb96-386314062445",
+  "path": "skills/trending-keyword-visualizer",
+  "path_key": "skills/trending-keyword-visualizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

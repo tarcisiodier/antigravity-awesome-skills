@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "96d3e2dd-0c6b-4c36-8b8d-d8f06a3b33cf",
+  "path": "skills/twitter-automation",
+  "path_key": "skills/twitter-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

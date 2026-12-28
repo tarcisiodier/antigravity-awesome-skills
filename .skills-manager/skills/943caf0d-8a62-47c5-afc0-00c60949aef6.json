@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "943caf0d-8a62-47c5-afc0-00c60949aef6",
+  "path": "skills/app-store-changelog",
+  "path_key": "skills/app-store-changelog",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

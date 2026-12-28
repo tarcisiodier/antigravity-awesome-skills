@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1dfc6793-46c5-4811-bdce-eb618fea1f5a",
+  "path": "skills/rust-bufread-bounded-records",
+  "path_key": "skills/rust-bufread-bounded-records",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

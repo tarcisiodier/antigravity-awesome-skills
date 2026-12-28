@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "185e8225-ca14-451b-9a7f-6fa5ae7909fb",
+  "path": "skills/ghost-qa",
+  "path_key": "skills/ghost-qa",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

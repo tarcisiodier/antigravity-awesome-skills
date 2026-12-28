@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9479331f-3e0f-410a-8f9d-eac0aa34c8a2",
+  "path": "plugins/agentic-awesome-skills/skills/identity-mirror",
+  "path_key": "plugins/agentic-awesome-skills/skills/identity-mirror",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

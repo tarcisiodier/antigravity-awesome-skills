@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9b98d950-f71a-4574-a0c3-bf794ae6618c",
+  "path": "skills/hugging-face-vision-trainer",
+  "path_key": "skills/hugging-face-vision-trainer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

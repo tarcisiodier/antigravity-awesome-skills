@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bae36b5c-3c91-44f3-9b31-cf3d2234d215",
+  "path": "plugins/agentic-awesome-skills/skills/seo-directory-backlinks",
+  "path_key": "plugins/agentic-awesome-skills/skills/seo-directory-backlinks",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

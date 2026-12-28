@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b2b3f0e6-377f-4aca-a8f8-5e20821506e0",
+  "path": "skills/lanshu-create-ai-presenter-video",
+  "path_key": "skills/lanshu-create-ai-presenter-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d6ad6941-2ee2-4994-a00c-557db45f7b10",
+  "path": "plugins/agentic-awesome-skills-claude/skills/credit-cycle-analysis",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/credit-cycle-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

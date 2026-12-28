@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e8c6957b-9258-4613-a7de-d42815f3952e",
+  "path": "plugins/agentic-awesome-skills/skills/agent-evaluation-reporting",
+  "path_key": "plugins/agentic-awesome-skills/skills/agent-evaluation-reporting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

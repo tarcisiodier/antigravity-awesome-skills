@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f7f95d5d-10a6-4683-b152-10f01283263b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/multi-advisor",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/multi-advisor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

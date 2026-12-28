@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aa3e3cd2-5f77-4e2b-9ac6-9ababe6582c5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/agentmail",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/agentmail",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

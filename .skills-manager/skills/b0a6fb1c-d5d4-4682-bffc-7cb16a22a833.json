@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b0a6fb1c-d5d4-4682-bffc-7cb16a22a833",
+  "path": "skills/hunt-cicd",
+  "path_key": "skills/hunt-cicd",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

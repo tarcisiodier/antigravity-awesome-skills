@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d043a586-a49c-4154-b0a8-8bdad01ae320",
+  "path": "skills/boring-marketing-local-seo-plan",
+  "path_key": "skills/boring-marketing-local-seo-plan",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

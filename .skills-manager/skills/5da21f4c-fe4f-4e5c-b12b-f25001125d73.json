@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5da21f4c-fe4f-4e5c-b12b-f25001125d73",
+  "path": "skills/hunt-llm-ai",
+  "path_key": "skills/hunt-llm-ai",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

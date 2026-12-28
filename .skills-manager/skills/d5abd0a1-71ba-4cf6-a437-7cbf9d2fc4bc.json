@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d5abd0a1-71ba-4cf6-a437-7cbf9d2fc4bc",
+  "path": "plugins/agentic-awesome-skills/skills/save-systems",
+  "path_key": "plugins/agentic-awesome-skills/skills/save-systems",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

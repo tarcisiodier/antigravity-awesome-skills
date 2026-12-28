@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c44e4987-0de4-4d9d-96d2-62a1369deb48",
+  "path": "skills/didyouread",
+  "path_key": "skills/didyouread",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

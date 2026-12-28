@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "64475ca2-0220-4c8a-9b70-f55a7b45d58a",
+  "path": "skills/search-specialist",
+  "path_key": "skills/search-specialist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

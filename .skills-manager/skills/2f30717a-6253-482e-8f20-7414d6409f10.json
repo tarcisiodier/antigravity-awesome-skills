@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2f30717a-6253-482e-8f20-7414d6409f10",
+  "path": "skills/zambo",
+  "path_key": "skills/zambo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

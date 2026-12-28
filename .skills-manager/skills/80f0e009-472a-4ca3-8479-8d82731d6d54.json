@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "80f0e009-472a-4ca3-8479-8d82731d6d54",
+  "path": "plugins/agentic-awesome-skills-claude/skills/vidmoat-editing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/vidmoat-editing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

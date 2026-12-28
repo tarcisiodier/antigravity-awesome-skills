@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "41aa5fd1-a96a-425f-96d6-c0673ff11a75",
+  "path": "skills/xdg-desktop-entry-exec-contract-audit",
+  "path_key": "skills/xdg-desktop-entry-exec-contract-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

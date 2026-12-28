@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bd645a9d-e83a-46ab-8638-be456885e203",
+  "path": "skills/idea-os",
+  "path_key": "skills/idea-os",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

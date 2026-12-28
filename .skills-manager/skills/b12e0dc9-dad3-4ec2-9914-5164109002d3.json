@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b12e0dc9-dad3-4ec2-9914-5164109002d3",
+  "path": "skills/marketing-psychology",
+  "path_key": "skills/marketing-psychology",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9b50277d-95c6-41dd-9a3e-9ead46cf17ff",
+  "path": "plugins/agentic-awesome-skills/skills/on-call-handoff-patterns",
+  "path_key": "plugins/agentic-awesome-skills/skills/on-call-handoff-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

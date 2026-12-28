@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9b46b8c1-3666-4f75-85a1-2bc3f12024b1",
+  "path": "skills/saas-mvp-launcher",
+  "path_key": "skills/saas-mvp-launcher",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

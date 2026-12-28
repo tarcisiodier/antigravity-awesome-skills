@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c336bf0e-9d38-4744-83f6-fbd880b3b87a",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hunt-misc",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hunt-misc",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

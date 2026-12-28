@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d90f4404-9dc1-443c-8a67-15f0e52b3283",
+  "path": "skills/light-rsi",
+  "path_key": "skills/light-rsi",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

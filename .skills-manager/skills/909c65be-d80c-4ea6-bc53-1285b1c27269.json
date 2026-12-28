@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "909c65be-d80c-4ea6-bc53-1285b1c27269",
+  "path": "plugins/agentic-awesome-skills/skills/generative-illustration",
+  "path_key": "plugins/agentic-awesome-skills/skills/generative-illustration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

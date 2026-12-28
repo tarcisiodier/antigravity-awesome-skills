@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6f0aee55-399e-4974-a6ed-e1d60f52c770",
+  "path": "skills/concise-planning",
+  "path_key": "skills/concise-planning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

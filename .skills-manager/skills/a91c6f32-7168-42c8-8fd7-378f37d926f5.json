@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a91c6f32-7168-42c8-8fd7-378f37d926f5",
+  "path": "plugins/agentic-awesome-skills/skills/keyword-comparison-tool",
+  "path_key": "plugins/agentic-awesome-skills/skills/keyword-comparison-tool",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

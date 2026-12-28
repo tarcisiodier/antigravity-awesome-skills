@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "96df47c3-e720-430c-9d79-102f2bb26672",
+  "path": "plugins/agentic-awesome-skills/skills/hunt-source-leak",
+  "path_key": "plugins/agentic-awesome-skills/skills/hunt-source-leak",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

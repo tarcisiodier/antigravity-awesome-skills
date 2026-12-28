@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9bdc2b98-68da-49cc-8eb3-42c9a7f4b2bd",
+  "path": "skills/semgrep-rule-creator",
+  "path_key": "skills/semgrep-rule-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

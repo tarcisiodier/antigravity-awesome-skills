@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3bd562a8-209c-4eb4-89e7-c8c17f405d96",
+  "path": "skills/context-guardian",
+  "path_key": "skills/context-guardian",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

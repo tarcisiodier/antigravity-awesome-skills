@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "36269833-2398-48f1-81af-28f3e326403a",
+  "path": "skills/reference-builder",
+  "path_key": "skills/reference-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

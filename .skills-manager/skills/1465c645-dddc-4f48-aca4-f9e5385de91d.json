@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1465c645-dddc-4f48-aca4-f9e5385de91d",
+  "path": "skills/blender-texture-workflow",
+  "path_key": "skills/blender-texture-workflow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

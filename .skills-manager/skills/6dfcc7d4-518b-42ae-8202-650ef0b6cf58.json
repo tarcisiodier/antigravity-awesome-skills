@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6dfcc7d4-518b-42ae-8202-650ef0b6cf58",
+  "path": "plugins/agentic-awesome-skills-claude/skills/jest-skill",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/jest-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

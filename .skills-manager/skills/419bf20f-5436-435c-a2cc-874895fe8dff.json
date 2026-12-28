@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "419bf20f-5436-435c-a2cc-874895fe8dff",
+  "path": "skills/fp-pipe-ref",
+  "path_key": "skills/fp-pipe-ref",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

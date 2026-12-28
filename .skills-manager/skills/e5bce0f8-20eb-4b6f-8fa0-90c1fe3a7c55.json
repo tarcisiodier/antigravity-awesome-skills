@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e5bce0f8-20eb-4b6f-8fa0-90c1fe3a7c55",
+  "path": "plugins/agentic-awesome-skills/skills/filesystem-context",
+  "path_key": "plugins/agentic-awesome-skills/skills/filesystem-context",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

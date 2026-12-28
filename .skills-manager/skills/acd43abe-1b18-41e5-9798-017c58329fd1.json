@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "acd43abe-1b18-41e5-9798-017c58329fd1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/apify-influencer-discovery",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/apify-influencer-discovery",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

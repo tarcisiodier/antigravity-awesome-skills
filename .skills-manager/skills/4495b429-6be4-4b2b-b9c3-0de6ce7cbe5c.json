@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4495b429-6be4-4b2b-b9c3-0de6ce7cbe5c",
+  "path": "plugins/agentic-awesome-skills/skills/hugging-face-community-evals",
+  "path_key": "plugins/agentic-awesome-skills/skills/hugging-face-community-evals",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

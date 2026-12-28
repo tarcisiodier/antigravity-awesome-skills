@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "93ec210c-5c8f-42ab-91f3-33d4c29a38b2",
+  "path": "skills/transactional-email",
+  "path_key": "skills/transactional-email",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

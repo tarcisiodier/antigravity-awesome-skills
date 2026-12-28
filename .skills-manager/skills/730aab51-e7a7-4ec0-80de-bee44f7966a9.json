@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "730aab51-e7a7-4ec0-80de-bee44f7966a9",
+  "path": "plugins/agentic-awesome-skills/skills/claude-ready",
+  "path_key": "plugins/agentic-awesome-skills/skills/claude-ready",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9846a8e9-09d2-4c0b-8f48-ec5e22b1d2ff",
+  "path": "skills/project-brief",
+  "path_key": "skills/project-brief",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

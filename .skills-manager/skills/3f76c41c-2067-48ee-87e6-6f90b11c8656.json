@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3f76c41c-2067-48ee-87e6-6f90b11c8656",
+  "path": "skills/anti-sleep",
+  "path_key": "skills/anti-sleep",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

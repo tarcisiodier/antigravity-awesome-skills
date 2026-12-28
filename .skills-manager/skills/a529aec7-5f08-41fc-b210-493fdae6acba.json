@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a529aec7-5f08-41fc-b210-493fdae6acba",
+  "path": "plugins/aasb-aas-saas-launch-revenue/skills/copywriting",
+  "path_key": "plugins/aasb-aas-saas-launch-revenue/skills/copywriting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

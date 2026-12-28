@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "86a67c47-b8ce-4913-903a-4d8d5df4eae7",
+  "path": "skills/100-looks",
+  "path_key": "skills/100-looks",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "62cf02cc-2e53-44eb-b629-a73f74b14cb8",
+  "path": "skills/npm-supply-chain-check",
+  "path_key": "skills/npm-supply-chain-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

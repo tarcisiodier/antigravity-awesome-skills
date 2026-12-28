@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f52a0c43-48a8-44fa-9b72-379422204dc5",
+  "path": "plugins/agentic-bundle-aas-mobile-app-builder/skills/expo-dev-client",
+  "path_key": "plugins/agentic-bundle-aas-mobile-app-builder/skills/expo-dev-client",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

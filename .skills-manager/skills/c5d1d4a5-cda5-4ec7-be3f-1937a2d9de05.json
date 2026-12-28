@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c5d1d4a5-cda5-4ec7-be3f-1937a2d9de05",
+  "path": "plugins/aasb-skill-author/skills/skill-creator",
+  "path_key": "plugins/aasb-skill-author/skills/skill-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

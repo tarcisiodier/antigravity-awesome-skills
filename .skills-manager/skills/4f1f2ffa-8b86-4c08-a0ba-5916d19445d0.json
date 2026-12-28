@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4f1f2ffa-8b86-4c08-a0ba-5916d19445d0",
+  "path": "plugins/agentic-awesome-skills/skills/graphql-schema",
+  "path_key": "plugins/agentic-awesome-skills/skills/graphql-schema",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

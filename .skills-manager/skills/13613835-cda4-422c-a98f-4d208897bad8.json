@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "13613835-cda4-422c-a98f-4d208897bad8",
+  "path": "skills/shipping-artifacts",
+  "path_key": "skills/shipping-artifacts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

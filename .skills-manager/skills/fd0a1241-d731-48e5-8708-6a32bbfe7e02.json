@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fd0a1241-d731-48e5-8708-6a32bbfe7e02",
+  "path": "skills/time-ledger",
+  "path_key": "skills/time-ledger",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

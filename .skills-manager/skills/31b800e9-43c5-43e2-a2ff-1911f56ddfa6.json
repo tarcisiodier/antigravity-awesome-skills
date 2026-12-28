@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "31b800e9-43c5-43e2-a2ff-1911f56ddfa6",
+  "path": "plugins/agentic-awesome-skills/skills/apple-container",
+  "path_key": "plugins/agentic-awesome-skills/skills/apple-container",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

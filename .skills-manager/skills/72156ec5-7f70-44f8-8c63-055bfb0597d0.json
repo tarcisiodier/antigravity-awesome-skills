@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "72156ec5-7f70-44f8-8c63-055bfb0597d0",
+  "path": "plugins/agentic-awesome-skills-claude/skills/blender-collision-proxy",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/blender-collision-proxy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

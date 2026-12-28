@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4d8b31e7-ecc7-4b0e-92d3-5627b9c58364",
+  "path": "plugins/agentic-awesome-skills/skills/longbridge-market-data",
+  "path_key": "plugins/agentic-awesome-skills/skills/longbridge-market-data",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

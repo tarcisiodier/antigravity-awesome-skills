@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0a80cb5e-a851-436c-9535-deedced42f54",
+  "path": "skills/hosted-agents-v2-py",
+  "path_key": "skills/hosted-agents-v2-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

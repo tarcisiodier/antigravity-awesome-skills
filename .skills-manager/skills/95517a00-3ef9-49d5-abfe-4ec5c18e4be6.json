@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "95517a00-3ef9-49d5-abfe-4ec5c18e4be6",
+  "path": "plugins/agentic-awesome-skills/skills/zod-validation-expert",
+  "path_key": "plugins/agentic-awesome-skills/skills/zod-validation-expert",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

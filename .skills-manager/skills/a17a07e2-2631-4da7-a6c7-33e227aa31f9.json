@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a17a07e2-2631-4da7-a6c7-33e227aa31f9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/hugging-face-datasets",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/hugging-face-datasets",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

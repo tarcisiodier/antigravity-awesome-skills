@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c90db22d-5d1c-454f-80ce-187a7b2db476",
+  "path": "skills/client-secret-exposure-audit",
+  "path_key": "skills/client-secret-exposure-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

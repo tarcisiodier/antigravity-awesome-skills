@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f54fa6df-81d2-49c8-bcbc-bb0431cfa029",
+  "path": "plugins/agentic-awesome-skills-claude/skills/radar-satellite-analysis",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/radar-satellite-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

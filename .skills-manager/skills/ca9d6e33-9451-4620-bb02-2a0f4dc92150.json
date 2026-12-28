@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ca9d6e33-9451-4620-bb02-2a0f4dc92150",
+  "path": "plugins/agentic-awesome-skills/skills/xdg-dbus-activation-identity-audit",
+  "path_key": "plugins/agentic-awesome-skills/skills/xdg-dbus-activation-identity-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

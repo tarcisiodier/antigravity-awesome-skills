@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c6b664eb-07e4-4f08-813c-3f140e82451c",
+  "path": "plugins/agentic-awesome-skills/skills/longbridge-content",
+  "path_key": "plugins/agentic-awesome-skills/skills/longbridge-content",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

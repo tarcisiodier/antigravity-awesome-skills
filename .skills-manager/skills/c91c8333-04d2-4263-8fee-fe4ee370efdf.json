@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c91c8333-04d2-4263-8fee-fe4ee370efdf",
+  "path": "plugins/agentic-awesome-skills/skills/observability-cloud-planning",
+  "path_key": "plugins/agentic-awesome-skills/skills/observability-cloud-planning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

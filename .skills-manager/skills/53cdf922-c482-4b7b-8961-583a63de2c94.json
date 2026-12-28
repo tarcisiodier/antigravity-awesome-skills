@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "53cdf922-c482-4b7b-8961-583a63de2c94",
+  "path": "plugins/agentic-awesome-skills-claude/skills/graphql-architect",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/graphql-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

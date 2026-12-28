@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bee097fd-0df1-4253-be3e-5364dbb2bdb3",
+  "path": "plugins/agentic-awesome-skills-claude/skills/gltf-sparse-accessor-override-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/gltf-sparse-accessor-override-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e1b5fb48-cfd6-43c7-97a1-2abddecc0442",
+  "path": "plugins/agentic-awesome-skills-claude/skills/kling-ai-generate-video",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/kling-ai-generate-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

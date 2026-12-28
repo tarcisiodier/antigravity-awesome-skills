@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0a8d807b-809d-4e8e-9003-bfa1be4d5a7b",
+  "path": "plugins/agentic-awesome-skills/skills/ditto",
+  "path_key": "plugins/agentic-awesome-skills/skills/ditto",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

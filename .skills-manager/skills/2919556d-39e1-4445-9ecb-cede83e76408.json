@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2919556d-39e1-4445-9ecb-cede83e76408",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ida-reverse",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ida-reverse",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

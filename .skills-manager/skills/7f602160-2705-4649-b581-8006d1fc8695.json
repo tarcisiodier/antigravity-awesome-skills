@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7f602160-2705-4649-b581-8006d1fc8695",
+  "path": "skills/favicon",
+  "path_key": "skills/favicon",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

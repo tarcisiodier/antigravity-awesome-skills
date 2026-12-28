@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b620943c-4b7e-4fc7-ab5c-9cf7c517bf28",
+  "path": "skills/accessible-animation",
+  "path_key": "skills/accessible-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

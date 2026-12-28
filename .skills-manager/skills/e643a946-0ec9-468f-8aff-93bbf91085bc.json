@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e643a946-0ec9-468f-8aff-93bbf91085bc",
+  "path": "skills/trl-training",
+  "path_key": "skills/trl-training",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

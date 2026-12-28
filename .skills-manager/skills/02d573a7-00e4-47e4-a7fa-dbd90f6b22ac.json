@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "02d573a7-00e4-47e4-a7fa-dbd90f6b22ac",
+  "path": "plugins/agentic-awesome-skills/skills/ios-redteam-pipeline",
+  "path_key": "plugins/agentic-awesome-skills/skills/ios-redteam-pipeline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

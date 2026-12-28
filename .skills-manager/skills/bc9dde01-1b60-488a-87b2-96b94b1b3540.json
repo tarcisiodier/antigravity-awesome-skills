@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bc9dde01-1b60-488a-87b2-96b94b1b3540",
+  "path": "skills/recsys-pipeline-architect",
+  "path_key": "skills/recsys-pipeline-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

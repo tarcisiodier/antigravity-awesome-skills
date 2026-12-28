@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7e7ada0e-e388-4e81-ab56-a4c7baba04e7",
+  "path": "plugins/agentic-awesome-skills/skills/revops",
+  "path_key": "plugins/agentic-awesome-skills/skills/revops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

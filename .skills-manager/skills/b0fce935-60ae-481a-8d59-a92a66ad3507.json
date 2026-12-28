@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b0fce935-60ae-481a-8d59-a92a66ad3507",
+  "path": "skills/idea-to-blueprint",
+  "path_key": "skills/idea-to-blueprint",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

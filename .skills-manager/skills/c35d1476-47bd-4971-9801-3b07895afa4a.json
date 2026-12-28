@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c35d1476-47bd-4971-9801-3b07895afa4a",
+  "path": "skills/oursmeme-bnb-perp-mcp",
+  "path_key": "skills/oursmeme-bnb-perp-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

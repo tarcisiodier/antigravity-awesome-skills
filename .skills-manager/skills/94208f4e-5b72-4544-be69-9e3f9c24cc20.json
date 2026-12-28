@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "94208f4e-5b72-4544-be69-9e3f9c24cc20",
+  "path": "skills/conductor-setup",
+  "path_key": "skills/conductor-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

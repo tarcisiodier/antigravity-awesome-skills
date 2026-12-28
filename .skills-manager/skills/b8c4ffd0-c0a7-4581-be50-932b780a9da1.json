@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b8c4ffd0-c0a7-4581-be50-932b780a9da1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/deja-handoff",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/deja-handoff",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

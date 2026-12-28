@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3f2a05dd-ab35-408b-99a6-864df899ebf7",
+  "path": "skills/opentimelineio-edit-range-audit",
+  "path_key": "skills/opentimelineio-edit-range-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "328564af-b0a0-4776-9055-bce6b17c07fe",
+  "path": "skills/legal-advisor",
+  "path_key": "skills/legal-advisor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

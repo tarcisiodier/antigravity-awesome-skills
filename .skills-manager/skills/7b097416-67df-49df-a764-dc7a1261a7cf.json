@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7b097416-67df-49df-a764-dc7a1261a7cf",
+  "path": "skills/azure-devops",
+  "path_key": "skills/azure-devops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

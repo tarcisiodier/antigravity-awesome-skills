@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b234b45c-466d-4de1-855f-6563a3b125d6",
+  "path": "plugins/agentic-awesome-skills/skills/brand-templates",
+  "path_key": "plugins/agentic-awesome-skills/skills/brand-templates",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

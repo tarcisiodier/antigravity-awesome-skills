@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1fff888f-350b-4e3e-890b-c3a9a7fe0c32",
+  "path": "plugins/agentic-awesome-skills-claude/skills/domain-driven-design",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/domain-driven-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

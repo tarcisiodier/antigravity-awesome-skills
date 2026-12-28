@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef103017-cddc-4137-bdf0-43bad6a29533",
+  "path": "skills/ditto",
+  "path_key": "skills/ditto",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

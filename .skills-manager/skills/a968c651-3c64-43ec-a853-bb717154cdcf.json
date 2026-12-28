@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a968c651-3c64-43ec-a853-bb717154cdcf",
+  "path": "skills/site-architecture",
+  "path_key": "skills/site-architecture",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

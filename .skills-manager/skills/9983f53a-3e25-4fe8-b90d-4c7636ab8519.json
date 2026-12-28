@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9983f53a-3e25-4fe8-b90d-4c7636ab8519",
+  "path": "plugins/agentic-awesome-skills/skills/hunt-open-redirect",
+  "path_key": "plugins/agentic-awesome-skills/skills/hunt-open-redirect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

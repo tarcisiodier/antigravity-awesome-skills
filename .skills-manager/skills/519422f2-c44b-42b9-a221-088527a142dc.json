@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "519422f2-c44b-42b9-a221-088527a142dc",
+  "path": "skills/ai-cli-doctor",
+  "path_key": "skills/ai-cli-doctor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

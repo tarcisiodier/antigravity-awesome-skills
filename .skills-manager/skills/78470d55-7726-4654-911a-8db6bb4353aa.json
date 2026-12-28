@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "78470d55-7726-4654-911a-8db6bb4353aa",
+  "path": "plugins/agentic-awesome-skills/skills/apify-audience-analysis",
+  "path_key": "plugins/agentic-awesome-skills/skills/apify-audience-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

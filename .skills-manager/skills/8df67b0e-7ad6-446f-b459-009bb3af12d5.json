@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8df67b0e-7ad6-446f-b459-009bb3af12d5",
+  "path": "plugins/agentic-awesome-skills-claude/skills/mcp-wire-check",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/mcp-wire-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

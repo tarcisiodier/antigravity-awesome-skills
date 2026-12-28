@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f8c03a53-7b25-4d1c-afec-8b49d1d71d51",
+  "path": "plugins/agentic-awesome-skills-claude/skills/eas-workflows",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/eas-workflows",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

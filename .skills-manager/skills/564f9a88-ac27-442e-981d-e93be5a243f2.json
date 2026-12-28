@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "564f9a88-ac27-442e-981d-e93be5a243f2",
+  "path": "plugins/agentic-awesome-skills/skills/stakeholder-investor-reports",
+  "path_key": "plugins/agentic-awesome-skills/skills/stakeholder-investor-reports",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

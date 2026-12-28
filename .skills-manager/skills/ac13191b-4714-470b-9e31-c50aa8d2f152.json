@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ac13191b-4714-470b-9e31-c50aa8d2f152",
+  "path": "plugins/agentic-awesome-skills/skills/weather-pipeline-performance-diagnosis",
+  "path_key": "plugins/agentic-awesome-skills/skills/weather-pipeline-performance-diagnosis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7cc13448-f000-4548-8b0d-65f85fb6e3ea",
+  "path": "skills/file-organizer",
+  "path_key": "skills/file-organizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

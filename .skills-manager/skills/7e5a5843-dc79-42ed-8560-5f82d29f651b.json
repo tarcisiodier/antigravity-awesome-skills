@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7e5a5843-dc79-42ed-8560-5f82d29f651b",
+  "path": "skills/expo-animation",
+  "path_key": "skills/expo-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cd6eb045-7cf1-47ad-8eed-46bbf0cd2212",
+  "path": "plugins/agentic-awesome-skills-claude/skills/manifest",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/manifest",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

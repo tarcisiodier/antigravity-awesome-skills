@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "50428a6e-69f2-4adb-b4ea-21310936a901",
+  "path": "plugins/agentic-awesome-skills-claude/skills/micro-interaction",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/micro-interaction",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

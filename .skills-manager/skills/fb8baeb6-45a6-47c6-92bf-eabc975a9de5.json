@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fb8baeb6-45a6-47c6-92bf-eabc975a9de5",
+  "path": "skills/expo-api-routes",
+  "path_key": "skills/expo-api-routes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

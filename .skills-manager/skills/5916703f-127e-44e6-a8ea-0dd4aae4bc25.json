@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5916703f-127e-44e6-a8ea-0dd4aae4bc25",
+  "path": "plugins/agentic-awesome-skills-claude/skills/nerdzao-elite",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/nerdzao-elite",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

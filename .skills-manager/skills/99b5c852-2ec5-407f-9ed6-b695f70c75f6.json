@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "99b5c852-2ec5-407f-9ed6-b695f70c75f6",
+  "path": "skills/ai-ml",
+  "path_key": "skills/ai-ml",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

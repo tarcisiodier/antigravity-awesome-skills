@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eb0ce32a-47be-4981-b693-49fa8d3105bd",
+  "path": "plugins/agentic-awesome-skills-claude/skills/terraform-provider-lock-platform-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/terraform-provider-lock-platform-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

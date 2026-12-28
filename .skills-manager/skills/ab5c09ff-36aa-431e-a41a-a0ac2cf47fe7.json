@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ab5c09ff-36aa-431e-a41a-a0ac2cf47fe7",
+  "path": "plugins/agentic-awesome-skills-claude/skills/ffmpeg-screen-recording-zoom-polish",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/ffmpeg-screen-recording-zoom-polish",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

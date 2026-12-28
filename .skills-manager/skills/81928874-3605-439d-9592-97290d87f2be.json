@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "81928874-3605-439d-9592-97290d87f2be",
+  "path": "plugins/agentic-awesome-skills-claude/skills/product-design-harness",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/product-design-harness",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

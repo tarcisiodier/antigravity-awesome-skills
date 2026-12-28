@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "35707c5c-1185-42ec-aebe-85b7510a12ea",
+  "path": "skills/countdown-video",
+  "path_key": "skills/countdown-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d9c40432-ac6c-42f1-8d95-ee7869b96f85",
+  "path": "skills/azure-mgmt-apimanagement-py",
+  "path_key": "skills/azure-mgmt-apimanagement-py",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

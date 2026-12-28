@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9d3269ec-c888-4904-b1e7-cbefdc197a34",
+  "path": "skills/database-security",
+  "path_key": "skills/database-security",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d2e4d657-f4ec-48dc-a023-fbe75ef56134",
+  "path": "skills/sam-altman",
+  "path_key": "skills/sam-altman",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

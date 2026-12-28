@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "042ddb1c-f9b8-451f-bf35-4a80daae90fd",
+  "path": "plugins/agentic-awesome-skills/skills/auth-implementation-patterns",
+  "path_key": "plugins/agentic-awesome-skills/skills/auth-implementation-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

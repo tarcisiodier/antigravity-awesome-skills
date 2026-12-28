@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d63d7aca-d068-4b7b-8e42-5dc7ddef3b33",
+  "path": "skills/mcp-security-check",
+  "path_key": "skills/mcp-security-check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

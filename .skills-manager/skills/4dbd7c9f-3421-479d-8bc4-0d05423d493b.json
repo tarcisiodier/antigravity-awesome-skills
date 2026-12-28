@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4dbd7c9f-3421-479d-8bc4-0d05423d493b",
+  "path": "plugins/agentic-awesome-skills-claude/skills/godot-resources",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/godot-resources",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

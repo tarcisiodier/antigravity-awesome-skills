@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c5afc4a5-92d7-4d78-b0b7-11f16e833170",
+  "path": "skills/instagram-automation",
+  "path_key": "skills/instagram-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a7c86bde-a484-4d2f-a15c-1a0143a4ec85",
+  "path": "skills/multi-agent-architect",
+  "path_key": "skills/multi-agent-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

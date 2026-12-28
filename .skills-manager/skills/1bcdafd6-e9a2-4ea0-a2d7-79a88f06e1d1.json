@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1bcdafd6-e9a2-4ea0-a2d7-79a88f06e1d1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/takhrij",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/takhrij",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b3bf3532-40d1-448d-8560-652dad6eeb41",
+  "path": "skills/salesforce-automation",
+  "path_key": "skills/salesforce-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5842dd65-4c13-449a-ad97-b4bff065d405",
+  "path": "skills/android_ui_verification",
+  "path_key": "skills/android_ui_verification",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

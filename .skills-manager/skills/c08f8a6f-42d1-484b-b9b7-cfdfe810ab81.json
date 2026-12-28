@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c08f8a6f-42d1-484b-b9b7-cfdfe810ab81",
+  "path": "plugins/agentic-awesome-skills/skills/unpolish-ai-writing",
+  "path_key": "plugins/agentic-awesome-skills/skills/unpolish-ai-writing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

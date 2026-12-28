@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a0946fc1-6813-41dc-8a8d-08967bd6a122",
+  "path": "skills/ai-agents-architect",
+  "path_key": "skills/ai-agents-architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fade239a-e9db-4a52-926d-cc4357740174",
+  "path": "skills/huggingface-best",
+  "path_key": "skills/huggingface-best",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

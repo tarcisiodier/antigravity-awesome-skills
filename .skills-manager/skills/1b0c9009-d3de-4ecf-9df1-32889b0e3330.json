@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1b0c9009-d3de-4ecf-9df1-32889b0e3330",
+  "path": "skills/mailchimp-automation",
+  "path_key": "skills/mailchimp-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

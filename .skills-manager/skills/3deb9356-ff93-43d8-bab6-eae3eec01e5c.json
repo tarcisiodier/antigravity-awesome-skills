@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3deb9356-ff93-43d8-bab6-eae3eec01e5c",
+  "path": "plugins/agentic-awesome-skills-claude/skills/html-injection-testing",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/html-injection-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

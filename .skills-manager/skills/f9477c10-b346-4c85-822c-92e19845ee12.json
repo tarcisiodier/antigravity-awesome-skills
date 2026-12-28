@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f9477c10-b346-4c85-822c-92e19845ee12",
+  "path": "plugins/agentic-awesome-skills/skills/expo-api-routes",
+  "path_key": "plugins/agentic-awesome-skills/skills/expo-api-routes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

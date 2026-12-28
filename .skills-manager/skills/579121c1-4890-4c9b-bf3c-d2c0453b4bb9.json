@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "579121c1-4890-4c9b-bf3c-d2c0453b4bb9",
+  "path": "plugins/agentic-awesome-skills-claude/skills/trtc-chat-ohos",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/trtc-chat-ohos",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

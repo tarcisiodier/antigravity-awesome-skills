@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1ac1fab1-8d7c-4c3d-a571-2acf42f1401f",
+  "path": "skills/ios-developer",
+  "path_key": "skills/ios-developer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

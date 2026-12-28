@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "914e2c1d-6dba-4c30-8b95-ff883fc40547",
+  "path": "plugins/agentic-awesome-skills/skills/ldraw-write-plans",
+  "path_key": "plugins/agentic-awesome-skills/skills/ldraw-write-plans",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

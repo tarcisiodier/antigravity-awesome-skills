@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f4526b55-5472-42c4-9f81-7d41e397d6c8",
+  "path": "plugins/agentic-awesome-skills/skills/mobile-developer",
+  "path_key": "plugins/agentic-awesome-skills/skills/mobile-developer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

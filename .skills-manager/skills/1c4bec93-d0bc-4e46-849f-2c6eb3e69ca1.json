@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1c4bec93-d0bc-4e46-849f-2c6eb3e69ca1",
+  "path": "plugins/agentic-awesome-skills/skills/find-matching-tenders",
+  "path_key": "plugins/agentic-awesome-skills/skills/find-matching-tenders",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

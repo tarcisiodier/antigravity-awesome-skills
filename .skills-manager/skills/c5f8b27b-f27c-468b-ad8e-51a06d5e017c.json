@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c5f8b27b-f27c-468b-ad8e-51a06d5e017c",
+  "path": "skills/svg-animation",
+  "path_key": "skills/svg-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

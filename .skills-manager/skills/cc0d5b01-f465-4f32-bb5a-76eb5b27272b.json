@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cc0d5b01-f465-4f32-bb5a-76eb5b27272b",
+  "path": "skills/diypets-creator",
+  "path_key": "skills/diypets-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

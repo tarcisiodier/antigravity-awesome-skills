@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a3f5b471-e656-4ebd-9e76-02c4d3d6e27c",
+  "path": "plugins/agentic-awesome-skills/skills/ai-loop",
+  "path_key": "plugins/agentic-awesome-skills/skills/ai-loop",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

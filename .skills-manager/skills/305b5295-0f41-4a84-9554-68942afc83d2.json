@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "305b5295-0f41-4a84-9554-68942afc83d2",
+  "path": "plugins/agentic-awesome-skills/skills/rclone-cli",
+  "path_key": "plugins/agentic-awesome-skills/skills/rclone-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

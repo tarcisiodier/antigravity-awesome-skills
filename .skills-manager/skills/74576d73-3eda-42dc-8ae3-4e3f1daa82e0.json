@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "74576d73-3eda-42dc-8ae3-4e3f1daa82e0",
+  "path": "plugins/agentic-awesome-skills/skills/trello-automation",
+  "path_key": "plugins/agentic-awesome-skills/skills/trello-automation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

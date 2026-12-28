@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a482f820-a845-4d3e-ba58-e17d2ab67fb1",
+  "path": "plugins/agentic-awesome-skills-claude/skills/rust-tokio-interval-missed-ticks",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/rust-tokio-interval-missed-ticks",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

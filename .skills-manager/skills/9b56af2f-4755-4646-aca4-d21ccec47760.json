@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9b56af2f-4755-4646-aca4-d21ccec47760",
+  "path": "plugins/agentic-awesome-skills/skills/javascript-animation",
+  "path_key": "plugins/agentic-awesome-skills/skills/javascript-animation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1c709dc4-9310-4577-bae7-8066a01b9360",
+  "path": "plugins/agentic-awesome-skills/skills/ai-ml",
+  "path_key": "plugins/agentic-awesome-skills/skills/ai-ml",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

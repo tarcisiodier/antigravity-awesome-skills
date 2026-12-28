@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c4b083a0-220a-431f-83c8-9d8fc53c25a8",
+  "path": "skills/jarbird-cost-guard",
+  "path_key": "skills/jarbird-cost-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

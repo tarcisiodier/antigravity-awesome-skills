@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e82a153d-b89b-4e80-a935-d2f459c949ab",
+  "path": "plugins/aasb-aas-data-analytics/skills/data-quality-frameworks",
+  "path_key": "plugins/aasb-aas-data-analytics/skills/data-quality-frameworks",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

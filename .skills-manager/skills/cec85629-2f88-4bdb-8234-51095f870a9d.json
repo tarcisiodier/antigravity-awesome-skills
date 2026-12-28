@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cec85629-2f88-4bdb-8234-51095f870a9d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/link-source-categorizer",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/link-source-categorizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

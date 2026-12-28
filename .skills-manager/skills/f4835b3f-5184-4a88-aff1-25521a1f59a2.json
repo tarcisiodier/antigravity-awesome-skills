@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f4835b3f-5184-4a88-aff1-25521a1f59a2",
+  "path": "skills/global-hiring-eor-cost-audit",
+  "path_key": "skills/global-hiring-eor-cost-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

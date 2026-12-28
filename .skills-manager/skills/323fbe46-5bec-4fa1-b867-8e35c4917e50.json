@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "323fbe46-5bec-4fa1-b867-8e35c4917e50",
+  "path": "plugins/agentic-awesome-skills-claude/skills/dei-dashboard",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/dei-dashboard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

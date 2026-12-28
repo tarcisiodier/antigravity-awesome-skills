@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fb1362e9-d748-4751-a825-edc2f2ea9610",
+  "path": "plugins/agentic-awesome-skills/skills/filming-software",
+  "path_key": "plugins/agentic-awesome-skills/skills/filming-software",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

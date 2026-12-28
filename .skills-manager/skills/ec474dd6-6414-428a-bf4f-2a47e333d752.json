@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ec474dd6-6414-428a-bf4f-2a47e333d752",
+  "path": "plugins/agentic-awesome-skills/skills/datawebot",
+  "path_key": "plugins/agentic-awesome-skills/skills/datawebot",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0aacf20a-cdfa-4760-8e78-440a91205744",
+  "path": "skills/blender-cosmic-eldritch-horror",
+  "path_key": "skills/blender-cosmic-eldritch-horror",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

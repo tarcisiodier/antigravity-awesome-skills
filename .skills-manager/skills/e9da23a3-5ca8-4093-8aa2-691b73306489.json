@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e9da23a3-5ca8-4093-8aa2-691b73306489",
+  "path": "skills/blender-cartoon-style",
+  "path_key": "skills/blender-cartoon-style",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

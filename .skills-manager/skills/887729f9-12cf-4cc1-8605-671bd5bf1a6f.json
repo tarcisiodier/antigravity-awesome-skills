@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "887729f9-12cf-4cc1-8605-671bd5bf1a6f",
+  "path": "plugins/agentic-awesome-skills-claude/skills/code-refactoring-tech-debt",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/code-refactoring-tech-debt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

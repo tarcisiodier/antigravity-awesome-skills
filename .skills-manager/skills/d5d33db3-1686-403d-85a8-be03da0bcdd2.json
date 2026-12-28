@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d5d33db3-1686-403d-85a8-be03da0bcdd2",
+  "path": "skills/azure-vms",
+  "path_key": "skills/azure-vms",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

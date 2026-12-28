@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1deb07ef-37f6-4567-baf8-2c2c3aa5e8e1",
+  "path": "skills/lightning-architecture-review",
+  "path_key": "skills/lightning-architecture-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

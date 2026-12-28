@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0734fb99-faf0-4fb8-9fd9-e32dae2f8369",
+  "path": "plugins/agentic-awesome-skills/skills/cc-skill-backend-patterns",
+  "path_key": "plugins/agentic-awesome-skills/skills/cc-skill-backend-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

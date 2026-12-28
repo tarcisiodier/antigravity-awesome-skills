@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1dab6a17-8791-4be5-bede-0ad5b95b9b25",
+  "path": "skills/makepad-layout",
+  "path_key": "skills/makepad-layout",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

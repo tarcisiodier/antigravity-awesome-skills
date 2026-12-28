@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "11bf4f3d-195e-44c0-a5d0-cfbd57939aac",
+  "path": "skills/java-pro",
+  "path_key": "skills/java-pro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

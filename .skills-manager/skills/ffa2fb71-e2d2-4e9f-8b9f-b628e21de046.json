@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ffa2fb71-e2d2-4e9f-8b9f-b628e21de046",
+  "path": "plugins/agentic-awesome-skills-claude/skills/s3-multipart-checksum-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/s3-multipart-checksum-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

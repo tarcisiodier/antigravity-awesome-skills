@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "42cbc6ec-0f9b-4944-ab03-98bd5009d42f",
+  "path": "skills/n8n-node-configuration",
+  "path_key": "skills/n8n-node-configuration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

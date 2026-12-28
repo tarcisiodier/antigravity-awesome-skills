@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "32f1e39f-1e37-41b5-af62-7e21f11cf678",
+  "path": "plugins/agentic-bundle-essentials/skills/test-driven-development",
+  "path_key": "plugins/agentic-bundle-essentials/skills/test-driven-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

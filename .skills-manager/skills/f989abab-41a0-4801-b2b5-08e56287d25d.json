@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f989abab-41a0-4801-b2b5-08e56287d25d",
+  "path": "plugins/agentic-awesome-skills-claude/skills/post-quantum-crypto-audit",
+  "path_key": "plugins/agentic-awesome-skills-claude/skills/post-quantum-crypto-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
